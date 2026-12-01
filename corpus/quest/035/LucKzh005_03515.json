@@ -1,6 +1,6 @@
 {
   "conversation": "quest/035/LucKzh005_03515",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/035/LucKzh005_03515#TEXT_LUCKZH005_03515_SEQ_00", "hash": "3145AF793A3D60E4", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Tolas chce ci podziękować za wszystko, co dla niego <if(gnum4,zrobiłaś,zrobiłeś)>." },
     { "gameKey": "quest/035/LucKzh005_03515#TEXT_LUCKZH005_03515_SEQ_01", "hash": "08D24A7F0005306D", "target": "Tolas cieszy się na twój widok. Wrócił już do służby w straży i niebawem rusza do Crystarium z zamówieniem na materiały. Chce je złożyć u Mauwyla. Zaprasza cię, by wyruszyć razem. Po drodze przepędzicie bestie z traktu do miasta, a na miejscu spotkacie się z drwalem.<br><br>※Poziom trudności tej misji został dostosowany do twojego obecnego poziomu." },

@@ -1,6 +1,6 @@
 {
   "conversation": "quest/008/GaiUsb303_00844",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/008/GaiUsb303_00844#TEXT_GAIUSB303_00844_SEQ_00", "hash": "A5FB4D9875216BC6", "target": "<if([gnum11<12],<if([gnum11<4],Piękny wieczór,Piękny ranek)>,<if([gnum11<17],Piękny dzień,Piękny wieczór)>)>, a Etgar aż nie może usiedzieć w miejscu." },
     { "gameKey": "quest/008/GaiUsb303_00844#TEXT_GAIUSB303_00844_SEQ_01", "hash": "25EE0E7AE9774F6E", "target": "Etgar mówi, że mistrz Byrglaent zamówił u miniaturzysty nową etykietę na wino. Wyjdź artyście na spotkanie na Przystani Wąwozu Łapaczy Deszczu i powiedz mu, że mistrz już na niego czeka." },

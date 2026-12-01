@@ -1,6 +1,6 @@
 {
   "conversation": "quest/038/XxaUsc908_03872",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/038/XxaUsc908_03872#TEXT_XXAUSC908_03872_SEQ_00", "hash": "D8263C71F6507EE1", "target": "Sierżant Cracked Fist potrzebuje <if(gnum4,bohaterki,bohatera)>, żeby dodać żołnierzom odwagi na pierwszej linii." },
     { "gameKey": "quest/038/XxaUsc908_03872#TEXT_XXAUSC908_03872_SEQ_01", "hash": "B9904061E093F49E", "target": "Sierżant Cracked Fist martwi się, że żołnierze na pierwszej linii tracą ducha. Wierzy, że widok <if(gnum4,prawdziwej bohaterki,prawdziwego bohatera)> podniesie ich na duchu. Prosi, żeby zgłosić się do generała Raubahna w Ceruleum Processing Plant i zaoferować mu pomoc." },

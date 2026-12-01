@@ -1,6 +1,6 @@
 {
   "conversation": "quest/015/FesSum001_01534",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/015/FesSum001_01534#TEXT_FESSUM001_01534_SEQ_00", "hash": "F9A8C3DFC22BDD7D", "target": "Przy urządzaniu święta nie ma zmiłuj. Jedna z organizatorek Festynu Księżycowego Ognia już się postara, żeby dać ci to odczuć.<br>※To zadanie jest dostępne tylko przez ograniczony czas." },
     { "gameKey": "quest/015/FesSum001_01534#TEXT_FESSUM001_01534_SEQ_01", "hash": "B37B6805DE46EC3D", "target": "Jedna z organizatorek Festynu Księżycowego Ognia mówi, że Gildia Poszukiwaczy Przygód potrzebuje pomocy przy święcie. Jako <if(gnum4,dumna członkini,dumny członek)> gildii, i to z wyczuciem stylu, włóż strój <if(gnum4,lady's yukata \\(red\\),lord's yukata \\(blue\\))> i udaj się na Aftcastle. Jeśli główny organizator Haermaga jest taki, jak go opisują, będzie warto.<br><br>※Po zakończeniu wydarzenia sezonowego ukończenie tego zadania nie będzie możliwe. Szczegóły można znaleźć w serwisie Lodestone." },

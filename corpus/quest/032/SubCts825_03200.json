@@ -1,6 +1,6 @@
 {
   "conversation": "quest/032/SubCts825_03200",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/032/SubCts825_03200#TEXT_SUBCTS825_03200_SEQ_00", "hash": "1B5B83747C77AFF5", "target": "Gazeciarz przygląda ci się z niepokojącym zainteresowaniem." },
     { "gameKey": "quest/032/SubCts825_03200#TEXT_SUBCTS825_03200_SEQ_01", "hash": "403077AC59275EEB", "target": "Na ulicy w Kugane zaczepia cię gazeciarz. Gazety ci nie proponuje. Pyta za to, czy wiesz, kogo zwą <if(gnum4,zaklinaczką kamuy,zaklinaczem kamuy)>. Znasz kilka tych niezwykłych ogarów, więc podejrzewasz, że chodzi o ciebie. Gazeciarz odsyła cię do Namai, do swego odzianego w szkarłat zleceniodawcy. Zapewnia tylko, że warto się pofatygować." },

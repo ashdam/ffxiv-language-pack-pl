@@ -1,6 +1,6 @@
 {
   "conversation": "quest/041/AktKla507_04166",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/041/AktKla507_04166#TEXT_AKTKLA507_04166_SEQ_00", "hash": "D781D3AA25229301", "target": "T'laqa Tia szykuje się do dokończenia rozprawy." },
     { "gameKey": "quest/041/AktKla507_04166#TEXT_AKTKLA507_04166_SEQ_01", "hash": "EB1DC2F806D4E56B", "target": "Praca nad rozprawą idzie dobrze, głównie dzięki okazom, które <if(gnum4,dostarczyłaś,dostarczyłeś)> T'lace Tii. Docent wciąż jednak nie wie, co powinien zrobić jako uczony. Idzie do Spokoju, żeby pomyśleć w samotności. Prosi, żeby dołączyć do niego nieco później i wspólnie zastanowić się nad sprawą." },

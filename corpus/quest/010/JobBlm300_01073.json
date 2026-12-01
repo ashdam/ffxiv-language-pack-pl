@@ -1,6 +1,6 @@
 {
   "conversation": "quest/010/JobBlm300_01073",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/010/JobBlm300_01073#TEXT_JOBBLM300_01073_SEQ_00", "hash": "E92D27C433192352", "target": "Yayake potrzebuje <if(gnum4,utalentowanej adeptki taumaturgii,utalentowanego adepta taumaturgii)>." },
     { "gameKey": "quest/010/JobBlm300_01073#TEXT_JOBBLM300_01073_SEQ_01", "hash": "ADFC1104CA0DD337", "target": "Yayake z Ossuarium Arrzaneth prosi cię o sprawdzenie przepowiedni niejakiego Ququruki. Więzień utrzymuje, że przemawia do niego sam Nald'thal. Udaj się do Highbridge w rejonie Eastern Thanalan i odszukaj szczelinę między wymiarami, która podobno się tam otworzyła. Pokonaj potwory, które się z niej wyłonią, i zbierz ich krew." },

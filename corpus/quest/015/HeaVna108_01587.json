@@ -1,6 +1,6 @@
 {
   "conversation": "quest/015/HeaVna108_01587",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/015/HeaVna108_01587#TEXT_HEAVNA108_01587_SEQ_00", "hash": "CC1B3B8A5101A26F", "target": "W takiej chwili ser Redwald cieszy się, że może liczyć na kogoś z twoim doświadczeniem." },
     { "gameKey": "quest/015/HeaVna108_01587#TEXT_HEAVNA108_01587_SEQ_01", "hash": "E2E05F10642510C7", "target": "Na północ, w okolice Zbiegu Rzek, wysłano zwiadowców, by odnaleźli kryjówkę heretyków. Od tamtej pory nie ma od nich wieści. Ser Redwald nie wie, co się stało, ale uważa, że liczy się każda chwila. Podzielił teren między kilka grup poszukiwawczych. Masz ruszyć z lordem Artoirelem. Odszukaj go, kiedy będziesz <if(gnum4,gotowa,gotów)> do drogi." },

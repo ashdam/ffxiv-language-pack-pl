@@ -1,6 +1,6 @@
 {
   "conversation": "quest/015/HeaVna118_01597",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/015/HeaVna118_01597#TEXT_HEAVNA118_01597_SEQ_00", "hash": "147712AFBB5FC429", "target": "Zarządca rodu Fortemps chce ci coś powiedzieć." },
     { "gameKey": "quest/015/HeaVna118_01597#TEXT_HEAVNA118_01597_SEQ_01", "hash": "BAA31B646E10F646", "target": "Hrabia Edmont słyszał już o tym, czego <if(gnum4,dokonałaś,dokonałeś)> w Falcon's Nest i Camp Cloudtop, i chce ci podziękować. Ledwie zaczyna mówić, gdy wpada zarządca z pilną wiadomością. Ser Grinnaux z Niebiańskiej Gwardii aresztował Alphinauda i Tataru pod zarzutem podżegania do herezji. Zapytaj hrabiego, co robić." },

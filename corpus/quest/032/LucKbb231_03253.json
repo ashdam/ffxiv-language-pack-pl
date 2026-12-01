@@ -1,6 +1,6 @@
 {
   "conversation": "quest/032/LucKbb231_03253",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/032/LucKbb231_03253#TEXT_LUCKBB231_03253_SEQ_00", "hash": "B2D0E3F62806A0A7", "target": "Nashmeira uśmiecha się na twój widok. Chyba ma ci coś do powiedzenia." },
     { "gameKey": "quest/032/LucKbb231_03253#TEXT_LUCKBB231_03253_SEQ_01", "hash": "1DA6D16DC9CFAEB5", "target": "Mistrzyni Nashmeira ma dobre wieści z Ishgardu. Święta Stolica zgodziła się gościć Trupę Falsiam. Nic nie wskazuje, by taniec potępionych dotarł już do Coerthas, ale w kraju tak doświadczonym wojną lepiej mieć się na baczności. Nashmeira wciąż dochodzi do siebie po ranach z Gridanii. Prosi, żebyście z Raną <if(gnum4,pojechały,pojechali)> bez niej." },

@@ -1,6 +1,6 @@
 {
   "conversation": "quest/017/HeaVnz206_01775",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/017/HeaVnz206_01775#TEXT_HEAVNZ206_01775_SEQ_00", "hash": "56052119CEA730E7", "target": "Loupard szuka kogoś, kto zaopiekuje się początkującą łowczynią." },
     { "gameKey": "quest/017/HeaVnz206_01775#TEXT_HEAVNZ206_01775_SEQ_01", "hash": "DB247FE9559D3EAD", "target": "Loupard chętnie opowiada o łowcach z Tailfeather. Na chwytaniu chocobo można się dobrze dorobić, więc ściąga tu wielu nowicjuszy spragnionych szybkiego zarobku. Jedną z nich jest Q'yantaa, młoda Miqo'te, która przybyła na Drawańskie Przedgórza, żeby napełnić sakiewkę. Brakuje jej kogoś, z kim mogłaby ruszyć na łowy. Loupard prosi cię, żebyś <if(gnum4,zaopiekowała,zaopiekował)> się łowczynią, dopóki nie znajdzie dla niej kogoś na stałe. Porozmawiaj z Q'yantaa, posłuchaj jej planu i oceń, czy ma instynkt łowczyni." },
