@@ -1,9 +1,9 @@
 {
-  "gameVersion": "2026.11.03.0000.0000",
-  "translated": 639607,
+  "gameVersion": "2026.11.25.0000.0000",
+  "translated": 638062,
   "total": 639607,
-  "percent": 100,
-  "chars": 58191189,
+  "percent": 99.8,
+  "chars": 58191085,
   "unresolved": 5785,
   "groups": [
     {
@@ -123,7 +123,7 @@
     {
       "expansion": null,
       "content": "Internal UI catalogs",
-      "translated": 2313,
+      "translated": 768,
       "total": 2313
     }
   ],
@@ -132,7 +132,7 @@
       "expansion": null,
       "content": "No English to translate",
       "translated": 531,
-      "total": 12710
+      "total": 12712
     },
     {
       "expansion": null,
@@ -31513,10 +31513,10 @@
         "total": 67712,
         "translated": 67712,
         "pending": 0,
-        "stale": 0,
+        "stale": 1,
         "excluded": 1308,
         "excludedTranslated": 390,
-        "chars": 5001255,
+        "chars": 5001151,
         "percent": 100
       },
       "children": [
@@ -31975,10 +31975,10 @@
             "total": 65779,
             "translated": 65779,
             "pending": 0,
-            "stale": 0,
+            "stale": 1,
             "excluded": 1241,
             "excludedTranslated": 364,
-            "chars": 4909934,
+            "chars": 4909830,
             "percent": 100
           },
           "children": [
@@ -32010,10 +32010,10 @@
                 "total": 14882,
                 "translated": 14882,
                 "pending": 0,
-                "stale": 0,
+                "stale": 1,
                 "excluded": 698,
                 "excludedTranslated": 64,
-                "chars": 538186,
+                "chars": 538082,
                 "percent": 100
               },
               "children": []
@@ -52010,7 +52010,7 @@
         "translated": 17222,
         "pending": 0,
         "stale": 0,
-        "excluded": 241,
+        "excluded": 243,
         "excludedTranslated": 3,
         "chars": 1179581,
         "percent": 100
@@ -52056,7 +52056,7 @@
             "translated": 6353,
             "pending": 0,
             "stale": 0,
-            "excluded": 240,
+            "excluded": 242,
             "excludedTranslated": 3,
             "chars": 265096,
             "percent": 100
@@ -52307,7 +52307,7 @@
                 "translated": 1638,
                 "pending": 0,
                 "stale": 0,
-                "excluded": 200,
+                "excluded": 202,
                 "excludedTranslated": 3,
                 "chars": 22733,
                 "percent": 100
@@ -53838,13 +53838,13 @@
   ],
   "internalUi": {
     "total": 2313,
-    "translated": 2313,
-    "pending": 0,
+    "translated": 768,
+    "pending": 1545,
     "stale": 0,
     "excluded": 48,
     "excludedTranslated": 0,
     "chars": 55131,
-    "percent": 100
+    "percent": 33.2
   },
   "futureLocalization": [
     {
