@@ -1,6 +1,6 @@
 {
   "conversation": "quest/004/GaiUse615_00427",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/004/GaiUse615_00427#TEXT_GAIUSE615_00427_SEQ_00", "hash": "C230369BD22FA898", "target": "Po uśmiechu Momodi widać, że ma dla ciebie dobre wieści." },
     { "gameKey": "quest/004/GaiUse615_00427#TEXT_GAIUSE615_00427_SEQ_01", "hash": "446B6649C1E4D851", "target": "Jeszcze przed ucztą chce cię przyjąć Jej Królewska Mość Nanamo Ul Namo. Gdy będziesz <if(gnum4,gotowa,gotów)>, porozmawiaj z jej damą dworu na Promenadzie Królewskiej." },

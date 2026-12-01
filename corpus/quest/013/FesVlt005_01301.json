@@ -1,6 +1,6 @@
 {
   "conversation": "quest/013/FesVlt005_01301",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/013/FesVlt005_01301#TEXT_FESVLT005_01301_SEQ_00", "hash": "F72CE86F5F0106B9", "target": "Lisette chce usłyszeć, jak ci poszło w roli <if(gnum4,posłanki,posłańca)> miłości.<br>※To zadanie jest dostępne tylko przez ograniczony czas." },
     { "gameKey": "quest/013/FesVlt005_01301#TEXT_FESVLT005_01301_SEQ_01", "hash": "745A767F22B3FD7B", "target": "Lisette chwali twoją służbę rodowi Valentione. Dzięki darowi przodków czuje, jak wielu osobom udało ci się ulżyć w miłosnych troskach. W nagrodę chce dać ci szansę na znalezienie własnej miłości. Wymień się czekoladą z <if(gnum4,szarmanckim dżentelmenem,uroczą damą)>. Zdobądź oba rodzaje, „Bitter Heart Chocolate” i „Pure Heart Chocolate”, i zanieś je Lisette.<br><br>※Po zakończeniu wydarzenia sezonowego nie będzie można ukończyć tego zadania. Szczegóły znajdziesz na Lodestone." },

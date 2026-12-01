@@ -1,6 +1,6 @@
 {
   "conversation": "quest/005/JobWar560_00596",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/005/JobWar560_00596#TEXT_JOBWAR560_00596_SEQ_00", "hash": "4C821C3403555B65", "target": "Broken Mountain zna kogoś, komu przyda się pomoc <if(gnum4,legendarnej poszukiwaczki,legendarnego poszukiwacza)> przygód." },
     { "gameKey": "quest/005/JobWar560_00596#TEXT_JOBWAR560_00596_SEQ_01", "hash": "B7FBD1D8147A3674", "target": "Wheiskaet donosi, że piraci zniewoleni przez Sahagin śmielej atakują wybrzeże La Noscea, a Maelstromowi już brakuje ludzi. Prosi cię o pomoc w obronie Limsy Lominsy. Zapowiada walki, które wystawią na próbę nawet <italic(1)>twój<italic(0)> topór. Zgłoś się do kapitana Maelstromu w Aleport. Przekaże ci szczegóły." },

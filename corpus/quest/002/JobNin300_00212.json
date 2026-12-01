@@ -1,6 +1,6 @@
 {
   "conversation": "quest/002/JobNin300_00212",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/002/JobNin300_00212#TEXT_JOBNIN300_00212_SEQ_00", "hash": "59A232B0FB8E5493", "target": "Jacke ma zadanie w sam raz dla <if(gnum4,takiej spryciary,takiego spryciarza)> jak ty." },
     { "gameKey": "quest/002/JobNin300_00212#TEXT_JOBNIN300_00212_SEQ_01", "hash": "80BE0B8A5482B686", "target": "Jacke jest zadowolony z twojej roboty dla gildii. Prosi, żeby przyjrzeć się podejrzanym ludziom, których ostatnio widzieli jego kamraci. Udaj się do Wineport i spotkaj się z Perimu Haurimu." },

@@ -1,6 +1,6 @@
 {
   "conversation": "quest/045/AktKsa101_04583",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/045/AktKsa101_04583#TEXT_AKTKSA101_04583_SEQ_00", "hash": "64388923EF830F00", "target": "Mehdjina najwyraźniej bardzo chce z tobą porozmawiać." },
     { "gameKey": "quest/045/AktKsa101_04583#TEXT_AKTKSA101_04583_SEQ_01", "hash": "459EFD20955C9F8C", "target": "Zagaduje cię Mehdjina, która od niedawna pracuje i uczy się w butiku Tataru Taru. Ledwie zdąży poprosić cię o pomoc, a już pojawia się sama Tataru i z zapałem przedstawia swój plan. Chce nawiązać stosunki handlowe z sojusznikami na całym świecie. Dla wspólnego dobra, rzecz jasna. Niewiele masz w tej sprawie do powiedzenia. Tataru na poczekaniu mianuje cię <if(gnum4,sprzedawczynią,sprzedawcą)> i wkrótce ruszasz do Limsy Lominsy z kilkoma workami próbek." },

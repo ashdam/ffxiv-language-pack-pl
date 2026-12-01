@@ -1,6 +1,6 @@
 {
   "conversation": "quest/029/JobMch601_02905",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/029/JobMch601_02905#TEXT_JOBMCH601_02905_SEQ_00", "hash": "089AA269AECDEDD3", "target": "Stephanivien najwyraźniej cieszy się na twój widok." },
     { "gameKey": "quest/029/JobMch601_02905#TEXT_JOBMCH601_02905_SEQ_01", "hash": "394A215685242F7A", "target": "Stephanivien wita cię w manufakturze z ulgą. Sprawy się piętrzą. Hilda poprosiła o broń dla straży miejskiej i o kogoś, kto nauczy strażników z niej korzystać. Warsztat ma jednak tyle zamówień, że dotąd nie było kogo posłać. Stephanivien od razu powierza ci rolę <if(gnum4,instruktorki,instruktora)> i mówi, że zamierza prosić o pomoc także Rostnsthala. Dołącz do niego w Idyllshire i pomóż odszukać dawnego instruktora." },

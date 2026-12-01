@@ -1,6 +1,6 @@
 {
   "conversation": "quest/015/BanIxa302_01515",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/015/BanIxa302_01515#TEXT_BANIXA302_01515_SEQ_00", "hash": "0B87F209BC8E8871", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Rozol Cattlan the Prudent szuka <if(gnum4,wprawnej rzemieślniczki,wprawnego rzemieślnika)>. Kogoś, kto zrobi swoje, nie będzie się wychylać i pod żadnym pozorem nie zada ani jednego pytania.<br>※Do części rzemieślniczej zadania zaleca się klasę Uczniów Rzemiosła na 6. poziomie lub wyższym." },
     { "gameKey": "quest/015/BanIxa302_01515#TEXT_BANIXA302_01515_SEQ_01", "hash": "B87668F3C3FF59A5", "target": "Rozol Cattlan the Prudent jest dość zadowolony z twojej pracy nad statkiem <italic(1)>Dezul Qualan<italic(0)>, więc powierza ci wykonanie części wnętrza kokpitu. Materiały są już w drodze do Observatorium. Odbierz je od tragarza Ehcatl Nine w Fortach Niebiańskiego Ognia. Żeby tragarz wiedział, że może ci ufać, wpisz przy nim hasło „Teraz padnij” w trybie czatu <colortype(500)><edgecolortype(501)>Say<edgecolortype(0)><colortype(0)>. Zapytaj też Roiteloina w fortach o sosnowe ścinki. Przydadzą się, rzecz jasna, jako łapówka dla Templetona.<br><br>※Poziom trudności zadania dostosowano do twojego obecnego poziomu." },

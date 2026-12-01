@@ -1,6 +1,6 @@
 {
   "conversation": "quest/023/HeaVny242_02395",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/023/HeaVny242_02395#TEXT_HEAVNY242_02395_SEQ_00", "hash": "0C7CECC0F2E2AD6E", "target": "Unukalhai ma coś, co może cię zainteresować." },
     { "gameKey": "quest/023/HeaVny242_02395#TEXT_HEAVNY242_02395_SEQ_01", "hash": "A3671B50EB87A407", "target": "Unukalhai wręcza ci allagański tomolit. Zapisane w nim dane pozwalają odtworzyć Zurvana w jeszcze potężniejszej postaci. Chłopiec wyjaśnia, że tylko najwybitniejsi wojownicy Allagu mieli szansę wygrać z tą kopią eikona. Jego zdaniem <if(gnum4,Wojowniczka Światła może,Wojownik Światła może)> na takiej próbie skorzystać. Zabierz tomolit na Okręt Flagowy i pokaż go węzłowi weryfikacyjnemu." },

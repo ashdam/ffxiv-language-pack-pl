@@ -1,6 +1,6 @@
 {
   "conversation": "quest/038/XxaUse211_03882",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/038/XxaUse211_03882#TEXT_XXAUSE211_03882_SEQ_00", "hash": "E84296C682DF57D1", "target": "Alphinaud chce, byście z Yugiri bezzwłocznie <if(gnum4,wyruszyły,wyruszyli)> do Myta Upiora." },
     { "gameKey": "quest/038/XxaUse211_03882#TEXT_XXAUSE211_03882_SEQ_01", "hash": "D84C37BB2FFAA9BB", "target": "Zdaniem Alphinauda Yugiri powinna jak najszybciej przedstawić się zarządcom Myta Upiora. Delegacja Domańczyków potrzebuje, rzecz jasna, eskorty, a on <if(gnum4,nie zna lepszej kandydatki,nie zna lepszego kandydata)>. Udaj się do Myta Upiora i porozmawiaj ze Slafbornem." },

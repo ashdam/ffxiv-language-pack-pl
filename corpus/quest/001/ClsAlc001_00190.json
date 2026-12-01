@@ -1,6 +1,6 @@
 {
   "conversation": "quest/001/ClsAlc001_00190",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/001/ClsAlc001_00190#TEXT_CLSALC001_00190_DEITRICH_000", "hash": "80A9D0AB3BFEDDBB", "target": "Ach, <if(gnum4,poszukiwaczka przygód,poszukiwacz przygód)>! Takie odwiedziny zawsze mnie cieszą. Kto odkrywa świat, nigdy nie ma dość nowych miejsc. My z równym zapałem szukamy wiedzy. Witam w Gildii Alchemików." },
     { "gameKey": "quest/001/ClsAlc001_00190#TEXT_CLSALC001_00190_DEITRICH_001", "hash": "6829F8BEC37CA627", "target": "Alchemia to szeroka dziedzina, choć najczęściej sporządzamy lekarstwa. Mamy maści na wszelkie dolegliwości, a także cudowne eliksiry, po których <if(gnum4,zdołałaby pani,zdołałby pan)> dokonać rzeczy ponad własne siły." },

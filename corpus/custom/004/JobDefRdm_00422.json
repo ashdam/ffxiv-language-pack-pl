@@ -1,6 +1,6 @@
 {
   "conversation": "custom/004/JobDefRdm_00422",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/004/JobDefRdm_00422#TEXT_JOBDEFRDM_00422_ARYA_000_000", "hash": "72929A2AEB514F1E", "target": "X'rhun ruszył dalej w pielgrzymkę, ale był pewien, że jeszcze kiedyś wszyscy się spotkamy!" },
     { "gameKey": "custom/004/JobDefRdm_00422#TEXT_JOBDEFRDM_00422_ARYA_000_001", "hash": "AB37AD8204312D24", "target": "Ale po co czekać, aż los zrobi swoje? Tak się cieszę, kiedy <if(gnum4,pani mnie odwiedza,pan mnie odwiedza)>. <if(gnum4,Mogłybyśmy,Moglibyśmy)> porównać zaklęcia i zobaczyć, ile jeszcze mi brakuje, żeby <if(gnum4,pani,panu)> dorównać!" },

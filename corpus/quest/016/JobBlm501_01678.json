@@ -1,6 +1,6 @@
 {
   "conversation": "quest/016/JobBlm501_01678",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/016/JobBlm501_01678#TEXT_JOBBLM501_01678_SEQ_00", "hash": "3281DE15832B78C3", "target": "Lalai chce powierzyć ci potężne zaklęcia pozostawione przez mistrza Ququrukę." },
     { "gameKey": "quest/016/JobBlm501_01678#TEXT_JOBBLM501_01678_SEQ_01", "hash": "0658A9AB8C13593D", "target": "Wśród rzeczy Ququruki Lalai znajduje zaszyfrowany pergamin. Wskazuje on, gdzie ukryto Księgi Nald'thala, tomy zaklęć od dawna uważane za zaginione. Lalai sądzi, że jako <if(gnum4,spadkobierczyni,spadkobierca)> Ququruki masz prawo do obu tomów i ich tajemnic. Prosi cię o spotkanie przy Odbiciu Nalda w rejonie Southern Thanalan, gdzie będziecie szukać Księgi Nalda." },

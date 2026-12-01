@@ -1,6 +1,6 @@
 {
   "conversation": "quest/037/JobAoz502_03732",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/037/JobAoz502_03732#TEXT_JOBAOZ502_03732_SEQ_00", "hash": "A67BEFC47F018B24", "target": "Martyn puszy się jeszcze bardziej niż zwykle." },
     { "gameKey": "quest/037/JobAoz502_03732#TEXT_JOBAOZ502_03732_SEQ_01", "hash": "1592CC964EFCFE41", "target": "Zastajesz Martyna w stroju Wielkiego Azura. Puszy się jeszcze bardziej niż ostatnio. Chwali się, że Gildia Niebieskich Magów rośnie w siłę. Wśród nowych uczniów są Nutiba Buntiba i P'yandih, którzy właśnie przerywają wam rozmowę. Nawet nie kryją, że od własnego mistrza bardziej podziwiają ciebie w roli Azuro II. Oburzony Martyn odprawia ich, po czym przypomina sobie, że zaraz występuje w Masked Carnivale. Zaprasza cię na pokaz. Na jego drodze staje olbrzymia bestia kronprinz behemoth, ale Martyn zwycięża w wielkim stylu. Zasypuje ją zaklęciami, o których nawet nie <if(gnum4,wiedziałaś,wiedziałeś)>, że je zna." },

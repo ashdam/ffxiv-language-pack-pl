@@ -1,6 +1,6 @@
 {
   "conversation": "quest/040/LucKyw401_04031",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/040/LucKyw401_04031#TEXT_LUCKYW401_04031_SEQ_00", "hash": "1E2215BBB07AE534", "target": "Żołnierze Ruchu Oporu otrzymali intrygujące wieści z Werlytu." },
     { "gameKey": "quest/040/LucKyw401_04031#TEXT_LUCKYW401_04031_SEQ_01", "hash": "42398D1E2B34FB8F", "target": "W Porta Praetoria spotykasz M'naago, która przybyła tam służbowo. Nowo powstały ruch Rewolucjonistów Werlytu zwrócił się o pomoc do Ruchu Oporu Ala Mhigo. Na dowódcę jego członkowie wybrali Gaiusa Baelsara, człowieka, który niegdyś podbił ich kraj. M'naago jedzie do Terncliff na spotkanie z przedstawicielami Werlytu. Kiedy pomyśli o rozmowie z dawnym Czarnym Wilkiem, woli, żebyś <if(gnum4,udała,udał)> się tam razem z nią." },

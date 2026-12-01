@@ -1,6 +1,6 @@
 {
   "conversation": "quest/008/GaiUsb004_00811",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/008/GaiUsb004_00811#TEXT_GAIUSB004_00811_SEQ_00", "hash": "A57CFE00813EC614", "target": "Trachtoum nadal nie wierzy, że dasz radę straszliwemu bożkowi Tidusowi." },
     { "gameKey": "quest/008/GaiUsb004_00811#TEXT_GAIUSB004_00811_SEQ_01", "hash": "413E071709B569E6", "target": "Rozmowę z Trachtoumem przerywa wściekły młynarz. Zarzuca mu, że się obija. Ku twojemu zdumieniu Trachtoum twierdzi, że sam ubił goobbue, które dopiero co <if(gnum4,pokonałaś,pokonałeś)>. Młynarz chce dociec prawdy „po lominsańsku”. Wyjdź za nim i dowiedz się, co to znaczy." },

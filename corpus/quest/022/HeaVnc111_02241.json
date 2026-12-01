@@ -1,6 +1,6 @@
 {
   "conversation": "quest/022/HeaVnc111_02241",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/022/HeaVnc111_02241#TEXT_HEAVNC111_02241_SEQ_00", "hash": "EF6C3B0CD8683648", "target": "Alphinaud wreszcie wie, co musi zrobić." },
     { "gameKey": "quest/022/HeaVnc111_02241#TEXT_HEAVNC111_02241_SEQ_01", "hash": "6DF3175C7114E821", "target": "Alphinaud wraca do rozmowy, którą odłożył do końca konferencji. Chce ci się zwierzyć. Nie <if(gnum4,Wojowniczce,Wojownikowi)> Światła, ani nawet komuś z grona Dziedziców, tylko tobie, <split(<string(gstr1)>, ,1)>, jako bliskiej osobie. Proponuje, żeby porozmawiać na osobności w sali audiencyjnej obozu Smoczy Łeb, którą lord Haurchefant dawno temu oddał wam do dyspozycji." },

@@ -1,6 +1,6 @@
 {
   "conversation": "quest/029/JobWar601_02900",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/029/JobWar601_02900#TEXT_JOBWAR601_02900_SEQ_00", "hash": "03DA7E7387CD1F70", "target": "Curious Gorge ma błysk w oku. Chyba szykuje się do walki." },
     { "gameKey": "quest/029/JobWar601_02900#TEXT_JOBWAR601_02900_SEQ_01", "hash": "D7B99250E310D98C", "target": "Od waszego ostatniego spotkania sława Maelstromu i jego wojowników rozeszła się szeroko. Jakaś grupa grabieżców wyzwała ich nawet do walki w Wolves' Den. Nikt nie wie, kim są, ale najwyraźniej dobrze wiedzą, z kim mają do czynienia. Nalegają, żebyś i ty <if(gnum4,stanęła,stanął)> do walki. Curious Gorge nie zamierza im odmawiać. Natychmiast rusza do Stoczni Moraby na spotkanie z bratem." },

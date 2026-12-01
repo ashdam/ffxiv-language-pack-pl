@@ -1,6 +1,6 @@
 {
   "conversation": "quest/014/GaiUse301_01442",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/014/GaiUse301_01442#TEXT_GAIUSE301_01442_SEQ_00", "hash": "999B3CA5E87706E6", "target": "Myśli Minfilii wciąż wracają do losu Uczniów Baldesiona." },
     { "gameKey": "quest/014/GaiUse301_01442#TEXT_GAIUSE301_01442_SEQ_01", "hash": "7470698C6D4B31C7", "target": "Minfilia wciąż martwi się o Uczniów Baldesiona, ale wie, że od samych domysłów nic się nie zmieni. Woli się zająć tym, na co ma wpływ. Właśnie zaczyna ci opowiadać o wydarzeniach w Lesie Dwunastu, gdy do Sali Świtu wchodzi F'lhaminn. Do Myta Upiora przybyli uchodźcy z Ul'dah. Tak jak wcześniej Domańczycy, szukają tu schronienia. Z rozmowy wynika, że Dziedzicom brakuje środków, by przyjąć kolejne osoby, choć ich sytuacja jest pilna. Minfilia chce jednak wysłuchać ich prośby. Prosi, byś <if(gnum4,poszła,poszedł)> z nią do Siódmego Nieba." },

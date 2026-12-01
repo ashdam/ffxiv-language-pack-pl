@@ -1,6 +1,6 @@
 {
   "conversation": "quest/005/ManWil200_00528",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/005/ManWil200_00528#TEXT_MANWIL200_00528_SEQ_00", "hash": "ABB40BF158DCF218", "target": "Raubahn zamierza powierzyć ci zadanie najwyższej wagi." },
     { "gameKey": "quest/005/ManWil200_00528#TEXT_MANWIL200_00528_SEQ_01", "hash": "B2F12B035CE7AB4E", "target": "Raubahn mianuje cię <if(gnum4,swoją osobistą wysłanniczką,swoim osobistym wysłannikiem)> i poleca zawieźć listy obu pozostałym przywódczyniom Sojuszu Eorzejskiego. Dostajesz od niego przepustkę na statek powietrzny, dzięki której możesz latać między trzema sojuszniczymi państwami. Zanim udasz się na lądowisko, spytaj Momodi, co cię czeka za pustyniami Thanalanu." },

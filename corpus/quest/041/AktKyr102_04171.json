@@ -1,6 +1,6 @@
 {
   "conversation": "quest/041/AktKyr102_04171",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/041/AktKyr102_04171#TEXT_AKTKYR102_04171_WANDERINGMINSTREL_000_000", "hash": "10D3ABAB7762A52B", "target": "\\<wstrzymuje oddech> Oto <if(gnum4,sama wybawicielka świata,sam wybawiciel świata)>! Nikt tak jak ty nie położył kresu końcowi! Wszędzie śpiewają o twoich czynach, <if(gnum4,przyjaciółko,przyjacielu)>!" },
     { "gameKey": "quest/041/AktKyr102_04171#TEXT_AKTKYR102_04171_WANDERINGMINSTREL_000_001", "hash": "730D0D6286EE0BA6", "target": "Słyszałem, że do Sharlayanu sprowadziła cię wyprawa po ratunek dla świata. Mnie sprowadziły inne poszukiwania. Przyjechałem szukać natchnienia do pieśni." },

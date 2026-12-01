@@ -1,6 +1,6 @@
 {
   "conversation": "quest/004/GaiUse613_00425",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/004/GaiUse613_00425#TEXT_GAIUSE613_00425_SEQ_00", "hash": "E9D781E94E1F428E", "target": "Inni wyczekują królewskiej uczty, ale Minfilia wciąż wraca myślami do ostatnich wydarzeń." },
     { "gameKey": "quest/004/GaiUse613_00425#TEXT_GAIUSE613_00425_SEQ_01", "hash": "B739D290EBAC0DD1", "target": "Cztery państwa szykują się do świętowania zwycięskiej obrony Ishgardu. Minfilia wspomina poległych i martwi się o przyszłość Eorzei. Wolałaby zostać we Wschodzących Kamieniach i zająć się pracą, ale wie, że Dziedzice Siódmego Świtu powinni pokazać się razem i dodać ludziom otuchy. Rusza do Ul'dah na spotkanie z pozostałymi Dziedzicami. Prosi, żeby dołączyć do nich, gdy tylko będziesz <if(gnum4,gotowa,gotów)>.<br><br>Przy wyjściu z Sali Świtu zaczepia cię Riol. Mówisz mu o śmierci Wilreda, a on wyjawia, że znalazł dowody na to, że Teledji Adeledji przekupił ludzi z pierwszego i trzeciego oddziału Kryształowych Śmiałków. Wilred zaczął zadawać niewygodne pytania i zapewne dlatego zdrajcy go zabili. Te wieści nie wróżą nic dobrego, ale w Ul'dah już na ciebie czekają." },
