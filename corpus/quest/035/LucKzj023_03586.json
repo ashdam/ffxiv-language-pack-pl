@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/035/LucKzj023_03586#TEXT_LUCKZJ023_03586_SEQ_00", "hash": "51C15DD915886814", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Nakshs Koal ma do ciebie jeszcze jedną prośbę." },
-    { "gameKey": "quest/035/LucKzj023_03586#TEXT_LUCKZJ023_03586_TODO_00", "hash": "E58B53CD3E766369", "target": "Pokonać stworzenie hardskin stingray i zdobyć jego skórę" },
-    { "gameKey": "quest/035/LucKzj023_03586#TEXT_LUCKZJ023_03586_TODO_01", "hash": "87F7F9A5C7A71082", "target": "Zanieść skórę stworzenia hardskin stingray garbarzowi Ondo" },
+    { "gameKey": "quest/035/LucKzj023_03586#TEXT_LUCKZJ023_03586_TODO_00", "hash": "E58B53CD3E766369", "target": "Pokonać twardoskórą płaszczkę i zdobyć jej skórę" },
+    { "gameKey": "quest/035/LucKzj023_03586#TEXT_LUCKZJ023_03586_TODO_01", "hash": "87F7F9A5C7A71082", "target": "Zanieść skórę twardoskórej płaszczki garbarzowi Ondo" },
     { "gameKey": "quest/035/LucKzj023_03586#TEXT_LUCKZJ023_03586_TODO_02", "hash": "97092085D0ACBDBC", "target": "Zanieść modny dodatek Nakshsowi Koalowi" },
     { "gameKey": "quest/035/LucKzj023_03586#TEXT_LUCKZJ023_03586_NAKSHSKOAL_000_000", "hash": "C2E999C78BC423B6", "target": "Zaczekaj chwilę, <if(gnum4,życzliwa Bezpłetwa,życzliwy Bezpłetwy)>! Mam jeszcze jedną prośbę, tym razem w imieniu przyjaciela. Wymyślił sobie, że sam upoluje wielką płaszczkę, a wrócił do domu kulejąc. Oberwał jadowitym kolcem." },
     { "gameKey": "quest/035/LucKzj023_03586#TEXT_LUCKZJ023_03586_NAKSHSKOAL_000_001", "hash": "B8AECACEDCB91253", "target": "Ostatnio wciąż sssłyszę to samo. Odkąd nie ma wody, my, koal, raz po raz trafiamy na kogoś od nas silniejszego. Ale dla ciebie pokonanie płaszczki i zdobycie jej ssskóry to chyba nic trudnego, prawda? Na pewno sobie poradzisz!" },

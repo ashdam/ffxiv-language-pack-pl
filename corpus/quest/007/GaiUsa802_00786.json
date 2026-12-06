@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/007/GaiUsa802_00786#TEXT_GAIUSA802_00786_SEQ_00", "hash": "A35213D961604CFA", "target": "Ivaurault wie coś, co może pomóc w śledztwie." },
     { "gameKey": "quest/007/GaiUsa802_00786#TEXT_GAIUSA802_00786_SEQ_01", "hash": "A56D99F4F0651514", "target": "Ivaurault wyznaje, że też widział skrzydlate oko, wśród skał na zachód od osady. Idź tam i rozejrzyj się po okolicy." },
-    { "gameKey": "quest/007/GaiUsa802_00786#TEXT_GAIUSA802_00786_SEQ_02", "hash": "CD147C7478356F5B", "target": "Zamiast skrzydlatego oka trafiasz na wielkie roztocze (heavy banemite). Odpierasz atak. Wróć do Fallgourd Float i opowiedz Ivauraultowi, co się stało." },
+    { "gameKey": "quest/007/GaiUsa802_00786#TEXT_GAIUSA802_00786_SEQ_02", "hash": "CD147C7478356F5B", "target": "Zamiast skrzydlatego oka trafiasz na wielkiego roztocza zagłady. Odpierasz atak. Wróć do Fallgourd Float i opowiedz Ivauraultowi, co się stało." },
     { "gameKey": "quest/007/GaiUsa802_00786#TEXT_GAIUSA802_00786_SEQ_03", "hash": "48F71D15A1030C2D", "target": "Okazuje się, że to roztocze już od dawna dawało się ludziom we znaki. Ivaurault podziwia, jak <if(gnum4,sobie poradziłaś,sobie poradziłeś)>, i zaczyna się zastanawiać, czy skrzydlate oko mu się nie przywidziało." },
     { "gameKey": "quest/007/GaiUsa802_00786#TEXT_GAIUSA802_00786_TODO_00", "hash": "E7489DFD907EA6AE", "target": "Zbadać wskazane miejsce" },
     { "gameKey": "quest/007/GaiUsa802_00786#TEXT_GAIUSA802_00786_TODO_01", "hash": "B3EE94C69FB2C536", "target": "Wrócić do Ivauraulta" },

@@ -3,10 +3,10 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/011/SubSea161_01147#TEXT_SUBSEA161_01147_SEQ_00", "hash": "41910215B3A8F75F", "target": "Komandor Falkbryda ma dla ciebie zadanie. Dobrze wiedzieć, że przynajmniej w tym obozie ktoś się cieszy na twój widok." },
-    { "gameKey": "quest/011/SubSea161_01147#TEXT_SUBSEA161_01147_SEQ_01", "hash": "B44BA14404EB6955", "target": "Lepszy wróbel w garści niż gołąb na dachu, ale tylu dodo w jednym miejscu to zaproszenie dla drapieżników. Usuń gniazdo dodo i rozpraw się z każdym dzikim dodo (wild dodo), które stanie ci na drodze." },
+    { "gameKey": "quest/011/SubSea161_01147#TEXT_SUBSEA161_01147_SEQ_01", "hash": "B44BA14404EB6955", "target": "Lepszy wróbel w garści niż gołąb na dachu, ale tylu dodo w jednym miejscu to zaproszenie dla drapieżników. Usuń gniazdo dodo i rozpraw się z każdym dzikim dodo, które stanie ci na drodze." },
     { "gameKey": "quest/011/SubSea161_01147#TEXT_SUBSEA161_01147_SEQ_02", "hash": "907F1D8FAD7323EA", "target": "Po gnieździe zostało wspomnienie. Powiadom Falkbrydę o powodzeniu." },
     { "gameKey": "quest/011/SubSea161_01147#TEXT_SUBSEA161_01147_SEQ_03", "hash": "478414697F25BAD5", "target": "Falkbryda chwali cię za pośpiech i w podzięce opowiada o obozie. Coś ci mówi, że jeszcze znajdzie się tu dla ciebie robota." },
-    { "gameKey": "quest/011/SubSea161_01147#TEXT_SUBSEA161_01147_TODO_00", "hash": "01066D617A1BB14C", "target": "Usunąć gniazdo dodo i pokonać dzikie dodo (wild dodo)" },
+    { "gameKey": "quest/011/SubSea161_01147#TEXT_SUBSEA161_01147_TODO_00", "hash": "01066D617A1BB14C", "target": "Usunąć gniazdo dodo i pokonać dzikie dodo" },
     { "gameKey": "quest/011/SubSea161_01147#TEXT_SUBSEA161_01147_TODO_01", "hash": "A236A68FCA037908", "target": "Zameldować się u Falkbrydy" },
     { "gameKey": "quest/011/SubSea161_01147#TEXT_SUBSEA161_01147_FALKBRYDA_000_000", "hash": "57C13E707D59EAA7", "target": "Zostań jeszcze chwilę, <split(<string(gstr1)>, ,1)>. Nie chcę, żeby ktoś mówił, że w Obozie Doliny Czaszki skąpimy zapłaty za uczciwą robotę." },
     { "gameKey": "quest/011/SubSea161_01147#TEXT_SUBSEA161_01147_FALKBRYDA_000_001", "hash": "2778D3EF72F3C7E0", "target": "Inne obozy pewnie by nam takiego kłopotu pozazdrościły. Dodo mamy tyle, że nawet w koszarach założyły gniazdo. Trzeba je stamtąd zaraz usunąć, nim przyciągnie bestie groźne i dla ptaków, i dla ludzi." },

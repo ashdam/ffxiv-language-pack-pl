@@ -3,10 +3,10 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_SEQ_00", "hash": "09BA0FB37AB9B993", "target": "Teteroon wie, dokąd masz iść i jakie rzeczuszki masz mu przynieść." },
-    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_SEQ_01", "hash": "A2C5A272A290D066", "target": "Teteroon prosi cię o pomoc w pędzeniu gorzałki Qiqirn. Zapoluj na młode coeurle (coeurl pup) i zdobądź trzy wąsy młodego coeurla." },
+    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_SEQ_01", "hash": "A2C5A272A290D066", "target": "Teteroon prosi cię o pomoc w pędzeniu gorzałki Qiqirn. Zapoluj na młode coeurle i zdobądź trzy wąsy młodego coeurla." },
     { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_SEQ_02", "hash": "6A957518EFD926E6", "target": "Zdobywasz potrzebne składniki. Zanieś je z powrotem Teteroonowi." },
     { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_SEQ_03", "hash": "42323AF3B1BBBA5C", "target": "Teteroon zabiera się do pędzenia gorzałki Qiqirn ze składników, które <if(gnum4,dostarczyłaś,dostarczyłeś)>. Dobra gorzałka potrzebuje czasu. Porozmawiaj z nim później i zapytaj, jak wyszła." },
-    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_TODO_00", "hash": "5F3321D4C8709D4B", "target": "Zabić młode coeurle (coeurl pup) i zebrać ich wąsy" },
+    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_TODO_00", "hash": "5F3321D4C8709D4B", "target": "Zabić młode coeurle i zebrać ich wąsy" },
     { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_TODO_01", "hash": "F36A2D4C0E24D872", "target": "Oddać wąsy młodego coeurla Teteroonowi" },
     { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_SYSTEM_100_000", "hash": "B019C69C076DDABE", "target": "Aby przyjąć to zadanie, porzuć aktualne zadanie wątku głównego. Otwórz jego wpis w dzienniku lub na liście zadań i wybierz „Porzuć”." },
     { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_TETEROON_000_000", "hash": "1FB9E5EB2A14D3DF", "target": "Dobry Buscaroon pomóc Teteroonowi. Bez dobrego Buscaroona Teteroon już by nie żył. Trzeba dziękować. Bardzo, bardzo dziękować. Teteroon zrobić gorzałkę Qiqirn dla Buscaroona! Buscaroon kochać gorzałkę!" },

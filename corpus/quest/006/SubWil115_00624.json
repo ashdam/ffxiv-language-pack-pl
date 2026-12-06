@@ -3,11 +3,11 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_SEQ_00", "hash": "576EADF4629AC291", "target": "Tutusi z Camp Drybone szuka kogoś, kto zdobędzie polędwicę myotragusa." },
-    { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_SEQ_01", "hash": "A9E2BB3AB50D4B51", "target": "Tutusi i siostra Zozoru chcą spełnić życzenie ciężko rannego mężczyzny. Poprosił o steki z myotragusa, być może na ostatni posiłek. Upoluj zwierzęta zwane myotragus nannies i zdobądź pięć kawałków polędwicy." },
+    { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_SEQ_01", "hash": "A9E2BB3AB50D4B51", "target": "Tutusi i siostra Zozoru chcą spełnić życzenie ciężko rannego mężczyzny. Poprosił o steki z myotragusa, być może na ostatni posiłek. Upoluj kozy myotragus i zdobądź pięć kawałków polędwicy." },
     { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_SEQ_02", "hash": "77D2FEA24C8197FD", "target": "Masz już pięć kawałków polędwicy myotragusa. Zanieś je siostrze Zozoru w gospodzie w Camp Drybone." },
     { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_SEQ_03", "hash": "0DF2D6375DD0467D", "target": "Mężczyzna, który prosił o steki, zmarł od ran, zanim udało się spełnić jego życzenie. Wróć do Tutusi z tą wiadomością." },
     { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_SEQ_04", "hash": "F0F9679106FBBF70", "target": "Tutusi mówi, żeby nie brać sobie do serca tego, że nie udało się spełnić życzenia umierającego. W Camp Drybone śmierć to dla kupców chleb powszedni. Na żałobę nie ma czasu." },
-    { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_TODO_00", "hash": "4ED175750AF39387", "target": "Zdobyć polędwicę myotragusa (od myotragus nannies)" },
+    { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_TODO_00", "hash": "4ED175750AF39387", "target": "Zdobyć polędwicę kóz myotragus" },
     { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_TODO_01", "hash": "A1DEB5AC6E3A2F5F", "target": "Dostarczyć polędwicę myotragusa siostrze Zozoru" },
     { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_TODO_02", "hash": "03685651B40A863F", "target": "Wrócić do Tutusi" },
     { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_TUTUSI_000_1", "hash": "BB415D33A69F45FA", "target": "Czy <if(gnum4,przyszła pani,przyszedł pan)> opłakiwać kogoś bliskiego?<br>...Ach, już rozumiem. To w poszukiwaniu przygód." },

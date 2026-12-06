@@ -3,10 +3,10 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/016/HeaVna320_01621#TEXT_HEAVNA320_01621_SEQ_00", "hash": "131B6C5589D6B831", "target": "Mogmug chce sprawdzić, czy można ci zaufać." },
-    { "gameKey": "quest/016/HeaVna320_01621#TEXT_HEAVNA320_01621_SEQ_01", "hash": "CEF2485D5A3D12AE", "target": "Mogmug jest jednym z trzech moogli, którym Moglin powierzył próby. Chce, żeby nauczyć manier jego nazbyt natarczywych drawańskich „wielbicieli”. Udaj się do Eil Tohm i pokonaj „archaeosaurs”." },
+    { "gameKey": "quest/016/HeaVna320_01621#TEXT_HEAVNA320_01621_SEQ_01", "hash": "CEF2485D5A3D12AE", "target": "Mogmug jest jednym z trzech moogli, którym Moglin powierzył próby. Chce, żeby nauczyć manier jego nazbyt natarczywych drawańskich „wielbicieli”. Udaj się do Eil Tohm i pokonaj archeozaury." },
     { "gameKey": "quest/016/HeaVna320_01621#TEXT_HEAVNA320_01621_SEQ_02", "hash": "BDEDA40E9BC32120", "target": "Odnajdujesz archeozaury i dajesz im nauczkę, żeby na przyszłość trzymały się z daleka. Wróć do Moghome i opowiedz o tym Mogmugowi." },
     { "gameKey": "quest/016/HeaVna320_01621#TEXT_HEAVNA320_01621_SEQ_03", "hash": "00A4F589DF6233AD", "target": "Mogmug dziękuje ci za danie Drawianom nauczki, ale nadal ubolewa, że jest aż tak uroczy. Sądząc po tym, jak opisuje pogoń, archeozaury widziały w nim raczej obiad niż przedmiot zachwytu..." },
-    { "gameKey": "quest/016/HeaVna320_01621#TEXT_HEAVNA320_01621_TODO_00", "hash": "8732B4B755759957", "target": "Pokonać „archaeosaurs”" },
+    { "gameKey": "quest/016/HeaVna320_01621#TEXT_HEAVNA320_01621_TODO_00", "hash": "8732B4B755759957", "target": "Pokonać archeozaury" },
     { "gameKey": "quest/016/HeaVna320_01621#TEXT_HEAVNA320_01621_TODO_01", "hash": "BF94BE2F2A8E71FC", "target": "Zdać sprawę Mogmugowi" },
     { "gameKey": "quest/016/HeaVna320_01621#TEXT_HEAVNA320_01621_MOGMUG_000_000", "hash": "83D48329FEADD905", "target": "Hm? Tak, to ja, Mogmug. Wiem, wiem. Nigdy w życiu nie <if(gnum4,widziałaś,widziałeś)> równie puchatego i uroczego stworzenia, kupo." },
     { "gameKey": "quest/016/HeaVna320_01621#TEXT_HEAVNA320_01621_MOGMUG_000_001", "hash": "AE689D314A6529A3", "target": "Niełatwo mieć tyle uroku! Ledwie wyjdę na spacer, a ci Drawianie już się do mnie garną... Wyglądają, jakby chcieli mnie połknąć w całości!" },

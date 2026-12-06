@@ -2,8 +2,8 @@
   "conversation": "quest/042/AktKzf013_04268",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_SEQ_00", "hash": "23C80861A5628827", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Dziwny hanuman langur przywołuje cię gestem. Czego może chcieć?" },
-    { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_TODO_00", "hash": "5FFC83822B3F66E2", "target": "Porozmawiaj z dziwnym hanuman langur i rusz za nim." },
+    { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_SEQ_00", "hash": "23C80861A5628827", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Dziwny hulman przywołuje cię gestem. Czego może chcieć?" },
+    { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_TODO_00", "hash": "5FFC83822B3F66E2", "target": "Porozmawiaj z dziwnym hulmanem i rusz za nim." },
     { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_TODO_01", "hash": "167198088F640C13", "target": "Pomóż kobiecie Au Ra." },
     { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_TODO_02", "hash": "55047EC1906167EF", "target": "Porozmawiaj z kobietą Au Ra." },
     { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_HANUMAN04268_000_000", "hash": "29F1AEC087DE6230", "target": "\\<skrzeczy> \\<skrzeczy> Hiii!" },
@@ -23,7 +23,7 @@
     { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_WOMAN_000_035", "hash": "E0D3736DC9FE0C41", "target": "Lepiej stąd odejść. Poza wioską nigdzie nie jest bezpiecznie. Myślę, że sama trafię z powrotem. Proszę odszukać mnie w wiosce, tam będę mogła się odwdzięczyć." },
     { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_WOMAN_000_040", "hash": "8F881D9229A41B6A", "target": "Ach, oto <if(gnum4,moja wybawicielka,mój wybawiciel)>! Czuję się jak nowo narodzona. To dzięki <if(gnum4,pani,panu)>." },
     { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_WOMAN_000_041", "hash": "332AF77E33098404", "target": "I oczywiście dzięki temu stworzeniu. Odkąd wróciłam do wioski, już go nie widziałam..." },
-    { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_WOMAN_000_042", "hash": "CE095B0DD77017F4", "target": "Według legend z naszej wyspy stworzenia zwane hanuman langur to wysłannicy bogów. Pojawiają się, gdy bogowie postanowią się wtrącić w sprawy śmiertelników. Może jest w tych legendach trochę prawdy." },
+    { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_WOMAN_000_042", "hash": "CE095B0DD77017F4", "target": "Według legend z naszej wyspy hulmany to wysłannicy bogów. Pojawiają się, gdy bogowie postanowią się wtrącić w sprawy śmiertelników. Może jest w tych legendach trochę prawdy." },
     { "gameKey": "quest/042/AktKzf013_04268#TEXT_AKTKZF013_04268_WOMAN_000_043", "hash": "B42EE6C010BDE1B5", "target": "Muszę pamiętać, żeby złożyć bogom dar, kiedy tylko będę mogła. A <italic(1)><if(gnum4,panią,pana)><italic(0)> proszę o przyjęcie tej nagrody. Nigdy nie zapomnę okazanej mi dobroci." }
   ]
 }

@@ -3,18 +3,18 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/002/SubWil031_00223#TEXT_SUBWIL031_00223_SEQ_00", "hash": "D6854D2131DD57DB", "target": "Guntram gorączkowo przerzuca towary na Rozdrożu Skorpiona. Chyba coś zgubił." },
-    { "gameKey": "quest/002/SubWil031_00223#TEXT_SUBWIL031_00223_SEQ_01", "hash": "42BCF7999A9ADE55", "target": "Guntram pilnie potrzebuje czterech butelek krwi stworzenia cactuar. Nie mówi, do czego mu posłuży. Zbierz krew ze świeżo upolowanych okazów." },
+    { "gameKey": "quest/002/SubWil031_00223#TEXT_SUBWIL031_00223_SEQ_01", "hash": "42BCF7999A9ADE55", "target": "Guntram pilnie potrzebuje czterech butelek krwi kaktuarów. Nie mówi, do czego mu posłuży. Zbierz krew ze świeżo upolowanych okazów." },
     { "gameKey": "quest/002/SubWil031_00223#TEXT_SUBWIL031_00223_SEQ_02", "hash": "F9E38CF0BA8BB562", "target": "Wróć na Rozdroże Skorpiona i zanieś zebrane butelki Guntramowi." },
     { "gameKey": "quest/002/SubWil031_00223#TEXT_SUBWIL031_00223_SEQ_03", "hash": "01AC7A28583A1F98", "target": "Guntram chce napełnić krwią puste flakony po cenionym toniku z Radz<-->at<-->Han. Twierdzi, że w Ul'dah mało kto zna ten specyfik, więc nikt nie zauważy podmiany." },
-    { "gameKey": "quest/002/SubWil031_00223#TEXT_SUBWIL031_00223_TODO_00", "hash": "60665BC668971BA6", "target": "Upolować cactuary i zebrać butelki krwi stworzenia cactuar" },
-    { "gameKey": "quest/002/SubWil031_00223#TEXT_SUBWIL031_00223_TODO_01", "hash": "0096C180BE3D13BC", "target": "Dostarczyć butelki krwi stworzenia cactuar Guntramowi" },
+    { "gameKey": "quest/002/SubWil031_00223#TEXT_SUBWIL031_00223_TODO_00", "hash": "60665BC668971BA6", "target": "Upolować kaktuary i zebrać butelki krwi kaktuarów" },
+    { "gameKey": "quest/002/SubWil031_00223#TEXT_SUBWIL031_00223_TODO_01", "hash": "0096C180BE3D13BC", "target": "Dostarczyć butelki krwi stworzenia kaktuar Guntramowi" },
     { "gameKey": "quest/002/SubWil031_00223#TEXT_SUBWIL031_00223_GUNTRAM_001", "hash": "87D484EF4A59D1AB", "target": "Nie, nie, nie, nie, nie, nie, nie, nie, nie, nie! To się nie dzieje! Nie zdążę sprowadzić nowej dostawy ani...<br>\\<łapie oddech> Hej, ty!" },
-    { "gameKey": "quest/002/SubWil031_00223#TEXT_SUBWIL031_00223_GUNTRAM_002", "hash": "09563F582FB2846A", "target": "Musisz mi pomóc. Potrzebuję czterech butelek krwi cactuarów. Zabij tyle, ile trzeba, choćby te małe zielone dranie miały przez to wyginąć!" },
+    { "gameKey": "quest/002/SubWil031_00223#TEXT_SUBWIL031_00223_GUNTRAM_002", "hash": "09563F582FB2846A", "target": "Musisz mi pomóc. Potrzebuję czterech butelek krwi kaktuarów. Zabij tyle, ile trzeba, choćby te małe zielone dranie miały przez to wyginąć!" },
     { "gameKey": "quest/002/SubWil031_00223#TEXT_SUBWIL031_00223_GUNTRAM_003", "hash": "F187C76F13994F8A", "target": "Nie ma czasu na tłumaczenia! Tu chodzi o moje życie. Na bogów, <if(gnum4,kobieto,człowieku)>, pośpiesz się!" },
-    { "gameKey": "quest/002/SubWil031_00223#TEXT_SUBWIL031_00223_GUNTRAM_011", "hash": "4DB45EDA6728AE89", "target": "Masz krew cactuarów? Wszystkie cztery butelki? Pokaż!" },
+    { "gameKey": "quest/002/SubWil031_00223#TEXT_SUBWIL031_00223_GUNTRAM_011", "hash": "4DB45EDA6728AE89", "target": "Masz krew kaktuarów? Wszystkie cztery butelki? Pokaż!" },
     { "gameKey": "quest/002/SubWil031_00223#TEXT_SUBWIL031_00223_GUNTRAM_012", "hash": "EE1311C57236E33B", "target": "Uff, ratujesz mi skórę! Po drodze do Ul'dah zajrzałem do ładunku, a tu flakony po toniku z Radz<-->at<-->Han puste jak garleańskie obietnice." },
     { "gameKey": "quest/002/SubWil031_00223#TEXT_SUBWIL031_00223_GUNTRAM_013", "hash": "6B7B52112576D3CA", "target": "Pewnie korki poluzowały się po drodze i wszystko wyciekło. Ale nikt nie będzie mówił, że Guntram zawalił dostawę!" },
-    { "gameKey": "quest/002/SubWil031_00223#TEXT_SUBWIL031_00223_GUNTRAM_014", "hash": "6B69EC9D1B5D7705", "target": "Podobno krew cactuarów ujędrnia skórę. Napełnię nią flakony, a ślicznotki z Ul'dah nawet się nie zorientują." },
+    { "gameKey": "quest/002/SubWil031_00223#TEXT_SUBWIL031_00223_GUNTRAM_014", "hash": "6B69EC9D1B5D7705", "target": "Podobno krew kaktuarów ujędrnia skórę. Napełnię nią flakony, a ślicznotki z Ul'dah nawet się nie zorientują." },
     { "gameKey": "quest/002/SubWil031_00223#TEXT_SUBWIL031_00223_GUNTRAM_015", "hash": "A4BEC4C79F9A55A3", "target": "Nie martw się, nikt się nie połapie. Tonik z Radz<-->at<-->Han to rzadkość, zwłaszcza tak daleko na południu. Założę się, że w Ul'dah nie odróżniliby go od fiolki własnych szczyn." }
   ]
 }
