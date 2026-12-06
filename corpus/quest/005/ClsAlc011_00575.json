@@ -11,7 +11,7 @@
     { "gameKey": "quest/005/ClsAlc011_00575#TEXT_CLSALC011_00575_DEITRICH_020", "hash": "D669ADA72316DC15", "target": "Doskonale. W takim razie proszę udać się do mistrza. Jeśli wyrazi zgodę, przyjmiemy <if(gnum4,panią,pana)> do gildii." },
     { "gameKey": "quest/005/ClsAlc011_00575#TEXT_CLSALC011_00575_DEITRICH_021", "hash": "8F21238FD63C7CB7", "target": "Severian jest przy swoim stole. Prowadzi tam doświadczenia." },
     { "gameKey": "quest/005/ClsAlc011_00575#TEXT_CLSALC011_00575_DEITRICH_022", "hash": "CF062DAE0D5B4E70", "target": "Tylko uprzedzam, że mistrz bywa dość... <italic(1)>porywczy<italic(0)>. Proszę uważnie dobierać słowa." },
-    { "gameKey": "quest/005/ClsAlc011_00575#TEXT_CLSALC011_00575_SEVERIAN_000", "hash": "FCBA5427CD014FEE", "target": "Co!? Co znowu!? A, pewnie kupiec przysłał cię ze skrzydłami impów. Dawaj je tutaj!" },
+    { "gameKey": "quest/005/ClsAlc011_00575#TEXT_CLSALC011_00575_SEVERIAN_000", "hash": "FCBA5427CD014FEE", "target": "Co!? Co znowu!? A, pewnie kupiec przysłał cię ze skrzydłami chochlików. Dawaj je tutaj!" },
     { "gameKey": "quest/005/ClsAlc011_00575#TEXT_CLSALC011_00575_SEVERIAN_001", "hash": "879BF78E2D170FB8", "target": "Hm? Wcale nie od kupca? Chcesz zostać <if(gnum4,alchemiczką,alchemikiem)>, tak? Powtórz głośniej i módl się, żebym się przesłyszał!" },
     { "gameKey": "quest/005/ClsAlc011_00575#TEXT_CLSALC011_00575_Q1_1", "hash": "F1833AE5F4707E52", "target": "Chcesz zgłębiać alchemię?" },
     { "gameKey": "quest/005/ClsAlc011_00575#TEXT_CLSALC011_00575_A1_1", "hash": "B780B2199E1A1E7B", "target": "Tak" },

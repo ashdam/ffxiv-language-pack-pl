@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/029/BanKjn304_02982#TEXT_BANKJN304_02982_SEQ_00", "hash": "EF8A0DDC6AA21D66", "target": "Zukin doskonale wie, że najedzona płaszczka chętniej się bierze do pracy.<br><br>※Poziom trudności zadania został dostosowany do twojego obecnego poziomu. Do kontynuowania zadania wymagana jest ta sama klasa lub ten sam job co w chwili jego przyjęcia." },
     { "gameKey": "quest/029/BanKjn304_02982#TEXT_BANKJN304_02982_TODO_00", "hash": "62FBA199001FA7D3", "target": "Porozmawiać z Makurą" },
-    { "gameKey": "quest/029/BanKjn304_02982#TEXT_BANKJN304_02982_TODO_01", "hash": "FF53A3488DC97092", "target": "Dosiąść płaszczki striped ray, podpłynąć do ławic kryla i użyć zdolności Inhale" },
+    { "gameKey": "quest/029/BanKjn304_02982#TEXT_BANKJN304_02982_TODO_01", "hash": "FF53A3488DC97092", "target": "Dosiąść płaszczki pręgowanej, podpłynąć do ławic kryla i użyć zdolności Inhale" },
     { "gameKey": "quest/029/BanKjn304_02982#TEXT_BANKJN304_02982_TODO_02", "hash": "E756BA31310487E4", "target": "Zdać raport Zukinowi" },
     { "gameKey": "quest/029/BanKjn304_02982#TEXT_BANKJN304_02982_ZUKIN_000_000", "hash": "80A454D7F7DF947F", "target": "Masz ochotę popływać, <split(<string(gstr1)>, ,1)>? Jeśli masz chwilę, pomóż Makurze przy płaszczkach. One nam pomagają, więc i my się o nie troszczymy." },
     { "gameKey": "quest/029/BanKjn304_02982#TEXT_BANKJN304_02982_MAKURA_000_010", "hash": "A0D78FC70D2FA2CA", "target": "Ach, <split(<string(gstr1)>, ,1)>, czekałam na <if(gnum4,panią,pana)>. Proszę zabrać jedną z naszych płaszczek na porządny posiłek. Należy się jej za ciężką pracę." },

@@ -36,7 +36,7 @@
     { "gameKey": "quest/010/JobSch400_01099#TEXT_JOBSCH400_01099_ALKAZOLKA_000_051", "hash": "6CE355D73C821E8D", "target": "Gdy tonberry uciekł, w ogóle nie pomyślałem o tym, co nam się udało. Taktyka Nym sprawdziła się w boju. Kiedy uczony i grabieżca walczą razem, trzeba się z nimi liczyć, prawda?" },
     { "gameKey": "quest/010/JobSch400_01099#TEXT_JOBSCH400_01099_ALKAZOLKA_000_052", "hash": "457C390799E6A776", "target": "I popraw mnie, jeśli się mylę, ale twoja wróżka odzyskała część wspomnień, prawda?" },
     { "gameKey": "quest/010/JobSch400_01099#TEXT_JOBSCH400_01099_ALKAZOLKA_000_053", "hash": "03551279E299EC37", "target": "W takim razie było warto. Spróbuj jednak lepiej zapanować nad wróżką, <split(<string(gstr1)>, ,1)>. Wolałbym drugi raz przez to nie przechodzić." },
-    { "gameKey": "quest/010/JobSch400_01099#TEXT_JOBSCH400_01099_QIB_001_TODO_1", "hash": "7836AC43B56F593A", "target": "Pokonaj przeciwnika „tonberry wanderer”!" },
+    { "gameKey": "quest/010/JobSch400_01099#TEXT_JOBSCH400_01099_QIB_001_TODO_1", "hash": "7836AC43B56F593A", "target": "Pokonaj wędrownego tonberry!" },
     { "gameKey": "quest/010/JobSch400_01099#TEXT_JOBSCH400_01099_QIB_001_ALKAZOLKA_BATTLETALK_01", "hash": "6D79373D17834423", "target": "Ściągnę na siebie jego uwagę, <split(<string(gstr1)>, ,1)>! Osłaniaj mnie!" },
     { "gameKey": "quest/010/JobSch400_01099#TEXT_JOBSCH400_01099_QIB_001_ALKAZOLKA_BATTLETALK_02", "hash": "085043678D4DCFE1", "target": "Czy to tonberry przywołał te ohydztwa!?" },
     { "gameKey": "quest/010/JobSch400_01099#TEXT_JOBSCH400_01099_QIB_001_ALKAZOLKA_BATTLETALK_DEAD", "hash": "31A2FEC479549BB2", "target": "<split(<string(gstr1)>, ,1)>, nie mogę..." }

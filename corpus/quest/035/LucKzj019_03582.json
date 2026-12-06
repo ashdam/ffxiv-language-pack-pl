@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/035/LucKzj019_03582#TEXT_LUCKZJ019_03582_SEQ_00", "hash": "CE7746327A04A342", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Amshs Aath szuka kogoś wśród Bezpłetwich, kto upoluje dla niego groźną bestię." },
-    { "gameKey": "quest/035/LucKzj019_03582#TEXT_LUCKZJ019_03582_TODO_00", "hash": "D37A86E5855DC024", "target": "Zwabić stworzenie hardskin amphisbaena mięsem kraba" },
-    { "gameKey": "quest/035/LucKzj019_03582#TEXT_LUCKZJ019_03582_TODO_01", "hash": "5C8B3A73F935C451", "target": "Zaczaić się, oszołomić stworzenie hardskin amphisbaena migoczącą kulą i zdobyć jego łuski" },
-    { "gameKey": "quest/035/LucKzj019_03582#TEXT_LUCKZJ019_03582_TODO_02", "hash": "616C468EF8CB4E5B", "target": "Zanieść łuski stworzenia amphisbaena Amshsowi Aathowi" },
+    { "gameKey": "quest/035/LucKzj019_03582#TEXT_LUCKZJ019_03582_TODO_00", "hash": "D37A86E5855DC024", "target": "Zwabić amfisbenę mięsem kraba" },
+    { "gameKey": "quest/035/LucKzj019_03582#TEXT_LUCKZJ019_03582_TODO_01", "hash": "5C8B3A73F935C451", "target": "Zaczaić się, oszołomić amfisbenę migoczącą kulą i zdobyć jej łuski" },
+    { "gameKey": "quest/035/LucKzj019_03582#TEXT_LUCKZJ019_03582_TODO_02", "hash": "616C468EF8CB4E5B", "target": "Zanieść łuski amfisbeny Amshsowi Aathowi" },
     { "gameKey": "quest/035/LucKzj019_03582#TEXT_LUCKZJ019_03582_AMSHSAATH_000_000", "hash": "8828E1C5542ED9B4", "target": "No, no, <if(gnum4,Bezpłetwa,Bezpłetwy)>! Czy poświęcisz chwilę słabemu aath? Prossszę, <if(gnum4,szanowna przybyszko,szanowny przybyszu)>." },
     { "gameKey": "quest/035/LucKzj019_03582#TEXT_LUCKZJ019_03582_AMSHSAATH_000_001", "hash": "04AAFE3E5803C4BC", "target": "My, Ondo, strzeżemy tych i innych pradawnych ruin. To niebezpieczna sssłużba. Pełno tu stworzeń, które chciałyby nas przepędzić i zająć nasze miejsce. Dlatego nosimy pancerze, żeby osłaniać się przed ich ciosami." },
     { "gameKey": "quest/035/LucKzj019_03582#TEXT_LUCKZJ019_03582_AMSHSAATH_000_002", "hash": "68D92301FC71144D", "target": "Z łusek amfisben robimy część naszego wyposażenia. Pokonaj jedną i przynieś mi jej łussski. Trzeba zadbać, żeby nasi młodzi koal dożyli jutra." },

@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/050/KinGzd001_05090#TEXT_KINGZD001_05090_SEQ_00", "hash": "5948A9FBC951E46C", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Rral Ty'ukuk ma na głowie plagę szkodników." },
-    { "gameKey": "quest/050/KinGzd001_05090#TEXT_KINGZD001_05090_TODO_00", "hash": "D36BAC5C110886E1", "target": "Pokonać modliszki liściaste (leaf mantis)" },
+    { "gameKey": "quest/050/KinGzd001_05090#TEXT_KINGZD001_05090_TODO_00", "hash": "D36BAC5C110886E1", "target": "Pokonać liściaste modliszki" },
     { "gameKey": "quest/050/KinGzd001_05090#TEXT_KINGZD001_05090_TODO_01", "hash": "85C4933B8DD759BF", "target": "Porozmawiać z Rralem Ty'ukukiem" },
     { "gameKey": "quest/050/KinGzd001_05090#TEXT_KINGZD001_05090_RRALTYUKUK_000_000", "hash": "7542FD674B2A9669", "target": "Towarzyszy <if(gnum4,pani,pan)> Wuk Lamat, prawda? Krzepkie ramiona, groźny wzrok... Tak, chyba właśnie kogoś takiego mi trzeba. Mam mały kłopot ze szkodnikami." },
     { "gameKey": "quest/050/KinGzd001_05090#TEXT_KINGZD001_05090_RRALTYUKUK_000_001", "hash": "C694717BF6F5BF20", "target": "Od kiedy przeszła tędy burza, wyraźnie przybyło agresywnych modliszek. Jeśli tak dalej pójdzie, ucierpi na tym cały las." },

@@ -2,11 +2,11 @@
   "conversation": "quest/000/SubFst011_00037",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/000/SubFst011_00037#TEXT_SUBFST011_00037_SEQ_00", "hash": "7F5B583C067D9504", "target": "Chansteloup z Kołczanu Bogów sprawdza umiejętności poszukiwaczy przygód, posyłając ich na polowanie na forest funguars." },
+    { "gameKey": "quest/000/SubFst011_00037#TEXT_SUBFST011_00037_SEQ_00", "hash": "7F5B583C067D9504", "target": "Chansteloup z Kołczanu Bogów sprawdza umiejętności poszukiwaczy przygód, posyłając ich na polowanie na funguary leśne." },
     { "gameKey": "quest/000/SubFst011_00037#TEXT_SUBFST011_00037_SEQ_01", "hash": "4A91C58B5E45E1C0", "target": "Nie wiadomo, czemu leśne funguary w Central Shroud zaczęły się rozmnażać poza sezonem. Gęste chmury zarodników duszą las. Upoluj sześć tych rośliniaków, żeby pokazać Chansteloup, na co cię stać." },
     { "gameKey": "quest/000/SubFst011_00037#TEXT_SUBFST011_00037_SEQ_02", "hash": "091D1C6549CED891", "target": "Po pokonaniu sześciu funguarów możesz wreszcie odetchnąć czystym leśnym powietrzem. Wróć do Gridanii i zdaj relację Chansteloup, który czeka przed Gildią Łuczników." },
     { "gameKey": "quest/000/SubFst011_00037#TEXT_SUBFST011_00037_SEQ_03", "hash": "EF566E26DC2FDEE4", "target": "Chansteloup wysłuchuje twojej relacji o pokonaniu rośliniaka i z ociąganiem przyznaje, że masz zadatki na <if(gnum4,poszukiwaczkę,poszukiwacza)> przygód. Te słowa dodają ci odwagi przed kolejnymi wyzwaniami." },
-    { "gameKey": "quest/000/SubFst011_00037#TEXT_SUBFST011_00037_TODO_00", "hash": "D24B5EAE4A1B4BC1", "target": "Zabić forest funguars" },
+    { "gameKey": "quest/000/SubFst011_00037#TEXT_SUBFST011_00037_TODO_00", "hash": "D24B5EAE4A1B4BC1", "target": "Zabić funguary leśne" },
     { "gameKey": "quest/000/SubFst011_00037#TEXT_SUBFST011_00037_TODO_01", "hash": "5A0424F1EE186FAC", "target": "Zdać relację strażnikowi Chansteloup" },
     { "gameKey": "quest/000/SubFst011_00037#TEXT_SUBFST011_00037_CHANSTELOUP_000_1", "hash": "49BE1D1DDB855CAF", "target": "Zwykle leśne funguary z Central Shroud co najwyżej uprzykrzają ludziom życie." },
     { "gameKey": "quest/000/SubFst011_00037#TEXT_SUBFST011_00037_CHANSTELOUP_000_2", "hash": "ED426E27B3893801", "target": "Ale teraz słyszymy, że chmury zarodników są tak gęste, że miejscami nie da się przejść przez Las Dwunastu. Do tego niszczeją uprawy." },

@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/035/LucKzh003_03513#TEXT_LUCKZH003_03513_SEQ_00", "hash": "83B1A3AC53B1607D", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Pewien chłopak aż się pali do walki z gnomami." },
-    { "gameKey": "quest/035/LucKzh003_03513#TEXT_LUCKZH003_03513_TODO_00", "hash": "7FC9B3F21C06F165", "target": "Pokonaj dwa gnomy (gnomes), a gdy zjawi się stary gnom (elderly gnome), zabij go." },
+    { "gameKey": "quest/035/LucKzh003_03513#TEXT_LUCKZH003_03513_TODO_00", "hash": "7FC9B3F21C06F165", "target": "Pokonaj dwa gnomy, a gdy zjawi się stary gnom (elderly gnome), zabij go." },
     { "gameKey": "quest/035/LucKzh003_03513#TEXT_LUCKZH003_03513_TODO_01", "hash": "EAC06E20DD44B5C0", "target": "Zdaj relację zapalonemu chłopcu." },
     { "gameKey": "quest/035/LucKzh003_03513#TEXT_LUCKZH003_03513_BOY03513_000_000", "hash": "85A594B11B9EAC61", "target": "<if(gnum4,Widziała pani,Widział pan)> kiedyś gnoma? Nikt ich nie znosi, bo pożerają nam klejnoty i rzucają się na ludzi!" },
     { "gameKey": "quest/035/LucKzh003_03513#TEXT_LUCKZH003_03513_BOY03513_000_001", "hash": "485C11E025580D0C", "target": "Chcę pójść do kopalni i spuścić im łomot. Tylko wszyscy mówią, że jestem za mały! A jak <if(gnum4,pani,pan)> myśli?" },

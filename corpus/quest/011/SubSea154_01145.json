@@ -3,10 +3,10 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/011/SubSea154_01145#TEXT_SUBSEA154_01145_SEQ_00", "hash": "D2F3276516B62DA9", "target": "<if([gnum11<12],<if([gnum11<4],Na ciemnym niebie bledną pierwsze gwiazdy,Poranna bryza szarpie proporcami)>,<if([gnum11<17],Ostre światło zalewa nabrzeże,Na ciemnym niebie błyskają pierwsze gwiazdy)>)>. Marynarzowi Ahldfoetowi zebrało się na opowieści." },
-    { "gameKey": "quest/011/SubSea154_01145#TEXT_SUBSEA154_01145_SEQ_01", "hash": "91247517884EE5C9", "target": "Ahldfoet ma do ciebie nieco makabryczną prośbę, choć rozbieranie zwierząt na części nie jest ci już obce. Upoluj zmierzchowe nietoperze (dusk bat) i zdobądź pięć skrzydeł." },
+    { "gameKey": "quest/011/SubSea154_01145#TEXT_SUBSEA154_01145_SEQ_01", "hash": "91247517884EE5C9", "target": "Ahldfoet ma do ciebie nieco makabryczną prośbę, choć rozbieranie zwierząt na części nie jest ci już obce. Upoluj zmierzchowe nietoperze i zdobądź pięć skrzydeł." },
     { "gameKey": "quest/011/SubSea154_01145#TEXT_SUBSEA154_01145_SEQ_02", "hash": "72904E24C4101AC1", "target": "Nietoperze łatwo skrzydeł nie oddały, ale masz już swoje skórzaste trofea. Zanieś je Ahldfoetowi." },
     { "gameKey": "quest/011/SubSea154_01145#TEXT_SUBSEA154_01145_SEQ_03", "hash": "8A800ECC00174B92", "target": "Ahldfoet chowa talizmany w przepastnej kieszeni i wreszcie rozwiązuje mu się język. Masz ochotę usłyszeć ciąg dalszy, ale gawędziarz najwyraźniej na razie skończył." },
-    { "gameKey": "quest/011/SubSea154_01145#TEXT_SUBSEA154_01145_TODO_00", "hash": "5D531D8C3301016F", "target": "Zdobyć skrzydła zmierzchowych nietoperzy (dusk bat)" },
+    { "gameKey": "quest/011/SubSea154_01145#TEXT_SUBSEA154_01145_TODO_00", "hash": "5D531D8C3301016F", "target": "Zdobyć skrzydła zmierzchowych nietoperzy" },
     { "gameKey": "quest/011/SubSea154_01145#TEXT_SUBSEA154_01145_TODO_01", "hash": "B454C4C348CB74FB", "target": "Zanieść skrzydła zmierzchowego nietoperza Ahldfoetowi" },
     { "gameKey": "quest/011/SubSea154_01145#TEXT_SUBSEA154_01145_AHLDFOET_000_000", "hash": "1ACDD930AAE59307", "target": "Ahoj! Moja łajba zaraz odbija, a ja potrzebuję na drogę drobiazgu. Nietoperze już latają. Przyniesiesz mi pięć skrzydeł? Cztery to za mało, a sześć to za dużo, żeby nie było." },
     { "gameKey": "quest/011/SubSea154_01145#TEXT_SUBSEA154_01145_AHLDFOET_000_001", "hash": "79C9511AC289371A", "target": "Reszta może zostać u ciebie, jeśli masz co z nią zrobić. To jak, przyniesiesz mi te skrzydła?" },

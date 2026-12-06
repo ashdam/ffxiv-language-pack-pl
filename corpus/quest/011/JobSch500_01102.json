@@ -56,8 +56,8 @@
     { "gameKey": "quest/011/JobSch500_01102#TEXT_JOBSCH500_01102_SYSTEM_100_000", "hash": "5930CC55DB2699FB", "target": "Na tym kończą się misje joba Scholar w FINAL FANTASY XIV: A Realm Reborn. Aby rozpocząć kolejną serię misji, musisz spełnić poniższy warunek:" },
     { "gameKey": "quest/011/JobSch500_01102#TEXT_JOBSCH500_01102_SYSTEM_100_001", "hash": "3C48367AC067619E", "target": "※ Ukończ misję wątku głównego „Przed świtem”." },
     { "gameKey": "quest/011/JobSch500_01102#TEXT_JOBSCH500_01102_SYSTEM_100_002", "hash": "1EC47026E8884510", "target": "Gdy spełnisz ten warunek, Alka Zolka będzie miał dla ciebie kolejną misję joba Scholar." },
-    { "gameKey": "quest/011/JobSch500_01102#TEXT_JOBSCH500_01102_QIB_001_TODO_1", "hash": "17B67514326371A6", "target": "Pokonaj przeciwnika „tonberry wanderer”!" },
-    { "gameKey": "quest/011/JobSch500_01102#TEXT_JOBSCH500_01102_QIB_001_TODO_2", "hash": "195AA8BFCB22FEBE", "target": "Ulecz stworzenie „tonberry wanderer”!" },
+    { "gameKey": "quest/011/JobSch500_01102#TEXT_JOBSCH500_01102_QIB_001_TODO_1", "hash": "17B67514326371A6", "target": "Pokonaj wędrownego tonberry!" },
+    { "gameKey": "quest/011/JobSch500_01102#TEXT_JOBSCH500_01102_QIB_001_TODO_2", "hash": "195AA8BFCB22FEBE", "target": "Ulecz wędrownego tonberry!" },
     { "gameKey": "quest/011/JobSch500_01102#TEXT_JOBSCH500_01102_QIB_001_ALKAZOLKA_BATTLETALK_01", "hash": "28FA08EEB88DE3BC", "target": "Nie ociągaj się, <split(<string(gstr1)>, ,1)>! Potrzebujemy twojej magii!" },
     { "gameKey": "quest/011/JobSch500_01102#TEXT_JOBSCH500_01102_QIB_001_ALKAZOLKA_BATTLETALK_08", "hash": "93E52C3FC64CBE44", "target": "<if(gnum4,Oszalałaś,Oszalałeś)>!? To coś jest potworem! Trzeba to zgładzić!" }
   ]
