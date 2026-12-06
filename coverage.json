@@ -1,15 +1,15 @@
 {
   "gameVersion": "2026.11.25.0000.0000",
-  "translated": 638062,
-  "total": 639733,
-  "percent": 99.7,
-  "chars": 58206673,
+  "translated": 667633,
+  "total": 669178,
+  "percent": 99.8,
+  "chars": 58634085,
   "unresolved": 5785,
   "groups": [
     {
       "expansion": null,
       "content": "Interface menus",
-      "translated": 67712,
+      "translated": 67727,
       "total": 67727
     },
     {
@@ -39,8 +39,8 @@
     {
       "expansion": null,
       "content": "Floating names",
-      "translated": 80955,
-      "total": 80955
+      "translated": 110400,
+      "total": 110400
     },
     {
       "expansion": null,
@@ -81,7 +81,7 @@
     {
       "expansion": "A Realm Reborn",
       "content": "Quests",
-      "translated": 79070,
+      "translated": 79181,
       "total": 79181
     },
     {
@@ -131,8 +131,8 @@
     {
       "expansion": null,
       "content": "No English to translate",
-      "translated": 531,
-      "total": 12879
+      "translated": 532,
+      "total": 12875
     },
     {
       "expansion": null,
@@ -147,13 +147,6 @@
       "content": "ActionTransient",
       "translated": 0,
       "total": 3,
-      "wholeSheet": false
-    },
-    {
-      "expansion": null,
-      "content": "BNpcName",
-      "translated": 0,
-      "total": 29441,
       "wholeSheet": false
     },
     {
@@ -201,8 +194,8 @@
       "sheets": [],
       "counts": {
         "total": 304341,
-        "translated": 304230,
-        "pending": 111,
+        "translated": 304341,
+        "pending": 0,
         "stale": 0,
         "excluded": 137,
         "excludedTranslated": 19,
@@ -223,8 +216,8 @@
           ],
           "counts": {
             "total": 264872,
-            "translated": 264761,
-            "pending": 111,
+            "translated": 264872,
+            "pending": 0,
             "stale": 0,
             "excluded": 99,
             "excludedTranslated": 6,
@@ -242,8 +235,8 @@
               ],
               "counts": {
                 "total": 264371,
-                "translated": 264260,
-                "pending": 111,
+                "translated": 264371,
+                "pending": 0,
                 "stale": 0,
                 "excluded": 98,
                 "excludedTranslated": 6,
@@ -334,13 +327,13 @@
                   "sheets": [],
                   "counts": {
                     "total": 77385,
-                    "translated": 77274,
-                    "pending": 111,
+                    "translated": 77385,
+                    "pending": 0,
                     "stale": 0,
                     "excluded": 91,
                     "excludedTranslated": 6,
                     "chars": 10797764,
-                    "percent": 99.9
+                    "percent": 100
                   },
                   "children": [
                     {
@@ -1708,13 +1701,13 @@
                       "sheets": [],
                       "counts": {
                         "total": 21829,
-                        "translated": 21718,
-                        "pending": 111,
+                        "translated": 21829,
+                        "pending": 0,
                         "stale": 0,
                         "excluded": 2,
                         "excludedTranslated": 0,
                         "chars": 3171022,
-                        "percent": 99.5
+                        "percent": 100
                       },
                       "children": [
                         {
@@ -1725,13 +1718,13 @@
                           "sheets": [],
                           "counts": {
                             "total": 21829,
-                            "translated": 21718,
-                            "pending": 111,
+                            "translated": 21829,
+                            "pending": 0,
                             "stale": 0,
                             "excluded": 2,
                             "excludedTranslated": 0,
                             "chars": 3171022,
-                            "percent": 99.5
+                            "percent": 100
                           },
                           "children": [
                             {
@@ -1796,13 +1789,13 @@
                               "sheets": [],
                               "counts": {
                                 "total": 2046,
-                                "translated": 1935,
-                                "pending": 111,
+                                "translated": 2046,
+                                "pending": 0,
                                 "stale": 0,
                                 "excluded": 0,
                                 "excludedTranslated": 0,
                                 "chars": 292380,
-                                "percent": 94.6
+                                "percent": 100
                               },
                               "children": []
                             },
@@ -25815,13 +25808,13 @@
       "value": null,
       "sheets": [],
       "counts": {
-        "total": 80955,
-        "translated": 80955,
+        "total": 110400,
+        "translated": 110400,
         "pending": 0,
         "stale": 0,
-        "excluded": 31667,
-        "excludedTranslated": 0,
-        "chars": 940669,
+        "excluded": 2222,
+        "excludedTranslated": 1,
+        "chars": 1368081,
         "percent": 100
       },
       "children": [
@@ -25873,13 +25866,13 @@
             "bnpcname"
           ],
           "counts": {
-            "total": 36,
-            "translated": 36,
+            "total": 29481,
+            "translated": 29481,
             "pending": 0,
             "stale": 0,
-            "excluded": 29509,
-            "excludedTranslated": 0,
-            "chars": 327,
+            "excluded": 64,
+            "excludedTranslated": 1,
+            "chars": 427739,
             "percent": 100
           },
           "children": [
@@ -25890,13 +25883,13 @@
               "value": "BNpcName",
               "sheets": [],
               "counts": {
-                "total": 36,
-                "translated": 36,
+                "total": 29481,
+                "translated": 29481,
                 "pending": 0,
                 "stale": 0,
-                "excluded": 29509,
-                "excludedTranslated": 0,
-                "chars": 327,
+                "excluded": 64,
+                "excludedTranslated": 1,
+                "chars": 427739,
                 "percent": 100
               },
               "children": []
@@ -31436,9 +31429,9 @@
       "sheets": [],
       "counts": {
         "total": 67727,
-        "translated": 67712,
-        "pending": 15,
-        "stale": 1,
+        "translated": 67727,
+        "pending": 0,
+        "stale": 0,
         "excluded": 1308,
         "excludedTranslated": 390,
         "chars": 5003372,
@@ -31898,9 +31891,9 @@
           ],
           "counts": {
             "total": 65794,
-            "translated": 65779,
-            "pending": 15,
-            "stale": 1,
+            "translated": 65794,
+            "pending": 0,
+            "stale": 0,
             "excluded": 1241,
             "excludedTranslated": 364,
             "chars": 4912051,
@@ -31935,7 +31928,7 @@
                 "total": 14882,
                 "translated": 14882,
                 "pending": 0,
-                "stale": 1,
+                "stale": 0,
                 "excluded": 698,
                 "excludedTranslated": 64,
                 "chars": 538082,
@@ -50401,13 +50394,13 @@
               "sheets": [],
               "counts": {
                 "total": 15,
-                "translated": 0,
-                "pending": 15,
+                "translated": 15,
+                "pending": 0,
                 "stale": 0,
                 "excluded": 0,
                 "excludedTranslated": 0,
                 "chars": 2221,
-                "percent": 0
+                "percent": 100
               },
               "children": []
             },
@@ -53809,10 +53802,10 @@
     {
       "sheet": "BNpcName",
       "content": "Enemy names",
-      "total": 29477,
-      "translated": 36,
-      "pending": 29441,
-      "pendingPercent": 99.9
+      "total": 29481,
+      "translated": 29481,
+      "pending": 0,
+      "pendingPercent": 0
     },
     {
       "sheet": "Item",
