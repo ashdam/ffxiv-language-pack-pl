@@ -2,7 +2,7 @@
   "conversation": "quest/030/BanAna306_03047",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/030/BanAna306_03047#TEXT_BANANA306_03047_SEQ_00", "hash": "9C8EB78CBF193C32", "target": "Dostawa do Castellum Velodyna się spóźnia. Eshana zaczyna panikować.<br><br>※Poziom trudności zadania dostosowano do twojego obecnego poziomu. Możesz je kontynuować tylko w tej samej klasie lub tym samym jobem co w chwili przyjęcia." },
+    { "gameKey": "quest/030/BanAna306_03047#TEXT_BANANA306_03047_SEQ_00", "hash": "9C8EB78CBF193C32", "target": "Dostawa do Castellum Velodyna się spóźnia. Eshana zaczyna panikować.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/030/BanAna306_03047#TEXT_BANANA306_03047_TODO_00", "hash": "FC7B0F6E9E3C4CC3", "target": "Uratować przerażonego tragarza" },
     { "gameKey": "quest/030/BanAna306_03047#TEXT_BANANA306_03047_TODO_01", "hash": "2F1C387343B8CA3B", "target": "Zdać raport Eshanie" },
     { "gameKey": "quest/030/BanAna306_03047#TEXT_BANANA306_03047_ESHANA_000_000", "hash": "004BFA5A73731FB9", "target": "<split(<string(gstr1)>, ,1)>! Słyszeliśmy, że niedaleko lasu East End bestie napadły na tragarza." },

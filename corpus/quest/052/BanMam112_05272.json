@@ -2,7 +2,7 @@
   "conversation": "quest/052/BanMam112_05272",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanMam112_05272#TEXT_BANMAM112_05272_SEQ_00", "hash": "CD4FCA8D408888B9", "target": "Zdaniem Kageel Ja budynki gospodarstwa wymagają odświeżenia.<br><br>※Poziom trudności zadania dostosowano do twojego obecnego poziomu. Możesz je kontynuować tylko w tej samej klasie lub tym samym jobem co w chwili przyjęcia." },
+    { "gameKey": "quest/052/BanMam112_05272#TEXT_BANMAM112_05272_SEQ_00", "hash": "CD4FCA8D408888B9", "target": "Zdaniem Kageel Ja budynki gospodarstwa wymagają odświeżenia.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/052/BanMam112_05272#TEXT_BANMAM112_05272_SEQ_01", "hash": "CB1B9CEE81D81175", "target": "Dostarczyć materiały do czyszczenia Kageelowi Ja" },
     { "gameKey": "quest/052/BanMam112_05272#TEXT_BANMAM112_05272_TODO_00", "hash": "39E226EFF17B22A5", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobyć w pobliżu Iq Br'aax: <ennoun(Item,3,lnum5,2,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,2,lnum5,2,1)>)>,<if([lnum4==17],<if([lnum1<lnum2],Zebrać w pobliżu Iq Br'aax: <ennoun(Item,3,lnum5,2,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,2,lnum5,2,1)>)>,<if([lnum4==18],<if([lnum1<lnum2],Złowić w Xd'aa Talat Tsoly: <ennoun(Item,1,lnum5,1,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,2,lnum5,1,1)>)>,)>)>)>" },
     { "gameKey": "quest/052/BanMam112_05272#TEXT_BANMAM112_05272_KAGEELJA_000_001", "hash": "1467DD5027A78B3E", "target": "Wybacz, <split(<string(gstr1)>, ,1)>, ale mam prośbę. Możesz się wybrać do górnej części lasu?" },

@@ -2,7 +2,7 @@
   "conversation": "quest/052/BanMam114_05274",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanMam114_05274#TEXT_BANMAM114_05274_SEQ_00", "hash": "8EF40476896937DD", "target": "Kageel Ja potrzebuje kogoś, kto wybierze się w dalszą drogę.<br><br>※Poziom trudności zadania dostosowano do twojego obecnego poziomu. Możesz je kontynuować tylko w tej samej klasie lub tym samym jobem co w chwili przyjęcia." },
+    { "gameKey": "quest/052/BanMam114_05274#TEXT_BANMAM114_05274_SEQ_00", "hash": "8EF40476896937DD", "target": "Kageel Ja potrzebuje kogoś, kto wybierze się w dalszą drogę.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/052/BanMam114_05274#TEXT_BANMAM114_05274_SEQ_01", "hash": "4457BA6FFD084F12", "target": "Dostarczyć próbki Kageelowi Ja" },
     { "gameKey": "quest/052/BanMam114_05274#TEXT_BANMAM114_05274_TODO_00", "hash": "5164E1A510DBC1BB", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobyć na Popielisku Xobr'it: <ennoun(Item,3,lnum5,2,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,2,lnum5,2,1)>)>,<if([lnum4==17],<if([lnum1<lnum2],Zebrać na Popielisku Xobr'it: <ennoun(Item,3,lnum5,2,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,2,lnum5,2,1)>)>,<if([lnum4==18],<if([lnum1<lnum2],Złowić w Iq Rrax Tsoly: <ennoun(Item,1,lnum5,1,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,2,lnum5,1,1)>)>,)>)>)>" },
     { "gameKey": "quest/052/BanMam114_05274#TEXT_BANMAM114_05274_KAGEELJA_000_000", "hash": "6ACD21A0A86FBB3C", "target": "<split(<string(gstr1)>, ,1)>, masz czas zebrać trochę materiałów na Horyzoncie Ut'ohmu? Anggir potrzebuje próbek do badań." },

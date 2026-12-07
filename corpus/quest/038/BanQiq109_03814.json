@@ -2,7 +2,7 @@
   "conversation": "quest/038/BanQiq109_03814",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/038/BanQiq109_03814#TEXT_BANQIQ109_03814_SEQ_00", "hash": "9EFFE219C52EF9ED", "target": "Qhoterl Pasol wie, że przezorność popłaca.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować tylko tą samą klasą lub tym samym jobem co przy przyjmowaniu zadania." },
+    { "gameKey": "quest/038/BanQiq109_03814#TEXT_BANQIQ109_03814_SEQ_00", "hash": "9EFFE219C52EF9ED", "target": "Qhoterl Pasol wie, że przezorność popłaca.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/038/BanQiq109_03814#TEXT_BANQIQ109_03814_SEQ_01", "hash": "A4EFAA3B9E942253", "target": "Zanieść Qhoterl Pasol składniki." },
     { "gameKey": "quest/038/BanQiq109_03814#TEXT_BANQIQ109_03814_TODO_00", "hash": "8C5265C200B00601", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobyć „Splendid Chalcanthite” przy Łupinie,Zanieść „Splendid Chalcanthite” Qhoterl Pasol)>,<if([lnum4==17],<if([lnum1<lnum2],Zebrać „Splendid Tarantula” przy Łupinie,Zanieść „Splendid Tarantula” Qhoterl Pasol)>,<if([lnum4==18],<if([lnum1<lnum2],Złowić „Splendid Poison Catfish” w Łzach Mjrla,Zanieść „Splendid Poison Catfish” Qhoterl Pasol)>,)>)>)>." },
     { "gameKey": "quest/038/BanQiq109_03814#TEXT_BANQIQ109_03814_QHOTERLPASOL_000_000", "hash": "5C0C68B1377DEF4E", "target": "Talizmany Błogosławionych Nocy pozwalają nam badać jaskinie bez obaw przed potworami. Z czasem tracą jednak moc. Musimy umieć się wtedy obronić." },

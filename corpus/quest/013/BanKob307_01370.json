@@ -25,9 +25,9 @@
     { "gameKey": "quest/013/BanKob307_01370#TEXT_BANKOB307_01370_BOBU_000_031", "hash": "767281AE2F00A93A", "target": "Jeszcze trochę─kilka księżyców, może kilka dni, jeszcze trochę─i Bo Bu obejmie należną mu władzę. Tak, tak, rychło powiesz o mnie: „Bo Bu, wzór 1. brygady”!" },
     { "gameKey": "quest/013/BanKob307_01370#TEXT_BANKOB307_01370_POPMESSAGE_000_000", "hash": "488F242A51F4D0D9", "target": "Wyczuwasz wrogą obecność!" },
     { "gameKey": "quest/013/BanKob307_01370#TEXT_BANKOB307_01370_POPMESSAGE_000_002", "hash": "72393F3ABEFB19EC", "target": "Wróg wciąż tu jest!" },
-    { "gameKey": "quest/013/BanKob307_01370#TEXT_BANKOB307_01370_KOBOLD01370_000_040", "hash": "57A6ADCC80186410", "target": "(-13th Order Patrolman-)To należy do Zo Gi! Zabieraj brudne łapy!" },
-    { "gameKey": "quest/013/BanKob307_01370#TEXT_BANKOB307_01370_KOBOLD01370_000_041", "hash": "8CA6FBC6B876D70F", "target": "(-13th Order Patrolman-)Łapy precz! Nie dotykaj! Odsuń się!" },
-    { "gameKey": "quest/013/BanKob307_01370#TEXT_BANKOB307_01370_KOBOLD01370_000_042", "hash": "EF03CB1222DBCE44", "target": "(-13th Order Patrolman-)<if(gnum4,Naziemko,Naziemcze)>! Zaniosę Zo Dze twój łeb na półmisku─na naczyniu, na talerzu, na półmisku!" },
+    { "gameKey": "quest/013/BanKob307_01370#TEXT_BANKOB307_01370_KOBOLD01370_000_040", "hash": "57A6ADCC80186410", "target": "(-Patrolowiec 13. brygady-)To należy do Zo Gi! Zabieraj brudne łapy!" },
+    { "gameKey": "quest/013/BanKob307_01370#TEXT_BANKOB307_01370_KOBOLD01370_000_041", "hash": "8CA6FBC6B876D70F", "target": "(-Patrolowiec 13. brygady-)Łapy precz! Nie dotykaj! Odsuń się!" },
+    { "gameKey": "quest/013/BanKob307_01370#TEXT_BANKOB307_01370_KOBOLD01370_000_042", "hash": "EF03CB1222DBCE44", "target": "(-Patrolowiec 13. brygady-)<if(gnum4,Naziemko,Naziemcze)>! Zaniosę Zo Dze twój łeb na półmisku─na naczyniu, na talerzu, na półmisku!" },
     { "gameKey": "quest/013/BanKob307_01370#TEXT_BANKOB307_01370_BALLOON_000_050", "hash": "5C83AACF93D6F5CE", "target": "Nie wrócisz stąd z życiem!<br>Nie, nie, nie wrócisz!" }
   ]
 }

@@ -2,7 +2,7 @@
   "conversation": "quest/036/BanPix106_03694",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/036/BanPix106_03694#TEXT_BANPIX106_03694_SEQ_00", "hash": "27A0634A2535F109", "target": "Wszystko, co robi Uin Nee, jest dla dobra dzieci.<br><br>※Poziom trudności zadania dostosowano do twojego obecnego poziomu. Możesz je kontynuować tylko w tej samej klasie lub tym samym jobem co w chwili przyjęcia." },
+    { "gameKey": "quest/036/BanPix106_03694#TEXT_BANPIX106_03694_SEQ_00", "hash": "27A0634A2535F109", "target": "Wszystko, co robi Uin Nee, jest dla dobra dzieci.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/036/BanPix106_03694#TEXT_BANPIX106_03694_TODO_00", "hash": "3DD0D7CB19BE2B11", "target": "Poszukać reliktów w pobliżu Domu Pierwszego Światła" },
     { "gameKey": "quest/036/BanPix106_03694#TEXT_BANPIX106_03694_TODO_01", "hash": "C45C7A928562A408", "target": "Dostarczyć zatopiony relikt Uin Nee" },
     { "gameKey": "quest/036/BanPix106_03694#TEXT_BANPIX106_03694_UINNEE_000_000", "hash": "9896A86D89ADC85B", "target": "Powiedz mi, <split(<string(gstr1)>, ,1)>, jaki sen z dzieciństwa najlepiej pamiętasz? Zaraz, <italic(1)>naprawdę<italic(0)> kiedyś było z ciebie dziecko, które śniło, prawda? Tak to działa?" },

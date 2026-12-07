@@ -37,6 +37,6 @@
     { "gameKey": "quest/010/JobBrd450_01088#TEXT_JOBBRD450_01088_JEHANTEL_000_039", "hash": "F98DE8B2CFEE42AA", "target": "Chcę przez chwilę pobyć sam, <split(<string(gstr1)>, ,1)>. Wróć do obozu. Niebawem do ciebie dołączę." },
     { "gameKey": "quest/010/JobBrd450_01088#TEXT_JOBBRD450_01088_JEHANTEL_000_040", "hash": "0D413B60921D724B", "target": "Dobrze, że <if(gnum4,wróciłaś cała i zdrowa,wróciłeś cały i zdrowy)>. Choćbym powtarzał to do utraty głosu, i tak nie wypowiem, jak bardzo żałuję, że cię naraziłem." },
     { "gameKey": "quest/010/JobBrd450_01088#TEXT_JOBBRD450_01088_JEHANTEL_000_041", "hash": "CA95F81E0F7AAA2B", "target": "...A jednak mam do ciebie jeszcze jedną prośbę. Porozmawiajmy, jeśli zechcesz mnie wysłuchać." },
-    { "gameKey": "quest/010/JobBrd450_01088#TEXT_JOBBRD450_01088_QIB_001_TODO_1", "hash": "1A8F9B278BD3094B", "target": "Pokonaj Ixali sabreur!" }
+    { "gameKey": "quest/010/JobBrd450_01088#TEXT_JOBBRD450_01088_QIB_001_TODO_1", "hash": "1A8F9B278BD3094B", "target": "Pokonaj szablistę Ixal!" }
   ]
 }

@@ -2,7 +2,7 @@
   "conversation": "quest/038/BanQiq120_03825",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/038/BanQiq120_03825#TEXT_BANQIQ120_03825_SEQ_00", "hash": "466E11955DDB9892", "target": "Qhoterl Pasol wodzi palcami po zakurzonej tablicy.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować tylko tą samą klasą lub tym samym jobem co przy przyjmowaniu zadania." },
+    { "gameKey": "quest/038/BanQiq120_03825#TEXT_BANQIQ120_03825_SEQ_00", "hash": "466E11955DDB9892", "target": "Qhoterl Pasol wodzi palcami po zakurzonej tablicy.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/038/BanQiq120_03825#TEXT_BANQIQ120_03825_SEQ_01", "hash": "D7EB7033DDE16AC3", "target": "Zanieść Qhoterl Pasol materiały." },
     { "gameKey": "quest/038/BanQiq120_03825#TEXT_BANQIQ120_03825_TODO_00", "hash": "3A04E0119E3FDE78", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobyć „Splendid Gravel” w Żalu Mjrla,Zanieść „Splendid Gravel” Qhoterl Pasol)>,<if([lnum4==17],<if([lnum1<lnum2],Zebrać „Splendid Broombush” w Żalu Mjrla,Zanieść „Splendid Broombush” Qhoterl Pasol)>,<if([lnum4==18],<if([lnum1<lnum2],Złowić „Splendid Pipira” w rzece Lozatl,Zanieść „Splendid Pipira” Qhoterl Pasol)>,)>)>)>." },
     { "gameKey": "quest/038/BanQiq120_03825#TEXT_BANQIQ120_03825_QHOTERLPASOL_000_000", "hash": "1EAB7F1FD25BDDD1", "target": "Dla Opiekunów mało co jest równie święte jak te kamienne tablice. Las nie ma dla nich tyle szacunku co my. Sami musimy dbać, by deszcz i wiatr nie zatarły napisów." },

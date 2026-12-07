@@ -2,7 +2,7 @@
   "conversation": "quest/038/BanQiq110_03815",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/038/BanQiq110_03815#TEXT_BANQIQ110_03815_SEQ_00", "hash": "05CA522473ED365E", "target": "Qhoterl Pasol załamuje ręce nad niezdarnością pracowników.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować tylko tą samą klasą lub tym samym jobem co przy przyjmowaniu zadania." },
+    { "gameKey": "quest/038/BanQiq110_03815#TEXT_BANQIQ110_03815_SEQ_00", "hash": "05CA522473ED365E", "target": "Qhoterl Pasol załamuje ręce nad niezdarnością pracowników.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/038/BanQiq110_03815#TEXT_BANQIQ110_03815_SEQ_01", "hash": "562A3EA52457DD30", "target": "Zanieść Qhoterl Pasol składniki." },
     { "gameKey": "quest/038/BanQiq110_03815#TEXT_BANQIQ110_03815_TODO_00", "hash": "EDA9157649160E3C", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobyć „Splendid Mineral Oil” w Astropolii K'mul,Zanieść „Splendid Mineral Oil” Qhoterl Pasol)>,<if([lnum4==17],<if([lnum1<lnum2],Zebrać „Splendid Greenwattle” w Astropolii K'mul,Zanieść „Splendid Greenwattle” Qhoterl Pasol)>,<if([lnum4==18],<if([lnum1<lnum2],Złowić „Splendid Pondfrond” w rzece Lozatl,Zanieść „Splendid Pondfrond” Qhoterl Pasol)>,)>)>)>." },
     { "gameKey": "quest/038/BanQiq110_03815#TEXT_BANQIQ110_03815_QHOTERLPASOL_000_000", "hash": "C81157037DFA4941", "target": "W jaskiniach pod ziemią jest ciemno i pełno tam wystających skał. Nasi badacze ciągle się potykają i obcierają sobie to pyszczek, to łapę." },

@@ -2,7 +2,7 @@
   "conversation": "quest/052/BanMam127_05287",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanMam127_05287#TEXT_BANMAM127_05287_SEQ_00", "hash": "85780A7D4163237C", "target": "Kageel Ja ma świeże warzywa do dostarczenia.<br><br>※Poziom trudności zadania dostosowano do twojego obecnego poziomu. Możesz je kontynuować tylko w tej samej klasie lub tym samym jobem co w chwili przyjęcia." },
+    { "gameKey": "quest/052/BanMam127_05287#TEXT_BANMAM127_05287_SEQ_00", "hash": "85780A7D4163237C", "target": "Kageel Ja ma świeże warzywa do dostarczenia.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/052/BanMam127_05287#TEXT_BANMAM127_05287_TODO_00", "hash": "BDA2B28507F2FDB9", "target": "Dostarczyć kosz świeżych płodów rolnych mieszkańcowi Mamook" },
     { "gameKey": "quest/052/BanMam127_05287#TEXT_BANMAM127_05287_TODO_01", "hash": "8A1BE72FB9B95C22", "target": "Porozmawiać z Kageel Ja" },
     { "gameKey": "quest/052/BanMam127_05287#TEXT_BANMAM127_05287_KAGEELJA_000_001", "hash": "844EC5A124749FA5", "target": "Wyświadczysz mi przysługę, <split(<string(gstr1)>, ,1)>? Trzeba zanieść warzywa komuś w Mamook." },

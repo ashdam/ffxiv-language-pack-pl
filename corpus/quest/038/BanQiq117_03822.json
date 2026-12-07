@@ -2,7 +2,7 @@
   "conversation": "quest/038/BanQiq117_03822",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/038/BanQiq117_03822#TEXT_BANQIQ117_03822_SEQ_00", "hash": "5436F1801931EBF4", "target": "Qhoterl Pasol ma ochotę coś wysadzić.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować tylko tą samą klasą lub tym samym jobem co przy przyjmowaniu zadania." },
+    { "gameKey": "quest/038/BanQiq117_03822#TEXT_BANQIQ117_03822_SEQ_00", "hash": "5436F1801931EBF4", "target": "Qhoterl Pasol ma ochotę coś wysadzić.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/038/BanQiq117_03822#TEXT_BANQIQ117_03822_SEQ_01", "hash": "5B8C4E63ED8A41AC", "target": "Zanieść Qhoterl Pasol składniki." },
     { "gameKey": "quest/038/BanQiq117_03822#TEXT_BANQIQ117_03822_TODO_00", "hash": "4E38CC5CC55BD096", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobyć „Splendid Saltpeter” przy Łupinie,Zanieść „Splendid Saltpeter” Qhoterl Pasol)>,<if([lnum4==17],<if([lnum1<lnum2],Zebrać „Splendid Mugwort” przy Łupinie,Zanieść „Splendid Mugwort” Qhoterl Pasol)>,<if([lnum4==18],<if([lnum1<lnum2],Złowić „Splendid Magmatongue” w Łzach Mjrla,Zanieść „Splendid Magmatongue” Qhoterl Pasol)>,)>)>)>." },
     { "gameKey": "quest/038/BanQiq117_03822#TEXT_BANQIQ117_03822_QHOTERLPASOL_000_000", "hash": "DA64727B2A2611BD", "target": "Ostatnio nasi badacze mają pod górkę. Najgorsze są obwały: tu komuś rozbije głowę, tam zasypie cały tunel. Na głowy jeszcze nie mamy sposobu, ale tunel możemy odblokować. Wysadzimy rumowisko!" },

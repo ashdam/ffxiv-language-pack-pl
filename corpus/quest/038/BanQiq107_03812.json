@@ -2,7 +2,7 @@
   "conversation": "quest/038/BanQiq107_03812",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/038/BanQiq107_03812#TEXT_BANQIQ107_03812_SEQ_00", "hash": "996C45CCD17FC3EC", "target": "Qhoterl Pasol ma nosa do perfum.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować tylko tą samą klasą lub tym samym jobem co przy przyjmowaniu zadania." },
+    { "gameKey": "quest/038/BanQiq107_03812#TEXT_BANQIQ107_03812_SEQ_00", "hash": "996C45CCD17FC3EC", "target": "Qhoterl Pasol ma nosa do perfum.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/038/BanQiq107_03812#TEXT_BANQIQ107_03812_SEQ_01", "hash": "74308937509B53CF", "target": "Zanieść Qhoterl Pasol składniki." },
     { "gameKey": "quest/038/BanQiq107_03812#TEXT_BANQIQ107_03812_TODO_00", "hash": "99A0051BA6E1AFD3", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobyć „Splendid Amber” w Żalu Mjrla,Zanieść „Splendid Amber” Qhoterl Pasol)>,<if([lnum4==17],<if([lnum1<lnum2],Zebrać „Splendid Lavender” w Żalu Mjrla,Zanieść „Splendid Lavender” Qhoterl Pasol)>,<if([lnum4==18],<if([lnum1<lnum2],Złowić harpunem „Splendid Pirarucu” w głębinach Jeziora Tusi Mek'ta,Zanieść „Splendid Pirarucu” Qhoterl Pasol)>,)>)>)>." },
     { "gameKey": "quest/038/BanQiq107_03812#TEXT_BANQIQ107_03812_QHOTERLPASOL_000_000", "hash": "8D0F76D3652F66DC", "target": "Zapewne wie <if(gnum4,pani,pan)>, że my, Qitari, mamy czuły węch. Choćby było ciemno jak w grobie, po zapachu poznajemy, kto z naszych jest w pobliżu i gdzie go szukać, <if(gnum4,pani,panie)> <split(<string(gstr1)>, ,1)>." },

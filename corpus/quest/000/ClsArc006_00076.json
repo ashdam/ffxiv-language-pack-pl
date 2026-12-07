@@ -62,7 +62,7 @@
     { "gameKey": "quest/000/ClsArc006_00076#TEXT_CLSARC006_00076_LUCIANE_000_65", "hash": "59E5B076A10D9BB8", "target": "Czasem jednak człowiek się męczy i traci z oczu drogę. Jeśli tak się stanie, na pewno trafi <if(gnum4,pani,pan)> z powrotem do nas." },
     { "gameKey": "quest/000/ClsArc006_00076#TEXT_CLSARC006_00076_LUCIANE_000_66", "hash": "C5EDD70EBE8BF432", "target": "Proszę zaufać swoim oczom, <split(<string(gstr1)>, ,1)>. Nie sprowadzą <if(gnum4,pani,pana)> na manowce." },
     { "gameKey": "quest/000/ClsArc006_00076#TEXT_CLSARC006_00076_QIB_TODO_001", "hash": "ED93AAA57E1DF292", "target": "Pokonaj kłusowników!" },
-    { "gameKey": "quest/000/ClsArc006_00076#TEXT_CLSARC006_00076_QIB_TODO_002", "hash": "DDEDA0653217DD56", "target": "Pokonaj Pawah Mujuuk the Ghost!" },
+    { "gameKey": "quest/000/ClsArc006_00076#TEXT_CLSARC006_00076_QIB_TODO_002", "hash": "DDEDA0653217DD56", "target": "Pokonaj Pawah Mujuuk Zjawę!" },
     { "gameKey": "quest/000/ClsArc006_00076#TEXT_CLSARC006_00076_INSTANCE_BATTLE_YESNO_TITLE", "hash": "8A7407928CA44A5B", "target": "Chcesz rozpocząć starcie w ramach misji<br>„Utracona zdobycz”?" },
     { "gameKey": "quest/000/ClsArc006_00076#TEXT_CLSARC006_00076_INSTANCE_BATTLE_YESNO_YES", "hash": "AD7CB10B6DDC5633", "target": "Tak" },
     { "gameKey": "quest/000/ClsArc006_00076#TEXT_CLSARC006_00076_INSTANCE_BATTLE_YESNO_NO", "hash": "E51AF37190759876", "target": "Nie" },

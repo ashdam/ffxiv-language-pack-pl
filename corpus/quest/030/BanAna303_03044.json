@@ -2,7 +2,7 @@
   "conversation": "quest/030/BanAna303_03044",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_SEQ_00", "hash": "BD2E948674FEC5A9", "target": "Kolejne zadanie Eshany nie jest dla osób o słabych żołądkach.<br><br>※Poziom trudności zadania dostosowano do twojego obecnego poziomu. Możesz je kontynuować tylko w tej samej klasie lub tym samym jobem co w chwili przyjęcia." },
+    { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_SEQ_00", "hash": "BD2E948674FEC5A9", "target": "Kolejne zadanie Eshany nie jest dla osób o słabych żołądkach.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_TODO_00", "hash": "435621C3F9E06743", "target": "Zbadać wskazane miejsce i pokonać wszystkie ślimaki, które się pojawią" },
     { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_TODO_01", "hash": "C067F4E1748774C0", "target": "Zdać raport Eshanie" },
     { "gameKey": "quest/030/BanAna303_03044#TEXT_BANANA303_03044_ESHANA_000_000", "hash": "F5EBA79F6EAD1C4B", "target": "Jak dobrze cię widzieć, <if(gnum4,przyjaciółko,przyjacielu)>." },

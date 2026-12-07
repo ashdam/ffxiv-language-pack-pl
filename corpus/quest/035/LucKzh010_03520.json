@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/035/LucKzh010_03520#TEXT_LUCKZH010_03520_SEQ_00", "hash": "635ED52DC3867FA1", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Żołnierz z Eulmore chce podnieść mieszkańców na duchu. Przyda mu się pomoc." },
-    { "gameKey": "quest/035/LucKzh010_03520#TEXT_LUCKZH010_03520_TODO_00", "hash": "22ED8A93E6866DC6", "target": "Zapytaj mieszkańców Eulmore, co chcieliby zjeść, i zapisz odpowiedzi." },
-    { "gameKey": "quest/035/LucKzh010_03520#TEXT_LUCKZH010_03520_TODO_01", "hash": "ACDAA136C1990627", "target": "Zdaj relację żołnierzowi w Dowództwie Armii Eulmore." },
+    { "gameKey": "quest/035/LucKzh010_03520#TEXT_LUCKZH010_03520_TODO_00", "hash": "22ED8A93E6866DC6", "target": "Zapytać mieszkańców Eulmore, co chcieliby zjeść, i zapisać odpowiedzi" },
+    { "gameKey": "quest/035/LucKzh010_03520#TEXT_LUCKZH010_03520_TODO_01", "hash": "ACDAA136C1990627", "target": "Zdać relację żołnierzowi w Dowództwie Armii Eulmore" },
     { "gameKey": "quest/035/LucKzh010_03520#TEXT_LUCKZH010_03520_SOLDIER03520_000_000", "hash": "237B07E11C726B65", "target": "Czy my się już gdzieś nie... O, to ty! Widziałem twoją walkę! Tyle siły, tyle pewności. A przy tym <if(gnum4,uważałaś,uważałeś)>, żeby nikogo z cywilów nie zranić..." },
     { "gameKey": "quest/035/LucKzh010_03520#TEXT_LUCKZH010_03520_SOLDIER03520_000_002", "hash": "3796F79BCFF78A56", "target": "Może mi pomożesz z pewnym pomysłem. Całkiem nieźle gotuję. Czasem mam wrażenie, że <italic(1)>tylko<italic(0)> to mi wychodzi. Pomyślałem, że ludziom zrobi się lżej na sercu, jeśli będą mogli przyjść tu na porządny posiłek." },
     { "gameKey": "quest/035/LucKzh010_03520#TEXT_LUCKZH010_03520_SOLDIER03520_000_003", "hash": "3550EFC5B2D9BAA3", "target": "Tylko co im ugotować? Tyle jest możliwości, a ja nie umiem się zdecydować. Sam bym popytał, ale jak wojskowy zadaje pytania, ludzie zaczynają się denerwować. Nie chcę ich martwić <italic(1)>jeszcze bardziej<italic(0)>." },

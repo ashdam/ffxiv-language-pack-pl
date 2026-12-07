@@ -2,7 +2,7 @@
   "conversation": "quest/038/BanQiq101_03806",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/038/BanQiq101_03806#TEXT_BANQIQ101_03806_SEQ_00", "hash": "5C0CC8CCD121392A", "target": "Qhoterl Pasol wyraźnie myśli o nowych narzędziach.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować tylko tą samą klasą lub tym samym jobem co przy przyjmowaniu zadania." },
+    { "gameKey": "quest/038/BanQiq101_03806#TEXT_BANQIQ101_03806_SEQ_00", "hash": "5C0CC8CCD121392A", "target": "Qhoterl Pasol wyraźnie myśli o nowych narzędziach.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/038/BanQiq101_03806#TEXT_BANQIQ101_03806_SEQ_01", "hash": "FF12DAD837D22489", "target": "Dostarczyć zamówione przedmioty Qhoterl Pasol" },
     { "gameKey": "quest/038/BanQiq101_03806#TEXT_BANQIQ101_03806_TODO_00", "hash": "D6FB5ADB6BF247B6", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobyć „Splendid Iron Ore” w Ślepym Lesie Yx'Maja,Zanieść „Splendid Iron Ore” Qhoterl Pasol)>,<if([lnum4==17],<if([lnum1<lnum2],Zebrać „Splendid Flax” w Ślepym Lesie Yx'Maja,Zanieść „Splendid Flax” Qhoterl Pasol)>,<if([lnum4==18],<if([lnum1<lnum2],Złowić „Splendid Clawbow” w Żalu Mjrla,Zanieść „Splendid Clawbow” Qhoterl Pasol)>,)>)>)>." },
     { "gameKey": "quest/038/BanQiq101_03806#TEXT_BANQIQ101_03806_QHOTERLPASOL_000_000", "hash": "B14FA69DE6EAC517", "target": "Tak się przykładamy do pracy, że z narzędzi zaraz zostają nam same trzonki. A co komu po samym trzonku, nie sądzi <if(gnum4,pani,pan)>?" },

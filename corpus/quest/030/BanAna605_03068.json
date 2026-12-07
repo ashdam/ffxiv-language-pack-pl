@@ -2,7 +2,7 @@
   "conversation": "quest/030/BanAna605_03068",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/030/BanAna605_03068#TEXT_BANANA605_03068_SEQ_00", "hash": "94B4350A3B6E57FB", "target": "Eshana prosi o pomoc w przygotowaniu balsamu dla lazaretu.<br><br>※Poziom trudności zadania dostosowano do twojego obecnego poziomu. Możesz je kontynuować tylko w tej samej klasie lub tym samym jobem co w chwili przyjęcia." },
+    { "gameKey": "quest/030/BanAna605_03068#TEXT_BANANA605_03068_SEQ_00", "hash": "94B4350A3B6E57FB", "target": "Eshana prosi o pomoc w przygotowaniu balsamu dla lazaretu.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/030/BanAna605_03068#TEXT_BANANA605_03068_TODO_00", "hash": "4088528EC41ED1DB", "target": "Zebrać bryły mułowca ze Strumienia Miraży" },
     { "gameKey": "quest/030/BanAna605_03068#TEXT_BANANA605_03068_TODO_01", "hash": "2E07358868AC71F5", "target": "Dostarczyć bryły mułowca Eshanie" },
     { "gameKey": "quest/030/BanAna605_03068#TEXT_BANANA605_03068_ESHANA_000_000", "hash": "D56FF28D8E65C7CB", "target": "Witaj, <split(<string(gstr1)>, ,1)>. Nic pilnego się nie dzieje, ale w lazarecie przyda się pomoc, jeśli masz ochotę." },

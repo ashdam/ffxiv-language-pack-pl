@@ -80,7 +80,7 @@
     { "gameKey": "quest/052/KinGra205_05293#TEXT_KINGRA205_05293_HONEYBLOVELY_000_160", "hash": "173E272306D0B934", "target": "O, jesteście! Skoro mamy już wszystkich na scenie, pora skraść widzom─... To znaczy, pora zacząć transmisję!" },
     { "gameKey": "quest/052/KinGra205_05293#TEXT_KINGRA205_05293_HONEYBLOVELY_000_300", "hash": "A8E6BD923524629D", "target": "Witajcie, moje posłuszne pszczółki! Tu Honey B. Lovely i specjalne wydanie „To zaboli”!" },
     { "gameKey": "quest/052/KinGra205_05293#TEXT_KINGRA205_05293_HONEYBLOVELY_000_301", "hash": "84C148725CD4263D", "target": "Mam dziś wyjątkowych gości! Oto drapieżna jak zawsze Black Cat i <if(gnum4,niepowstrzymana debiutantka,niepowstrzymany debiutant)>, <split(<string(gstr1)>, ,1)>!" },
-    { "gameKey": "quest/052/KinGra205_05293#TEXT_KINGRA205_05293_HONEYBLOVELY_000_302", "hash": "C414EDD5C053ED44", "target": "I mają niespodziankę! <split(<string(gstr1)>, ,1)> już niedługo zmierzy się z Howling Blade'em, a dziś chcą mu coś zaproponować!" },
+    { "gameKey": "quest/052/KinGra205_05293#TEXT_KINGRA205_05293_HONEYBLOVELY_000_302", "hash": "C414EDD5C053ED44", "target": "I mają niespodziankę! <split(<string(gstr1)>, ,1)> już niedługo zmierzy się z Howling Blade, a dziś chcą mu coś zaproponować!" },
     { "gameKey": "quest/052/KinGra205_05293#TEXT_KINGRA205_05293_THEHOWLINGBLADE_000_303", "hash": "FE7C422FC2BAB792", "target": "Co? O co tu chodzi?" },
     { "gameKey": "quest/052/KinGra205_05293#TEXT_KINGRA205_05293_HONEYBLOVELY_000_304", "hash": "97E42A6D8BCA55FF", "target": "<split(<string(gstr1)>, ,1)> chce ci coś powiedzieć!" },
     { "gameKey": "quest/052/KinGra205_05293#TEXT_KINGRA205_05293_Q1_000_000", "hash": "DB852AD21ECCA2ED", "target": "Co powiesz?" },

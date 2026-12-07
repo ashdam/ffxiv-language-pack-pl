@@ -2,7 +2,7 @@
   "conversation": "quest/053/BanYok114_05349",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/053/BanYok114_05349#TEXT_BANYOK114_05349_SEQ_00", "hash": "78B86CC61BB14F80", "target": "Vuyargur chce wysłać robotników na zasłużoną przerwę.<br><br>※Poziom trudności tej misji dostosowano do twojego obecnego poziomu. Możesz ją kontynuować wyłącznie tą samą klasą lub jobem co w chwili jej przyjęcia." },
+    { "gameKey": "quest/053/BanYok114_05349#TEXT_BANYOK114_05349_SEQ_00", "hash": "78B86CC61BB14F80", "target": "Vuyargur chce wysłać robotników na zasłużoną przerwę.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/053/BanYok114_05349#TEXT_BANYOK114_05349_TODO_00", "hash": "EB7EA234334DF737", "target": "Wpisać „Chairo jest gotowe” w trybie czatu <colortype(500)><edgecolortype(501)>Say<edgecolortype(0)><colortype(0)>, aby zachęcić Yok Huy w Cieniach Żałoby do przerwy" },
     { "gameKey": "quest/053/BanYok114_05349#TEXT_BANYOK114_05349_TODO_01", "hash": "6905ED4681330AF8", "target": "Porozmawiać z Vuyargurem" },
     { "gameKey": "quest/053/BanYok114_05349#TEXT_BANYOK114_05349_VUYARGUR_000_000", "hash": "E9D4428BD0107100", "target": "Znów się spóźniają... \\<westchnienie> O, <split(<string(gstr1)>, ,1)>. Nie wszyscy robotnicy, którzy zbierają materiały w Cieniach Żałoby, wrócili na przerwę. Tyle im tłumaczyłem, że trzeba regularnie odpoczywać, żeby praca szła sprawnie, a tu proszę!" },
