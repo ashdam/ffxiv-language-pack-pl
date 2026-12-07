@@ -60,7 +60,7 @@
     { "gameKey": "quest/047/AktKsa401_04761#TEXT_AKTKSA401_04761_Q5_000_000", "hash": "2C1B453AA19B9E36", "target": "Wejść na pokład maszyny G-Savior?" },
     { "gameKey": "quest/047/AktKsa401_04761#TEXT_AKTKSA401_04761_SHADOWHUNTER_000_070", "hash": "ED00D588C2D10442", "target": "Autopilot Mark I trzyma kurs na Garlemald." },
     { "gameKey": "quest/047/AktKsa401_04761#TEXT_AKTKSA401_04761_SHADOWHUNTER_000_071", "hash": "7B1DF6AC7A2DE0E0", "target": "Jeśli to naprawdę Valens, jestem niemal pewien, że znów zamierza sięgnąć po cesarski tron." },
-    { "gameKey": "quest/047/AktKsa401_04761#TEXT_AKTKSA401_04761_SHADOWHUNTER_000_072", "hash": "7C7D607FBFD41041", "target": "Wszak właśnie to chciał osiągnąć za pomocą Diamond Weapon po śmierci cesarza Varisa." },
+    { "gameKey": "quest/047/AktKsa401_04761#TEXT_AKTKSA401_04761_SHADOWHUNTER_000_072", "hash": "7C7D607FBFD41041", "target": "Wszak właśnie to chciał osiągnąć za pomocą Diamentowej Broni po śmierci cesarza Varisa." },
     { "gameKey": "quest/047/AktKsa401_04761#TEXT_AKTKSA401_04761_SHADOWHUNTER_000_073", "hash": "050EDA790E985762", "target": "Wtedy mu się nie udało. Teraz też nie. Obejmij stery G-Warrior i dopilnuj tego." },
     { "gameKey": "quest/047/AktKsa401_04761#TEXT_AKTKSA401_04761_SHADOWHUNTER_000_074", "hash": "951CACBB8E1DEB2C", "target": "Mógłbym sam zasiąść za sterami, ale przyznaję, że jesteś ode mnie <if(gnum4,lepszą pilotką,lepszym pilotem)>. Będę cię wspierał z tylnego kokpitu w module przechwytującym." },
     { "gameKey": "quest/047/AktKsa401_04761#TEXT_AKTKSA401_04761_SHADOWHUNTER_000_075", "hash": "796F3C4E14F2950F", "target": "Valens wystartował wcześniej. Dogonimy go, kiedy silniki osiągną pełną moc. Potem reszta w twoich rękach, <split(<string(gstr1)>, ,1)>." },

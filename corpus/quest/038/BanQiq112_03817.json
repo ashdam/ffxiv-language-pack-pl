@@ -2,7 +2,7 @@
   "conversation": "quest/038/BanQiq112_03817",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/038/BanQiq112_03817#TEXT_BANQIQ112_03817_SEQ_00", "hash": "A8CD0D0BC81B30DA", "target": "Qhoterl Pasol próbuje zatkać sobie nos. Bez skutku.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować tylko tą samą klasą lub tym samym jobem co przy przyjmowaniu zadania." },
+    { "gameKey": "quest/038/BanQiq112_03817#TEXT_BANQIQ112_03817_SEQ_00", "hash": "A8CD0D0BC81B30DA", "target": "Qhoterl Pasol próbuje zatkać sobie nos. Bez skutku.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/038/BanQiq112_03817#TEXT_BANQIQ112_03817_SEQ_01", "hash": "E86241B2C41B8614", "target": "Zanieść Qhoterl Pasol składniki." },
     { "gameKey": "quest/038/BanQiq112_03817#TEXT_BANQIQ112_03817_TODO_00", "hash": "9E188B997FC82D13", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobyć „Splendid Natron” w głębinach Jeziora Tusi Mek'ta,Zanieść „Splendid Natron” Qhoterl Pasol)>,<if([lnum4==17],<if([lnum1<lnum2],Zebrać „Splendid Marimo” w głębinach Jeziora Tusi Mek'ta,Zanieść „Splendid Marimo” Qhoterl Pasol)>,<if([lnum4==18],<if([lnum1<lnum2],Złowić harpunem „Splendid Sponge” w głębinach Jeziora Tusi Mek'ta,Zanieść „Splendid Sponge” Qhoterl Pasol)>,)>)>)>." },
     { "gameKey": "quest/038/BanQiq112_03817#TEXT_BANQIQ112_03817_QHOTERLPASOL_000_000", "hash": "E2627CF7AF3AFCB3", "target": "Czasem żałuję, że mam tak czuły nos. Gdy nasi badacze wracają z jaskiń, bije od nich taki smród, że nie da się wytrzymać!" },

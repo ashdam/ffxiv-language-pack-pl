@@ -11,7 +11,7 @@
     { "gameKey": "quest/025/ClsArm680_02597#TEXT_CLSARM680_02597_SEQ_06", "hash": "A53332CB4DB31775", "target": "Fugetsu kładzie twoją maskę obok hełmu Blanstyra. Ku zdumieniu płatnerza Gyosei wybiera prosty somen zamiast ozdobnego kabuto. Fugetsu gani ucznia. Chciał się popisać i zapomniał, czego klient potrzebował na turniej. Blanstyr przyznaje się do błędu. Ucz się dalej u jego boku i doskonal techniki poznane w kuźni Kokajiya.<br><br>※ Kolejna misja klasy Armorer będzie dostępna u Blanstyra po osiągnięciu poz. 70." },
     { "gameKey": "quest/025/ClsArm680_02597#TEXT_CLSARM680_02597_TODO_00", "hash": "8DAE1B8515395E70", "target": "Porozmawiać z Gyosei" },
     { "gameKey": "quest/025/ClsArm680_02597#TEXT_CLSARM680_02597_TODO_01", "hash": "78C03E15880576A3", "target": "Porozmawiać z Unryu" },
-    { "gameKey": "quest/025/ClsArm680_02597#TEXT_CLSARM680_02597_TODO_02", "hash": "A4AF81A5FD92E09F", "target": "Porozmawiać ze strażnikiem Sekiseigumi" },
+    { "gameKey": "quest/025/ClsArm680_02597#TEXT_CLSARM680_02597_TODO_02", "hash": "A4AF81A5FD92E09F", "target": "Porozmawiać z samurajem Sekiseigumi" },
     { "gameKey": "quest/025/ClsArm680_02597#TEXT_CLSARM680_02597_TODO_03", "hash": "56799CFF0AC76204", "target": "Porozmawiać z pogodnym straganiarzem" },
     { "gameKey": "quest/025/ClsArm680_02597#TEXT_CLSARM680_02597_TODO_04", "hash": "848E2B8CD502F1DE", "target": "Porozmawiać z Unryu" },
     { "gameKey": "quest/025/ClsArm680_02597#TEXT_CLSARM680_02597_TODO_05", "hash": "03527244E6721AF8", "target": "<if([lnum1<lnum2],Wykonać maskę „Tournament Somen” <sheet(Addon,9,0)>,Dostarczyć Fugetsu maskę „Tournament Somen” <sheet(Addon,9,0)>)>" },

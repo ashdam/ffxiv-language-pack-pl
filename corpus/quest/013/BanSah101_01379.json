@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/013/BanSah101_01379#TEXT_BANSAH101_01379_SEQ_00", "hash": "0F21DECF78FAF9B1", "target": "Fyuu ma pomysł, jak raz na zawsze pokrzyżować plany Koralowych Trójzębów." },
-    { "gameKey": "quest/013/BanSah101_01379#TEXT_BANSAH101_01379_SEQ_01", "hash": "D0AFFCAD0E7D2771", "target": "Koralowe Trójzęby pozyskały świetnego taktyka, Voll the Sharkskinned. Fyuu podejrzewa, że szykują wielką napaść na Bezpłetwych, i prosi, by pozbyć się ich nowego stratega. Weź udział w FATE „<sheet(Fate,572,0)>” przy Północnej Śluzie Pływowej i przynieś Fyuu dowód zwycięstwa." },
+    { "gameKey": "quest/013/BanSah101_01379#TEXT_BANSAH101_01379_SEQ_01", "hash": "D0AFFCAD0E7D2771", "target": "Koralowe Trójzęby pozyskały świetnego taktyka, Volla Rekinoskórego. Fyuu podejrzewa, że szykują wielką napaść na Bezpłetwych, i prosi, by pozbyć się ich nowego stratega. Weź udział w FATE „<sheet(Fate,572,0)>” w Halfstone i przynieś Fyuu dowód zwycięstwa." },
     { "gameKey": "quest/013/BanSah101_01379#TEXT_BANSAH101_01379_SEQ_02", "hash": "06A129C6895868CA", "target": "Przynosisz Fyuu koralową bransoletę (coral armband). Teraz wie, że Voll nie żyje. Chwali twoją odwagę i cieszy się, że plany Trójzębów legły w gruzach." },
     { "gameKey": "quest/013/BanSah101_01379#TEXT_BANSAH101_01379_TODO_00", "hash": "7A5BA5D4ADC02651", "target": "Przynieść Fyuu koralową bransoletę (coral armband) zdobytą w FATE „<sheet(Fate,572,0)>”" },
     { "gameKey": "quest/013/BanSah101_01379#TEXT_BANSAH101_01379_FYUU_000_000", "hash": "0DB89FF5D313D335", "target": "Psssz... Źle się dzieje, <if(gnum4,brzegołazko,brzegołazie)>. Do Koralowych Trójzębów przystał Voll the Sharkskinned. Ma łeb do taktyki jak mało który Sahagin." },

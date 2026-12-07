@@ -2,7 +2,7 @@
   "conversation": "quest/030/BanAna408_03057",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/030/BanAna408_03057#TEXT_BANANA408_03057_SEQ_00", "hash": "A16A42FB4CC9BF4D", "target": "Eshana wygląda, jakby ją coś przestraszyło.<br><br>※Poziom trudności zadania dostosowano do twojego obecnego poziomu. Możesz je kontynuować tylko w tej samej klasie lub tym samym jobem co w chwili przyjęcia." },
+    { "gameKey": "quest/030/BanAna408_03057#TEXT_BANANA408_03057_SEQ_00", "hash": "A16A42FB4CC9BF4D", "target": "Eshana wygląda, jakby ją coś przestraszyło.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/030/BanAna408_03057#TEXT_BANANA408_03057_TODO_00", "hash": "8B9AFBDD40267F3D", "target": "Przeszukać wskazane miejsca, pokonać Impure Bhoot i oczyścić je poświęconą słoną wodą" },
     { "gameKey": "quest/030/BanAna408_03057#TEXT_BANANA408_03057_TODO_01", "hash": "36865FB76CC0F0B1", "target": "Zdać raport Eshanie" },
     { "gameKey": "quest/030/BanAna408_03057#TEXT_BANANA408_03057_ESHANA_000_000", "hash": "F6BE74BBD38A676C", "target": "<split(<string(gstr1)>, ,1)>, lepiej nie można było trafić! Potrzebujemy <if(gnum4,nieustraszonej bohaterki,nieustraszonego bohatera)>. Kogoś, kto nie cofnie się przed niewysłowioną grozą!" },

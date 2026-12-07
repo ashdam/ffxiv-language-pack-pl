@@ -2,7 +2,7 @@
   "conversation": "quest/052/BanMam126_05286",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanMam126_05286#TEXT_BANMAM126_05286_SEQ_00", "hash": "2D3A6878A51A960D", "target": "Kageel Ja potrzebuje przypraw.<br><br>※Poziom trudności zadania dostosowano do twojego obecnego poziomu. Możesz je kontynuować tylko w tej samej klasie lub tym samym jobem co w chwili przyjęcia." },
+    { "gameKey": "quest/052/BanMam126_05286#TEXT_BANMAM126_05286_SEQ_00", "hash": "2D3A6878A51A960D", "target": "Kageel Ja potrzebuje przypraw.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/052/BanMam126_05286#TEXT_BANMAM126_05286_SEQ_01", "hash": "FD8C210ED8A8B950", "target": "Dostarczyć składniki przypraw Kageelowi Ja" },
     { "gameKey": "quest/052/BanMam126_05286#TEXT_BANMAM126_05286_TODO_00", "hash": "834D088859F93285", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobyć w pobliżu Iq Br'aax: <ennoun(Item,3,lnum5,2,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,2,lnum5,2,1)>)>,<if([lnum4==17],<if([lnum1<lnum2],Zebrać w pobliżu Iq Br'aax: <ennoun(Item,3,lnum5,2,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,2,lnum5,2,1)>)>,<if([lnum4==18],<if([lnum1<lnum2],Złowić w Xd'aa Talat Tsoly: <ennoun(Item,1,lnum5,1,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,2,lnum5,1,1)>)>,)>)>)>" },
     { "gameKey": "quest/052/BanMam126_05286#TEXT_BANMAM126_05286_KAGEELJA_000_001", "hash": "BD8F00FEF7F11E5F", "target": "W Mamook tradycyjnie niewiele się przyprawia. Trochę soli z Cenoty Gorzkiej Kory, słodycz najool, sos z fermentowanych ryb. I właściwie tyle." },

@@ -2,7 +2,7 @@
   "conversation": "quest/038/BanQiq119_03824",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/038/BanQiq119_03824#TEXT_BANQIQ119_03824_SEQ_00", "hash": "B075C838004F3EC4", "target": "Qhoterl Pasol czyta kamienną tablicę i przytupuje do rytmu.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować tylko tą samą klasą lub tym samym jobem co przy przyjmowaniu zadania." },
+    { "gameKey": "quest/038/BanQiq119_03824#TEXT_BANQIQ119_03824_SEQ_00", "hash": "B075C838004F3EC4", "target": "Qhoterl Pasol czyta kamienną tablicę i przytupuje do rytmu.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/038/BanQiq119_03824#TEXT_BANQIQ119_03824_SEQ_01", "hash": "5519B859674C9938", "target": "Zanieść Qhoterl Pasol materiały." },
     { "gameKey": "quest/038/BanQiq119_03824#TEXT_BANQIQ119_03824_TODO_00", "hash": "A3522ED56A254B84", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobyć „Splendid Holey Stone” w głębinach Jeziora Tusi Mek'ta,Zanieść „Splendid Holey Stone” Qhoterl Pasol)>,<if([lnum4==17],<if([lnum1<lnum2],Zebrać „Splendid Stalk” przy Jeziorze Tusi Mek'ta,Zanieść „Splendid Stalk” Qhoterl Pasol)>,<if([lnum4==18],<if([lnum1<lnum2],Złowić „Splendid Treescale” w Jeziorze Tusi Mek'ta,Zanieść „Splendid Treescale” Qhoterl Pasol)>,)>)>)>." },
     { "gameKey": "quest/038/BanQiq119_03824#TEXT_BANQIQ119_03824_QHOTERLPASOL_000_000", "hash": "18C8F957F6DA39F3", "target": "Witam, <if(gnum4,szanowna pani,szanowny panie)>! Wykopaliska idą pełną parą. Niedawno nasi badacze wydobyli tablicę z zapisem pradawnej pieśni." },

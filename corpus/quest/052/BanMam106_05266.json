@@ -2,7 +2,7 @@
   "conversation": "quest/052/BanMam106_05266",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanMam106_05266#TEXT_BANMAM106_05266_SEQ_00", "hash": "9C76A611DCA1E3D7", "target": "Trochę dodatkowych zapasów jeszcze nikomu nie zaszkodziło. A już na pewno nie Kageelowi Ja.<br><br>※Poziom trudności zadania dostosowano do twojego obecnego poziomu. Możesz je kontynuować tylko w tej samej klasie lub tym samym jobem co w chwili przyjęcia." },
+    { "gameKey": "quest/052/BanMam106_05266#TEXT_BANMAM106_05266_SEQ_00", "hash": "9C76A611DCA1E3D7", "target": "Trochę dodatkowych zapasów jeszcze nikomu nie zaszkodziło. A już na pewno nie Kageelowi Ja.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/052/BanMam106_05266#TEXT_BANMAM106_05266_SEQ_01", "hash": "032D22E13E9D4EEF", "target": "Dostarczyć materiały do napraw Kubeelowi Ja" },
     { "gameKey": "quest/052/BanMam106_05266#TEXT_BANMAM106_05266_SEQ_02", "hash": "4BCBA50DB364CE94", "target": "Porozmawiać z Kageel Ja" },
     { "gameKey": "quest/052/BanMam106_05266#TEXT_BANMAM106_05266_TODO_00", "hash": "892D87CB0C3616DB", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobyć na północ od Dirigible Landing: <ennoun(Item,3,lnum5,2,1)>,Dostarczyć Kubeelowi Ja: <ennoun(Item,2,lnum5,2,1)>)>,<if([lnum4==17],<if([lnum1<lnum2],Zebrać w pobliżu Yak Awak Tsoly: <ennoun(Item,3,lnum5,2,1)>,Dostarczyć Kubeelowi Ja: <ennoun(Item,2,lnum5,2,1)>)>,<if([lnum4==18],<if([lnum1<lnum2],Złowić w Yak Awak Tsoly: <ennoun(Item,1,lnum5,1,1)>,Dostarczyć Kubeelowi Ja: <ennoun(Item,2,lnum5,1,1)>)>,)>)>)>" },

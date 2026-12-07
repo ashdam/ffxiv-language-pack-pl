@@ -2,7 +2,7 @@
   "conversation": "quest/052/BanPel110_05208",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanPel110_05208#TEXT_BANPEL110_05208_SEQ_00", "hash": "31E34B4807F0FD84", "target": "Yubli chce przeprowadzić ankietę wśród klientów.<br><br>※Poziom trudności tej misji dostosowano do twojego obecnego poziomu. Możesz ją kontynuować wyłącznie tą samą klasą lub jobem co w chwili jej przyjęcia." },
+    { "gameKey": "quest/052/BanPel110_05208#TEXT_BANPEL110_05208_SEQ_00", "hash": "31E34B4807F0FD84", "target": "Yubli chce przeprowadzić ankietę wśród klientów.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/052/BanPel110_05208#TEXT_BANPEL110_05208_TODO_00", "hash": "46AE641F73ED354E", "target": "Porozmawiać z turystami w Ok'hanu i zebrać ich odpowiedzi na pytania Yubli" },
     { "gameKey": "quest/052/BanPel110_05208#TEXT_BANPEL110_05208_TODO_01", "hash": "9F455C2CB6DCAC53", "target": "Dostarczyć odpowiedzi na ankietę Yubli" },
     { "gameKey": "quest/052/BanPel110_05208#TEXT_BANPEL110_05208_YUBLI_000_001", "hash": "4F6923D61B00DC03", "target": "Bez opinii gości nie dowiemy się, co możemy robić lepiej. Jeśli ma <if(gnum4,pani,pan)> chwilę, proszę pomóc mi zrobić wśród nich ankietę!" },

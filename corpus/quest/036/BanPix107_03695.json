@@ -2,7 +2,7 @@
   "conversation": "quest/036/BanPix107_03695",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/036/BanPix107_03695#TEXT_BANPIX107_03695_SEQ_00", "hash": "B429CE3DEB473E94", "target": "Uin Nee nie zamierza dłużej czekać.<br><br>※Poziom trudności zadania dostosowano do twojego obecnego poziomu. Możesz je kontynuować tylko w tej samej klasie lub tym samym jobem co w chwili przyjęcia." },
+    { "gameKey": "quest/036/BanPix107_03695#TEXT_BANPIX107_03695_SEQ_00", "hash": "B429CE3DEB473E94", "target": "Uin Nee nie zamierza dłużej czekać.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/036/BanPix107_03695#TEXT_BANPIX107_03695_TODO_00", "hash": "31A8DCB357AB9D08", "target": "W Łasce Dobrej Jenanny odnaleźć i pokonać Witchweed, aby zdobyć płatki" },
     { "gameKey": "quest/036/BanPix107_03695#TEXT_BANPIX107_03695_TODO_01", "hash": "0E11CB601589AFA3", "target": "Dostarczyć płatki ziela czarownic Uin Nee" },
     { "gameKey": "quest/036/BanPix107_03695#TEXT_BANPIX107_03695_UINNEE_000_000", "hash": "6D77D860A98ED6CC", "target": "Och, nie! Znowu to samo. Coś niesłychanie ważnego wyleciało mi z głowy! Pytasz co? <if(gnum4,Głupiutka śmiertelniczko,Głupiutki śmiertelniku)>, właśnie próbuję sobie przypomnieć!" },

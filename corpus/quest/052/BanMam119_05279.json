@@ -2,7 +2,7 @@
   "conversation": "quest/052/BanMam119_05279",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanMam119_05279#TEXT_BANMAM119_05279_SEQ_00", "hash": "B571F513FF7A0397", "target": "Kageel Ja chce jeszcze lepiej urządzić Gok Golma.<br><br>※Poziom trudności zadania dostosowano do twojego obecnego poziomu. Możesz je kontynuować tylko w tej samej klasie lub tym samym jobem co w chwili przyjęcia." },
+    { "gameKey": "quest/052/BanMam119_05279#TEXT_BANMAM119_05279_SEQ_00", "hash": "B571F513FF7A0397", "target": "Kageel Ja chce jeszcze lepiej urządzić Gok Golma.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/052/BanMam119_05279#TEXT_BANMAM119_05279_SEQ_01", "hash": "49CC06A13B47F1C4", "target": "Dostarczyć składniki zapachowe Kageelowi Ja" },
     { "gameKey": "quest/052/BanMam119_05279#TEXT_BANMAM119_05279_TODO_00", "hash": "E3FD75097F17F98B", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobyć w pobliżu Dirigible Landing: <ennoun(Item,3,lnum5,2,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,2,lnum5,2,1)>)>,<if([lnum4==17],<if([lnum1<lnum2],Zebrać w pobliżu Yak Awak Tsoly: <ennoun(Item,3,lnum5,2,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,2,lnum5,2,1)>)>,<if([lnum4==18],<if([lnum1<lnum2],Złowić w Yak Awak Tsoly: <ennoun(Item,1,lnum5,1,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,2,lnum5,1,1)>)>,)>)>)>" },
     { "gameKey": "quest/052/BanMam119_05279#TEXT_BANMAM119_05279_KAGEELJA_100_000", "hash": "5477E31315B17BF5", "target": "Zrobiło się tu znacznie gwarniej niż na początku, prawda, <split(<string(gstr1)>, ,1)>?" },

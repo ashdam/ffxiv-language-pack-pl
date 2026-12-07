@@ -2,7 +2,7 @@
   "conversation": "quest/038/BanQiq115_03820",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/038/BanQiq115_03820#TEXT_BANQIQ115_03820_SEQ_00", "hash": "F4DB20006E3C2444", "target": "Qhoterl Pasol tyle pisze, że kończą jej się przybory.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować tylko tą samą klasą lub tym samym jobem co przy przyjmowaniu zadania." },
+    { "gameKey": "quest/038/BanQiq115_03820#TEXT_BANQIQ115_03820_SEQ_00", "hash": "F4DB20006E3C2444", "target": "Qhoterl Pasol tyle pisze, że kończą jej się przybory.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/038/BanQiq115_03820#TEXT_BANQIQ115_03820_SEQ_01", "hash": "FBB8E94A384A51D4", "target": "Zanieść Qhoterl Pasol składniki." },
     { "gameKey": "quest/038/BanQiq115_03820#TEXT_BANQIQ115_03820_TODO_00", "hash": "CE4BCA6EE7447576", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobyć „Splendid Graphite” w Ślepym Lesie Yx'Maja,Zanieść „Splendid Graphite” Qhoterl Pasol)>,<if([lnum4==17],<if([lnum1<lnum2],Zebrać „Splendid Tarichuk Feather” w Ślepym Lesie Yx'Maja,Zanieść „Splendid Tarichuk Feather” Qhoterl Pasol)>,<if([lnum4==18],<if([lnum1<lnum2],Złowić „Splendid Silver Kitten” przy Czerwonym Kielichu,Zanieść „Splendid Silver Kitten” Qhoterl Pasol)>,)>)>)>." },
     { "gameKey": "quest/038/BanQiq115_03820#TEXT_BANQIQ115_03820_QHOTERLPASOL_000_000", "hash": "51C82DE4328A9A87", "target": "O nieba! Może po mnie nie widać, ale roboty mam po uszy. Od samych najnowszych znalezisk kręci mi się w głowie, a jeszcze mapy i plany trzeba rysować..." },

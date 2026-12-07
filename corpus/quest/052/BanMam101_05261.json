@@ -2,7 +2,7 @@
   "conversation": "quest/052/BanMam101_05261",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_SEQ_00", "hash": "A455B2F4008E5033", "target": "Kageel Ja chce się wreszcie uporać z chwastami.<br><br>※Poziom trudności zadania dostosowano do twojego obecnego poziomu. Możesz je kontynuować tylko w tej samej klasie lub tym samym jobem co w chwili przyjęcia." },
+    { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_SEQ_00", "hash": "A455B2F4008E5033", "target": "Kageel Ja chce się wreszcie uporać z chwastami.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_SEQ_01", "hash": "439FC37A1197F3D3", "target": "Dostarczyć potrzebne składniki Kageelowi Ja" },
     { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_TODO_00", "hash": "790FE98744D76077", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobyć w pobliżu Cenoty Neyozzote: <ennoun(Item,3,lnum5,2,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,2,lnum5,2,1)>)>,<if([lnum4==17],<if([lnum1<lnum2],Zebrać w pobliżu Cenoty Neyozzote: <ennoun(Item,3,lnum5,2,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,2,lnum5,2,1)>)>,<if([lnum4==18],<if([lnum1<lnum2],Złowić w Cenocie Moxutural: <ennoun(Item,1,lnum5,1,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,1,lnum5,1,1)>)>,)>)>)>" },
     { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_KAGEELJA_000_000", "hash": "F00D2B2C4C36B7A5", "target": "Po użyźnieniu gleby sadzonki rosną jak na drożdżach. Tyle że chwasty też." },

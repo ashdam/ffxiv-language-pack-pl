@@ -2,7 +2,7 @@
   "conversation": "quest/038/BanQiq116_03821",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/038/BanQiq116_03821#TEXT_BANQIQ116_03821_SEQ_00", "hash": "C4B63AF2EEF85F7A", "target": "Qhoterl Pasol ma nie lada kłopot: dostała dzikie ilości dziczyzny.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować tylko tą samą klasą lub tym samym jobem co przy przyjmowaniu zadania." },
+    { "gameKey": "quest/038/BanQiq116_03821#TEXT_BANQIQ116_03821_SEQ_00", "hash": "C4B63AF2EEF85F7A", "target": "Qhoterl Pasol ma nie lada kłopot: dostała dzikie ilości dziczyzny.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/038/BanQiq116_03821#TEXT_BANQIQ116_03821_SEQ_01", "hash": "1ED42C2DCD5184FD", "target": "Zanieść Qhoterl Pasol składniki." },
     { "gameKey": "quest/038/BanQiq116_03821#TEXT_BANQIQ116_03821_TODO_00", "hash": "1F775CB3E99DD7B6", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobyć „Splendid Rock Salt” w Astropolii K'mul,Zanieść „Splendid Rock Salt” Qhoterl Pasol)>,<if([lnum4==17],<if([lnum1<lnum2],Zebrać „Splendid Tree Bark” w Astropolii K'mul,Zanieść „Splendid Tree Bark” Qhoterl Pasol)>,<if([lnum4==18],<if([lnum1<lnum2],Złowić harpunem „Splendid Night's Bass” w głębinach Jeziora Tusi Mek'ta,Zanieść „Splendid Night's Bass” Qhoterl Pasol)>,)>)>)>." },
     { "gameKey": "quest/038/BanQiq116_03821#TEXT_BANQIQ116_03821_QHOTERLPASOL_000_000", "hash": "4C4D6F85E080A897", "target": "Nasze przyjaciółki Viis dały nam w podzięce całą górę jeleniny. Trzeba ją uwędzić, bo tyle mięsa nie zjemy, póki jest świeże!" },

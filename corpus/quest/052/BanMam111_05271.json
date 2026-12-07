@@ -2,7 +2,7 @@
   "conversation": "quest/052/BanMam111_05271",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanMam111_05271#TEXT_BANMAM111_05271_SEQ_00", "hash": "558FF67AA12A66BE", "target": "Kageel Ja potrzebuje składników do preparatu.<br><br>※Poziom trudności zadania dostosowano do twojego obecnego poziomu. Możesz je kontynuować tylko w tej samej klasie lub tym samym jobem co w chwili przyjęcia." },
+    { "gameKey": "quest/052/BanMam111_05271#TEXT_BANMAM111_05271_SEQ_00", "hash": "558FF67AA12A66BE", "target": "Kageel Ja potrzebuje składników do preparatu.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/052/BanMam111_05271#TEXT_BANMAM111_05271_SEQ_01", "hash": "867E511556A45BAC", "target": "Dostarczyć składniki preparatu Kageelowi Ja" },
     { "gameKey": "quest/052/BanMam111_05271#TEXT_BANMAM111_05271_TODO_00", "hash": "49D89BF9FF6EA9F4", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobyć w pobliżu Cenoty Jayunja: <ennoun(Item,3,lnum5,2,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,2,lnum5,2,1)>)>,<if([lnum4==17],<if([lnum1<lnum2],Zebrać w pobliżu Cenoty Jayunja: <ennoun(Item,3,lnum5,2,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,2,lnum5,2,1)>)>,<if([lnum4==18],<if([lnum1<lnum2],Złowić w Cenocie Jayunja: <ennoun(Item,1,lnum5,1,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,2,lnum5,1,1)>)>,)>)>)>" },
     { "gameKey": "quest/052/BanMam111_05271#TEXT_BANMAM111_05271_KAGEELJA_000_001", "hash": "AE31EF1092A26C82", "target": "Po rozmowie z Anggir postanowiliśmy wypróbować na naszych uprawach środek pobudzający wzrost, opracowany w Sharlayanie." },

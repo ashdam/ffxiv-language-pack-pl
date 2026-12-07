@@ -2,7 +2,7 @@
   "conversation": "quest/038/BanQiq102_03807",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/038/BanQiq102_03807#TEXT_BANQIQ102_03807_SEQ_00", "hash": "AD046374663FF82E", "target": "Qhoterl Pasol przydałoby się trochę światła w życiu.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować tylko tą samą klasą lub tym samym jobem co przy przyjmowaniu zadania." },
+    { "gameKey": "quest/038/BanQiq102_03807#TEXT_BANQIQ102_03807_SEQ_00", "hash": "AD046374663FF82E", "target": "Qhoterl Pasol przydałoby się trochę światła w życiu.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/038/BanQiq102_03807#TEXT_BANQIQ102_03807_SEQ_01", "hash": "0CAE2D2051F3BFE4", "target": "Dostarczyć zamówione przedmioty Qhoterl Pasol" },
     { "gameKey": "quest/038/BanQiq102_03807#TEXT_BANQIQ102_03807_TODO_00", "hash": "FBA92FAA47572030", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobyć „Splendid Flint Stone” w Astropolii K'mul,Zanieść „Splendid Flint Stone” Qhoterl Pasol)>,<if([lnum4==17],<if([lnum1<lnum2],Zebrać „Splendid Seeds” w Astropolii K'mul,Zanieść „Splendid Seeds” Qhoterl Pasol)>,<if([lnum4==18],<if([lnum1<lnum2],Złowić „Splendid Trout” w Czerwonym Kielichu,Zanieść „Splendid Trout” Qhoterl Pasol)>,)>)>)>." },
     { "gameKey": "quest/038/BanQiq102_03807#TEXT_BANQIQ102_03807_QHOTERLPASOL_000_000", "hash": "8851B4A1DA143898", "target": "W jaskiniach, które badamy, panuje taki mrok, że bez lamp nie widzielibyśmy własnych wąsów. Gdzie tu jeszcze kopać?" },

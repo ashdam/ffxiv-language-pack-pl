@@ -2,7 +2,7 @@
   "conversation": "quest/038/BanQiq103_03808",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/038/BanQiq103_03808#TEXT_BANQIQ103_03808_SEQ_00", "hash": "70A9B0994345E8F1", "target": "Qhoterl Pasol chce nadać Zatyczce nieco domowego ciepła.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować tylko tą samą klasą lub tym samym jobem co przy przyjmowaniu zadania." },
+    { "gameKey": "quest/038/BanQiq103_03808#TEXT_BANQIQ103_03808_SEQ_00", "hash": "70A9B0994345E8F1", "target": "Qhoterl Pasol chce nadać Zatyczce nieco domowego ciepła.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/038/BanQiq103_03808#TEXT_BANQIQ103_03808_SEQ_01", "hash": "0E6ADB9238A6BDA0", "target": "Dostarczyć zamówione przedmioty Qhoterl Pasol" },
     { "gameKey": "quest/038/BanQiq103_03808#TEXT_BANQIQ103_03808_TODO_00", "hash": "D03757A505978534", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobyć „Splendid Slate” w głębinach Jeziora Tusi Mek'ta,Zanieść „Splendid Slate” Qhoterl Pasol)>,<if([lnum4==17],<if([lnum1<lnum2],Zebrać „Splendid Water Ivy” w głębinach Jeziora Tusi Mek'ta,Zanieść „Splendid Water Ivy” Qhoterl Pasol)>,<if([lnum4==18],<if([lnum1<lnum2],Złowić „Splendid Eryops” w Jeziorze Tusi Mek'ta,Zanieść „Splendid Eryops” Qhoterl Pasol)>,)>)>)>." },
     { "gameKey": "quest/038/BanQiq103_03808#TEXT_BANQIQ103_03808_QHOTERLPASOL_000_000", "hash": "CFB7993A341575E9", "target": "Przed nami dużo pracy i zanosi się na to, że zostaniemy tu na dłużej. Chciałabym zadbać o trochę wygody w Zatyczce." },

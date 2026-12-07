@@ -2,7 +2,7 @@
   "conversation": "quest/052/BanMam128_05288",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanMam128_05288#TEXT_BANMAM128_05288_SEQ_00", "hash": "FDD728C82B81841D", "target": "Kageel Ja rozmyśla nad nowym napojem.<br><br>※Poziom trudności zadania dostosowano do twojego obecnego poziomu. Możesz je kontynuować tylko w tej samej klasie lub tym samym jobem co w chwili przyjęcia." },
+    { "gameKey": "quest/052/BanMam128_05288#TEXT_BANMAM128_05288_SEQ_00", "hash": "FDD728C82B81841D", "target": "Kageel Ja rozmyśla nad nowym napojem.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/052/BanMam128_05288#TEXT_BANMAM128_05288_SEQ_01", "hash": "D0F10396F46C0967", "target": "Dostarczyć składniki napoju Kageelowi Ja" },
     { "gameKey": "quest/052/BanMam128_05288#TEXT_BANMAM128_05288_TODO_00", "hash": "36565CBAE19D5E3C", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobyć w pobliżu Dirigible Landing: <ennoun(Item,3,lnum5,2,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,2,lnum5,2,1)>)>,<if([lnum4==17],<if([lnum1<lnum2],Zebrać w pobliżu Yak Awak Tsoly: <ennoun(Item,3,lnum5,2,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,2,lnum5,2,1)>)>,<if([lnum4==18],<if([lnum1<lnum2],Złowić w Yak Awak Tsoly: <ennoun(Item,1,lnum5,1,1)>,Dostarczyć Kageelowi Ja: <ennoun(Item,2,lnum5,1,1)>)>,)>)>)>" },
     { "gameKey": "quest/052/BanMam128_05288#TEXT_BANMAM128_05288_KAGEELJA_000_001", "hash": "F1A8EDA56E5F3D20", "target": "Hm, z dodatkiem warzyw o żywszych kolorach sok mógłby wyglądać apetyczniej... O, może dodać też coś z górnej części lasu?" },
