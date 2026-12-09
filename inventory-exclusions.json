@@ -8,13 +8,6 @@
   ],
   "exclusion_groups": [
     {
-      "why": "Placeholders, development content and text marked as not for translation.",
-      "rows": [
-        {"gameKey": "story/StoryMain#TEXT_STORYMAIN_TEST", "hash": "9AF4847DD61D8165"},
-        {"gameKey": "LeveClient#3", "hash": "DB16E2A78645CC72"}
-      ]
-    },
-    {
       "why": "Battle NPC names outside the current Polish translation scope.",
       "rows": [
         {"gameKey": "BNpcName#537.0", "hash": "11169510A933C7F0"},
