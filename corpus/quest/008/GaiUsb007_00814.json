@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/008/GaiUsb007_00814#TEXT_GAIUSB007_00814_SEQ_00", "hash": "ED22C22E3590AAB5", "target": "Wheiskaet ma dla ciebie ważne zadanie." },
     { "gameKey": "quest/008/GaiUsb007_00814#TEXT_GAIUSB007_00814_SEQ_01", "hash": "2496DA976030C47A", "target": "Do Costa del Sol mają przyjechać dwie ważne osoby. Pan Gegeruju chce je podjąć wystawną ucztą, a Wheiskaet prosi cię o składniki. Po pierwszy z nich udaj się do Camp Tranquil w South Shroud i odszukaj Landenela." },
-    { "gameKey": "quest/008/GaiUsb007_00814#TEXT_GAIUSB007_00814_SEQ_02", "hash": "4CF7A0788DEB8954", "target": "Pierwszy składnik to jajo olbrzymiego stworzenia zwanego adamantoise. Landenel sam nie ruszy na łowy, ale podpowie ci, jak zdobyć jajo." },
+    { "gameKey": "quest/008/GaiUsb007_00814#TEXT_GAIUSB007_00814_SEQ_02", "hash": "4CF7A0788DEB8954", "target": "Pierwszy składnik to jajo olbrzymiego tęgożółwia. Landenel sam nie ruszy na łowy, ale podpowie ci, jak zdobyć jajo." },
     { "gameKey": "quest/008/GaiUsb007_00814#TEXT_GAIUSB007_00814_TODO_00", "hash": "172DD654AD13C5A5", "target": "Porozmawiać z Landenelem" },
     { "gameKey": "quest/008/GaiUsb007_00814#TEXT_GAIUSB007_00814_WHEISKAET_000_000", "hash": "F27E6970417E5FE8", "target": "Wkrótce będziemy gościć w Costa del Sol dwie ważne osoby. Pan Gegeruju chce je przyjąć wystawną ucztą." },
     { "gameKey": "quest/008/GaiUsb007_00814#TEXT_GAIUSB007_00814_WHEISKAET_000_001", "hash": "614DBB0C437608A5", "target": "Pieniędzy mu nie brakuje, ale nie wszystko, czego sobie życzy, da się po prostu kupić." },
@@ -15,7 +15,7 @@
     { "gameKey": "quest/008/GaiUsb007_00814#TEXT_GAIUSB007_00814_WHEISKAET_000_005", "hash": "CEFFE3A00FE7B8ED", "target": "Jeśli zabraknie ci wytrwałości przy tym zadaniu, jak mam uwierzyć, że dasz radę Władcy Skał? Albo to zrobisz, albo nie. Ja mam swoją robotę." },
     { "gameKey": "quest/008/GaiUsb007_00814#TEXT_GAIUSB007_00814_LANDENEL_000_020", "hash": "98AFC16490A9EE3C", "target": "Potrzebna <if(gnum4,pani,panu)> pomoc?" },
     { "gameKey": "quest/008/GaiUsb007_00814#TEXT_GAIUSB007_00814_LANDENEL_000_021", "hash": "6D30EA0571556639", "target": "...A więc to <if(gnum4,pani,pan)> zamierza się zmierzyć z Tytanem. Czekałem na <if(gnum4,panią,pana)>, <split(<string(gstr1)>, ,1)>." },
-    { "gameKey": "quest/008/GaiUsb007_00814#TEXT_GAIUSB007_00814_LANDENEL_000_022", "hash": "154D07E0C1477BAB", "target": "Potrzebne jest jajo olbrzymiego adamantoise." },
+    { "gameKey": "quest/008/GaiUsb007_00814#TEXT_GAIUSB007_00814_LANDENEL_000_022", "hash": "154D07E0C1477BAB", "target": "Potrzebne jest jajo olbrzymiego tęgożółwia." },
     { "gameKey": "quest/008/GaiUsb007_00814#TEXT_GAIUSB007_00814_LANDENEL_000_023", "hash": "D8AA6F8590C3CC7C", "target": "Chyba wiadomo, skąd je wziąć. Trzeba podebrać je z gniazda. Łatwiej powiedzieć, niż zrobić. Większość śmiałków przypłaca to życiem." },
     { "gameKey": "quest/008/GaiUsb007_00814#TEXT_GAIUSB007_00814_LANDENEL_000_024", "hash": "A1A1A5B26B6B74B9", "target": "Żebym pomógł je zdobyć? Ha, dobre sobie. Nie będę ryzykował posady. Mogę dać <if(gnum4,pani,panu)> wskazówki. A co z nimi zrobić, to już <if(gnum4,pani,pana)> sprawa." }
   ]

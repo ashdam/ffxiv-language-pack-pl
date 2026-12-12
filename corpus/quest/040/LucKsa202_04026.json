@@ -93,7 +93,7 @@
     { "gameKey": "quest/040/LucKsa202_04026#TEXT_LUCKSA202_04026_MARSHAK_000_200", "hash": "AFEBDDED4F34E5B0", "target": "Bogowie, miejcie nas w opiece. Nie sądziłem, że przyślą tu aż okręt wojenny." },
     { "gameKey": "quest/040/LucKsa202_04026#TEXT_LUCKSA202_04026_MARSHAK_000_201", "hash": "7692BDD14B89F1F4", "target": "Mamy wszystko przeciwko sobie, ale za wiele już przeszliśmy, żeby porzucić ojczyznę. Poślę wiadomość do pana Hiena, żebyśmy mogli zacząć przygotowania do obrony." },
     { "gameKey": "quest/040/LucKsa202_04026#TEXT_LUCKSA202_04026_MARSHAK_000_202", "hash": "13C353D1B23C74CA", "target": "Jeśli przegramy, to koniec Bozji. Mam nadzieję, że w rozstrzygającej bitwie jeszcze raz będziemy mogli liczyć na <if(gnum4,pani,pana)> pomoc." },
-    { "gameKey": "quest/040/LucKsa202_04026#TEXT_LUCKSA202_04026_MARSHAK_000_210", "hash": "546AEA0B1B89D2D6", "target": "U zaopatrzeniowca ruchu oporu w Gangos może już <if(gnum4,pani,pan)> wymieniać monety „Bozjan Coin” na wyposażenie." },
+    { "gameKey": "quest/040/LucKsa202_04026#TEXT_LUCKSA202_04026_MARSHAK_000_210", "hash": "546AEA0B1B89D2D6", "target": "U zaopatrzeniowca ruchu oporu w Gangos może już <if(gnum4,pani,pan)> wymieniać bozjańskie monety na wyposażenie." },
     { "gameKey": "quest/040/LucKsa202_04026#TEXT_LUCKSA202_04026_SYSTEM_000_211", "hash": "5115E96518DBB91E", "target": "Aby ponownie wejść do Delubrum Reginae, porozmawiaj ze Sjerosem w Gangos." }
   ]
 }

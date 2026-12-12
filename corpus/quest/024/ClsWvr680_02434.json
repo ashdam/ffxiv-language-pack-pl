@@ -13,7 +13,7 @@
     { "gameKey": "quest/024/ClsWvr680_02434#TEXT_CLSWVR680_02434_TODO_00", "hash": "A5B8F2DC1E09D752", "target": "Porozmawiać z Kotocho w Sanjo Hanamachi" },
     { "gameKey": "quest/024/ClsWvr680_02434#TEXT_CLSWVR680_02434_TODO_01", "hash": "3F6DF7863DB6C69F", "target": "Zdać Keimei relację" },
     { "gameKey": "quest/024/ClsWvr680_02434#TEXT_CLSWVR680_02434_TODO_02", "hash": "9C0098BD54C1FE73", "target": "Porozmawiać z Yagiri i zdobyć potrzebne materiały" },
-    { "gameKey": "quest/024/ClsWvr680_02434#TEXT_CLSWVR680_02434_TODO_03", "hash": "CB4F588C9DF6575E", "target": "<if([lnum1<lnum2],Uszyć gorset Seductive Bustier<sheet(Addon,9,0)>,Zanieść Keimei gorset Seductive Bustier<sheet(Addon,9,0)>)>" },
+    { "gameKey": "quest/024/ClsWvr680_02434#TEXT_CLSWVR680_02434_TODO_03", "hash": "CB4F588C9DF6575E", "target": "<if([lnum1<lnum2],Uszyć uwodzicielski gorset<sheet(Addon,9,0)>,Zanieść Keimei uwodzicielski gorset<sheet(Addon,9,0)>)>" },
     { "gameKey": "quest/024/ClsWvr680_02434#TEXT_CLSWVR680_02434_TODO_04", "hash": "E87DFD4033D4A8BD", "target": "Poszukać Kotocho" },
     { "gameKey": "quest/024/ClsWvr680_02434#TEXT_CLSWVR680_02434_TODO_05", "hash": "B7F07397A8A4CCE9", "target": "Porozmawiać z Keimei" },
     { "gameKey": "quest/024/ClsWvr680_02434#TEXT_CLSWVR680_02434_KEIMEI_000_000", "hash": "8290BC0EED0C21F1", "target": "<if(gnum4,Mistrzyni,Mistrzu)> <split(<string(gstr1)>, ,2)>! Ucieszy <if(gnum4,panią,pana)> wieść, że Kaiko-odori było wielkim sukcesem. Kotocho przyćmiła wszystkie inne artystki i to w dużej mierze dzięki <if(gnum4,pani,panu)>!" },

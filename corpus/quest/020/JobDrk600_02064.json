@@ -81,7 +81,7 @@
     { "gameKey": "quest/020/JobDrk600_02064#TEXT_JOBDRK600_02064_SIDURGU_000_166", "hash": "958E9EA826842883", "target": "Zajrzyj w głąb własnego serca i zastanów się, <if(gnum4,jaką kobietą,jakim mężczyzną)> chcesz być. Zapamiętaj, <split(<string(gstr1)>, ,1)>, bez płomienia otchłań cię pochłonie." },
     { "gameKey": "quest/020/JobDrk600_02064#TEXT_JOBDRK600_02064_SIDURGU_000_170", "hash": "7E690C0D1CFB28FA", "target": "Na tej drodze czekają cię cierpienie i poświęcenie. Tego wymaga sprawiedliwość." },
     { "gameKey": "quest/020/JobDrk600_02064#TEXT_JOBDRK600_02064_SIDURGU_000_171", "hash": "EB9C107C892F46EA", "target": "Pamiętajmy jednak, dlaczego wybraliśmy tę drogę." },
-    { "gameKey": "quest/020/JobDrk600_02064#TEXT_JOBDRK600_02064_SIDURGU_000_172", "hash": "55ECAD305F5E254C", "target": "...Na bogów, te moogle'e chyba jednak miały trochę racji, co?" },
+    { "gameKey": "quest/020/JobDrk600_02064#TEXT_JOBDRK600_02064_SIDURGU_000_172", "hash": "55ECAD305F5E254C", "target": "...Na bogów, te moogle chyba jednak miały trochę racji, co?" },
     { "gameKey": "quest/020/JobDrk600_02064#TEXT_JOBDRK600_02064_SYSTEM_000_500", "hash": "7BC4BF4D32A01D26", "target": "To ostatnie zadanie profesji Dark Knight w FINAL FANTASY XIV: Heavensward. Aby rozpocząć kolejny ciąg zadań, spełnij poniższy warunek." },
     { "gameKey": "quest/020/JobDrk600_02064#TEXT_JOBDRK600_02064_SYSTEM_000_501", "hash": "98DDF468CBF05056", "target": "※ Musisz ukończyć misję głównego scenariusza „Na krańcu przeznaczenia”." },
     { "gameKey": "quest/020/JobDrk600_02064#TEXT_JOBDRK600_02064_SYSTEM_000_502", "hash": "70F2B0E489D7865E", "target": "Potem Sidurgu zleci ci kolejne zadanie profesji Dark Knight." },

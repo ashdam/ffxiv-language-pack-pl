@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/006/ClsMin350_00643#TEXT_CLSMIN350_00643_SEQ_00", "hash": "667DEAE811B85246", "target": "Adalberta ma zamówienie, które chce ci powierzyć." },
-    { "gameKey": "quest/006/ClsMin350_00643#TEXT_CLSMIN350_00643_SEQ_01", "hash": "A190312758B60CB5", "target": "Adalberta prosi o dwadzieścia surowych ametystów (Raw Amethyst). Przyznaje, że kamienie szlachetne to nie jej mocna strona. Zapytaj Wide Gulleya, gdzie ich szukać." },
+    { "gameKey": "quest/006/ClsMin350_00643#TEXT_CLSMIN350_00643_SEQ_01", "hash": "A190312758B60CB5", "target": "Adalberta prosi o dwadzieścia surowych ametystów. Przyznaje, że kamienie szlachetne to nie jej mocna strona. Zapytaj Wide Gulleya, gdzie ich szukać." },
     { "gameKey": "quest/006/ClsMin350_00643#TEXT_CLSMIN350_00643_SEQ_02", "hash": "D892BFE9AA3DEFDD", "target": "Wide Gulley zdradza ci, gdzie znaleźć ametysty, bo i tak nie wierzy, że dasz sobie radę. Ruszaj nad Staw Nasion Nadziei w Central Shroud. Uważaj na bestie w okolicy. Wydobądź dwadzieścia surowych ametystów i zanieś je Wide Gulleyowi." },
     { "gameKey": "quest/006/ClsMin350_00643#TEXT_CLSMIN350_00643_SEQ_03", "hash": "6AD3AF764221D3BF", "target": "Wide Gulley nie kryje zdumienia, że udało ci się ominąć bestie i zdobyć ametysty. Od dziś widzi w tobie <if(gnum4,rywalkę,rywala)>. Zapowiada, że będzie ćwiczył ze zdwojonym zapałem. Doskonal swój fach, bo następne wyzwanie to tylko kwestia czasu.<br><br>※ Kolejne zadanie klasy Miner będzie dostępne u Adalberty po osiągnięciu poz. 40." },
     { "gameKey": "quest/006/ClsMin350_00643#TEXT_CLSMIN350_00643_TODO_00", "hash": "EA1A17358B7F6491", "target": "Porozmawiać z Wide Gulleyem" },

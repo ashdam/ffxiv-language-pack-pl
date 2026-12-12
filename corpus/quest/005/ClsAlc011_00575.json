@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/005/ClsAlc011_00575#TEXT_CLSALC011_00575_SEQ_00", "hash": "CE75FA73469C7E8E", "target": "Deitrich chce się upewnić, że nadal zamierzasz dołączyć do Gildii Alchemików." },
     { "gameKey": "quest/005/ClsAlc011_00575#TEXT_CLSALC011_00575_SEQ_01", "hash": "A8F478D801B1FCBB", "target": "Do przyjęcia do gildii brakuje już tylko zgody mistrza. Severian pracuje przy swoim stole w Gildii Alchemików. Podejdź do niego." },
-    { "gameKey": "quest/005/ClsAlc011_00575#TEXT_CLSALC011_00575_SEQ_02", "hash": "719DE30F60B30339", "target": "Severian przyjmuje cię do Gildii Alchemików. Załóż otrzymane narzędzie „Weathered Alembic” i porozmawiaj z nim ponownie." },
+    { "gameKey": "quest/005/ClsAlc011_00575#TEXT_CLSALC011_00575_SEQ_02", "hash": "719DE30F60B30339", "target": "Severian przyjmuje cię do Gildii Alchemików. Załóż otrzymane „Sfatygowany alembik” i porozmawiaj z nim ponownie." },
     { "gameKey": "quest/005/ClsAlc011_00575#TEXT_CLSALC011_00575_TODO_00", "hash": "E6498298A9146908", "target": "Porozmawiać z Severianem, mistrzem gildii" },
     { "gameKey": "quest/005/ClsAlc011_00575#TEXT_CLSALC011_00575_DEITRICH_000", "hash": "FF9097F73430F114", "target": "Czy decyzja już zapadła? Czy <if(gnum4,jest pani gotowa,jest pan gotów)> zgłębiać tajniki alchemii i wziąć na siebie obowiązki członka gildii?" },
     { "gameKey": "quest/005/ClsAlc011_00575#TEXT_CLSALC011_00575_DEITRICH_010", "hash": "9430839BA176D532", "target": "Rozumiem. Można się przestraszyć, kiedy się pomyśli, w jak głębokie wody prowadzi alchemia. Proszę spokojnie się nad tym zastanowić." },

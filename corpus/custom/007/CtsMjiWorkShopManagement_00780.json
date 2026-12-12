@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "custom/007/CtsMjiWorkShopManagement_00780#TEXT_CTSMJIWORKSHOPMANAGEMENT_00780_SALE_SUCCESS", "hash": "1BCED8FAAC22F892", "target": "Ach, <if(gnum4,właścicielka wróciła,właściciel wrócił)>. Z pewnością ucieszy cię, że zespół ukończył produkcję zamówionych przez ciebie przedmiotów. Pozwoliliśmy sobie również je wysłać. Oto zarobek." },
     { "gameKey": "custom/007/CtsMjiWorkShopManagement_00780#TEXT_CTSMJIWORKSHOPMANAGEMENT_00780_OWNER_OTHER", "hash": "2DC043821B772D82", "target": "Wybacz, ale informacje o warsztacie udostępniamy tylko tym, którzy muszą je znać. A znać je musi tylko <if(gnum4,właścicielka,właściciel)>." },
-    { "gameKey": "custom/007/CtsMjiWorkShopManagement_00780#TEXT_CTSMJIWORKSHOPMANAGEMENT_00780_CHECK_OVER_GILLS", "hash": "20B93792B43677C9", "target": "Uwaga: nie otrzymasz wszystkich seafarer's cowries. Czy mimo to chcesz kontynuować?" },
+    { "gameKey": "custom/007/CtsMjiWorkShopManagement_00780#TEXT_CTSMJIWORKSHOPMANAGEMENT_00780_CHECK_OVER_GILLS", "hash": "20B93792B43677C9", "target": "Uwaga: nie otrzymasz wszystkich kauri żeglarzy. Czy mimo to chcesz kontynuować?" },
     { "gameKey": "custom/007/CtsMjiWorkShopManagement_00780#TEXT_CTSMJIWORKSHOPMANAGEMENT_00780_MENU_00", "hash": "E3512D543D78B1E9", "target": "Co zrobisz?" },
     { "gameKey": "custom/007/CtsMjiWorkShopManagement_00780#TEXT_CTSMJIWORKSHOPMANAGEMENT_00780_MENU_01", "hash": "B14F11963679D913", "target": "Sprawdź harmonogram warsztatu." },
     { "gameKey": "custom/007/CtsMjiWorkShopManagement_00780#TEXT_CTSMJIWORKSHOPMANAGEMENT_00780_MENU_02", "hash": "8B582E4E49F20561", "target": "Sprawdź zarobki." },

@@ -44,6 +44,6 @@
     { "gameKey": "quest/031/SubCts630_03177#TEXT_SUBCTS630_03177_ADKIRAGH_000_039", "hash": "1FD1452DF31194A9", "target": "Cóż, widzę, że wszystko ustaliliście beze mnie…" },
     { "gameKey": "quest/031/SubCts630_03177#TEXT_SUBCTS630_03177_ADKIRAGH_000_040", "hash": "21801A717CA73A3B", "target": "Choć młoda Zhloe wymyśliła to na poczekaniu, może się udać. Wszystko zależy od tego, czy zdobędziesz, czego nam trzeba. Zhloe ci ufa, więc ja też ci zaufam. Proszę, pomóż nam wyciągnąć gospodę Pod Ścianą z kłopotów!" },
     { "gameKey": "quest/031/SubCts630_03177#TEXT_SUBCTS630_03177_ADKIRAGH_000_041", "hash": "3F91B241FA4DD244", "target": "O zapłatę się nie martw. Jeśli sam Dom nas poprze, twój trud na pewno się opłaci." },
-    { "gameKey": "quest/031/SubCts630_03177#TEXT_SUBCTS630_03177_ADKIRAGH_000_042", "hash": "E8B552AAB20312AB", "target": "Mnie na zysku nie zależy. Niech Dom bierze wszystko, byleśmy tylko ocalili gospodę Pod Ścianą. No to do roboty! Ruszaj, <if(gnum4,przyjaciółko,przyjacielu)>, i zdobądź dla nas Ishgardian Culinary Essentials. Bez tego nie weźmiemy się za gotowanie!" }
+    { "gameKey": "quest/031/SubCts630_03177#TEXT_SUBCTS630_03177_ADKIRAGH_000_042", "hash": "E8B552AAB20312AB", "target": "Mnie na zysku nie zależy. Niech Dom bierze wszystko, byleśmy tylko ocalili gospodę Pod Ścianą. No to do roboty! Ruszaj, <if(gnum4,przyjaciółko,przyjacielu)>, i zdobądź dla nas ishgardzkie przybory i składniki kuchenne. Bez tego nie weźmiemy się za gotowanie!" }
   ]
 }

@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_SEQ_00", "hash": "0F8DFC3ADBFEA044", "target": "Debroye chyba doznała olśnienia." },
-    { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_SEQ_01", "hash": "0804DD9879D637BE", "target": "Debroye prosi cię o przygotowanie drożdży Panaloaf Yeast.<br><br>※ Minimalna wartość kolekcjonerska tej dostawy wynosi 140. Za przedmioty o wartości co najmniej 290 otrzymasz lepsze nagrody." },
+    { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_SEQ_01", "hash": "0804DD9879D637BE", "target": "Debroye prosi cię o przygotowanie słoików drożdży do wszechchleba.<br><br>※ Minimalna wartość kolekcjonerska tej dostawy wynosi 140. Za przedmioty o wartości co najmniej 290 otrzymasz lepsze nagrody." },
     { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_SEQ_02", "hash": "7D7CDA34549D52C2", "target": "Dostarczasz Debroye drożdże do wszechchleba. Prosi o trochę czasu, by znaleźć sposób na to, żeby kolejna partia chleba także pięknie pachniała." },
-    { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_TODO_00", "hash": "1155E440B4938F49", "target": "Dostarcz Debroye drożdże Panaloaf Yeast." },
+    { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_TODO_00", "hash": "1155E440B4938F49", "target": "Dostarcz Debroye drożdże do wszechchleba." },
     { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_DEBROYE_000_000", "hash": "1CDCC66100F852E0", "target": "Ach, <split(<string(gstr1)>, ,1)>! <if(gnum4,Moja sojuszniczka,Mój sojusznik)> w walce o lepszy wszechchleb!" },
     { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_DEBROYE_100_000", "hash": "6ECA1B9DBFD701C2", "target": "Przyjrzałam się konsystencji chleba i chyba już wiem, skąd ta mączystość." },
     { "gameKey": "quest/041/AktKla303_04148#TEXT_AKTKLA303_04148_DEBROYE_000_001", "hash": "A4B5FE80070C29D0", "target": "Chodzi o drożdże. Cukier w środku słodzącym osłabił ich działanie, przez co ciasto nie wyrosło tak, jak powinno." },

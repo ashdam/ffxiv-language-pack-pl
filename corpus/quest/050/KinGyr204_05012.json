@@ -37,6 +37,6 @@
     { "gameKey": "quest/050/KinGyr204_05012#TEXT_KINGYR204_05012_BOLOGAW_000_036", "hash": "5BE538C8297B2078", "target": "...Rozumiem. Dobrze, że ma tam przyjaciół. Nie zniósłbym myśli, że została całkiem sama." },
     { "gameKey": "quest/050/KinGyr204_05012#TEXT_KINGYR204_05012_BOLOGAW_000_037", "hash": "60D5D9B5C597EAA8", "target": "„Łowca viper żyje z polowania i poluje, żeby inni mogli żyć”, tak się u nas mówi. Wzięła to sobie do serca. Postanowiła wyszkolić nowe pokolenie łowców..." },
     { "gameKey": "quest/050/KinGyr204_05012#TEXT_KINGYR204_05012_BOLOGAW_000_038", "hash": "571E7F6A948939C1", "target": "I to <if(gnum4,pani,pan)> jest chyba jej <if(gnum4,najnowszą uczennicą,najnowszym uczniem)>! Niech szczęście <if(gnum4,pani,panu)> sprzyja, <split(<string(gstr1)>, ,1)>. Tylko jedno, proszę pamiętać. Cokolwiek się stanie, proszę nie dać się zabić." },
-    { "gameKey": "quest/050/KinGyr204_05012#TEXT_KINGYR204_05012_SYSTEM_000_039", "hash": "07BB19D7D03811FA", "target": "Na tablicy Dawn Hunt w Tuliyollal są już dla ciebie elitarne zlecenia." }
+    { "gameKey": "quest/050/KinGyr204_05012#TEXT_KINGYR204_05012_SYSTEM_000_039", "hash": "07BB19D7D03811FA", "target": "Na Tablicy Polowań w Tuliyollal są już dla ciebie elitarne zlecenia." }
   ]
 }

@@ -2,7 +2,7 @@
   "conversation": "quest/009/GaiUsb705_00900",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/009/GaiUsb705_00900#TEXT_GAIUSB705_00900_SEQ_00", "hash": "6E09F92543D2C7D9", "target": "Ser Corentiaux chce porozmawiać z tobą o kłopotach w Camp Dragonhead." },
+    { "gameKey": "quest/009/GaiUsb705_00900#TEXT_GAIUSB705_00900_SEQ_00", "hash": "6E09F92543D2C7D9", "target": "Ser Corentiaux chce porozmawiać z tobą o kłopotach w Obozie Smoczy Łeb." },
     { "gameKey": "quest/009/GaiUsb705_00900#TEXT_GAIUSB705_00900_SEQ_01", "hash": "6D7327FC367A45D8", "target": "Wracający ze zwycięskiej potyczki patrol zabłądził w zamieci, zwiedziony przez błędne ogniki (will-o'-the-wyke). Nie wszyscy wrócili, a wielu ocalałych ma ciężkie odmrożenia. Zgładź cztery takie stwory." },
     { "gameKey": "quest/009/GaiUsb705_00900#TEXT_GAIUSB705_00900_SEQ_02", "hash": "B16679AD94393B35", "target": "Błędne ogniki już nikogo nie zwiodą. A więc <if(gnum4,zwykła poszukiwaczka,zwykły poszukiwacz)> przygód da sobie radę tam, gdzie zawiodły wielkie rody. Lepiej zachować tę uwagę dla siebie, jeśli ci język miły. Zanieś dobre wieści ser Corentiaux." },
     { "gameKey": "quest/009/GaiUsb705_00900#TEXT_GAIUSB705_00900_SEQ_03", "hash": "16A8B0BA35047063", "target": "Corentiaux przyjmuje wiadomość z niekłamaną radością. Chowając nagrodę do coraz cięższej sakiewki, zastanawiasz się, jak tak bystry człowiek może nie widzieć czegoś, co wie każdy, kto zszedł kiedyś z utartego szlaku. To sama ta ziemia oblega teraz wojska Ishgardu." },

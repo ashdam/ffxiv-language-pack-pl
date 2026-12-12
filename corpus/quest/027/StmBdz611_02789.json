@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_SEQ_00", "hash": "E200EC77ACFAC3E1", "target": "Agujamowi nie daje spokoju to, co czai się pod piaskiem." },
-    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_TODO_00", "hash": "61DF693677CBF920", "target": "Zabić stwory Diremite, które pojawią się wśród skał na zachodzie" },
+    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_TODO_00", "hash": "61DF693677CBF920", "target": "Zabić straszliwe roztocze, które pojawią się wśród skał na zachodzie" },
     { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_TODO_01", "hash": "42BCB9AE9D3E710F", "target": "Wrócić do Agujama" },
     { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_000", "hash": "1FEDCAF463206A4A", "target": "Czy te przeklęte stwory nigdy nie dają spokoju?!" },
     { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_001", "hash": "F6628F834DAE0BD8", "target": "O, <if(gnum4,podróżniczko,podróżniku)>! Jeśli masz chwilę, przyda mi się twoja pomoc." },
@@ -11,7 +11,7 @@
     { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_003", "hash": "DCA628A146C00E7F", "target": "Zabij wszystkie, które znajdziesz wśród skał na zachód stąd. Zapłacę, jak należy. Masz moje słowo." },
     { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_004", "hash": "3C278A0E2DBAE391", "target": "Zabij wszystkie, które znajdziesz wśród skał na zachód stąd. Zapłacę, jak należy. Masz moje słowo." },
     { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_010", "hash": "64D6D777A8173D48", "target": "Już po bestiach? Dziękuję." },
-    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_011", "hash": "EB2C0CE63F4A305F", "target": "Gdyby wpadały tylko na takich wojowników jak my, pół biedy. Ale rzucają się na każdego. Kobieta, dziecko, wszystko im jedno." },
+    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_011", "hash": "EB2C0CE63F4A305F", "target": "Gdyby straszliwe roztocze atakowały tylko takich wojowników jak my, pół biedy. Ale rzucają się na każdego. Kobieta, dziecko, wszystko im jedno." },
     { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_012", "hash": "44DDB1361B2B3275", "target": "Nie mogę na to pozwolić. Nie spoczniemy, dopóki w okolicy zostanie choć jedna z tych bestii." },
     { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_013", "hash": "00FD1C0CD15F87E0", "target": "Dzięki, że pomagasz nam pozbyć się pierwszych bestii. Z resztą sobie poradzimy." }
   ]

@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/000/ClsHrv002_00004#TEXT_CLSHRV002_00004_SEQ_00", "hash": "66F8C299F971F110", "target": "Fufucha chce powierzyć ci nowe zadanie." },
-    { "gameKey": "quest/000/ClsHrv002_00004#TEXT_CLSHRV002_00004_SEQ_01", "hash": "9939CEB080070158", "target": "Fufucha prosi o zebranie dziesięciu porcji soku klonowego „Maple Sap” i dostarczenie go Cicely z Gildii Botaników. Sok można pozyskać w okolicy Mowy Drzew." },
+    { "gameKey": "quest/000/ClsHrv002_00004#TEXT_CLSHRV002_00004_SEQ_01", "hash": "9939CEB080070158", "target": "Fufucha prosi o zebranie dziesięciu słoików soku klonowego i dostarczenie go Cicely z Gildii Botaników. Sok można pozyskać w okolicy Mowy Drzew." },
     { "gameKey": "quest/000/ClsHrv002_00004#TEXT_CLSHRV002_00004_SEQ_02", "hash": "5720C0074CB6B1D6", "target": "Cicely wyjaśnia, że z zebranego przez ciebie soku klonowego powstaną słodycze dla licznych dzieci osieroconych podczas Katastrofy. Napawa cię dumą myśl, że nowe umiejętności posłużyły tak dobrej sprawie. Pracuj wytrwale, a zdołasz pozyskiwać coraz więcej zasobów.<br><br>※ Kolejna misja klasy Botanist będzie dostępna u Fufuchy po osiągnięciu poz. 10." },
-    { "gameKey": "quest/000/ClsHrv002_00004#TEXT_CLSHRV002_00004_TODO_00", "hash": "F3208EB9543D8E14", "target": "Dostarczyć Cicely dziesięć porcji „Maple Sap”" },
+    { "gameKey": "quest/000/ClsHrv002_00004#TEXT_CLSHRV002_00004_TODO_00", "hash": "F3208EB9543D8E14", "target": "Dostarczyć Cicely dziesięć słoików soku klonowego" },
     { "gameKey": "quest/000/ClsHrv002_00004#TEXT_CLSHRV002_00004_FUFUCHA_000_1", "hash": "F50D93FD9E3BA750", "target": "Witam ponownie, <split(<string(gstr1)>, ,1)>. Słyszałam, że siekierka nie próżnuje. Doskonale!" },
     { "gameKey": "quest/000/ClsHrv002_00004#TEXT_CLSHRV002_00004_FUFUCHA_000_2", "hash": "0846C3DEE0AE989E", "target": "Jak już mówiłam, od samego rąbania drzew nikt nie zostaje botanikiem. Trzeba jeszcze coraz lepiej poznawać przyrodę." },
     { "gameKey": "quest/000/ClsHrv002_00004#TEXT_CLSHRV002_00004_FUFUCHA_000_3", "hash": "CDCED0C4E0637E81", "target": "I widzę, że właśnie tak <if(gnum4,pani robi,pan robi)>. Być może <if(gnum4,pani sama tego nie zauważa,pan sam tego nie zauważa)>, ale widać, że dobrze się <if(gnum4,pani,pan)> czuje wśród przyrody. Sądzę, że pora na kolejne zadanie." },

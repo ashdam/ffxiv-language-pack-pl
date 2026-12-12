@@ -5,7 +5,7 @@
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_SEQ_00", "hash": "ECDF0E7BB73DA636", "target": "Bethric chce ci powiedzieć, co słychać u Skipa." },
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_TODO_00", "hash": "751BE5543CB62388", "target": "Sprawdź, jak się miewa Skip w Temenos Rookery." },
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_TODO_01", "hash": "C971FEB6B4AE5A62", "target": "Pociesz Skipa. W trybie czatu <colortype(500)><edgecolortype(501)>Say<edgecolortype(0)><colortype(0)> napisz coś, co zawiera słowa „wszystko będzie dobrze”." },
-    { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_TODO_02", "hash": "FCFFA36F03F371C8", "target": "<if([lnum1<lnum2],Wytwórz przedmiot Offering of Sweets <sheet(Addon,9,0)>,Dostarcz Bethricowi przedmiot Offering of Sweets <sheet(Addon,9,0)>)>" },
+    { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_TODO_02", "hash": "FCFFA36F03F371C8", "target": "<if([lnum1<lnum2],Wytwórz dar ze słodyczy <sheet(Addon,9,0)>,Dostarcz Bethricowi dar ze słodyczy <sheet(Addon,9,0)>)>" },
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_TODO_03", "hash": "6C44D5A8F3DDFCA2", "target": "Porozmawiaj z Bethrikiem w Lydha Lran w Il Mheg." },
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_TODO_04", "hash": "77A0A72721E677E3", "target": "Porozmawiaj z Bethrikiem w Wolekdorfie." },
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_TODO_05", "hash": "22B72BCF40280DC2", "target": "Porozmawiaj z Bethrikiem w Crystalline Mean w Crystarium." },

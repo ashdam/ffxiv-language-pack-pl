@@ -12,7 +12,7 @@
     { "gameKey": "quest/041/AktKla307_04152#TEXT_AKTKLA307_04152_TODO_00", "hash": "C7B5788B1BA2BB73", "target": "Porozmawiaj z Debroye." },
     { "gameKey": "quest/041/AktKla307_04152#TEXT_AKTKLA307_04152_TODO_01", "hash": "FC48A098CAEF8D9F", "target": "Porozmawiaj ponownie z Debroye." },
     { "gameKey": "quest/041/AktKla307_04152#TEXT_AKTKLA307_04152_TODO_02", "hash": "1F9546DBE811FA30", "target": "Jeszcze raz porozmawiaj z Debroye." },
-    { "gameKey": "quest/041/AktKla307_04152#TEXT_AKTKLA307_04152_TODO_03", "hash": "597AEA69F9B9CDA1", "target": "<if([lnum1<lnum2],Wytwórz Sharlayan Fishcake Ingredient<sheet(Addon,9,0)>,Dostarcz Debroye Sharlayan Fishcake Ingredient<sheet(Addon,9,0)>)>." },
+    { "gameKey": "quest/041/AktKla307_04152#TEXT_AKTKLA307_04152_TODO_03", "hash": "597AEA69F9B9CDA1", "target": "<if([lnum1<lnum2],Wytwórz składnik sharlayańskich kotlecików rybnych<sheet(Addon,9,0)>,Dostarcz Debroye składnik sharlayańskich kotlecików rybnych<sheet(Addon,9,0)>)>." },
     { "gameKey": "quest/041/AktKla307_04152#TEXT_AKTKLA307_04152_TODO_04", "hash": "4F5EEC1863EABF59", "target": "Porozmawiaj z Debroye." },
     { "gameKey": "quest/041/AktKla307_04152#TEXT_AKTKLA307_04152_DEBROYE_000_000", "hash": "939C0DCDB60D6887", "target": "Nadeszła chwila prawdy, <split(<string(gstr1)>, ,1)>! Forum już czeka na degustację." },
     { "gameKey": "quest/041/AktKla307_04152#TEXT_AKTKLA307_04152_DEBROYE_000_001", "hash": "BB61BCDD618F7FC7", "target": "Ileż się <if(gnum4,napracowałyśmy,napracowaliśmy)>, żeby wszystko dopracować! Jestem pewna, że chleb Mervyna wygra! To co, ruszamy do Rostra?" },

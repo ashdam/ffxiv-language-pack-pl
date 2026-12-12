@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/013/BanKob102_01326#TEXT_BANKOB102_01326_SEQ_00", "hash": "42390E8E8582DCEC", "target": "789th Order Dustman Bo Zu chętnie by coś zjadł, ale palcem nie kiwnie, żeby zdobyć jedzenie." },
-    { "gameKey": "quest/013/BanKob102_01326#TEXT_BANKOB102_01326_SEQ_01", "hash": "4E0327058682C7FD", "target": "Bo Zu usłyszał, że Zo Ga nagradza pracowitych górników obfitymi posiłkami. Uznał, że 789. brygadzie też należy się uczta, chociaż z jej pracowitością bywa różnie. Udaj się nad Żelazne Jezioro i zdobądź trzy garnki z obfitym posiłkiem. Niech Bo Zu i jego przyjaciele choć raz zjedzą tak jak ich pilni pobratymcy." },
+    { "gameKey": "quest/013/BanKob102_01326#TEXT_BANKOB102_01326_SEQ_01", "hash": "4E0327058682C7FD", "target": "Bo Zu usłyszał, że Zo Ga nagradza pracowitych górników ludu Kobold obfitymi posiłkami. Uznał, że 789. brygadzie też należy się uczta, chociaż z jej pracowitością bywa różnie. Udaj się nad Żelazne Jezioro i zdobądź trzy garnki z obfitym posiłkiem. Niech Bo Zu i jego przyjaciele choć raz zjedzą tak jak ich pilni pobratymcy." },
     { "gameKey": "quest/013/BanKob102_01326#TEXT_BANKOB102_01326_SEQ_02", "hash": "FEF13ADECC8C8EAB", "target": "Masz trzy garnki z parującym posiłkiem. Zanieś je Bo Zu do Wyrobiska 789. Brygady. Może wreszcie się naje, skoro aż mu ślinka cieknie." },
     { "gameKey": "quest/013/BanKob102_01326#TEXT_BANKOB102_01326_SEQ_03", "hash": "635C69DC5BCCB165", "target": "Bo Zu zajada się tym, co mu przynosisz. Czy nauczył się cenić ciężką pracę? Owszem, cudzą. Już ci zapowiada, że chętnie znów skorzysta z twojej pomocy. Oby tylko tym razem najadł się na dłużej..." },
     { "gameKey": "quest/013/BanKob102_01326#TEXT_BANKOB102_01326_TODO_00", "hash": "A394786C189211D3", "target": "Zdobyć garnki z obfitym posiłkiem nad Żelaznym Jeziorem" },
@@ -14,7 +14,7 @@
     { "gameKey": "quest/013/BanKob102_01326#TEXT_BANKOB102_01326_BOZU_000_003", "hash": "2F6D9FEFF8F64FA2", "target": "Chodzi mi po głowie pomysł. Myślę, dumam, pomysł mam. Iść nad Żelazne Jezioro i zwędzić jeden garnek, może trzy. Ale chodzenie to ciężka robota. Tak, tak, a twoje nogi są dużo <if([gnum71==3],silniejsze,dłuższe)> od moich..." },
     { "gameKey": "quest/013/BanKob102_01326#TEXT_BANKOB102_01326_BOZU_000_004", "hash": "0E3DD1B339C47085", "target": "Pójdziesz nad Żelazne Jezioro po trzy garnki dobrego jedzenia Zo Gi, co? Aż mi ślinka cieknie. Kapie, leci, cieknie!" },
     { "gameKey": "quest/013/BanKob102_01326#TEXT_BANKOB102_01326_BOZU_000_010", "hash": "76BB67DEB3642B8D", "target": "Czy to pachnie tym, czym mi się wydaje? Tak, tak, chyba właśnie tym!" },
-    { "gameKey": "quest/013/BanKob102_01326#TEXT_BANKOB102_01326_BOZU_000_011", "hash": "8A7F4F661053E2F3", "target": "Świeżutkie udka lawowych ropuch? Dżdżownice, co się jeszcze wiją i wiercą? To nie obiad, to uczta! Biesiada, bankiet, uczta dla zmysłów!" },
+    { "gameKey": "quest/013/BanKob102_01326#TEXT_BANKOB102_01326_BOZU_000_011", "hash": "8A7F4F661053E2F3", "target": "Świeżutkie udka ropuchy lawowej? Dżdżownice, co się jeszcze wiją i wiercą? To nie obiad, to uczta! Biesiada, bankiet, uczta dla zmysłów!" },
     { "gameKey": "quest/013/BanKob102_01326#TEXT_BANKOB102_01326_BOZU_000_012", "hash": "D40250C6BB9AB3C1", "target": "Czy po takim posiłku Bo Zu zechce więcej pracować? Nie, nie, nigdy! A po co, skoro ma przyjaciół o tak <if([gnum71==3],silnych,długich)> nogach jak twoje?" }
   ]
 }

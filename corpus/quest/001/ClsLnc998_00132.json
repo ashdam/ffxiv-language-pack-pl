@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_SEQ_00", "hash": "684434FB6F87511D", "target": "Jillian chce się upewnić, że nadal zamierzasz wstąpić do Gildii Kopijników." },
     { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_SEQ_01", "hash": "4EE1469F298FF6AC", "target": "Jillian kieruje cię do Ywaina, mistrza Gildii Kopijników. Odszukaj go w sali na tyłach budynku." },
-    { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_SEQ_02", "hash": "096CBB41DE1ECBAC", "target": "Ywain przyjmuje cię do Gildii Kopijników i wręcza ci „Weathered Spear”. Załóż tę broń i porozmawiaj z nim ponownie." },
+    { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_SEQ_02", "hash": "096CBB41DE1ECBAC", "target": "Ywain przyjmuje cię do Gildii Kopijników i wręcza ci wysłużoną włócznię. Załóż tę broń i porozmawiaj z nim ponownie." },
     { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_TODO_00", "hash": "EFB87F9DA36A112E", "target": "Porozmawiać z Ywainem, mistrzem Gildii Kopijników" },
     { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_JILLIAN_000_1", "hash": "6074E1C7B1118263", "target": "Czy decyzja o wstąpieniu do Gildii Kopijników już zapadła?" },
     { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_JILLIAN_000_2", "hash": "9169C66EBC1C1D09", "target": "Do naszej gildii nie wstępuje się pochopnie. Cieszy mnie, że chce się <if(gnum4,pani,pan)> dobrze zastanowić." },

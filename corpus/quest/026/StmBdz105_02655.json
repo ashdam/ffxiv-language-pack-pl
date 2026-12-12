@@ -10,7 +10,7 @@
     { "gameKey": "quest/026/StmBdz105_02655#TEXT_STMBDZ105_02655_SEQ_05", "hash": "409148C17D494F22", "target": "Sayer cieszy się na twój widok, a jeszcze bardziej na widok kamieni duszy urolith. Teraz się okaże, czy mieszkańcy dadzą mu wreszcie szansę i wysłuchają jego pomysłu." },
     { "gameKey": "quest/026/StmBdz105_02655#TEXT_STMBDZ105_02655_TODO_00", "hash": "DEB3EF03BEE2DFFB", "target": "Porozmawiać z Sayerem" },
     { "gameKey": "quest/026/StmBdz105_02655#TEXT_STMBDZ105_02655_TODO_01", "hash": "39D1728D58513E94", "target": "Porozmawiać ponownie z Sayerem" },
-    { "gameKey": "quest/026/StmBdz105_02655#TEXT_STMBDZ105_02655_TODO_02", "hash": "1D6A5CC8D8518FA2", "target": "Zdobyć dwa kamienie duszy urolith od stworzeń typu marble urolith" },
+    { "gameKey": "quest/026/StmBdz105_02655#TEXT_STMBDZ105_02655_TODO_02", "hash": "1D6A5CC8D8518FA2", "target": "Zdobyć dwa kamienie duszy urolith z marmurowych urolitów" },
     { "gameKey": "quest/026/StmBdz105_02655#TEXT_STMBDZ105_02655_TODO_03", "hash": "0EEBEAA2821D1CF8", "target": "Zanieść kamienie duszy urolith Sayerowi" },
     { "gameKey": "quest/026/StmBdz105_02655#TEXT_STMBDZ105_02655_RAGANFRID_000_000", "hash": "33084B236B1247E1", "target": "Chcesz uratować naszą wieś, co? Jeśli naprawdę ci na tym zależy, chciałbym, żebyś kogoś <if(gnum4,poznała,poznał)>." },
     { "gameKey": "quest/026/StmBdz105_02655#TEXT_STMBDZ105_02655_RAGANFRID_000_001", "hash": "B0B266086392CCAE", "target": "Nazywa się Sayer. W kamieniołomie mało kto mu dorównywał." },
@@ -40,7 +40,7 @@
     { "gameKey": "quest/026/StmBdz105_02655#TEXT_STMBDZ105_02655_SAYER_000_034", "hash": "D983B2314A547CC8", "target": "Potrzebuję tylko dowodu, że w kamieniołomie już nie grasują potwory. Wtedy ludzie na pewno pomogą go otworzyć na nowo!" },
     { "gameKey": "quest/026/StmBdz105_02655#TEXT_STMBDZ105_02655_SAYER_000_035", "hash": "4D9CC73FDAE0F844", "target": "Wiem, dużo proszę kogoś, kogo ledwie znam. Ale też nie bardzo mam do kogo iść. Czy dasz radę przegnać te cholerne potwory z kamieniołomu i przynieść mi dwa kamienie duszy urolith?" },
     { "gameKey": "quest/026/StmBdz105_02655#TEXT_STMBDZ105_02655_SAYER_000_036", "hash": "1F58D1E46108E938", "target": "Do końca życia będę ci to pamiętał." },
-    { "gameKey": "quest/026/StmBdz105_02655#TEXT_STMBDZ105_02655_SAYER_000_039", "hash": "6EDF492E22958041", "target": "Wybij stwory typu marble urolith w kamieniołomie i przynieś mi dwa kamienie duszy urolith. Tyle wystarczy, żeby wszystko odmienić." },
+    { "gameKey": "quest/026/StmBdz105_02655#TEXT_STMBDZ105_02655_SAYER_000_039", "hash": "6EDF492E22958041", "target": "Wybij marmurowe urolity w kamieniołomie i przynieś mi dwa kamienie duszy urolith. Tyle wystarczy, żeby wszystko odmienić." },
     { "gameKey": "quest/026/StmBdz105_02655#TEXT_STMBDZ105_02655_SAYER_000_040", "hash": "044C031E20963779", "target": "O, już jesteś. Jeszcze bardziej bym się ucieszył, gdybyś <if(gnum4,miała,miał)> przy sobie te kamienie..." },
     { "gameKey": "quest/026/StmBdz105_02655#TEXT_STMBDZ105_02655_SAYER_000_041", "hash": "6673AF266E5150FA", "target": "Tak, to właśnie te kamienie." },
     { "gameKey": "quest/026/StmBdz105_02655#TEXT_STMBDZ105_02655_SAYER_000_042", "hash": "9C128BD055323046", "target": "Pokażmy je reszcie, szkoda czasu. Dawno nikt tu nie miał powodu patrzeć w przyszłość z nadzieją." }

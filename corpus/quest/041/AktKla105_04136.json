@@ -5,7 +5,7 @@
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_SEQ_00", "hash": "97D755ACF9290E05", "target": "Rurusha chce cię o coś poprosić." },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_TODO_00", "hash": "B2CD4D51FA402964", "target": "Porozmawiaj z kupczynią." },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_TODO_01", "hash": "0C42F3ADB57714D4", "target": "Porozmawiaj z Rurushą." },
-    { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_TODO_02", "hash": "2C96B40A3619655D", "target": "<if([lnum1<lnum2],Wytwórz Gold Core<sheet(Addon,9,0)>,Dostarcz Rurushy Gold Core<sheet(Addon,9,0)>)>." },
+    { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_TODO_02", "hash": "2C96B40A3619655D", "target": "<if([lnum1<lnum2],Wytwórz złoty rdzeń<sheet(Addon,9,0)>,Dostarcz Rurushy złoty rdzeń<sheet(Addon,9,0)>)>." },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_RURUSHA_000_001", "hash": "D66B76C6E383627B", "target": "Witaj, <split(<string(gstr1)>, ,1)>! Jak miło znów cię widzieć." },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_RURUSHA_000_002", "hash": "55F59B8A256D92DE", "target": "Właśnie dostałam wiadomość, że materiały na rdzeń dotarły do portu." },
     { "gameKey": "quest/041/AktKla105_04136#TEXT_AKTKLA105_04136_RURUSHA_000_003", "hash": "EAAE78433F732BB7", "target": "Boric chciał już po nie iść. Może mu potowarzyszysz? Chcę mieć pewność, że materiał jest dobry, a ty masz wprawne oko." },

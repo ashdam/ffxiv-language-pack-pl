@@ -28,7 +28,7 @@
     { "gameKey": "quest/046/AktKva101_04646#TEXT_AKTKVA101_04646_SHALLOWMOOR_000_007", "hash": "4D1F003102D97989", "target": "Jasne! Zaraz się do niej odezwę." },
     { "gameKey": "quest/046/AktKva101_04646#TEXT_AKTKVA101_04646_SHALLOWMOOR_000_008", "hash": "AB360EA846BCE5CE", "target": "Ha! To znaczy, że się zgadzasz. Zaraz jej powiem..." },
     { "gameKey": "quest/046/AktKva101_04646#TEXT_AKTKVA101_04646_SHALLOWMOOR_000_009", "hash": "AA81B2F69F69F7BA", "target": "Załatwione! Nasza mała gospodyni bierze się już do roboty." },
-    { "gameKey": "quest/046/AktKva101_04646#TEXT_AKTKVA101_04646_SHALLOWMOOR_000_010", "hash": "12DB6006298B4F29", "target": "Masz się spotkać z Lalafellką imieniem Kokoshu. Jasnobrązowe włosy, zielone oczy." },
+    { "gameKey": "quest/046/AktKva101_04646#TEXT_AKTKVA101_04646_SHALLOWMOOR_000_010", "hash": "12DB6006298B4F29", "target": "Masz się spotkać z Lalafelką imieniem Kokoshu. Jasnobrązowe włosy, zielone oczy." },
     { "gameKey": "quest/046/AktKva101_04646#TEXT_AKTKVA101_04646_SHALLOWMOOR_000_011", "hash": "75703E96BDD182D3", "target": "Powinna czekać przed karczmą The Quicksand. Powodzenia i szerokiej drogi!" },
     { "gameKey": "quest/046/AktKva101_04646#TEXT_AKTKVA101_04646_KOKOSHU_000_015", "hash": "4EB59C8A160F5AAC", "target": "<if(gnum4,Pani,Pan)> <split(<string(gstr1)>, ,2)>, jak sądzę? Jestem Kokoshu." },
     { "gameKey": "quest/046/AktKva101_04646#TEXT_AKTKVA101_04646_KOKOSHU_000_016", "hash": "5665465720D9A99C", "target": "Na wstępie muszę wyjaśnić, że to nie ja wystąpiłam ze zleceniem." },

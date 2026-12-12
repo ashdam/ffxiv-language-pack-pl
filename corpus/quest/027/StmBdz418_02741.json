@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz418_02741#TEXT_STMBDZ418_02741_SEQ_00", "hash": "D5B68D638625D16E", "target": "Gyoku z Dworu Yuzuka ma dla kogoś zadanie." },
-    { "gameKey": "quest/027/StmBdz418_02741#TEXT_STMBDZ418_02741_TODO_00", "hash": "87085A037DBB560E", "target": "Użyć wiadra błotnistej wody na mocno pijanych Namazu" },
+    { "gameKey": "quest/027/StmBdz418_02741#TEXT_STMBDZ418_02741_TODO_00", "hash": "87085A037DBB560E", "target": "Użyć wiadra mętnej wody na mocno pijanych Namazu" },
     { "gameKey": "quest/027/StmBdz418_02741#TEXT_STMBDZ418_02741_TODO_01", "hash": "2AB7D6751D9C1C85", "target": "Złożyć raport Gyoku" },
     { "gameKey": "quest/027/StmBdz418_02741#TEXT_STMBDZ418_02741_GYOKU_000_000", "hash": "9F16847E54730D59", "target": "Dobrze, że <if(gnum4,pani tu trafiła,pan tu trafił)>, tak, tak! My, Namazu z tego dworu, lubimy ludzi wszelkiego rodzaju. Proszę do nas zaglądać, kiedy tylko przyjdzie ochota." },
     { "gameKey": "quest/027/StmBdz418_02741#TEXT_STMBDZ418_02741_GYOKU_000_001", "hash": "BCB6735E2B8A293B", "target": "I w samą porę! Mam właśnie coś do załatwienia." },
@@ -12,7 +12,7 @@
     { "gameKey": "quest/027/StmBdz418_02741#TEXT_STMBDZ418_02741_GYOKU_000_004", "hash": "93A9A548571B6D90", "target": "Niektórzy polubili herbatę tak samo jak ludzie. Tylko dla ludzi to zwyczajny napój. My upijamy się herbatą jak wy winem albo piwem." },
     { "gameKey": "quest/027/StmBdz418_02741#TEXT_STMBDZ418_02741_GYOKU_000_005", "hash": "8A064AFECAB59C76", "target": "Trzech moich znajomych poszło łowić. Powinni już dawno wrócić, tymczasem po żadnym ani śladu. Założę się, że gdzieś po kryjomu żłopią herbatę." },
     { "gameKey": "quest/027/StmBdz418_02741#TEXT_STMBDZ418_02741_GYOKU_000_006", "hash": "DCF4F9D17308BA0E", "target": "Proszę ich znaleźć i oblać wodą z tego wiadra. Od samego zapachu herbaty się upijam, więc do nich nie podejdę. Człowiek sobie poradzi." },
-    { "gameKey": "quest/027/StmBdz418_02741#TEXT_STMBDZ418_02741_GYOKU_000_007", "hash": "51FAF5E0CF4EE946", "target": "Musi ich <if(gnum4,pani,pan)> gdzieś znaleźć. Proszę ich oblać błotnistą wodą. To ich otrzeźwi." },
+    { "gameKey": "quest/027/StmBdz418_02741#TEXT_STMBDZ418_02741_GYOKU_000_007", "hash": "51FAF5E0CF4EE946", "target": "Musi ich <if(gnum4,pani,pan)> gdzieś znaleźć. Proszę ich oblać mętną wodą. To ich otrzeźwi." },
     { "gameKey": "quest/027/StmBdz418_02741#TEXT_STMBDZ418_02741_NAMAZUA02741_000_010", "hash": "362CC512936DCD39", "target": "Ooo, tego mi było trzeba. Tak, tak! Jak mi dobrze!" },
     { "gameKey": "quest/027/StmBdz418_02741#TEXT_STMBDZ418_02741_NAMAZUA02741_000_011", "hash": "D738573371878A4C", "target": "Ej! Ale zimne! A ten... ten zapach... Od razu jaśniej w głowie." },
     { "gameKey": "quest/027/StmBdz418_02741#TEXT_STMBDZ418_02741_NAMAZUA02741_000_012", "hash": "B29B6FF70C59273D", "target": "Jeszcze chwilę odsapnę, a potem wrócę do dworu. W głowie już jasno, tylko nogi jeszcze nie słuchają." },

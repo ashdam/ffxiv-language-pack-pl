@@ -45,7 +45,7 @@
     { "gameKey": "quest/000/ClsArc002_00067#TEXT_CLSARC002_00067_LEIHALIAPOH_000_38", "hash": "D67479CD96187A72", "target": "Zapamiętaj za to jedno: <if(gnum4,dobra łowczyni dostrzeże,dobry łowca dostrzeże)> słabość zwierzyny i uderzy, gdy tylko nadarzy się okazja." },
     { "gameKey": "quest/000/ClsArc002_00067#TEXT_CLSARC002_00067_LEIHALIAPOH_000_39", "hash": "B0BD353E2CF60353", "target": "Na tym kończymy. Zajrzyj do Luciane. Pewnie już czeka na twoją relację." },
     { "gameKey": "quest/000/ClsArc002_00067#TEXT_CLSARC002_00067_LUCIANE_000_40", "hash": "19BA12EAD5E65CC3", "target": "Witam z powrotem, <split(<string(gstr1)>, ,1)>. Oby lekcja z Leih okazała się dla <if(gnum4,pani,pana)> przydatna." },
-    { "gameKey": "quest/000/ClsArc002_00067#TEXT_CLSARC002_00067_SILVAIRRE_000_41", "hash": "E4DD8677A411A51D", "target": "Ty tam! To ty <if(gnum4,zabiłaś,zabiłeś)> ślimaki i sępy?" },
+    { "gameKey": "quest/000/ClsArc002_00067#TEXT_CLSARC002_00067_SILVAIRRE_000_41", "hash": "E4DD8677A411A51D", "target": "Ty tam! To ty <if(gnum4,zabiłaś,zabiłeś)> ślimaki drzewne i sępy?" },
     { "gameKey": "quest/000/ClsArc002_00067#TEXT_CLSARC002_00067_Q1_000_1", "hash": "95D55366C22BB31D", "target": "Potwierdzić, że stworzenia padły z twojej ręki?" },
     { "gameKey": "quest/000/ClsArc002_00067#TEXT_CLSARC002_00067_A1_000_1", "hash": "F4F1C14C02DFCF1C", "target": "Tak" },
     { "gameKey": "quest/000/ClsArc002_00067#TEXT_CLSARC002_00067_A1_000_2", "hash": "DA18E69B6995CD0D", "target": "Nie" },

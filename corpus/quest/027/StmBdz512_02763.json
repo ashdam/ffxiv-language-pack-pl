@@ -93,6 +93,6 @@
     { "gameKey": "quest/027/StmBdz512_02763#TEXT_STMBDZ512_02763_GASCOT_000_253", "hash": "FF23AA063151B60F", "target": "Jestem pewien, że taki towar Cotota chętnie zobaczy na targu w Reunion. Wrócę, jak tylko wszystko przygotuję." },
     { "gameKey": "quest/027/StmBdz512_02763#TEXT_STMBDZ512_02763_GASCOT_000_254", "hash": "D86906912B495FE0", "target": "Nigdzie nie widziałem takiej krainy. Może właśnie dlatego tak mnie ciekawi. Ale mnóstwo ludzi wciąż nie rozumie tutejszych obyczajów─tak jak ja, kiedy tu przyjechałem." },
     { "gameKey": "quest/027/StmBdz512_02763#TEXT_STMBDZ512_02763_GASCOT_000_255", "hash": "93B2B2C917334218", "target": "Kiedy w Reunion zaroi się od takich kupców jak ja, Qestir trudno będzie nad nimi zapanować. Dlatego wrócę. Ta ziemia tyle mnie nauczyła, pora jakoś się jej odwdzięczyć." },
-    { "gameKey": "quest/027/StmBdz512_02763#TEXT_STMBDZ512_02763_GASCOT_000_256", "hash": "B2C67AE42BF703C1", "target": "Wiele zawdzięczam i Qestirom, i <if(gnum4,pani,panu)>, <split(<string(gstr1)>, ,1)>. Mam nadzieję, że kiedyś znowu spotkamy się w Reunion." }
+    { "gameKey": "quest/027/StmBdz512_02763#TEXT_STMBDZ512_02763_GASCOT_000_256", "hash": "B2C67AE42BF703C1", "target": "Wiele zawdzięczam i ludowi Qestir, i <if(gnum4,pani,panu)>, <split(<string(gstr1)>, ,1)>. Mam nadzieję, że kiedyś znowu spotkamy się w Reunion." }
   ]
 }

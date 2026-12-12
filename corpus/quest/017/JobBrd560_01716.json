@@ -35,7 +35,7 @@
     { "gameKey": "quest/017/JobBrd560_01716#TEXT_JOBBRD560_01716_SYLVIEL_000_036", "hash": "FC419C683BF76CB3", "target": "Nie, trochę mną wstrząsnęło, ale jestem cały i zdrowy. Na szczęście zjawiliście się w porę. Mogę spytać, komu mam dziękować?" },
     { "gameKey": "quest/017/JobBrd560_01716#TEXT_JOBBRD560_01716_SANSON_000_038", "hash": "D1D9A3FD23BCBA13", "target": "Sanson, z Zakonu Dwóch Żmij. Moi towarzysze to <if(gnum4,bardka,bard)> <split(<string(gstr1)>, ,1)> i bard Guydelot. Szukamy legendarnej pieśni zwanej Balladą zapomnienia. Podobno może pan coś o niej wiedzieć." },
     { "gameKey": "quest/017/JobBrd560_01716#TEXT_JOBBRD560_01716_SANSON_000_039", "hash": "BDB819FFE052C6F0", "target": "Ale tu nie ma co rozmawiać. Wróćmy najpierw do Tailfeather." },
-    { "gameKey": "quest/017/JobBrd560_01716#TEXT_JOBBRD560_01716_GUYDELOT_000_040", "hash": "2E7389A9B0433AA0", "target": "No, to czym się teraz wsławimy? Koncertem z moogle'ami?" },
+    { "gameKey": "quest/017/JobBrd560_01716#TEXT_JOBBRD560_01716_GUYDELOT_000_040", "hash": "2E7389A9B0433AA0", "target": "No, to czym się teraz wsławimy? Koncertem z mooglami?" },
     { "gameKey": "quest/017/JobBrd560_01716#TEXT_JOBBRD560_01716_ASSUSTANT01716_000_041", "hash": "F45478500A6D64C4", "target": "Aż strach pomyśleć, co by się stało, gdybyście nie przyszli nam na ratunek." },
     { "gameKey": "quest/017/JobBrd560_01716#TEXT_JOBBRD560_01716_SYLVIEL_000_042", "hash": "F215AC9374A4906A", "target": "Nie mam pretensji do mieszkańców Tailfeather. Jesteśmy tu obcy, niczego nie musieli dla nas robić." },
     { "gameKey": "quest/017/JobBrd560_01716#TEXT_JOBBRD560_01716_CHOCOBOHUNTERS01716_000_043", "hash": "A5158A167DCF8AED", "target": "To wyście ich stamtąd wyciągnęli, co?" },
