@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/001/ClsCnj998_00133#TEXT_CLSCNJ998_00133_SEQ_00", "hash": "5BD906220A523789", "target": "Madelle chce się upewnić, że nadal zamierzasz wstąpić do Gildii Zaklinaczy." },
     { "gameKey": "quest/001/ClsCnj998_00133#TEXT_CLSCNJ998_00133_SEQ_01", "hash": "2C07D74843F802BC", "target": "Madelle kieruje cię do brata E<-->Sumi<-->Yana, mistrza Gildii Zaklinaczy. Znajdziesz go w Świątyni Cichej Polany." },
-    { "gameKey": "quest/001/ClsCnj998_00133#TEXT_CLSCNJ998_00133_SEQ_02", "hash": "A80A8D9C31CAA13D", "target": "Brat E<-->Sumi<-->Yan widzi, że poważnie myślisz o zaklinaniu, i przyjmuje cię do gildii. Weź do ręki laskę Weathered Cane i porozmawiaj z nim ponownie. Powierzy ci pierwsze zadanie w Świątyni Cichej Polany." },
+    { "gameKey": "quest/001/ClsCnj998_00133#TEXT_CLSCNJ998_00133_SEQ_02", "hash": "A80A8D9C31CAA13D", "target": "Brat E<-->Sumi<-->Yan widzi, że poważnie myślisz o zaklinaniu, i przyjmuje cię do gildii. Weź do ręki laskę „Wysłużona laska” i porozmawiaj z nim ponownie. Powierzy ci pierwsze zadanie w Świątyni Cichej Polany." },
     { "gameKey": "quest/001/ClsCnj998_00133#TEXT_CLSCNJ998_00133_TODO_00", "hash": "9EF27DCAB5C8453C", "target": "Porozmawiać z bratem E<-->Sumi<-->Yanem" },
     { "gameKey": "quest/001/ClsCnj998_00133#TEXT_CLSCNJ998_00133_MADELLE_000_1", "hash": "596D456442829FAD", "target": "I jak, już po namyśle? Czy chce <if(gnum4,pani,pan)> dołączyć do Gildii Zaklinaczy?" },
     { "gameKey": "quest/001/ClsCnj998_00133#TEXT_CLSCNJ998_00133_MADELLE_000_2", "hash": "25C8511AFEAFB11E", "target": "Potrzeba jeszcze czasu do namysłu? Rozumiem. Takiej decyzji nie warto podejmować w pośpiechu." },

@@ -3,10 +3,10 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/005/ManWil009_00552#TEXT_MANWIL009_00552_SEQ_00", "hash": "80D1981F3AB66906", "target": "Momodi czeka, aż dasz znać, że można ruszać na bankiet." },
-    { "gameKey": "quest/005/ManWil009_00552#TEXT_MANWIL009_00552_SEQ_01", "hash": "BC3F5BCDE87A2E84", "target": "Bankiet wkrótce się zacznie. Załóż kolczyki Voice of the Just i ruszaj na Promenadę Królewską, gdzie czeka Bartholomew." },
+    { "gameKey": "quest/005/ManWil009_00552#TEXT_MANWIL009_00552_SEQ_01", "hash": "BC3F5BCDE87A2E84", "target": "Bankiet wkrótce się zacznie. Załóż kolczyki „Głos Sprawiedliwych” i ruszaj na Promenadę Królewską, gdzie czeka Bartholomew." },
     { "gameKey": "quest/005/ManWil009_00552#TEXT_MANWIL009_00552_SEQ_02", "hash": "9D07DCE23DBEC83B", "target": "Na uczcie Raubahn przypomina czyny bohaterów, których Eorzejczycy pamiętają jak przez mgłę i nazywają dziś Wojownikami Światła. Jego opowieść wywołuje w tobie wizję ostatnich chwil bitwy pod Carteneau. Kiedy odzyskujesz przytomność, leżysz w pokoju w Klepsydrze i nie wiesz, jak się tam <if(gnum4,znalazłaś,znalazłeś)>. Momodi z ulgą, ale i z rozbawieniem mówi ci, że <if(gnum4,zemdlałaś,zemdlałeś)> i że generał chce się z tobą widzieć. Udaj się do Sali Płomieni i poproś o audiencję." },
     { "gameKey": "quest/005/ManWil009_00552#TEXT_MANWIL009_00552_SEQ_03", "hash": "061DEDB33B2139F5", "target": "Generał Płomieni chce powierzyć ci zadanie. Porozmawiaj z nim, gdy zechcesz zacząć." },
-    { "gameKey": "quest/005/ManWil009_00552#TEXT_MANWIL009_00552_TODO_00", "hash": "2135565E526C9550", "target": "Założyć kolczyki Voice of the Just i porozmawiać z Bartholomew" },
+    { "gameKey": "quest/005/ManWil009_00552#TEXT_MANWIL009_00552_TODO_00", "hash": "2135565E526C9550", "target": "Założyć kolczyki „Głos Sprawiedliwych” i porozmawiać z Bartholomew" },
     { "gameKey": "quest/005/ManWil009_00552#TEXT_MANWIL009_00552_TODO_01", "hash": "46F0C959F47F7401", "target": "Porozmawiać z Raubahnem w Sali Płomieni" },
     { "gameKey": "quest/005/ManWil009_00552#TEXT_MANWIL009_00552_MOMODI_000_1", "hash": "7613451018921EED", "target": "No, czas na twój wielki debiut w wyższych sferach Ul'dah, <split(<string(gstr1)>, ,1)>!" },
     { "gameKey": "quest/005/ManWil009_00552#TEXT_MANWIL009_00552_MOMODI_000_2", "hash": "1F294E9617D53F1D", "target": "Bankiet odbywa się w Komnacie Kadzideł. Idź na Promenadę Królewską, a Bartholomew cię wprowadzi. Aha, tylko najpierw załóż kolczyki, bo odprawi cię z kwitkiem." },

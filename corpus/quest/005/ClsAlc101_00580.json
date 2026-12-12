@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/005/ClsAlc101_00580#TEXT_CLSALC101_00580_SEQ_00", "hash": "1AF4DF2BC76A7AA8", "target": "Coś chyba wytrąciło Severiana z równowagi. Jest jeszcze bardziej wzburzony niż zwykle." },
-    { "gameKey": "quest/005/ClsAlc101_00580#TEXT_CLSALC101_00580_SEQ_01", "hash": "E0616B04746A24E7", "target": "Severian podrzuca ci zlecenie, które gildia powierzyła jemu. Przygotuj dwanaście bryłek „Beeswax” i zanieś je mistrzowi." },
+    { "gameKey": "quest/005/ClsAlc101_00580#TEXT_CLSALC101_00580_SEQ_01", "hash": "E0616B04746A24E7", "target": "Severian podrzuca ci zlecenie, które gildia powierzyła jemu. Przygotuj dwanaście bryłek wosku pszczelego i zanieś je mistrzowi." },
     { "gameKey": "quest/005/ClsAlc101_00580#TEXT_CLSALC101_00580_SEQ_02", "hash": "C617051301011248", "target": "Severian się cieszy, że może na ciebie zrzucić takie „uciążliwe” sprawy. Teraz nic mu nie przerwie badań. Ćwicz dalej, podejmując zlecenia rzemieślnicze, i przygotuj się na to, co jeszcze wymyśli dla ciebie mistrz.<br><br>※ Kolejne zadanie klasy Alchemist będzie dostępne u Severiana po osiągnięciu poz. 15." },
-    { "gameKey": "quest/005/ClsAlc101_00580#TEXT_CLSALC101_00580_TODO_00", "hash": "6E56ED01CF632E84", "target": "Zanieść Severianowi bryłki „Beeswax”." },
+    { "gameKey": "quest/005/ClsAlc101_00580#TEXT_CLSALC101_00580_TODO_00", "hash": "6E56ED01CF632E84", "target": "Zanieść Severianowi bryłki wosku pszczelego" },
     { "gameKey": "quest/005/ClsAlc101_00580#TEXT_CLSALC101_00580_SEVERIAN_000", "hash": "2A0DCA8D1EFEF40E", "target": "O, <italic(1)>tym<italic(0)> razem cię poznaję, <if(gnum4,moja nieoceniona asystentko,mój nieoceniony asystencie)>! I w samą porę. Wreszcie coś będę miał z całego trudu, jaki włożyłem w twoje lekcje!" },
     { "gameKey": "quest/005/ClsAlc101_00580#TEXT_CLSALC101_00580_SEVERIAN_001", "hash": "6AC9653630DE8A72", "target": "Moi wiecznie jęczący podwładni chcą, żebym „na chwilkę” odłożył badania i zrobił coś dla gildii. Nawet wcisnęli mi jakąś błahostkę, którą miał się zająć inny alchemik." },
     { "gameKey": "quest/005/ClsAlc101_00580#TEXT_CLSALC101_00580_SEVERIAN_002", "hash": "1E7F2ACC01626448", "target": "Co za głupcy. Naprawdę myślą, że jako mistrz będę się zajmował takimi drobiazgami? Jeśli chcieli potulnego wyrobnika, mogli wybrać kogoś innego!" },

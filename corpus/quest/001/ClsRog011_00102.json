@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_SEQ_00", "hash": "43387FD7FA8BB2D6", "target": "Lonwoerd chce się upewnić, że nadal zamierzasz dołączyć do Gildii Łotrzyków." },
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_SEQ_01", "hash": "D8177B1D36F2C450", "target": "Lonwoerd radzi spotkać się z mistrzem Gildii Łotrzyków. Wejdź do środka i porozmawiaj z Jackiem." },
-    { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_SEQ_02", "hash": "B749D32EE48B9BEE", "target": "Jacke opowiada ci o robocie gildii. Udaje ci się go przekonać, że życie w cieniu ci niestraszne. Wyposaż się w Weathered Daggers i porozmawiaj z nim ponownie." },
+    { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_SEQ_02", "hash": "B749D32EE48B9BEE", "target": "Jacke opowiada ci o robocie gildii. Udaje ci się go przekonać, że życie w cieniu ci niestraszne. Wyposaż się w sfatygowane sztylety i porozmawiaj z nim ponownie." },
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_TODO_00", "hash": "4140FA0D947CB306", "target": "Porozmawiać z Jackiem" },
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_LONWOERD_000_000", "hash": "05CF32DD98A3E038", "target": "Czyli cię nie odstraszyłem? Dobrze. Mówili, że z ciebie <if(gnum4,odważna dziewczyna,odważny chłopak)>. I jak widać, nie kłamali." },
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_LONWOERD_000_001", "hash": "EB21F6324739543F", "target": "I dobrze, bo odwagi jeszcze ci się przyda. Wchodź i pogadaj z Jackiem. To nasz Prawy Człowiek, mistrz gildii." },

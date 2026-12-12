@@ -4,11 +4,11 @@
   "entries": [
     { "gameKey": "quest/003/SubFst049_00376#TEXT_SUBFST049_00376_SEQ_00", "hash": "A5CF259DFBA63120", "target": "Keitha, która kieruje hodowlą chocobo na Łąkach Bentbranch, wygląda na zmartwioną. Zobacz, w czym możesz jej pomóc." },
     { "gameKey": "quest/003/SubFst049_00376#TEXT_SUBFST049_00376_SEQ_01", "hash": "A1E76CCA482A9588", "target": "Podczas kradzieży na Łąkach Bentbranch jeden z Qiqirn stłukł jajo chocobo. Odszukaj wartowniczkę Roseline w Lecie Matrony i zapytaj, jak zapobiec kolejnym napadom." },
-    { "gameKey": "quest/003/SubFst049_00376#TEXT_SUBFST049_00376_SEQ_02", "hash": "4F4F6A28E3024ADD", "target": "Roseline chce dać Qiqirn nauczkę. Na zachód od Lety Matrony zabij cztery szperacze Qiqirn." },
+    { "gameKey": "quest/003/SubFst049_00376#TEXT_SUBFST049_00376_SEQ_02", "hash": "4F4F6A28E3024ADD", "target": "Roseline chce dać Qiqirn nauczkę. Na zachód od Lety Matrony zabij czterech szperaczy Qiqirn." },
     { "gameKey": "quest/003/SubFst049_00376#TEXT_SUBFST049_00376_SEQ_03", "hash": "40BFAE69FE460214", "target": "Qiqirn dostali nauczkę. Wróć do Roseline i powiedz jej, że sprawa załatwiona." },
     { "gameKey": "quest/003/SubFst049_00376#TEXT_SUBFST049_00376_SEQ_04", "hash": "7899BCDC54579AE4", "target": "Roseline dziękuje za pomoc. Przyznaje, że to była krwawa robota, ale jej zdaniem konieczna. Ma nadzieję, że odtąd złodziejaszki z ludu Qiqirn będą omijać miejsca, gdzie bywają „mściwi” poszukiwacze przygód." },
     { "gameKey": "quest/003/SubFst049_00376#TEXT_SUBFST049_00376_TODO_00", "hash": "1F56148823C216AE", "target": "Porozmawiać z Roseline" },
-    { "gameKey": "quest/003/SubFst049_00376#TEXT_SUBFST049_00376_TODO_01", "hash": "08982AB731BC19DC", "target": "Pokonać szperacze Qiqirn" },
+    { "gameKey": "quest/003/SubFst049_00376#TEXT_SUBFST049_00376_TODO_01", "hash": "08982AB731BC19DC", "target": "Pokonać szperaczy Qiqirn" },
     { "gameKey": "quest/003/SubFst049_00376#TEXT_SUBFST049_00376_TODO_02", "hash": "70BC039CE487822D", "target": "Zdać relację Roseline w Lecie Matrony" },
     { "gameKey": "quest/003/SubFst049_00376#TEXT_SUBFST049_00376_SYSTEM_100_000", "hash": "67E93878DD459168", "target": "Aby przyjąć tę misję, porzuć bieżącą misję głównego wątku fabularnego. Otwórz jej wpis w dzienniku lub na liście celów i wybierz „Porzuć”." },
     { "gameKey": "quest/003/SubFst049_00376#TEXT_SUBFST049_00376_TALK_KEITHA_000_1", "hash": "A978ABEF904F0597", "target": "Na siedem piekieł! Jakiś przeklęty Qiqirn stłukł mi jajo chocobo!" },
@@ -16,7 +16,7 @@
     { "gameKey": "quest/003/SubFst049_00376#TEXT_SUBFST049_00376_TALK_KEITHA_000_3", "hash": "A9A199DA17A82021", "target": "Trzeba coś z tymi Qiqirn zrobić...<br>Czy zechce <if(gnum4,pani,pan)> porozmawiać w moim imieniu z wartowniczką Roseline w Lecie Matrony? Tam się gnieżdżą te szczuroludy. Roseline będzie wiedziała, co robić." },
     { "gameKey": "quest/003/SubFst049_00376#TEXT_SUBFST049_00376_ROSELINE_000_11", "hash": "23EC858663E1A23D", "target": "Keitha cię przysłała? Co takiego? Stłukli jej jajo? I było ich czterech?" },
     { "gameKey": "quest/003/SubFst049_00376#TEXT_SUBFST049_00376_ROSELINE_000_12", "hash": "7D85AEE81ED25B2E", "target": "Qiqirn od dawna są utrapieniem, a teraz jeszcze włamali się do stodoły i zamordowali chocobo! Trzeba zareagować szybko i tak, żeby zrozumieli." },
-    { "gameKey": "quest/003/SubFst049_00376#TEXT_SUBFST049_00376_ROSELINE_000_13", "hash": "7DD35FA5D8E4B039", "target": "Pomożesz mi, <if(gnum4,poszukiwaczko przygód,poszukiwaczu przygód)>? Znajdź ich kryjówkę na zachód stąd i zabij dokładnie <italic(1)>cztery<italic(0)> szperacze Qiqirn. Niech reszta się zastanowi, nim znów tu przyjdzie." },
+    { "gameKey": "quest/003/SubFst049_00376#TEXT_SUBFST049_00376_ROSELINE_000_13", "hash": "7DD35FA5D8E4B039", "target": "Pomożesz mi, <if(gnum4,poszukiwaczko przygód,poszukiwaczu przygód)>? Znajdź ich kryjówkę na zachód stąd i zabij dokładnie <italic(1)>czterech<italic(0)> szperaczy Qiqirn. Niech reszta się zastanowi, nim znów tu przyjdzie." },
     { "gameKey": "quest/003/SubFst049_00376#TEXT_SUBFST049_00376_ROSELINE_000_21", "hash": "C8B9EDCD82FF5452", "target": "Załatwione? Dobrze. Niewdzięczna robota, ale ktoś musiał ją wykonać." },
     { "gameKey": "quest/003/SubFst049_00376#TEXT_SUBFST049_00376_ROSELINE_000_22", "hash": "A213793679C61C6F", "target": "Dowiedzieli się, czym grozi zadzieranie z ludźmi, którzy mogą liczyć na poszukiwaczy przygód. Może następnym razem pomyślą dwa razy, zanim sięgną po cudze." }
   ]

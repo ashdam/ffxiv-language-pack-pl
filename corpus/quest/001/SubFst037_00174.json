@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/001/SubFst037_00174#TEXT_SUBFST037_00174_SEQ_00", "hash": "08F012A3A1A223B4", "target": "Guithrit szuka poszukiwacza przygód, który pomoże w walce z plemieniem Ixal." },
-    { "gameKey": "quest/001/SubFst037_00174#TEXT_SUBFST037_00174_SEQ_01", "hash": "B5E3F718C776F89D", "target": "Guithrit z Leśnych Płaczków donosi, że zwiadowcy Ixal wkroczyli na ziemie Gridanii. Nad rzeką na zachód od Wieży E<-->Tatta zabij po dwóch z każdej grupy: tęposzponni Ixal, bezskrzydli Ixal i wolnodziobi Ixal. Trzeba ich powstrzymać, zanim dotrą do osad." },
+    { "gameKey": "quest/001/SubFst037_00174#TEXT_SUBFST037_00174_SEQ_01", "hash": "B5E3F718C776F89D", "target": "Guithrit z Leśnych Płaczków donosi, że zwiadowcy Ixal wkroczyli na ziemie Gridanii. Nad rzeką na zachód od Wieży E<-->Tatta zabij po dwóch tęposzponnych, bezskrzydłych i wolnodziobych Ixal. Trzeba ich powstrzymać, zanim dotrą do osad." },
     { "gameKey": "quest/001/SubFst037_00174#TEXT_SUBFST037_00174_SEQ_02", "hash": "F7032B1FC7F9B637", "target": "Zwiadowcy Ixal zostali pokonani. Wróć do Guithrita przy Wieży E<-->Tatta i zdaj mu sprawę." },
     { "gameKey": "quest/001/SubFst037_00174#TEXT_SUBFST037_00174_SEQ_03", "hash": "3C8CFCA4F6145DAF", "target": "Zwiadowcy Ixal zostali odparci, ale w lesie wciąż są ich pobratymcy i mogą znów zagrozić mieszkańcom Gridanii. Guithrit i jego przełożeni mogą wykorzystać tę krótką przerwę, by przygotować się na kolejne starcie." },
     { "gameKey": "quest/001/SubFst037_00174#TEXT_SUBFST037_00174_TODO_00", "hash": "F0995605DF606035", "target": "Zabić dwóch tęposzponnych Ixal" },
@@ -13,7 +13,7 @@
     { "gameKey": "quest/001/SubFst037_00174#TEXT_SUBFST037_00174_GUITHRIT_000_1", "hash": "CB7C21DA5B5D832E", "target": "Ach, <split(<string(gstr1)>, ,1)>! Dobrze, że jesteś. W Stajniach Mowy Drzew <if(gnum4,pokazałaś,pokazałeś)>, na co cię stać. Jeśli nie boisz się walki, pomożesz nam odeprzeć Ixal?" },
     { "gameKey": "quest/001/SubFst037_00174#TEXT_SUBFST037_00174_GUITHRIT_000_2", "hash": "2E0774D116ABCF43", "target": "Nasi ludzie widzieli zwiadowców Ixal nad rzeką, prosto na zachód stąd. Nad samą rzeką nikt nie mieszka, ale niedaleko są Stajnie Mowy Drzew i Błogosławiony Pąk." },
     { "gameKey": "quest/001/SubFst037_00174#TEXT_SUBFST037_00174_GUITHRIT_000_3", "hash": "1320E7D458F1813C", "target": "Chcemy ich przepędzić, zanim zagrożą naszym ludziom. Jeśli wybijemy kilka patroli, może ich wodzowie dojdą do wniosku, że lepiej się wycofać." },
-    { "gameKey": "quest/001/SubFst037_00174#TEXT_SUBFST037_00174_GUITHRIT_000_4", "hash": "E83DF72CB52F20D9", "target": "Zabij po dwóch z każdej grupy: tęposzponni Ixal, bezskrzydli Ixal i wolnodziobi Ixal. Niech wiedzą, co ich spotka, kiedy wlezą na nasze ziemie." },
+    { "gameKey": "quest/001/SubFst037_00174#TEXT_SUBFST037_00174_GUITHRIT_000_4", "hash": "E83DF72CB52F20D9", "target": "Zabij po dwóch tęposzponnych, bezskrzydłych i wolnodziobych Ixal. Niech wiedzą, co ich spotka, kiedy wlezą na nasze ziemie." },
     { "gameKey": "quest/001/SubFst037_00174#TEXT_SUBFST037_00174_GUITHRIT_000_10", "hash": "DB2D3C1434CB6725", "target": "To była krwawa robota, ale konieczna. Gridania nie zapomni twojej służby." },
     { "gameKey": "quest/001/SubFst037_00174#TEXT_SUBFST037_00174_GUITHRIT_000_11", "hash": "CB140F812E486D3E", "target": "Dzięki tobie mamy chwilę oddechu. Możemy zebrać oddział i ruszyć na ptakoludy albo umocnić obronę, zanim wrócą. Muszę się naradzić z dowódczynią Swethyną." }
   ]

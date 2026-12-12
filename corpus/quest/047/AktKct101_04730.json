@@ -86,7 +86,7 @@
     { "gameKey": "quest/047/AktKct101_04730#TEXT_AKTKCT101_04730_GRENOLDT_100_086", "hash": "C5F0F5AE46415C78", "target": "O planach pogadamy za chwilę. Na razie weź narzędzie, które posłuży nam za wzór, <split(<string(gstr1)>, ,1)>. Skoro Katliss cię poleca do prób, <if(gnum4,jesteś odpowiednią rzemieślniczką,jesteś odpowiednim rzemieślnikiem)> do tej roboty." },
     { "gameKey": "quest/047/AktKct101_04730#TEXT_AKTKCT101_04730_CHORAZOI_000_086", "hash": "A69D4B45CFD5A6B7", "target": "Quinnana będzie z nami w namiocie. Gdyby <if(gnum4,pani,panu)> przydało się jakieś inne narzędzie, ma ich cały wybór!" },
     { "gameKey": "quest/047/AktKct101_04730#TEXT_AKTKCT101_04730_CHORAZOI_000_087", "hash": "DD112B364A387962", "target": "Aż trudno uwierzyć, że to się dzieje! Będę się uczyć u <if(gnum4,Wojowniczki,Wojownika)> Ciemności <italic(1)>i<italic(0)> mistrza Grenoldta!" },
-    { "gameKey": "quest/047/AktKct101_04730#TEXT_AKTKCT101_04730_SYSTEM_000_088", "hash": "F4BA2A2881F7BC62", "target": "Otwórz skrzynię Splendorous Coffer po przełączeniu się na wybraną klasę rzemieślniczą lub zbieracką. Otrzymasz narzędzie główne dla klasy aktywnej w chwili otwarcia." },
+    { "gameKey": "quest/047/AktKct101_04730#TEXT_AKTKCT101_04730_SYSTEM_000_088", "hash": "F4BA2A2881F7BC62", "target": "Otwórz kufer narzędzia wspaniałości po przełączeniu się na wybraną klasę rzemieślniczą lub zbieracką. Otrzymasz narzędzie główne dla klasy aktywnej w chwili otwarcia." },
     { "gameKey": "quest/047/AktKct101_04730#TEXT_AKTKCT101_04730_SYSTEM_000_089", "hash": "F9DDFB4477D5FCE9", "target": "Narzędzia dla pozostałych klas ma Quinnana. Znajdziesz ją przy stole Grenoldta przed Crystalline Mean." }
   ]
 }

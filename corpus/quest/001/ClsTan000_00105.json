@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/001/ClsTan000_00105#TEXT_CLSTAN000_00105_SEQ_00", "hash": "5451E9584C1B59AD", "target": "Randall chce się upewnić, że nadal zamierzasz wstąpić do Gildii Garbarzy." },
     { "gameKey": "quest/001/ClsTan000_00105#TEXT_CLSTAN000_00105_SEQ_01", "hash": "196D8F6940251F14", "target": "Do Gildii Garbarzy może cię przyjąć mistrzyni Geva. Znajdziesz ją w warsztacie. Powiedz jej, dlaczego chcesz się uczyć tego fachu." },
-    { "gameKey": "quest/001/ClsTan000_00105#TEXT_CLSTAN000_00105_SEQ_02", "hash": "8B14F5B00B06841A", "target": "Przyjęto cię do Gildii Garbarzy, ale jeszcze musisz pokazać, że sprostasz jej wymaganiom. Żeby zacząć naukę, wyposaż się w otrzymany od Gevy nóż (Weathered Head Knife) i porozmawiaj z nią ponownie." },
+    { "gameKey": "quest/001/ClsTan000_00105#TEXT_CLSTAN000_00105_SEQ_02", "hash": "8B14F5B00B06841A", "target": "Przyjęto cię do Gildii Garbarzy, ale jeszcze musisz pokazać, że sprostasz jej wymaganiom. Żeby zacząć naukę, wyposaż się w otrzymany od Gevy wysłużony nóż rymarski i porozmawiaj z nią ponownie." },
     { "gameKey": "quest/001/ClsTan000_00105#TEXT_CLSTAN000_00105_TODO_00", "hash": "29B05FC612CD4D12", "target": "Porozmawiać z mistrzynią gildii Gevą" },
     { "gameKey": "quest/001/ClsTan000_00105#TEXT_CLSTAN000_00105_RANDALL_000_1", "hash": "777A776F0803958A", "target": "Czy chce <if(gnum4,pani,pan)> wstąpić do Gildii Garbarzy?" },
     { "gameKey": "quest/001/ClsTan000_00105#TEXT_CLSTAN000_00105_RANDALL_000_2", "hash": "F5BED1C6D014D257", "target": "Szkoda... choć cieszy mnie, że rozumie <if(gnum4,pani,pan)> powagę tej decyzji." },

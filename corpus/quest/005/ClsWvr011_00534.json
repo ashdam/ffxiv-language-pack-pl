@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/005/ClsWvr011_00534#TEXT_CLSWVR011_00534_SEQ_00", "hash": "4B417FFBF1B1D0D7", "target": "Maronne chce się upewnić, że nadal zamierzasz dołączyć do Gildii Tkaczy." },
     { "gameKey": "quest/005/ClsWvr011_00534#TEXT_CLSWVR011_00534_SEQ_01", "hash": "E6B4BAEB90CAFC2D", "target": "Maronne odsyła cię do mistrza gildii, rosłego Roegadyna o imieniu Redolent Rose." },
-    { "gameKey": "quest/005/ClsWvr011_00534#TEXT_CLSWVR011_00534_SEQ_02", "hash": "5585FA1CA1FB5EBE", "target": "Redolent Rose przyjmuje cię na naukę. Wręcza ci igłę krawiecką i prosi, żeby pokazać mu, jak ją trzymasz, kiedy się zabierasz do pierwszego ściegu." },
+    { "gameKey": "quest/005/ClsWvr011_00534#TEXT_CLSWVR011_00534_SEQ_02", "hash": "5585FA1CA1FB5EBE", "target": "Redolent Rose przyjmuje cię na naukę. Wręcza ci zardzewiałą igłę i prosi, żeby pokazać mu, jak ją trzymasz, kiedy się zabierasz do pierwszego ściegu." },
     { "gameKey": "quest/005/ClsWvr011_00534#TEXT_CLSWVR011_00534_TODO_00", "hash": "04018C9FCFC74F88", "target": "Porozmawiać z Redolent Rose'em" },
     { "gameKey": "quest/005/ClsWvr011_00534#TEXT_CLSWVR011_00534_MARONNE_000", "hash": "1706DE13799F79D0", "target": "Czy jest <if(gnum4,pani gotowa,pan gotów)> na spotkanie z mistrzem? Pierwsze wrażenie to podstawa. Proszę go <italic(1)>nie<italic(0)> zepsuć." },
     { "gameKey": "quest/005/ClsWvr011_00534#TEXT_CLSWVR011_00534_MARONNE_010", "hash": "827D269C373EBF49", "target": "Tak myślałam, że przyda się <if(gnum4,pani,panu)> jeszcze chwila. Dobrze, nie będę poganiać." },

@@ -32,7 +32,7 @@
     { "gameKey": "quest/014/GaiUse317_01458#TEXT_GAIUSE317_01458_SLAFBORN_000_037", "hash": "FBAB12DE82F2EF7F", "target": "Dzięki, że się zgadzasz. Lord Haurchefant na pewno się ucieszy z twojej pomocy." },
     { "gameKey": "quest/014/GaiUse317_01458#TEXT_GAIUSE317_01458_SLAFBORN_000_040", "hash": "B0FCABACF307F093", "target": "Dam znać do obozu Smoczy Łeb. Lord Haurchefant dowie się o napadzie i będzie cię oczekiwał. Powodzenia, <split(<string(gstr1)>, ,1)>." },
     { "gameKey": "quest/014/GaiUse317_01458#TEXT_GAIUSE317_01458_HONBUBOUKENSHA01354_000_045", "hash": "3C5BAE668F3D6D2A", "target": "Jeszcze nigdy tak nie zawiodłam. Ci heretycy spadli na nas jak zimowe demony..." },
-    { "gameKey": "quest/014/GaiUse317_01458#TEXT_GAIUSE317_01458_HAURCHEFANT_000_050", "hash": "A67B2F707A6E0011", "target": "A kogo ja widzę! To <if(gnum4,moja droga przyjaciółka,mój drogi przyjaciel)>, <string(gstr1)>! Może trochę pieczonego karakula? Albo grzanego wina?" },
+    { "gameKey": "quest/014/GaiUse317_01458#TEXT_GAIUSE317_01458_HAURCHEFANT_000_050", "hash": "A67B2F707A6E0011", "target": "A kogo ja widzę! To <if(gnum4,moja droga przyjaciółka,mój drogi przyjaciel)>, <string(gstr1)>! Może trochę pieczonego karakuła? Albo grzanego wina?" },
     { "gameKey": "quest/014/GaiUse317_01458#TEXT_GAIUSE317_01458_HAURCHEFANT_000_051", "hash": "0998A466A5B1C509", "target": "Nie? Ach, widzę, że sprowadza cię tu coś więcej niż mróz." },
     { "gameKey": "quest/014/GaiUse317_01458#TEXT_GAIUSE317_01458_HAURCHEFANT_000_052", "hash": "E68877527D52B79A", "target": "Właśnie miałem otworzyć pilny list z Myta Upiora. Coś mi mówi, że nie <if(gnum4,przybyłaś,przybyłeś)> tu przypadkiem..." }
   ]

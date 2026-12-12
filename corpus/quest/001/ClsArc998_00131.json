@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_SEQ_00", "hash": "25DC2CFC01293F49", "target": "Athelyna chce potwierdzić, że nadal chcesz wstąpić do Gildii Łuczników." },
     { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_SEQ_01", "hash": "A43E2F32F547E9CB", "target": "Athelyna odsyła cię do mistrzyni gildii, Luciane. Znajdziesz ją w sali na tyłach budynku." },
-    { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_SEQ_02", "hash": "5192A4D0F4910439", "target": "Luciane wyjaśnia, że łucznik musi umieć wypatrzyć słaby punkt wroga i wykorzystać okazję do strzału. Dlatego w gildii ćwiczy się uważną obserwację. Wyposaż się w podarowany przez Luciane Weathered Shortbow i porozmawiaj z nią ponownie, by przystąpić do pierwszej próby." },
+    { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_SEQ_02", "hash": "5192A4D0F4910439", "target": "Luciane wyjaśnia, że łucznik musi umieć wypatrzyć słaby punkt wroga i wykorzystać okazję do strzału. Dlatego w gildii ćwiczy się uważną obserwację. Wyposaż się w podarowany przez Luciane sfatygowany krótki łuk i porozmawiaj z nią ponownie, by przystąpić do pierwszej próby." },
     { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_TODO_00", "hash": "3D86DB4E8DEBF8E2", "target": "Porozmawiać z Luciane, mistrzynią Gildii Łuczników" },
     { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_ATHELYNA_000_1", "hash": "1E80550D1550771F", "target": "Czy nadal chce <if(gnum4,pani,pan)> wstąpić do Gildii Łuczników?" },
     { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_ATHELYNA_000_2", "hash": "A6751D773429138C", "target": "Jeszcze trzeba się zastanowić? Dobrze, nie ma pośpiechu." },

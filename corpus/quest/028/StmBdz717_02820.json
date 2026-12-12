@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz717_02820#TEXT_STMBDZ717_02820_SEQ_00", "hash": "F4CE658907597F1E", "target": "M'linhbo jest w kropce." },
-    { "gameKey": "quest/028/StmBdz717_02820#TEXT_STMBDZ717_02820_TODO_00", "hash": "14CB9ADBDBF3BBD7", "target": "Pokonywać potwory Highland Dhara, aż pojawi się Gold Dust Dhara, a potem go pokonać" },
+    { "gameKey": "quest/028/StmBdz717_02820#TEXT_STMBDZ717_02820_TODO_00", "hash": "14CB9ADBDBF3BBD7", "target": "Pokonywać wyżynne dhary, aż pojawi się dhara ze złotego pyłu, a potem ją pokonać" },
     { "gameKey": "quest/028/StmBdz717_02820#TEXT_STMBDZ717_02820_TODO_01", "hash": "C65470A4C15150B1", "target": "Wrócić do M'linhbo" },
     { "gameKey": "quest/028/StmBdz717_02820#TEXT_STMBDZ717_02820_MLINHBO_000_001", "hash": "DE7A9FD56C62DEB5", "target": "No proszę! To <if(gnum4,pani walczyła,pan walczył)> w Castellum Velodyna? Nie mogłam oderwać wzroku. Pewnie <if(gnum4,pani,pan)> często to słyszy, ale właśnie kogoś takiego nam trzeba." },
     { "gameKey": "quest/028/StmBdz717_02820#TEXT_STMBDZ717_02820_MLINHBO_000_002", "hash": "0AC7B6DB4A831282", "target": "Na południu zaczęły się pojawiać dhary. Dają nam nieźle w kość." },

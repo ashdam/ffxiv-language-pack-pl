@@ -51,13 +51,13 @@
     { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_A3_000_001", "hash": "C19D5869ADF9DBB8", "target": "Pokręcić głową." },
     { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_A3_000_002", "hash": "6BD5EF10FAD96704", "target": "Porozumiewawczo mrugnąć." },
     { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_A3_000_003", "hash": "5AF7FD31044FF157", "target": "Nic." },
-    { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_BULUGAN_000_032", "hash": "1FEC5DDD4FB42E56", "target": "Wybacz, szukam Adarkima o imieniu Adkiragh. Podobno prowadzi gospodę Pod Ścianą." },
+    { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_BULUGAN_000_032", "hash": "1FEC5DDD4FB42E56", "target": "Wybacz, szukam mężczyzny z plemienia Adarkim o imieniu Adkiragh. Podobno prowadzi gospodę Pod Ścianą." },
     { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_MIDNIGHTDEW_000_033", "hash": "3D94DDDE999728DF", "target": "Adar… kim? Nic mi to nie mówi, ale Adkiragha znam. Wszyscy go tu znają." },
     { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_MIDNIGHTDEW_000_034", "hash": "A68821F1399D1696", "target": "Ubiera się, jak się ubiera, ale kiedy po ciężkim dniu wracamy z poszukiwań, zawsze czeka na nas z ciepłym posiłkiem. I można mu się wyżalić, choćbyśmy mieli mówić do zdarcia gardła." },
     { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_MIDNIGHTDEW_000_035", "hash": "79C7D895D83A2548", "target": "Każdy łowca ci powie: bez niego i jego gospody Idyllshire nie byłoby takie samo. Takiego Adkiragha znam. O żadnym Adar-cośtam nic nie wiem." },
     { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_BULUGAN_000_036", "hash": "6BCAE17C46A67AE0", "target": "Hm..." },
     { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_BULUGAN_000_037", "hash": "C64FE50769606311", "target": "Widzę, że trzymasz stronę mojego brata, <if(gnum4,przyjaciółko,przyjacielu)>. Nie jestem ślepy. Adkiragh zawsze umiał zjednywać sobie ludzi. Za młodu chciałem być taki jak on." },
-    { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_BULUGAN_000_038", "hash": "F606FA3CA01430F4", "target": "Wybacz, szukam Adarkima o imieniu Adkiragh. Podobno prowadzi gospodę Pod Ścianą." },
+    { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_BULUGAN_000_038", "hash": "F606FA3CA01430F4", "target": "Wybacz, szukam mężczyzny z plemienia Adarkim o imieniu Adkiragh. Podobno prowadzi gospodę Pod Ścianą." },
     { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_MIDNIGHTDEW_000_039", "hash": "A6BD9CE0E58A4C22", "target": "Adar… kim? Nic mi to nie mówi, ale Adkiragha znam. Wszyscy go tu znają." },
     { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_MIDNIGHTDEW_000_040", "hash": "7107689CD1771BC2", "target": "Ubiera się, jak się ubiera, ale kiedy po ciężkim dniu wracamy z poszukiwań, zawsze czeka na nas z ciepłym posiłkiem. I wysłucha wszystkich naszych plotek i żalów, choćbyśmy mieli mówić do zdarcia gardła." },
     { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_MIDNIGHTDEW_000_041", "hash": "4D7EDB23A516F586", "target": "Każdy łowca ci powie: bez niego i jego gospody Idyllshire nie byłoby takie samo. Takiego Adkiragha znam. O żadnym Adar-cośtam nic nie wiem." },
@@ -93,6 +93,6 @@
     { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_ADKIRAGH_000_083", "hash": "C5FAD6B62C883D59", "target": "Będzie z niego wspaniały chan. A kiedy nim zostanie, pojadę mu złożyć uszanowanie. Jedź ze mną. Pokażę ci, skąd pochodzę." },
     { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_ADKIRAGH_100_083", "hash": "11C32F5C3C2F0DB3", "target": "Ale teraz mój dom jest tutaj. I wreszcie mogę się tu na dobre urządzić, bez obaw." },
     { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_ADKIRAGH_000_084", "hash": "DC47E50714F698F4", "target": "Ale dość gadania! Mamy gospodę do prowadzenia!" },
-    { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_ADKIRAGH_000_085", "hash": "842CD531C001DA68", "target": "Dzięki twoim dostawom już prawie wychodzimy na swoje. Chyba pora pomyśleć o nowych meblach. Ruszaj, <if(gnum4,przyjaciółko,przyjacielu)>, i dostarcz nam Hard Place Decorative Furnishings!" }
+    { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_ADKIRAGH_000_085", "hash": "842CD531C001DA68", "target": "Dzięki twoim dostawom już prawie wychodzimy na swoje. Chyba pora pomyśleć o nowych meblach. Ruszaj, <if(gnum4,przyjaciółko,przyjacielu)>, i dostarcz nam ozdoby do gospody Pod Ścianą!" }
   ]
 }

@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/034/LucKze016_03450#TEXT_LUCKZE016_03450_SEQ_00", "hash": "F2ED516A8F167995", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Ersabel patrzy na ciebie wyczekująco. Chyba ma jakąś prośbę." },
-    { "gameKey": "quest/034/LucKze016_03450#TEXT_LUCKZE016_03450_TODO_00", "hash": "1D1C33BBF158D44F", "target": "Użyć mdło słodkiego nektaru we wskazanym miejscu i pokonać snapminta, żeby zebrać liście" },
+    { "gameKey": "quest/034/LucKze016_03450#TEXT_LUCKZE016_03450_TODO_00", "hash": "1D1C33BBF158D44F", "target": "Użyć mdło słodkiego nektaru we wskazanym miejscu i pokonać niecierpka miętowego, żeby zebrać liście" },
     { "gameKey": "quest/034/LucKze016_03450#TEXT_LUCKZE016_03450_TODO_01", "hash": "1EA3F5E6A592FEDE", "target": "Zanieść liście rośliny snapmint do Ersabel" },
     { "gameKey": "quest/034/LucKze016_03450#TEXT_LUCKZE016_03450_ERSABEL_000_001", "hash": "39493D5959B8BC06", "target": "Przepraszam, czy mogę prosić o pomoc w przygotowaniu <if([gnum11<12],<if([gnum11<4],posiłku,kolacji)>,<if([gnum11<17],kolacji,posiłku)>)>?" },
     { "gameKey": "quest/034/LucKze016_03450#TEXT_LUCKZE016_03450_ERSABEL_000_002", "hash": "B91004E8B3E71D18", "target": "Dziękuję! Brakuje mi dość osobliwego zioła, a sama raczej go nie zdobędę." },

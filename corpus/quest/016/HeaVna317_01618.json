@@ -5,10 +5,10 @@
     { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_SEQ_00", "hash": "21AC90923BD1ABCF", "target": "Alphinaud zastanawia się, jak odnaleźć Hraesvelgra." },
     { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_SEQ_01", "hash": "16171DB34EE5A55D", "target": "Alphinaud zastanawia się, jak odnaleźć Hraesvelgra, gdy Ysayle dostrzega moogle'a i aż woła ze zdziwienia. Spłoszony moogle ucieka, a wy ruszacie za nim. Może wie, gdzie szukać wielkiego wyrma. Zapytaj Alphinauda, czy znów go wypatrzył." },
     { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_SEQ_02", "hash": "B860C2751D41E2E5", "target": "Moogle wymyka się wam z oczu. Rozejrzyj się po okolicy. Może uda ci się wypatrzyć spłoszonego uciekiniera." },
-    { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_SEQ_03", "hash": "33CA386464433ED8", "target": "Rozglądasz się, ale po moogle'u ani śladu. Wróć do Alphinauda i powiedz mu, że nic nie udało ci się znaleźć." },
+    { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_SEQ_03", "hash": "33CA386464433ED8", "target": "Rozglądasz się, ale po mooglu ani śladu. Wróć do Alphinauda i powiedz mu, że nic nie udało ci się znaleźć." },
     { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_SEQ_04", "hash": "F0A2425E624E05CF", "target": "Kiedy mówisz Alphinaudowi, że po moogle'u ani śladu, zaczyna się zastanawiać, czy w ogóle coś widzieliście. A może moogle po prostu ukrył się za pomocą magii...?" },
     { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_TODO_00", "hash": "7D48A1232ED9ED36", "target": "Porozmawiać z Alphinaudem" },
-    { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_TODO_01", "hash": "96814C97F1E59E1E", "target": "Poszukać moogle'a we wskazanych miejscach" },
+    { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_TODO_01", "hash": "96814C97F1E59E1E", "target": "Poszukać moogla we wskazanych miejscach" },
     { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_TODO_02", "hash": "5A0D4D1C43554715", "target": "Zdać sprawę Alphinaudowi" },
     { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_ALPHINAUD_000_000", "hash": "A57B9E32A1580B92", "target": "Na szczyt już dotarliśmy. Tylko jak teraz znaleźć Hraesvelgra...?" },
     { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_ICEHEART_000_001", "hash": "A92B8F7202755C24", "target": "Cóż to za stworzenie...?" },
@@ -21,11 +21,11 @@
     { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_ALPHINAUD_000_010", "hash": "1A9B9C4AB308C8DB", "target": "Do licha, zniknął! <split(<string(gstr1)>, ,1)>, przeszukajmy większy kawałek okolicy." },
     { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_ESTINIEN_000_011", "hash": "6B3194A3D43D0E9B", "target": "Moogle, powiadasz? Nigdy takiego nie widziałem, ale mogę pomóc szukać..." },
     { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_ICEHEART_000_012", "hash": "757E8A6098548250", "target": "Dokąd mógł uciec!?" },
-    { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_ALPHINAUD_000_013", "hash": "F4407F7CBC659A96", "target": "<italic(1)>Widzieliśmy<italic(0)> moogle'a, prawda...?" },
-    { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_ESTINIEN_000_020", "hash": "13305A63D04F9655", "target": "Ani śladu tego twojego moogle'a. Może tylko coś ci się przywidziało? Wiatr poruszył którąś z tych dziwnych roślin i tyle..." },
-    { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_ICEHEART_000_030", "hash": "89B550F9CAC0C159", "target": "Słyszałam o moogle'ach, ale dopiero teraz widzę jednego na własne oczy. Urocze stworzenia, prawda?" },
+    { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_ALPHINAUD_000_013", "hash": "F4407F7CBC659A96", "target": "<italic(1)>Widzieliśmy<italic(0)> moogla, prawda...?" },
+    { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_ESTINIEN_000_020", "hash": "13305A63D04F9655", "target": "Ani śladu tego twojego moogla. Może tylko coś ci się przywidziało? Wiatr poruszył którąś z tych dziwnych roślin i tyle..." },
+    { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_ICEHEART_000_030", "hash": "89B550F9CAC0C159", "target": "Słyszałam o mooglach, ale dopiero teraz widzę jednego na własne oczy. Urocze stworzenia, prawda?" },
     { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_ICEHEART_000_031", "hash": "F2E77E51FA5F301B", "target": "Co... Czemu tak na mnie patrzysz? Nie wolno mi się zachwycić takim stworzeniem? Przecież nie mam serca z lodu..." },
-    { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_SYSTEM_000_040", "hash": "EA0B5D7825A5E76B", "target": "W okolicy nie ma śladu moogle'a..." },
+    { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_SYSTEM_000_040", "hash": "EA0B5D7825A5E76B", "target": "W okolicy nie ma śladu moogla..." },
     { "gameKey": "quest/016/HeaVna317_01618#TEXT_HEAVNA317_01618_ALPHINAUD_000_050", "hash": "D69A592AD9128D2B", "target": "Na pewno widziałem, jak moogle uciekał w tę stronę. Może ukrył się za pomocą magii...?" }
   ]
 }
