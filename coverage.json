@@ -1,9 +1,9 @@
 {
   "gameVersion": "2026.11.25.0000.0000",
-  "translated": 667595,
-  "total": 669139,
+  "translated": 865058,
+  "total": 866602,
   "percent": 99.8,
-  "chars": 58633025,
+  "chars": 63116792,
   "unresolved": 5785,
   "groups": [
     {
@@ -14,15 +14,15 @@
     },
     {
       "expansion": null,
-      "content": "Duties and field operations",
-      "translated": 23094,
-      "total": 23094
-    },
-    {
-      "expansion": null,
       "content": "Tutorials and guides",
       "translated": 3059,
       "total": 3059
+    },
+    {
+      "expansion": null,
+      "content": "Collections and customization",
+      "translated": 14848,
+      "total": 14848
     },
     {
       "expansion": null,
@@ -38,45 +38,39 @@
     },
     {
       "expansion": null,
-      "content": "Quests",
-      "translated": 34926,
-      "total": 34926
-    },
-    {
-      "expansion": null,
-      "content": "Character",
-      "translated": 14527,
-      "total": 14527
-    },
-    {
-      "expansion": null,
-      "content": "Items",
-      "translated": 36496,
-      "total": 36496
-    },
-    {
-      "expansion": null,
-      "content": "Collections and customization",
-      "translated": 14848,
-      "total": 14848
-    },
-    {
-      "expansion": null,
       "content": "Floating names",
       "translated": 110400,
       "total": 110400
     },
     {
       "expansion": null,
+      "content": "Items",
+      "translated": 188773,
+      "total": 188773
+    },
+    {
+      "expansion": null,
       "content": "Chat and system messages",
-      "translated": 12877,
-      "total": 12877
+      "translated": 12966,
+      "total": 12966
+    },
+    {
+      "expansion": null,
+      "content": "Quests",
+      "translated": 34926,
+      "total": 34926
     },
     {
       "expansion": null,
       "content": "Dialogue and world lore",
       "translated": 43194,
       "total": 43194
+    },
+    {
+      "expansion": null,
+      "content": "Duties and field operations",
+      "translated": 23094,
+      "total": 23094
     },
     {
       "expansion": null,
@@ -122,6 +116,12 @@
     },
     {
       "expansion": null,
+      "content": "Character",
+      "translated": 59624,
+      "total": 59624
+    },
+    {
+      "expansion": null,
       "content": "Internal UI catalogs",
       "translated": 742,
       "total": 2286
@@ -131,7 +131,7 @@
     {
       "expansion": null,
       "content": "No English to translate",
-      "translated": 532,
+      "translated": 569,
       "total": 12872
     },
     {
@@ -141,43 +141,7 @@
       "total": 895
     }
   ],
-  "inventoryExclusions": [
-    {
-      "expansion": null,
-      "content": "Item",
-      "translated": 0,
-      "total": 152277,
-      "wholeSheet": false
-    },
-    {
-      "expansion": null,
-      "content": "Action",
-      "translated": 0,
-      "total": 44412,
-      "wholeSheet": true
-    },
-    {
-      "expansion": null,
-      "content": "ActionTransient",
-      "translated": 0,
-      "total": 3,
-      "wholeSheet": false
-    },
-    {
-      "expansion": null,
-      "content": "Trait",
-      "translated": 0,
-      "total": 682,
-      "wholeSheet": true
-    },
-    {
-      "expansion": null,
-      "content": "TextCommand",
-      "translated": 0,
-      "total": 89,
-      "wholeSheet": false
-    }
-  ],
+  "inventoryExclusions": [],
   "tree": [
     {
       "id": "story",
@@ -25806,7 +25770,7 @@
         "pending": 0,
         "stale": 0,
         "excluded": 2222,
-        "excludedTranslated": 1,
+        "excludedTranslated": 38,
         "chars": 1368081,
         "percent": 100
       },
@@ -25864,7 +25828,7 @@
             "pending": 0,
             "stale": 0,
             "excluded": 64,
-            "excludedTranslated": 1,
+            "excludedTranslated": 38,
             "chars": 427739,
             "percent": 100
           },
@@ -25881,7 +25845,7 @@
                 "pending": 0,
                 "stale": 0,
                 "excluded": 64,
-                "excludedTranslated": 1,
+                "excludedTranslated": 38,
                 "chars": 427739,
                 "percent": 100
               },
@@ -26052,13 +26016,13 @@
       "value": null,
       "sheets": [],
       "counts": {
-        "total": 14527,
-        "translated": 14527,
+        "total": 59624,
+        "translated": 59624,
         "pending": 0,
         "stale": 0,
-        "excluded": 46347,
+        "excluded": 1250,
         "excludedTranslated": 102,
-        "chars": 2274640,
+        "chars": 2833680,
         "percent": 100
       },
       "children": [
@@ -26137,13 +26101,13 @@
             "petaction"
           ],
           "counts": {
-            "total": 3974,
-            "translated": 3974,
+            "total": 48389,
+            "translated": 48389,
             "pending": 0,
             "stale": 0,
-            "excluded": 45469,
+            "excluded": 1054,
             "excludedTranslated": 10,
-            "chars": 1699195,
+            "chars": 2245900,
             "percent": 100
           },
           "children": [
@@ -26154,14 +26118,14 @@
               "value": "Action",
               "sheets": [],
               "counts": {
-                "total": 0,
-                "translated": 0,
+                "total": 44412,
+                "translated": 44412,
                 "pending": 0,
                 "stale": 0,
-                "excluded": 45456,
+                "excluded": 1044,
                 "excludedTranslated": 1,
-                "chars": 0,
-                "percent": 0
+                "chars": 546699,
+                "percent": 100
               },
               "children": []
             },
@@ -26226,13 +26190,13 @@
               "value": "ActionTransient",
               "sheets": [],
               "counts": {
-                "total": 3394,
-                "translated": 3394,
+                "total": 3397,
+                "translated": 3397,
                 "pending": 0,
                 "stale": 0,
-                "excluded": 13,
+                "excluded": 10,
                 "excludedTranslated": 9,
-                "chars": 1574759,
+                "chars": 1574765,
                 "percent": 100
               },
               "children": []
@@ -26321,13 +26285,13 @@
             "traittransient"
           ],
           "counts": {
-            "total": 682,
-            "translated": 682,
+            "total": 1364,
+            "translated": 1364,
             "pending": 0,
             "stale": 0,
-            "excluded": 682,
+            "excluded": 0,
             "excludedTranslated": 0,
-            "chars": 169416,
+            "chars": 181751,
             "percent": 100
           },
           "children": [
@@ -26338,14 +26302,14 @@
               "value": "Trait",
               "sheets": [],
               "counts": {
-                "total": 0,
-                "translated": 0,
+                "total": 682,
+                "translated": 682,
                 "pending": 0,
                 "stale": 0,
-                "excluded": 682,
+                "excluded": 0,
                 "excludedTranslated": 0,
-                "chars": 0,
-                "percent": 0
+                "chars": 12335,
+                "percent": 100
               },
               "children": []
             },
@@ -27470,13 +27434,13 @@
       "value": null,
       "sheets": [],
       "counts": {
-        "total": 36496,
-        "translated": 36496,
+        "total": 188773,
+        "translated": 188773,
         "pending": 0,
         "stale": 0,
-        "excluded": 153016,
+        "excluded": 739,
         "excludedTranslated": 4,
-        "chars": 3380868,
+        "chars": 7304705,
         "percent": 100
       },
       "children": [
@@ -27498,13 +27462,13 @@
             "itemseries"
           ],
           "counts": {
-            "total": 36272,
-            "translated": 36272,
+            "total": 188549,
+            "translated": 188549,
             "pending": 0,
             "stale": 0,
-            "excluded": 153016,
+            "excluded": 739,
             "excludedTranslated": 4,
-            "chars": 3372364,
+            "chars": 7296201,
             "percent": 100
           },
           "children": [
@@ -27700,13 +27664,13 @@
               "value": "Item",
               "sheets": [],
               "counts": {
-                "total": 21187,
-                "translated": 21187,
+                "total": 173464,
+                "translated": 173464,
                 "pending": 0,
                 "stale": 0,
-                "excluded": 152984,
+                "excluded": 707,
                 "excludedTranslated": 0,
-                "chars": 2762653,
+                "chars": 6686490,
                 "percent": 100
               },
               "children": [
@@ -27717,13 +27681,13 @@
                   "value": "Airship Aftcastle",
                   "sheets": [],
                   "counts": {
-                    "total": 7,
-                    "translated": 7,
+                    "total": 28,
+                    "translated": 28,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 21,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 1026,
+                    "chars": 1537,
                     "percent": 100
                   },
                   "children": []
@@ -27735,13 +27699,13 @@
                   "value": "Airship Forecastle",
                   "sheets": [],
                   "counts": {
-                    "total": 7,
-                    "translated": 7,
+                    "total": 28,
+                    "translated": 28,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 21,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 898,
+                    "chars": 1430,
                     "percent": 100
                   },
                   "children": []
@@ -27753,13 +27717,13 @@
                   "value": "Airship Hull",
                   "sheets": [],
                   "counts": {
-                    "total": 7,
-                    "translated": 7,
+                    "total": 28,
+                    "translated": 28,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 21,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 582,
+                    "chars": 988,
                     "percent": 100
                   },
                   "children": []
@@ -27771,13 +27735,13 @@
                   "value": "Airship Rigging",
                   "sheets": [],
                   "counts": {
-                    "total": 7,
-                    "translated": 7,
+                    "total": 28,
+                    "translated": 28,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 21,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 960,
+                    "chars": 1534,
                     "percent": 100
                   },
                   "children": []
@@ -27789,13 +27753,13 @@
                   "value": "Alchemist's Primary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 33,
-                    "translated": 33,
+                    "total": 381,
+                    "translated": 381,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 360,
+                    "excluded": 12,
                     "excludedTranslated": 0,
-                    "chars": 9843,
+                    "chars": 17160,
                     "percent": 100
                   },
                   "children": []
@@ -27807,14 +27771,14 @@
                   "value": "Alchemist's Secondary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 0,
-                    "translated": 0,
+                    "total": 159,
+                    "translated": 159,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 159,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 0,
-                    "percent": 0
+                    "chars": 2840,
+                    "percent": 100
                   },
                   "children": []
                 },
@@ -27825,13 +27789,13 @@
                   "value": "Arcanist's Grimoire",
                   "sheets": [],
                   "counts": {
-                    "total": 50,
-                    "translated": 50,
+                    "total": 1214,
+                    "translated": 1214,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1199,
+                    "excluded": 35,
                     "excludedTranslated": 0,
-                    "chars": 1040,
+                    "chars": 29181,
                     "percent": 100
                   },
                   "children": []
@@ -27843,13 +27807,13 @@
                   "value": "Archer's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 54,
-                    "translated": 54,
+                    "total": 1290,
+                    "translated": 1290,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1271,
+                    "excluded": 35,
                     "excludedTranslated": 0,
-                    "chars": 1078,
+                    "chars": 25578,
                     "percent": 100
                   },
                   "children": []
@@ -27861,13 +27825,13 @@
                   "value": "Armorer's Primary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 33,
-                    "translated": 33,
+                    "total": 381,
+                    "translated": 381,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 360,
+                    "excluded": 12,
                     "excludedTranslated": 0,
-                    "chars": 9843,
+                    "chars": 19197,
                     "percent": 100
                   },
                   "children": []
@@ -27879,14 +27843,14 @@
                   "value": "Armorer's Secondary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 0,
-                    "translated": 0,
+                    "total": 156,
+                    "translated": 156,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 156,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 0,
-                    "percent": 0
+                    "chars": 3622,
+                    "percent": 100
                   },
                   "children": []
                 },
@@ -27897,13 +27861,13 @@
                   "value": "Astrologian's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 39,
-                    "translated": 39,
+                    "total": 1077,
+                    "translated": 1077,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1064,
+                    "excluded": 26,
                     "excludedTranslated": 0,
-                    "chars": 679,
+                    "chars": 23136,
                     "percent": 100
                   },
                   "children": []
@@ -27915,14 +27879,14 @@
                   "value": "Beastmaster's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 0,
-                    "translated": 0,
+                    "total": 42,
+                    "translated": 42,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 42,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 0,
-                    "percent": 0
+                    "chars": 917,
+                    "percent": 100
                   },
                   "children": []
                 },
@@ -27933,13 +27897,13 @@
                   "value": "Blacksmith's Primary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 33,
-                    "translated": 33,
+                    "total": 384,
+                    "translated": 384,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 363,
+                    "excluded": 12,
                     "excludedTranslated": 0,
-                    "chars": 9843,
+                    "chars": 19858,
                     "percent": 100
                   },
                   "children": []
@@ -27951,14 +27915,14 @@
                   "value": "Blacksmith's Secondary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 0,
-                    "translated": 0,
+                    "total": 156,
+                    "translated": 156,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 156,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 0,
-                    "percent": 0
+                    "chars": 2470,
+                    "percent": 100
                   },
                   "children": []
                 },
@@ -27969,14 +27933,14 @@
                   "value": "Blue Mage's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 0,
-                    "translated": 0,
+                    "total": 30,
+                    "translated": 30,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 30,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 0,
-                    "percent": 0
+                    "chars": 468,
+                    "percent": 100
                   },
                   "children": []
                 },
@@ -27987,13 +27951,13 @@
                   "value": "Body",
                   "sheets": [],
                   "counts": {
-                    "total": 373,
-                    "translated": 373,
+                    "total": 10387,
+                    "translated": 10387,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 10015,
+                    "excluded": 1,
                     "excludedTranslated": 0,
-                    "chars": 8250,
+                    "chars": 268878,
                     "percent": 100
                   },
                   "children": []
@@ -28005,13 +27969,13 @@
                   "value": "Bone",
                   "sheets": [],
                   "counts": {
-                    "total": 68,
-                    "translated": 68,
+                    "total": 272,
+                    "translated": 272,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 204,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 5769,
+                    "chars": 8893,
                     "percent": 100
                   },
                   "children": []
@@ -28023,13 +27987,13 @@
                   "value": "Botanist's Primary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 33,
-                    "translated": 33,
+                    "total": 378,
+                    "translated": 378,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 357,
+                    "excluded": 12,
                     "excludedTranslated": 0,
-                    "chars": 8721,
+                    "chars": 15869,
                     "percent": 100
                   },
                   "children": []
@@ -28041,14 +28005,14 @@
                   "value": "Botanist's Secondary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 0,
-                    "translated": 0,
+                    "total": 159,
+                    "translated": 159,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 159,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 0,
-                    "percent": 0
+                    "chars": 3134,
+                    "percent": 100
                   },
                   "children": []
                 },
@@ -28059,13 +28023,13 @@
                   "value": "Bracelets",
                   "sheets": [],
                   "counts": {
-                    "total": 7,
-                    "translated": 7,
+                    "total": 3742,
+                    "translated": 3742,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 3735,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 1192,
+                    "chars": 116085,
                     "percent": 100
                   },
                   "children": []
@@ -28077,13 +28041,13 @@
                   "value": "Carpenter's Primary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 33,
-                    "translated": 33,
+                    "total": 381,
+                    "translated": 381,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 360,
+                    "excluded": 12,
                     "excludedTranslated": 0,
-                    "chars": 9843,
+                    "chars": 16113,
                     "percent": 100
                   },
                   "children": []
@@ -28095,14 +28059,14 @@
                   "value": "Carpenter's Secondary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 0,
-                    "translated": 0,
+                    "total": 159,
+                    "translated": 159,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 159,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 0,
-                    "percent": 0
+                    "chars": 3572,
+                    "percent": 100
                   },
                   "children": []
                 },
@@ -28113,13 +28077,13 @@
                   "value": "Catalyst",
                   "sheets": [],
                   "counts": {
-                    "total": 54,
-                    "translated": 54,
+                    "total": 216,
+                    "translated": 216,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 162,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 11739,
+                    "chars": 16680,
                     "percent": 100
                   },
                   "children": []
@@ -28131,13 +28095,13 @@
                   "value": "Ceiling Light",
                   "sheets": [],
                   "counts": {
-                    "total": 57,
-                    "translated": 57,
+                    "total": 228,
+                    "translated": 228,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 171,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 4911,
+                    "chars": 8526,
                     "percent": 100
                   },
                   "children": []
@@ -28149,13 +28113,13 @@
                   "value": "Cloth",
                   "sheets": [],
                   "counts": {
-                    "total": 300,
-                    "translated": 300,
+                    "total": 1200,
+                    "translated": 1200,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 900,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 31975,
+                    "chars": 51430,
                     "percent": 100
                   },
                   "children": []
@@ -28167,13 +28131,13 @@
                   "value": "Construction Permit",
                   "sheets": [],
                   "counts": {
-                    "total": 45,
-                    "translated": 45,
+                    "total": 180,
+                    "translated": 180,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 135,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 6438,
+                    "chars": 10506,
                     "percent": 100
                   },
                   "children": []
@@ -28203,13 +28167,13 @@
                   "value": "Culinarian's Primary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 33,
-                    "translated": 33,
+                    "total": 381,
+                    "translated": 381,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 360,
+                    "excluded": 12,
                     "excludedTranslated": 0,
-                    "chars": 9843,
+                    "chars": 17027,
                     "percent": 100
                   },
                   "children": []
@@ -28221,13 +28185,13 @@
                   "value": "Culinarian's Secondary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 1,
-                    "translated": 1,
+                    "total": 166,
+                    "translated": 166,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 165,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 22,
+                    "chars": 4223,
                     "percent": 100
                   },
                   "children": []
@@ -28239,13 +28203,13 @@
                   "value": "Currency",
                   "sheets": [],
                   "counts": {
-                    "total": 10,
-                    "translated": 10,
+                    "total": 148,
+                    "translated": 148,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 140,
+                    "excluded": 2,
                     "excludedTranslated": 0,
-                    "chars": 1587,
+                    "chars": 3797,
                     "percent": 100
                   },
                   "children": []
@@ -28257,13 +28221,13 @@
                   "value": "Dancer's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 18,
-                    "translated": 18,
+                    "total": 558,
+                    "translated": 558,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 554,
+                    "excluded": 14,
                     "excludedTranslated": 0,
-                    "chars": 372,
+                    "chars": 15047,
                     "percent": 100
                   },
                   "children": []
@@ -28275,13 +28239,13 @@
                   "value": "Dark Knight's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 40,
-                    "translated": 40,
+                    "total": 1102,
+                    "translated": 1102,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1088,
+                    "excluded": 26,
                     "excludedTranslated": 0,
-                    "chars": 754,
+                    "chars": 23553,
                     "percent": 100
                   },
                   "children": []
@@ -28293,13 +28257,13 @@
                   "value": "Demimateria",
                   "sheets": [],
                   "counts": {
-                    "total": 16,
-                    "translated": 16,
+                    "total": 64,
+                    "translated": 64,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 48,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 2162,
+                    "chars": 3237,
                     "percent": 100
                   },
                   "children": []
@@ -28311,13 +28275,13 @@
                   "value": "Door",
                   "sheets": [],
                   "counts": {
-                    "total": 15,
-                    "translated": 15,
+                    "total": 60,
+                    "translated": 60,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 45,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 666,
+                    "chars": 1563,
                     "percent": 100
                   },
                   "children": []
@@ -28329,13 +28293,13 @@
                   "value": "Dye",
                   "sheets": [],
                   "counts": {
-                    "total": 162,
-                    "translated": 162,
+                    "total": 648,
+                    "translated": 648,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 486,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 31452,
+                    "chars": 42601,
                     "percent": 100
                   },
                   "children": []
@@ -28347,13 +28311,13 @@
                   "value": "Earrings",
                   "sheets": [],
                   "counts": {
-                    "total": 11,
-                    "translated": 11,
+                    "total": 3962,
+                    "translated": 3962,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 3957,
+                    "excluded": 6,
                     "excludedTranslated": 0,
-                    "chars": 913,
+                    "chars": 126048,
                     "percent": 100
                   },
                   "children": []
@@ -28365,13 +28329,13 @@
                   "value": "Exterior Wall",
                   "sheets": [],
                   "counts": {
-                    "total": 102,
-                    "translated": 102,
+                    "total": 408,
+                    "translated": 408,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 306,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 12535,
+                    "chars": 21031,
                     "percent": 100
                   },
                   "children": []
@@ -28383,13 +28347,13 @@
                   "value": "Exterior Wall Decoration",
                   "sheets": [],
                   "counts": {
-                    "total": 15,
-                    "translated": 15,
+                    "total": 60,
+                    "translated": 60,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 45,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 967,
+                    "chars": 1852,
                     "percent": 100
                   },
                   "children": []
@@ -28401,13 +28365,13 @@
                   "value": "Feet",
                   "sheets": [],
                   "counts": {
-                    "total": 198,
-                    "translated": 198,
+                    "total": 8874,
+                    "translated": 8874,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 8677,
+                    "excluded": 1,
                     "excludedTranslated": 0,
-                    "chars": 3938,
+                    "chars": 282300,
                     "percent": 100
                   },
                   "children": []
@@ -28419,13 +28383,13 @@
                   "value": "Fence",
                   "sheets": [],
                   "counts": {
-                    "total": 18,
-                    "translated": 18,
+                    "total": 72,
+                    "translated": 72,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 54,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 1628,
+                    "chars": 2630,
                     "percent": 100
                   },
                   "children": []
@@ -28437,13 +28401,13 @@
                   "value": "Fisher's Primary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 34,
-                    "translated": 34,
+                    "total": 382,
+                    "translated": 382,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 360,
+                    "excluded": 12,
                     "excludedTranslated": 0,
-                    "chars": 9927,
+                    "chars": 18122,
                     "percent": 100
                   },
                   "children": []
@@ -28455,14 +28419,14 @@
                   "value": "Fisher's Secondary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 0,
-                    "translated": 0,
+                    "total": 3,
+                    "translated": 3,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 3,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 0,
-                    "percent": 0
+                    "chars": 49,
+                    "percent": 100
                   },
                   "children": []
                 },
@@ -28473,13 +28437,13 @@
                   "value": "Fishing Tackle",
                   "sheets": [],
                   "counts": {
-                    "total": 114,
-                    "translated": 114,
+                    "total": 669,
+                    "translated": 669,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 555,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 13647,
+                    "chars": 21748,
                     "percent": 100
                   },
                   "children": []
@@ -28491,13 +28455,13 @@
                   "value": "Flooring",
                   "sheets": [],
                   "counts": {
-                    "total": 57,
-                    "translated": 57,
+                    "total": 228,
+                    "translated": 228,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 171,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 3876,
+                    "chars": 7816,
                     "percent": 100
                   },
                   "children": []
@@ -28509,13 +28473,13 @@
                   "value": "Furnishing",
                   "sheets": [],
                   "counts": {
-                    "total": 444,
-                    "translated": 444,
+                    "total": 1776,
+                    "translated": 1776,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1332,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 40089,
+                    "chars": 64104,
                     "percent": 100
                   },
                   "children": []
@@ -28527,13 +28491,13 @@
                   "value": "Gardening",
                   "sheets": [],
                   "counts": {
-                    "total": 122,
-                    "translated": 122,
+                    "total": 488,
+                    "translated": 488,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 366,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 10495,
+                    "chars": 18480,
                     "percent": 100
                   },
                   "children": []
@@ -28545,13 +28509,13 @@
                   "value": "Gladiator's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 52,
-                    "translated": 52,
+                    "total": 1351,
+                    "translated": 1351,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1334,
+                    "excluded": 35,
                     "excludedTranslated": 0,
-                    "chars": 1094,
+                    "chars": 26710,
                     "percent": 100
                   },
                   "children": []
@@ -28563,13 +28527,13 @@
                   "value": "Goldsmith's Primary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 33,
-                    "translated": 33,
+                    "total": 381,
+                    "translated": 381,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 360,
+                    "excluded": 12,
                     "excludedTranslated": 0,
-                    "chars": 9843,
+                    "chars": 18159,
                     "percent": 100
                   },
                   "children": []
@@ -28581,14 +28545,14 @@
                   "value": "Goldsmith's Secondary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 0,
-                    "translated": 0,
+                    "total": 156,
+                    "translated": 156,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 156,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 0,
-                    "percent": 0
+                    "chars": 3943,
+                    "percent": 100
                   },
                   "children": []
                 },
@@ -28599,13 +28563,13 @@
                   "value": "Gunbreaker's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 18,
-                    "translated": 18,
+                    "total": 561,
+                    "translated": 561,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 557,
+                    "excluded": 14,
                     "excludedTranslated": 0,
-                    "chars": 372,
+                    "chars": 12329,
                     "percent": 100
                   },
                   "children": []
@@ -28617,13 +28581,13 @@
                   "value": "Hands",
                   "sheets": [],
                   "counts": {
-                    "total": 183,
-                    "translated": 183,
+                    "total": 8397,
+                    "translated": 8397,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 8215,
+                    "excluded": 1,
                     "excludedTranslated": 0,
-                    "chars": 3670,
+                    "chars": 279343,
                     "percent": 100
                   },
                   "children": []
@@ -28635,13 +28599,13 @@
                   "value": "Head",
                   "sheets": [],
                   "counts": {
-                    "total": 164,
-                    "translated": 164,
+                    "total": 9914,
+                    "translated": 9914,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 9762,
+                    "excluded": 12,
                     "excludedTranslated": 0,
-                    "chars": 4108,
+                    "chars": 251752,
                     "percent": 100
                   },
                   "children": []
@@ -28653,13 +28617,13 @@
                   "value": "Ingredient",
                   "sheets": [],
                   "counts": {
-                    "total": 421,
-                    "translated": 421,
+                    "total": 1684,
+                    "translated": 1684,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1263,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 52699,
+                    "chars": 75392,
                     "percent": 100
                   },
                   "children": []
@@ -28671,13 +28635,13 @@
                   "value": "Interior Wall",
                   "sheets": [],
                   "counts": {
-                    "total": 66,
-                    "translated": 66,
+                    "total": 264,
+                    "translated": 264,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 198,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 5235,
+                    "chars": 9866,
                     "percent": 100
                   },
                   "children": []
@@ -28689,13 +28653,13 @@
                   "value": "Lancer's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 53,
-                    "translated": 53,
+                    "total": 1319,
+                    "translated": 1319,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1301,
+                    "excluded": 35,
                     "excludedTranslated": 0,
-                    "chars": 1151,
+                    "chars": 24890,
                     "percent": 100
                   },
                   "children": []
@@ -28707,13 +28671,13 @@
                   "value": "Leather",
                   "sheets": [],
                   "counts": {
-                    "total": 173,
-                    "translated": 173,
+                    "total": 692,
+                    "translated": 692,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 519,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 9397,
+                    "chars": 19468,
                     "percent": 100
                   },
                   "children": []
@@ -28725,13 +28689,13 @@
                   "value": "Leatherworker's Primary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 33,
-                    "translated": 33,
+                    "total": 381,
+                    "translated": 381,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 360,
+                    "excluded": 12,
                     "excludedTranslated": 0,
-                    "chars": 9843,
+                    "chars": 17980,
                     "percent": 100
                   },
                   "children": []
@@ -28743,14 +28707,14 @@
                   "value": "Leatherworker's Secondary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 0,
-                    "translated": 0,
+                    "total": 159,
+                    "translated": 159,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 159,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 0,
-                    "percent": 0
+                    "chars": 2333,
+                    "percent": 100
                   },
                   "children": []
                 },
@@ -28761,13 +28725,13 @@
                   "value": "Legs",
                   "sheets": [],
                   "counts": {
-                    "total": 227,
-                    "translated": 227,
+                    "total": 8915,
+                    "translated": 8915,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 8688,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 4264,
+                    "chars": 274395,
                     "percent": 100
                   },
                   "children": []
@@ -28779,13 +28743,13 @@
                   "value": "Lumber",
                   "sheets": [],
                   "counts": {
-                    "total": 251,
-                    "translated": 251,
+                    "total": 1004,
+                    "translated": 1004,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 753,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 22755,
+                    "chars": 38162,
                     "percent": 100
                   },
                   "children": []
@@ -28797,13 +28761,13 @@
                   "value": "Machinist's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 39,
-                    "translated": 39,
+                    "total": 1080,
+                    "translated": 1080,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1067,
+                    "excluded": 26,
                     "excludedTranslated": 0,
-                    "chars": 679,
+                    "chars": 22783,
                     "percent": 100
                   },
                   "children": []
@@ -28815,13 +28779,13 @@
                   "value": "Marauder's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 53,
-                    "translated": 53,
+                    "total": 1304,
+                    "translated": 1304,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1286,
+                    "excluded": 35,
                     "excludedTranslated": 0,
-                    "chars": 1126,
+                    "chars": 24931,
                     "percent": 100
                   },
                   "children": []
@@ -28833,13 +28797,13 @@
                   "value": "Materia",
                   "sheets": [],
                   "counts": {
-                    "total": 122,
-                    "translated": 122,
+                    "total": 821,
+                    "translated": 821,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 699,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 11998,
+                    "chars": 27760,
                     "percent": 100
                   },
                   "children": []
@@ -28851,13 +28815,13 @@
                   "value": "Meal",
                   "sheets": [],
                   "counts": {
-                    "total": 441,
-                    "translated": 441,
+                    "total": 1764,
+                    "translated": 1764,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1323,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 151854,
+                    "chars": 176958,
                     "percent": 100
                   },
                   "children": []
@@ -28869,13 +28833,13 @@
                   "value": "Medicine",
                   "sheets": [],
                   "counts": {
-                    "total": 212,
-                    "translated": 212,
+                    "total": 848,
+                    "translated": 848,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 636,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 40786,
+                    "chars": 56287,
                     "percent": 100
                   },
                   "children": []
@@ -28887,13 +28851,13 @@
                   "value": "Metal",
                   "sheets": [],
                   "counts": {
-                    "total": 192,
-                    "translated": 192,
+                    "total": 768,
+                    "translated": 768,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 576,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 11025,
+                    "chars": 21912,
                     "percent": 100
                   },
                   "children": []
@@ -28905,13 +28869,13 @@
                   "value": "Miner's Primary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 33,
-                    "translated": 33,
+                    "total": 378,
+                    "translated": 378,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 357,
+                    "excluded": 12,
                     "excludedTranslated": 0,
-                    "chars": 8721,
+                    "chars": 15884,
                     "percent": 100
                   },
                   "children": []
@@ -28923,14 +28887,14 @@
                   "value": "Miner's Secondary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 0,
-                    "translated": 0,
+                    "total": 159,
+                    "translated": 159,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 159,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 0,
-                    "percent": 0
+                    "chars": 3671,
+                    "percent": 100
                   },
                   "children": []
                 },
@@ -28941,13 +28905,13 @@
                   "value": "Minion",
                   "sheets": [],
                   "counts": {
-                    "total": 583,
-                    "translated": 583,
+                    "total": 2336,
+                    "translated": 2336,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1753,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 69594,
+                    "chars": 93622,
                     "percent": 100
                   },
                   "children": []
@@ -28959,13 +28923,13 @@
                   "value": "Miscellany",
                   "sheets": [],
                   "counts": {
-                    "total": 3931,
-                    "translated": 3931,
+                    "total": 15732,
+                    "translated": 15732,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 11801,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 633294,
+                    "chars": 1005106,
                     "percent": 100
                   },
                   "children": []
@@ -28977,13 +28941,13 @@
                   "value": "Necklace",
                   "sheets": [],
                   "counts": {
-                    "total": 1,
-                    "translated": 1,
+                    "total": 3748,
+                    "translated": 3748,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 3748,
+                    "excluded": 1,
                     "excludedTranslated": 0,
-                    "chars": 46,
+                    "chars": 103336,
                     "percent": 100
                   },
                   "children": []
@@ -28995,14 +28959,14 @@
                   "value": "One-handed Conjurer's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 0,
-                    "translated": 0,
+                    "total": 195,
+                    "translated": 195,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 195,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 0,
-                    "percent": 0
+                    "chars": 4102,
+                    "percent": 100
                   },
                   "children": []
                 },
@@ -29013,14 +28977,14 @@
                   "value": "One-handed Thaumaturge's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 0,
-                    "translated": 0,
+                    "total": 207,
+                    "translated": 207,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 207,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 0,
-                    "percent": 0
+                    "chars": 3845,
+                    "percent": 100
                   },
                   "children": []
                 },
@@ -29031,13 +28995,13 @@
                   "value": "Orchestrion Roll",
                   "sheets": [],
                   "counts": {
-                    "total": 964,
-                    "translated": 964,
+                    "total": 3856,
+                    "translated": 3856,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 2892,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 90604,
+                    "chars": 235531,
                     "percent": 100
                   },
                   "children": []
@@ -29049,13 +29013,13 @@
                   "value": "Other",
                   "sheets": [],
                   "counts": {
-                    "total": 1885,
-                    "translated": 1885,
+                    "total": 11071,
+                    "translated": 11071,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 9186,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 252644,
+                    "chars": 479798,
                     "percent": 100
                   },
                   "children": []
@@ -29067,13 +29031,13 @@
                   "value": "Outdoor Furnishing",
                   "sheets": [],
                   "counts": {
-                    "total": 378,
-                    "translated": 378,
+                    "total": 1512,
+                    "translated": 1512,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1134,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 42003,
+                    "chars": 63385,
                     "percent": 100
                   },
                   "children": []
@@ -29085,14 +29049,14 @@
                   "value": "Outfits",
                   "sheets": [],
                   "counts": {
-                    "total": 0,
-                    "translated": 0,
+                    "total": 3264,
+                    "translated": 3264,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 3264,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 0,
-                    "percent": 0
+                    "chars": 75564,
+                    "percent": 100
                   },
                   "children": []
                 },
@@ -29103,13 +29067,13 @@
                   "value": "Painting",
                   "sheets": [],
                   "counts": {
-                    "total": 364,
-                    "translated": 364,
+                    "total": 1456,
+                    "translated": 1456,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1092,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 28770,
+                    "chars": 58002,
                     "percent": 100
                   },
                   "children": []
@@ -29121,13 +29085,13 @@
                   "value": "Part",
                   "sheets": [],
                   "counts": {
-                    "total": 109,
-                    "translated": 109,
+                    "total": 436,
+                    "translated": 436,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 327,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 9262,
+                    "chars": 17067,
                     "percent": 100
                   },
                   "children": []
@@ -29139,13 +29103,13 @@
                   "value": "Pictomancer's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 7,
-                    "translated": 7,
+                    "total": 238,
+                    "translated": 238,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 236,
+                    "excluded": 5,
                     "excludedTranslated": 0,
-                    "chars": 130,
+                    "chars": 5898,
                     "percent": 100
                   },
                   "children": []
@@ -29157,13 +29121,13 @@
                   "value": "Placard",
                   "sheets": [],
                   "counts": {
-                    "total": 15,
-                    "translated": 15,
+                    "total": 60,
+                    "translated": 60,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 45,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 923,
+                    "chars": 1754,
                     "percent": 100
                   },
                   "children": []
@@ -29175,13 +29139,13 @@
                   "value": "Pugilist's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 90,
-                    "translated": 90,
+                    "total": 1338,
+                    "translated": 1338,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1277,
+                    "excluded": 29,
                     "excludedTranslated": 0,
-                    "chars": 5731,
+                    "chars": 37006,
                     "percent": 100
                   },
                   "children": []
@@ -29193,13 +29157,13 @@
                   "value": "Reagent",
                   "sheets": [],
                   "counts": {
-                    "total": 831,
-                    "translated": 831,
+                    "total": 3324,
+                    "translated": 3324,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 2493,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 123592,
+                    "chars": 185208,
                     "percent": 100
                   },
                   "children": []
@@ -29211,13 +29175,13 @@
                   "value": "Reaper's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 12,
-                    "translated": 12,
+                    "total": 393,
+                    "translated": 393,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 390,
+                    "excluded": 9,
                     "excludedTranslated": 0,
-                    "chars": 273,
+                    "chars": 9110,
                     "percent": 100
                   },
                   "children": []
@@ -29229,13 +29193,13 @@
                   "value": "Red Mage's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 33,
-                    "translated": 33,
+                    "total": 861,
+                    "translated": 861,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 847,
+                    "excluded": 19,
                     "excludedTranslated": 0,
-                    "chars": 552,
+                    "chars": 16387,
                     "percent": 100
                   },
                   "children": []
@@ -29247,13 +29211,13 @@
                   "value": "Ring",
                   "sheets": [],
                   "counts": {
-                    "total": 4,
-                    "translated": 4,
+                    "total": 3886,
+                    "translated": 3886,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 3882,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 272,
+                    "chars": 95981,
                     "percent": 100
                   },
                   "children": []
@@ -29265,13 +29229,13 @@
                   "value": "Rogue's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 47,
-                    "translated": 47,
+                    "total": 1214,
+                    "translated": 1214,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1203,
+                    "excluded": 36,
                     "excludedTranslated": 0,
-                    "chars": 982,
+                    "chars": 30345,
                     "percent": 100
                   },
                   "children": []
@@ -29283,13 +29247,13 @@
                   "value": "Roof",
                   "sheets": [],
                   "counts": {
-                    "total": 45,
-                    "translated": 45,
+                    "total": 180,
+                    "translated": 180,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 135,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 3077,
+                    "chars": 6920,
                     "percent": 100
                   },
                   "children": []
@@ -29301,13 +29265,13 @@
                   "value": "Roof Decoration",
                   "sheets": [],
                   "counts": {
-                    "total": 15,
-                    "translated": 15,
+                    "total": 60,
+                    "translated": 60,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 45,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 981,
+                    "chars": 1995,
                     "percent": 100
                   },
                   "children": []
@@ -29319,13 +29283,13 @@
                   "value": "Rug",
                   "sheets": [],
                   "counts": {
-                    "total": 52,
-                    "translated": 52,
+                    "total": 208,
+                    "translated": 208,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 156,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 3941,
+                    "chars": 6355,
                     "percent": 100
                   },
                   "children": []
@@ -29337,13 +29301,13 @@
                   "value": "Sage's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 12,
-                    "translated": 12,
+                    "total": 381,
+                    "translated": 381,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 378,
+                    "excluded": 9,
                     "excludedTranslated": 0,
-                    "chars": 273,
+                    "chars": 10457,
                     "percent": 100
                   },
                   "children": []
@@ -29355,13 +29319,13 @@
                   "value": "Samurai's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 33,
-                    "translated": 33,
+                    "total": 864,
+                    "translated": 864,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 850,
+                    "excluded": 19,
                     "excludedTranslated": 0,
-                    "chars": 552,
+                    "chars": 17604,
                     "percent": 100
                   },
                   "children": []
@@ -29373,13 +29337,13 @@
                   "value": "Scholar's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 50,
-                    "translated": 50,
+                    "total": 1058,
+                    "translated": 1058,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1043,
+                    "excluded": 35,
                     "excludedTranslated": 0,
-                    "chars": 1083,
+                    "chars": 25207,
                     "percent": 100
                   },
                   "children": []
@@ -29391,13 +29355,13 @@
                   "value": "Seafood",
                   "sheets": [],
                   "counts": {
-                    "total": 2082,
-                    "translated": 2082,
+                    "total": 10542,
+                    "translated": 10542,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 8460,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 355352,
+                    "chars": 480440,
                     "percent": 100
                   },
                   "children": []
@@ -29409,13 +29373,13 @@
                   "value": "Seasonal Miscellany",
                   "sheets": [],
                   "counts": {
-                    "total": 197,
-                    "translated": 197,
+                    "total": 788,
+                    "translated": 788,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 591,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 23355,
+                    "chars": 40514,
                     "percent": 100
                   },
                   "children": []
@@ -29427,13 +29391,13 @@
                   "value": "Shield",
                   "sheets": [],
                   "counts": {
-                    "total": 50,
-                    "translated": 50,
+                    "total": 1409,
+                    "translated": 1409,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1393,
+                    "excluded": 34,
                     "excludedTranslated": 0,
-                    "chars": 1022,
+                    "chars": 28704,
                     "percent": 100
                   },
                   "children": []
@@ -29445,13 +29409,13 @@
                   "value": "Soul Crystal",
                   "sheets": [],
                   "counts": {
-                    "total": 31,
-                    "translated": 31,
+                    "total": 124,
+                    "translated": 124,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 93,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 3228,
+                    "chars": 5125,
                     "percent": 100
                   },
                   "children": []
@@ -29463,13 +29427,13 @@
                   "value": "Stone",
                   "sheets": [],
                   "counts": {
-                    "total": 656,
-                    "translated": 656,
+                    "total": 2624,
+                    "translated": 2624,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1968,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 71980,
+                    "chars": 114108,
                     "percent": 100
                   },
                   "children": []
@@ -29481,13 +29445,13 @@
                   "value": "Submersible Bow",
                   "sheets": [],
                   "counts": {
-                    "total": 10,
-                    "translated": 10,
+                    "total": 40,
+                    "translated": 40,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 30,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 1529,
+                    "chars": 2160,
                     "percent": 100
                   },
                   "children": []
@@ -29499,13 +29463,13 @@
                   "value": "Submersible Bridge",
                   "sheets": [],
                   "counts": {
-                    "total": 10,
-                    "translated": 10,
+                    "total": 40,
+                    "translated": 40,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 30,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 1716,
+                    "chars": 2437,
                     "percent": 100
                   },
                   "children": []
@@ -29517,13 +29481,13 @@
                   "value": "Submersible Hull",
                   "sheets": [],
                   "counts": {
-                    "total": 10,
-                    "translated": 10,
+                    "total": 40,
+                    "translated": 40,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 30,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 1994,
+                    "chars": 2925,
                     "percent": 100
                   },
                   "children": []
@@ -29535,13 +29499,13 @@
                   "value": "Submersible Stern",
                   "sheets": [],
                   "counts": {
-                    "total": 10,
-                    "translated": 10,
+                    "total": 40,
+                    "translated": 40,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 30,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 1309,
+                    "chars": 2000,
                     "percent": 100
                   },
                   "children": []
@@ -29553,13 +29517,13 @@
                   "value": "Table",
                   "sheets": [],
                   "counts": {
-                    "total": 182,
-                    "translated": 182,
+                    "total": 728,
+                    "translated": 728,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 546,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 15358,
+                    "chars": 25021,
                     "percent": 100
                   },
                   "children": []
@@ -29571,13 +29535,13 @@
                   "value": "Tabletop",
                   "sheets": [],
                   "counts": {
-                    "total": 649,
-                    "translated": 649,
+                    "total": 2596,
+                    "translated": 2596,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1947,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 155110,
+                    "chars": 194565,
                     "percent": 100
                   },
                   "children": []
@@ -29589,13 +29553,13 @@
                   "value": "Triple Triad Card",
                   "sheets": [],
                   "counts": {
-                    "total": 475,
-                    "translated": 475,
+                    "total": 1900,
+                    "translated": 1900,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1425,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 31373,
+                    "chars": 54279,
                     "percent": 100
                   },
                   "children": []
@@ -29607,13 +29571,13 @@
                   "value": "Two-handed Conjurer's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 52,
-                    "translated": 52,
+                    "total": 1276,
+                    "translated": 1276,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1259,
+                    "excluded": 35,
                     "excludedTranslated": 0,
-                    "chars": 1081,
+                    "chars": 22669,
                     "percent": 100
                   },
                   "children": []
@@ -29625,13 +29589,13 @@
                   "value": "Two-handed Thaumaturge's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 51,
-                    "translated": 51,
+                    "total": 1182,
+                    "translated": 1182,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1166,
+                    "excluded": 35,
                     "excludedTranslated": 0,
-                    "chars": 1065,
+                    "chars": 21336,
                     "percent": 100
                   },
                   "children": []
@@ -29643,13 +29607,13 @@
                   "value": "Unobtainable",
                   "sheets": [],
                   "counts": {
-                    "total": 1349,
-                    "translated": 1349,
+                    "total": 4844,
+                    "translated": 4844,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 3495,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 155307,
+                    "chars": 248321,
                     "percent": 100
                   },
                   "children": []
@@ -29661,13 +29625,13 @@
                   "value": "Viper's Arm",
                   "sheets": [],
                   "counts": {
-                    "total": 7,
-                    "translated": 7,
+                    "total": 235,
+                    "translated": 235,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 233,
+                    "excluded": 5,
                     "excludedTranslated": 0,
-                    "chars": 130,
+                    "chars": 6784,
                     "percent": 100
                   },
                   "children": []
@@ -29679,13 +29643,13 @@
                   "value": "Wall-mounted",
                   "sheets": [],
                   "counts": {
-                    "total": 369,
-                    "translated": 369,
+                    "total": 1476,
+                    "translated": 1476,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 1107,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 40801,
+                    "chars": 72007,
                     "percent": 100
                   },
                   "children": []
@@ -29697,13 +29661,13 @@
                   "value": "Weaver's Primary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 33,
-                    "translated": 33,
+                    "total": 378,
+                    "translated": 378,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 357,
+                    "excluded": 12,
                     "excludedTranslated": 0,
-                    "chars": 9843,
+                    "chars": 16485,
                     "percent": 100
                   },
                   "children": []
@@ -29715,14 +29679,14 @@
                   "value": "Weaver's Secondary Tool",
                   "sheets": [],
                   "counts": {
-                    "total": 0,
-                    "translated": 0,
+                    "total": 159,
+                    "translated": 159,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 159,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 0,
-                    "percent": 0
+                    "chars": 3941,
+                    "percent": 100
                   },
                   "children": []
                 },
@@ -29733,13 +29697,13 @@
                   "value": "Window",
                   "sheets": [],
                   "counts": {
-                    "total": 15,
-                    "translated": 15,
+                    "total": 60,
+                    "translated": 60,
                     "pending": 0,
                     "stale": 0,
-                    "excluded": 45,
+                    "excluded": 0,
                     "excludedTranslated": 0,
-                    "chars": 694,
+                    "chars": 1642,
                     "percent": 100
                   },
                   "children": []
@@ -51668,13 +51632,13 @@
       "value": null,
       "sheets": [],
       "counts": {
-        "total": 12877,
-        "translated": 12877,
+        "total": 12966,
+        "translated": 12966,
         "pending": 0,
         "stale": 0,
-        "excluded": 1168,
+        "excluded": 1079,
         "excludedTranslated": 0,
-        "chars": 942637,
+        "chars": 943527,
         "percent": 100
       },
       "children": [
@@ -51878,13 +51842,13 @@
             "textcommand"
           ],
           "counts": {
-            "total": 542,
-            "translated": 542,
+            "total": 631,
+            "translated": 631,
             "pending": 0,
             "stale": 0,
-            "excluded": 1087,
+            "excluded": 998,
             "excludedTranslated": 0,
-            "chars": 213969,
+            "chars": 214859,
             "percent": 100
           },
           "children": [
@@ -51895,13 +51859,13 @@
               "value": "TextCommand",
               "sheets": [],
               "counts": {
-                "total": 542,
-                "translated": 542,
+                "total": 631,
+                "translated": 631,
                 "pending": 0,
                 "stale": 0,
-                "excluded": 1087,
+                "excluded": 998,
                 "excludedTranslated": 0,
-                "chars": 213969,
+                "chars": 214859,
                 "percent": 100
               },
               "children": []
@@ -53757,54 +53721,5 @@
     "chars": 54599,
     "percent": 32.5
   },
-  "futureLocalization": [
-    {
-      "sheet": "Action",
-      "content": "Actions",
-      "total": 44412,
-      "translated": 0,
-      "pending": 44412,
-      "pendingPercent": 100
-    },
-    {
-      "sheet": "ActionTransient",
-      "content": "Action descriptions",
-      "total": 3397,
-      "translated": 3394,
-      "pending": 3,
-      "pendingPercent": 0.1
-    },
-    {
-      "sheet": "BNpcName",
-      "content": "Enemy names",
-      "total": 29481,
-      "translated": 29481,
-      "pending": 0,
-      "pendingPercent": 0
-    },
-    {
-      "sheet": "Item",
-      "content": "Items",
-      "total": 173464,
-      "translated": 21187,
-      "pending": 152277,
-      "pendingPercent": 87.8
-    },
-    {
-      "sheet": "TextCommand",
-      "content": "TextCommand",
-      "total": 631,
-      "translated": 542,
-      "pending": 89,
-      "pendingPercent": 14.1
-    },
-    {
-      "sheet": "Trait",
-      "content": "Traits",
-      "total": 682,
-      "translated": 0,
-      "pending": 682,
-      "pendingPercent": 100
-    }
-  ]
+  "futureLocalization": []
 }
