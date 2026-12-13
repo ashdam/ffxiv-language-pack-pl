@@ -1,4 +1,5 @@
-> We need a native Polish speaker to review the translation. To help, contact [mini@eorzealocalized.com](mailto:mini@eorzealocalized.com).
+> We need a native Polish speaker to review the translation.
+> To help, contact [mini@eorzealocalized.com](mailto:mini@eorzealocalized.com).
 
 # Language pack po polsku do FFXIV (nieoficjalny)
 
