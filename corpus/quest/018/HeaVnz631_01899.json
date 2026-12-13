@@ -5,7 +5,7 @@
     { "gameKey": "quest/018/HeaVnz631_01899#TEXT_HEAVNZ631_01899_SEQ_00", "hash": "A5FAE86ECA02F114", "target": "Gildon wpatruje się w dal z ponurą miną, a w brzuchu mu burczy." },
     { "gameKey": "quest/018/HeaVnz631_01899#TEXT_HEAVNZ631_01899_SEQ_01", "hash": "B33089A306B8A9A1", "target": "Na twój widok Gildon wyrywa się z ponurych myśli. Przypomina sobie, że może cię prosić o pomoc. Paissy na północ od Camp Cloudtop słyną z psot, ale tym razem dobrały się do jedzenia, które przyrządziła kucharka Rycerzy Róży. Gildon prosi, by zabić trzy, żeby ich ubyło i żeby reszta wiedziała, że z załogą obozu się nie zadziera." },
     { "gameKey": "quest/018/HeaVnz631_01899#TEXT_HEAVNZ631_01899_SEQ_02", "hash": "B977E769355A0627", "target": "Zabijasz trzy paissy na północ od Camp Cloudtop. Wróć do Gildona i daj znać, że sprawa załatwiona." },
-    { "gameKey": "quest/018/HeaVnz631_01899#TEXT_HEAVNZ631_01899_SEQ_03", "hash": "A3A96976EA6AAC85", "target": "Gildon dziękuje ci za pomoc. Podejrzewa, że paissy szukają drzew, na których mogłyby założyć gniazda. W obozie rośnie akurat tyle drzew, ile trzeba załodze. Po tym, co się stało, paissy pewnie się zastanowią, nim znów spróbują się tam zadomowić." },
+    { "gameKey": "quest/018/HeaVnz631_01899#TEXT_HEAVNZ631_01899_SEQ_03", "hash": "A3A96976EA6AAC85", "target": "Gildon dziękuje ci za pomoc. Podejrzewa, że paissy szukają drzew, na których mogłyby założyć gniazda. W obozie Cloudtop rośnie akurat tyle drzew, ile trzeba załodze. Po tym, co się stało, paissy pewnie się zastanowią, nim znów spróbują się tam zadomowić." },
     { "gameKey": "quest/018/HeaVnz631_01899#TEXT_HEAVNZ631_01899_TODO_00", "hash": "F107081D30FA1768", "target": "Zabij trzy przebiegłe paissy (Wily Paissa)." },
     { "gameKey": "quest/018/HeaVnz631_01899#TEXT_HEAVNZ631_01899_TODO_01", "hash": "B62E989670B0B06C", "target": "Zdaj sprawę Gildonowi." },
     { "gameKey": "quest/018/HeaVnz631_01899#TEXT_HEAVNZ631_01899_GILDON_000_000", "hash": "434F9F3B76A8DC29", "target": "Hm? Ach, <split(<string(gstr1)>, ,1)>! Jeszcze nigdy tak bardzo nie potrzebowałem pomocy." },
@@ -13,7 +13,7 @@
     { "gameKey": "quest/018/HeaVnz631_01899#TEXT_HEAVNZ631_01899_GILDON_000_002", "hash": "D71DD10E3B97C8A3", "target": "Muszą się nauczyć, że z nami się nie zadziera. Proszę zabić trzy. Będzie ich mniej, a reszcie może odechce się psot." },
     { "gameKey": "quest/018/HeaVnz631_01899#TEXT_HEAVNZ631_01899_GILDON_000_010", "hash": "4293985E4BEDA1DE", "target": "Trzech w zupełności wystarczy. Reszta powinna zrozumieć aluzję." },
     { "gameKey": "quest/018/HeaVnz631_01899#TEXT_HEAVNZ631_01899_GILDON_000_020", "hash": "2BD6794539B0A228", "target": "Już po paissach? To chociaż przez jakiś czas dadzą nam spokój." },
-    { "gameKey": "quest/018/HeaVnz631_01899#TEXT_HEAVNZ631_01899_GILDON_000_021", "hash": "F87577A1DB82EFCC", "target": "Pewnie rozglądają się za drzewami na gniazda. Mało ich na tych wyspach, ale nam się poszczęściło. W obozie rośnie ich całkiem sporo." },
+    { "gameKey": "quest/018/HeaVnz631_01899#TEXT_HEAVNZ631_01899_GILDON_000_021", "hash": "F87577A1DB82EFCC", "target": "Pewnie rozglądają się za drzewami na gniazda. Mało ich na tych wyspach, ale nam się poszczęściło. W obozie Cloudtop rośnie ich całkiem sporo." },
     { "gameKey": "quest/018/HeaVnz631_01899#TEXT_HEAVNZ631_01899_GILDON_000_022", "hash": "3CD498AD69C95660", "target": "Jeśli chcą drzew, niech szukają gdzie indziej. Krew mnie zalewa na myśl, że te futrzaste diabły będą mi skakać z gałęzi nad głową w porze posiłku. Nie pozwolę na to!" }
   ]
 }
