@@ -6,13 +6,13 @@ on:
   workflow_dispatch:
     inputs:
       rules:
-        description: Comma-separated rules for the selected branch. Empty uses the CI rules.
+        description: Additional rules for the selected branch, separated by commas. All required rules always run.
         type: string
         default: ''
 permissions: {}
 jobs:
   validate-pack:
-    uses: ashdam/ffxiv-language-pack-ci/.github/workflows/validate-pack.yml@7f450bf199d06e9791afb3761f1f837a6cbdf65f
+    uses: ashdam/ffxiv-language-pack-ci/.github/workflows/validate-pack.yml@6bd7961947fc1230a92ca2edfce9ab33e0874ab2
     with:
       rules: ${{ inputs.rules || '' }}
     permissions:
