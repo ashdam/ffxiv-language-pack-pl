@@ -1128,7 +1128,7 @@
     { "gameKey": "Addon#1142", "hash": "2230C506B062D053", "target": "???" },
     { "gameKey": "Addon#1143", "hash": "923FD770BCDC6DC8", "target": "<if([lnum1>0],<digit(lnum1,2)>,<num(lnum1)>)>,<num(lnum2)>% <if(lnum4,<string(lstr5)> ,)><string(lstr3)>" },
     { "gameKey": "Addon#1144", "hash": "488DB03979FF6C2F", "target": "Dołącz do FATE" },
-    { "gameKey": "Addon#1145", "hash": "BA071B8798E707EB", "target": "Synchronizacja poziomu" },
+    { "gameKey": "Addon#1145", "hash": "BA071B8798E707EB", "target": "Synchronizuj" },
     { "gameKey": "Addon#1146", "hash": "9B1B4B581030ED8C", "target": "<string(lstr3)>: <num(lnum1)>/<num(lnum2)>" },
     { "gameKey": "Addon#1147", "hash": "28715D1E10AF058F", "target": "<string(lstr3)>: <num(lnum1)>" },
     { "gameKey": "Addon#1148", "hash": "E9CB17B88CDC0B4D", "target": "???" },
@@ -15253,7 +15253,7 @@
     { "gameKey": "Addon#102216", "hash": "87DD5B699734436F", "target": "Przekaż" },
     { "gameKey": "Addon#102217", "hash": "BE0F095B04A47A2F", "target": "Anuluj" },
     { "gameKey": "Addon#102218", "hash": "05403292FB5C7996", "target": "<sheet(Item,lnum1,9)>" },
-    { "gameKey": "Addon#102221", "hash": "CD92D8C2578F640E", "target": "Porozmawiać" },
+    { "gameKey": "Addon#102221", "hash": "CD92D8C2578F640E", "target": "Porozmawiaj" },
     { "gameKey": "Addon#102223", "hash": "9A39FC5ABA77DE2D", "target": "Sfinalizować wymianę?" },
     { "gameKey": "Addon#102224", "hash": "FA48614A4AA55FAA", "target": "Tak" },
     { "gameKey": "Addon#102225", "hash": "C6DF675BF8E3F76C", "target": "Nie" },
@@ -15364,7 +15364,7 @@
     { "gameKey": "Addon#102443", "hash": "8ACFCB33FC76197A", "target": "" },
     { "gameKey": "Addon#102444", "hash": "C1EB7617005A4399", "target": "Pozostały dzienny limit: <num(lnum1)>" },
     { "gameKey": "Addon#102445", "hash": "F1C2FF09A8B4DFA6", "target": "Rozpocząć FATE „<sheet(Fate,lnum1,0)>”?" },
-    { "gameKey": "Addon#102446", "hash": "71DD928073B06EB5", "target": "Porozmawiać" },
+    { "gameKey": "Addon#102446", "hash": "71DD928073B06EB5", "target": "Porozmawiaj" },
     { "gameKey": "Addon#102450", "hash": "FACAE5C7E8184793", "target": "Profil PvP" },
     { "gameKey": "Addon#102451", "hash": "B4A1BD824439731C", "target": "" },
     { "gameKey": "Addon#102452", "hash": "919375D99795B35C", "target": "The Wolves' Den" },
@@ -15581,6 +15581,6 @@
     { "gameKey": "Addon#102686", "hash": "FE012B4C1186746D", "target": "Użyć przedmiotu „<ennoun(Item,3,lnum1,1,1)>”, aby teleportować się bez opłat? (Łącznie: <num(lnum2)>)" },
     { "gameKey": "Addon#102687", "hash": "A7F36D4A308D204B", "target": "Tak" },
     { "gameKey": "Addon#102688", "hash": "8D7874DACC8FFA1A", "target": "Nie" },
-    { "gameKey": "Addon#102700", "hash": "6CAA6ECC938106C2", "target": "Porozmawiać" }
+    { "gameKey": "Addon#102700", "hash": "6CAA6ECC938106C2", "target": "Porozmawiaj" }
   ]
 }
