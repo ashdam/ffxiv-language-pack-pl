@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/050/KinGza001_05017#TEXT_KINGZA001_05017_SEQ_00", "hash": "21537F70CDF8CA3C", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Niecierpliwy żołnierz Straży Krajowej wygląda swojego kompana. Spodziewa się go lada chwila." },
-    { "gameKey": "quest/050/KinGza001_05017#TEXT_KINGZA001_05017_TODO_00", "hash": "7A471B79C4C7D36E", "target": "Poszukać żołnierza Straży Krajowej z ludu Boonewa w Brightploom Post" },
-    { "gameKey": "quest/050/KinGza001_05017#TEXT_KINGZA001_05017_TODO_01", "hash": "A451D6D2C05E0DEB", "target": "Porozmawiać z niecierpliwym żołnierzem Straży Krajowej" },
+    { "gameKey": "quest/050/KinGza001_05017#TEXT_KINGZA001_05017_TODO_00", "hash": "7A471B79C4C7D36E", "target": "Poszukaj żołnierza Straży Krajowej z ludu Boonewa w Brightploom Post" },
+    { "gameKey": "quest/050/KinGza001_05017#TEXT_KINGZA001_05017_TODO_01", "hash": "A451D6D2C05E0DEB", "target": "Porozmawiaj z niecierpliwym żołnierzem Straży Krajowej" },
     { "gameKey": "quest/050/KinGza001_05017#TEXT_KINGZA001_05017_TURALWARRIOR05017_000_001", "hash": "D1C985D31AA859C7", "target": "O, <if(gnum4,towarzyszka,towarzysz)> Wuk Lamat! Czy może <if(gnum4,pani,pan)> po kogoś dla mnie pójść?" },
     { "gameKey": "quest/050/KinGza001_05017#TEXT_KINGZA001_05017_TURALWARRIOR05017_000_002", "hash": "93FFB2591C6DC398", "target": "Pora na patrol, a mojego kompana ani widu, ani słychu! Poszedłbym po niego sam, ale jeśli stąd odejdę, możemy się minąć." },
     { "gameKey": "quest/050/KinGza001_05017#TEXT_KINGZA001_05017_TURALWARRIOR05017_000_003", "hash": "45C53123210EC1D4", "target": "Znając go, pewnie gdzieś się zagadał w Brightploom Post. To Boonewa o wielkich oczach i ciemnoniebieskich łuskach. Proszę mu przekazać, że kompan na niego czeka." },

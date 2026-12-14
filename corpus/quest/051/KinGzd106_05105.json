@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/051/KinGzd106_05105#TEXT_KINGZD106_05105_SEQ_00", "hash": "1D7BB8295CF956B6", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Nieśmiała dama patrzy na ciebie błagalnie." },
-    { "gameKey": "quest/051/KinGzd106_05105#TEXT_KINGZD106_05105_TODO_00", "hash": "B11325B1A7D07CE1", "target": "Odszukać przygnębionego mężczyznę" },
-    { "gameKey": "quest/051/KinGzd106_05105#TEXT_KINGZD106_05105_TODO_01", "hash": "6AAB3EF0ED06828A", "target": "W trybie czatu <colortype(500)><edgecolortype(501)>Say<edgecolortype(0)><colortype(0)> wpisać słowa „szukaj słońca” w pobliżu przygnębionego mężczyzny" },
-    { "gameKey": "quest/051/KinGzd106_05105#TEXT_KINGZD106_05105_TODO_02", "hash": "B90934C5F1BB52BF", "target": "Porozmawiać z nieśmiałą damą" },
+    { "gameKey": "quest/051/KinGzd106_05105#TEXT_KINGZD106_05105_TODO_00", "hash": "B11325B1A7D07CE1", "target": "Odszukaj przygnębionego mężczyznę" },
+    { "gameKey": "quest/051/KinGzd106_05105#TEXT_KINGZD106_05105_TODO_01", "hash": "6AAB3EF0ED06828A", "target": "W trybie czatu <colortype(500)><edgecolortype(501)>Say<edgecolortype(0)><colortype(0)> wpisz słowa „szukaj słońca” w pobliżu przygnębionego mężczyzny" },
+    { "gameKey": "quest/051/KinGzd106_05105#TEXT_KINGZD106_05105_TODO_02", "hash": "B90934C5F1BB52BF", "target": "Porozmawiaj z nieśmiałą damą" },
     { "gameKey": "quest/051/KinGzd106_05105#TEXT_KINGZD106_05105_QUIETBOONEWA05105_000_000", "hash": "1E6A6DB0EFB953AD", "target": "Błagam, <if(gnum4,pani,panie)>... Proszę powstrzymać mojego męża!" },
     { "gameKey": "quest/051/KinGzd106_05105#TEXT_KINGZD106_05105_QUIETBOONEWA05105_000_001", "hash": "30551265F3D1D544", "target": "Mój mąż się załamał, kiedy autarcha ogłosił, że porzucamy nauki o błogosławionym rodzeństwie. Rano się budzę, a jego nigdzie nie ma." },
     { "gameKey": "quest/051/KinGzd106_05105#TEXT_KINGZD106_05105_QUIETBOONEWA05105_000_002", "hash": "83AE8D8C044F34E6", "target": "Sąsiad widział, jak szedł w stronę Cenoty Jayunja. Sama nie mam siły zapuszczać się tak daleko w las." },

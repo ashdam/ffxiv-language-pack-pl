@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz307_02703#TEXT_STMBDZ307_02703_SEQ_00", "hash": "CE47B8BBDD9FE2F9", "target": "Sayo patrzy na ciebie wielkimi oczami, pełna nadziei." },
-    { "gameKey": "quest/027/StmBdz307_02703#TEXT_STMBDZ307_02703_TODO_00", "hash": "FE7FB49C507FBC19", "target": "Porozmawiać z Tosetsu" },
-    { "gameKey": "quest/027/StmBdz307_02703#TEXT_STMBDZ307_02703_TODO_01", "hash": "520A3A02DEBB0E38", "target": "Zebrać trzy kawałki czerwonego korala w pobliżu pałacu Shisui of the Violet Tides" },
-    { "gameKey": "quest/027/StmBdz307_02703#TEXT_STMBDZ307_02703_TODO_02", "hash": "A61AA79EB754B128", "target": "Zanieść Sayo trzy kawałki czerwonego korala" },
+    { "gameKey": "quest/027/StmBdz307_02703#TEXT_STMBDZ307_02703_TODO_00", "hash": "FE7FB49C507FBC19", "target": "Porozmawiaj z Tosetsu" },
+    { "gameKey": "quest/027/StmBdz307_02703#TEXT_STMBDZ307_02703_TODO_01", "hash": "520A3A02DEBB0E38", "target": "Zbierz trzy kawałki czerwonego korala w pobliżu pałacu Shisui of the Violet Tides" },
+    { "gameKey": "quest/027/StmBdz307_02703#TEXT_STMBDZ307_02703_TODO_02", "hash": "A61AA79EB754B128", "target": "Zanieś Sayo trzy kawałki czerwonego korala" },
     { "gameKey": "quest/027/StmBdz307_02703#TEXT_STMBDZ307_02703_SAYO_000_000", "hash": "F10E15E8019EA73A", "target": "Przepraszam, <if(gnum4,proszę pani,proszę pana)>! Jest <if(gnum4,pani dorosła,pan dorosły)>, prawda? Mama mówi, że jestem jeszcze za mała, żeby odchodzić daleko od domu. A ja czegoś bardzo, <italic(1)>bardzo<italic(0)> potrzebuję." },
     { "gameKey": "quest/027/StmBdz307_02703#TEXT_STMBDZ307_02703_SAYO_000_001", "hash": "5842E5CB55000704", "target": "Mama ostatnio źle się czuje. Chcę zrobić jej spinkę do włosów, żeby się ucieszyła, ale nie mam korala." },
     { "gameKey": "quest/027/StmBdz307_02703#TEXT_STMBDZ307_02703_SAYO_000_002", "hash": "EC385A15EC8320D2", "target": "Proszę, proszę, <italic(1)>proszę<italic(0)>! Czy mogę dostać trzy kawałki najładniejszego, najczerwieńszego korala?" },

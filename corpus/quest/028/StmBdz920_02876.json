@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz920_02876#TEXT_STMBDZ920_02876_SEQ_00", "hash": "E9C4681F95D7CDE6", "target": "Głodny Hyur udoskonalił swoje bomby dymne." },
-    { "gameKey": "quest/028/StmBdz920_02876#TEXT_STMBDZ920_02876_TODO_00", "hash": "2EA6553988E8E631", "target": "Użyć ulepszonych bomb dymnych we wskazanych miejscach" },
-    { "gameKey": "quest/028/StmBdz920_02876#TEXT_STMBDZ920_02876_TODO_01", "hash": "FE5BA961FED699A6", "target": "Zdać głodnemu Hyurowi sprawę z próby" },
-    { "gameKey": "quest/028/StmBdz920_02876#TEXT_STMBDZ920_02876_TODO_02", "hash": "D1F31203A2257458", "target": "Zanieść skrzynię bomb dymnych Gilowowi" },
+    { "gameKey": "quest/028/StmBdz920_02876#TEXT_STMBDZ920_02876_TODO_00", "hash": "2EA6553988E8E631", "target": "Użyj ulepszonych bomb dymnych we wskazanych miejscach" },
+    { "gameKey": "quest/028/StmBdz920_02876#TEXT_STMBDZ920_02876_TODO_01", "hash": "FE5BA961FED699A6", "target": "Zdaj głodnemu Hyurowi sprawę z próby" },
+    { "gameKey": "quest/028/StmBdz920_02876#TEXT_STMBDZ920_02876_TODO_02", "hash": "D1F31203A2257458", "target": "Zanieś skrzynię bomb dymnych Gilowowi" },
     { "gameKey": "quest/028/StmBdz920_02876#TEXT_STMBDZ920_02876_MAN02650_000_000", "hash": "FDA9A942617BDD95", "target": "Dzięki, że ostatnim razem <if(gnum4,przepędziłaś,przepędziłeś)> te muszki. Od tamtej pory poprawiłem swoje bomby dymne. Masz ochotę sprawdzić, jak działają?" },
     { "gameKey": "quest/028/StmBdz920_02876#TEXT_STMBDZ920_02876_MAN02650_000_001", "hash": "4D6559CAEB79C2D1", "target": "Dodałem do nich miksturę. Muszki nie wrócą tak szybko jak po samym dymie." },
     { "gameKey": "quest/028/StmBdz920_02876#TEXT_STMBDZ920_02876_MAN02650_000_002", "hash": "9F8021933574EEE2", "target": "Jak się sprawdzą, może jeszcze na nich zarobię! Ludzie z Chleba Byrona już chcą zobaczyć, jak działają." },

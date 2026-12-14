@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/051/KinGzg008_05171#TEXT_KINGZG008_05171_SEQ_00", "hash": "973B762EAC5EB481", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Kobieta rozgląda się nerwowo, jakby czegoś szukała." },
-    { "gameKey": "quest/051/KinGzg008_05171#TEXT_KINGZG008_05171_TODO_00", "hash": "49BBD5A5ED83C60E", "target": "Poszukać rodowego pierścienia" },
-    { "gameKey": "quest/051/KinGzg008_05171#TEXT_KINGZG008_05171_TODO_01", "hash": "1ACCFB3C380B60D5", "target": "Pokazać rodowy pierścień tęskniącej kobiecie" },
+    { "gameKey": "quest/051/KinGzg008_05171#TEXT_KINGZG008_05171_TODO_00", "hash": "49BBD5A5ED83C60E", "target": "Poszukaj rodowego pierścienia" },
+    { "gameKey": "quest/051/KinGzg008_05171#TEXT_KINGZG008_05171_TODO_01", "hash": "1ACCFB3C380B60D5", "target": "Pokaż rodowy pierścień tęskniącej kobiecie" },
     { "gameKey": "quest/051/KinGzg008_05171#TEXT_KINGZG008_05171_LOOKINGWOMAN05171_000_000", "hash": "74B270A08433A315", "target": "Czy może mi <if(gnum4,pani,pan)> pomóc? Zgubiłam pierścień, chyba kiedy uciekałam przed atakiem." },
     { "gameKey": "quest/051/KinGzg008_05171#TEXT_KINGZG008_05171_LOOKINGWOMAN05171_000_001", "hash": "3BFC24C729C51BE8", "target": "Prosty pierścionek z czarnym kamieniem. Nic wyszukanego, ale wiele dla mnie znaczy─od pokoleń przechodzi w rodzinie z rąk do rąk." },
     { "gameKey": "quest/051/KinGzg008_05171#TEXT_KINGZG008_05171_LOOKINGWOMAN05171_000_002", "hash": "318C0B6F6008E8AA", "target": "Tuż przed atakiem robiłam zakupy w Nexus Arcade. Pewnie gdzieś tutaj mi wypadł. Tyle że dla jednej osoby to za dużo szukania..." },

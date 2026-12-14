@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/038/BanQiq121_03826#TEXT_BANQIQ121_03826_SEQ_00", "hash": "E5E2773796ABE537", "target": "Qhoterl Pasol przygląda się kartce, która rozpada się ze starości.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
-    { "gameKey": "quest/038/BanQiq121_03826#TEXT_BANQIQ121_03826_TODO_00", "hash": "292274FEEAA9AE5C", "target": "Zbadać wskazane miejsce." },
-    { "gameKey": "quest/038/BanQiq121_03826#TEXT_BANQIQ121_03826_TODO_01", "hash": "B8D2771C5246DCAA", "target": "Wrócić do Qhoterl Pasol z wieściami." },
+    { "gameKey": "quest/038/BanQiq121_03826#TEXT_BANQIQ121_03826_TODO_00", "hash": "292274FEEAA9AE5C", "target": "Zbadaj wskazane miejsce." },
+    { "gameKey": "quest/038/BanQiq121_03826#TEXT_BANQIQ121_03826_TODO_01", "hash": "B8D2771C5246DCAA", "target": "Wróć do Qhoterl Pasol z wieściami." },
     { "gameKey": "quest/038/BanQiq121_03826#TEXT_BANQIQ121_03826_QHOTERLPASOL_000_000", "hash": "FD56EEDABC197643", "target": "W samą porę! Właśnie wykopaliśmy coś, co wygląda na mapę skarbu naszych przodków. Jeśli dobrze ją czytam, skarb jest gdzieś koło Rozmyślającej Lalki..." },
     { "gameKey": "quest/038/BanQiq121_03826#TEXT_BANQIQ121_03826_QHOTERLPASOL_000_001", "hash": "310A0B85A3802661", "target": "Chętnie sama bym go odkopała, tylko tu robota nigdy się nie kończy. Na szczęście znam <if(gnum4,pewną obrotną zbieraczkę,pewnego obrotnego zbieracza)> z niebywałym talentem! Będę ogromnie wdzięczna, jeśli odzyskamy dzięki temu kawałek naszej historii." },
     { "gameKey": "quest/038/BanQiq121_03826#TEXT_BANQIQ121_03826_SYSTEM_000_010", "hash": "8E871445FA54CE7A", "target": "Kopiesz, aż trafiasz na coś twardego. Otrzepujesz znalezisko z ziemi i widzisz skrzynkę z czasów Ronki. To chyba skarb, o który prosiła Qhoterl Pasol." },

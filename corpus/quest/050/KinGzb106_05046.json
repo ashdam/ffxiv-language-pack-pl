@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/050/KinGzb106_05046#TEXT_KINGZB106_05046_SEQ_00", "hash": "87706610C0C7D3A1", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Zarwarkur ma nadzieję, że dopisuje ci apetyt na wiedzę." },
-    { "gameKey": "quest/050/KinGzb106_05046#TEXT_KINGZB106_05046_TODO_00", "hash": "3ABFD67A88C04438", "target": "Zdobyć kawałki mięsa stworzenia tulidile" },
-    { "gameKey": "quest/050/KinGzb106_05046#TEXT_KINGZB106_05046_TODO_01", "hash": "248FE6AA0641CE9F", "target": "Zanieść mięso stworzenia tulidile Zarwarkurowi" },
+    { "gameKey": "quest/050/KinGzb106_05046#TEXT_KINGZB106_05046_TODO_00", "hash": "3ABFD67A88C04438", "target": "Zdobądź kawałki mięsa stworzenia tulidile" },
+    { "gameKey": "quest/050/KinGzb106_05046#TEXT_KINGZB106_05046_TODO_01", "hash": "248FE6AA0641CE9F", "target": "Zanieś mięso stworzenia tulidile Zarwarkurowi" },
     { "gameKey": "quest/050/KinGzb106_05046#TEXT_KINGZB106_05046_ZARWARKUR_000_000", "hash": "21AAEE6125CE794B", "target": "Witam! Po wyglądzie sądzę, że zna się <if(gnum4,pani,pan)> na łowach. Czy ciekawi <if(gnum4,panią,pana)>, jak suszymy mięso dawnym sposobem?" },
     { "gameKey": "quest/050/KinGzb106_05046#TEXT_KINGZB106_05046_ZARWARKUR_000_001", "hash": "E8C6C006EF0DB918", "target": "Chętnie to pokażę. W zamian proszę tylko o główny składnik, bo kończą mi się zapasy." },
     { "gameKey": "quest/050/KinGzb106_05046#TEXT_KINGZB106_05046_ZARWARKUR_000_002", "hash": "58946511EC8E1BA9", "target": "Potrzeba nam mięsa stworzenia tulidile. Proszę się wybrać na północ od wioski i znaleźć jakiś dorodny okaz, który będzie się nadawał do nasolenia." },

@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_SEQ_00", "hash": "339B02A0B09ECB0D", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Bhil Bil wypatruje kogoś, kto nie zwęszy podstępu i pomoże mu szybko zarobić parę gil." },
-    { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_TODO_00", "hash": "623707EEDFF10CA8", "target": "Rozejrzeć się we wskazanym miejscu i pokonać potwory o nazwie fruiting gigantender, by zdobyć ich miąższ" },
-    { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_TODO_01", "hash": "6445DBB44B2F1A32", "target": "Zanieść Bhil Bilowi kawałek miąższu stworzenia fruiting gigantender" },
+    { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_TODO_00", "hash": "623707EEDFF10CA8", "target": "Rozejrzyj się we wskazanym miejscu i pokonaj potwory o nazwie fruiting gigantender, by zdobyć ich miąższ" },
+    { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_TODO_01", "hash": "6445DBB44B2F1A32", "target": "Zanieś Bhil Bilowi kawałek miąższu stworzenia fruiting gigantender" },
     { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_BHILBIL_000_001", "hash": "104A1E0195C20BAA", "target": "<if(gnum4,Grzesznico,Grzeszniku)>! Tutaj! Widzisz czasem w okolicy te potwory, fruiting gigantender, tak?" },
     { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_BHILBIL_000_002", "hash": "A29B6BBE110F6161", "target": "Wściekłe z nich bestie, oj tak. My, Mordowie, trzymamy się z daleka, ale ktoś taki jak ty… O, mam pomysł." },
     { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_BHILBIL_000_003", "hash": "A20BEA57AEC7E40B", "target": "Silne z ciebie stworzenie, tak! Mam prośbę. Przynieś mi kawałki ich miąższu. Duże kawałki!" },

@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz515_02766#TEXT_STMBDZ515_02766_SEQ_00", "hash": "DB09D508F884C354", "target": "Nigen martwi się, bo jej brat powinien już wrócić." },
-    { "gameKey": "quest/027/StmBdz515_02766#TEXT_STMBDZ515_02766_TODO_00", "hash": "B6726BF2EB283618", "target": "Znaleźć brata Nigen i pokonać przeciwników, którzy się pojawią" },
-    { "gameKey": "quest/027/StmBdz515_02766#TEXT_STMBDZ515_02766_TODO_01", "hash": "F8A8E8FA87D154C0", "target": "Uratować brata Nigen" },
-    { "gameKey": "quest/027/StmBdz515_02766#TEXT_STMBDZ515_02766_TODO_02", "hash": "B99F011223AC2E4B", "target": "Zdać relację Nigen" },
+    { "gameKey": "quest/027/StmBdz515_02766#TEXT_STMBDZ515_02766_TODO_00", "hash": "B6726BF2EB283618", "target": "Znajdź brata Nigen i pokonaj przeciwników, którzy się pojawią" },
+    { "gameKey": "quest/027/StmBdz515_02766#TEXT_STMBDZ515_02766_TODO_01", "hash": "F8A8E8FA87D154C0", "target": "Uratuj brata Nigen" },
+    { "gameKey": "quest/027/StmBdz515_02766#TEXT_STMBDZ515_02766_TODO_02", "hash": "B99F011223AC2E4B", "target": "Zdaj relację Nigen" },
     { "gameKey": "quest/027/StmBdz515_02766#TEXT_STMBDZ515_02766_NIGEN_000_000", "hash": "2F25984A5E8585ED", "target": "Witam. Jeśli ma <if(gnum4,pani,pan)> chwilę, mam pewną prośbę." },
     { "gameKey": "quest/027/StmBdz515_02766#TEXT_STMBDZ515_02766_NIGEN_000_001", "hash": "65CF980CE78B8771", "target": "Mój brat dziś po raz pierwszy odwiedził udgan. Pradawni bogowie kazali mu pójść na pole na południowym zachodzie i zebrać tyle trawy, ile sam waży." },
     { "gameKey": "quest/027/StmBdz515_02766#TEXT_STMBDZ515_02766_NIGEN_000_002", "hash": "9E9A235026FFE4D4", "target": "Ale na tym polu roi się od groźnych bestii. Sama poszłabym sprawdzić, co u niego, tylko że bogowie polecili mi dziś gotować dla rodziny." },

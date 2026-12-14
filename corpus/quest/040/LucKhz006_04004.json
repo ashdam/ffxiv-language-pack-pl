@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/040/LucKhz006_04004#TEXT_LUCKHZ006_04004_SEQ_00", "hash": "843EBF74F92C0263", "target": "Rozanielony kąpielowicz aż się pali, żeby z kimś pogawędzić." },
-    { "gameKey": "quest/040/LucKhz006_04004#TEXT_LUCKHZ006_04004_TODO_00", "hash": "7AA0986B29D21072", "target": "Porozmawiać z rozanielonym kąpielowiczem." },
-    { "gameKey": "quest/040/LucKhz006_04004#TEXT_LUCKHZ006_04004_TODO_01", "hash": "27439592CED9D2A3", "target": "Ponownie porozmawiać z rozanielonym kąpielowiczem." },
-    { "gameKey": "quest/040/LucKhz006_04004#TEXT_LUCKHZ006_04004_TODO_02", "hash": "D1029138FFE2A5F6", "target": "Jeszcze raz porozmawiać z rozanielonym kąpielowiczem." },
+    { "gameKey": "quest/040/LucKhz006_04004#TEXT_LUCKHZ006_04004_TODO_00", "hash": "7AA0986B29D21072", "target": "Porozmawiaj z rozanielonym kąpielowiczem." },
+    { "gameKey": "quest/040/LucKhz006_04004#TEXT_LUCKHZ006_04004_TODO_01", "hash": "27439592CED9D2A3", "target": "Ponownie porozmawiaj z rozanielonym kąpielowiczem." },
+    { "gameKey": "quest/040/LucKhz006_04004#TEXT_LUCKHZ006_04004_TODO_02", "hash": "D1029138FFE2A5F6", "target": "Jeszcze raz porozmawiaj z rozanielonym kąpielowiczem." },
     { "gameKey": "quest/040/LucKhz006_04004#TEXT_LUCKHZ006_04004_SAUNAMAN04004_000_000", "hash": "DAA0D043D9097078", "target": "Witaj, <if(gnum4,moja droga,mój drogi)>! Witaj w Śnieżnych Łaźniach! To moje ulubione miejsce na świecie. Tylko spróbuj kąpieli w tej wodzie, a zobaczysz, że też je pokochasz." },
     { "gameKey": "quest/040/LucKhz006_04004#TEXT_LUCKHZ006_04004_SAUNAMAN04004_000_001", "hash": "D5463460A9830910", "target": "Ludzie z bliska i z daleka przyjeżdżają tu dla leczniczej wody. Prawie udowodniono, że zmywa wszystkie troski i pomaga na wszelkie znane człowiekowi bóle i dolegliwości! Sam się tu kąpałem ze dwadzieścia razy. I to dzisiaj!" },
     { "gameKey": "quest/040/LucKhz006_04004#TEXT_LUCKHZ006_04004_SAUNAMAN04004_000_002", "hash": "8EBB582D087A1FF1", "target": "Czujesz ten ciepły powiew? Słyszysz, jak woda ciurka? Aż się chce uciec przed tym mrozem i zanurzyć w cieple, co?" },

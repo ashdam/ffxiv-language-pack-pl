@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz411_02734#TEXT_STMBDZ411_02734_SEQ_00", "hash": "9553CD03EBDBC54D", "target": "Ochimi szuka kogoś, kto zaniesie podarek." },
-    { "gameKey": "quest/027/StmBdz411_02734#TEXT_STMBDZ411_02734_TODO_00", "hash": "AF14BD9E8A8E6C2D", "target": "Zdobyć sadzonkę" },
-    { "gameKey": "quest/027/StmBdz411_02734#TEXT_STMBDZ411_02734_TODO_01", "hash": "F169EB962E204176", "target": "Zdobyć fiolkę octu drzewnego" },
-    { "gameKey": "quest/027/StmBdz411_02734#TEXT_STMBDZ411_02734_TODO_02", "hash": "70A13D422762560C", "target": "Zanieść Gyotai sadzonkę i fiolkę octu drzewnego" },
+    { "gameKey": "quest/027/StmBdz411_02734#TEXT_STMBDZ411_02734_TODO_00", "hash": "AF14BD9E8A8E6C2D", "target": "Zdobądź sadzonkę" },
+    { "gameKey": "quest/027/StmBdz411_02734#TEXT_STMBDZ411_02734_TODO_01", "hash": "F169EB962E204176", "target": "Zdobądź fiolkę octu drzewnego" },
+    { "gameKey": "quest/027/StmBdz411_02734#TEXT_STMBDZ411_02734_TODO_02", "hash": "70A13D422762560C", "target": "Zanieś Gyotai sadzonkę i fiolkę octu drzewnego" },
     { "gameKey": "quest/027/StmBdz411_02734#TEXT_STMBDZ411_02734_OCHIMI_000_000", "hash": "DEFDF70B46FBAF1E", "target": "Powiedz, <if(gnum4,spotkałaś,spotkałeś)> już Namazu z Dworu Yuzuka?" },
     { "gameKey": "quest/027/StmBdz411_02734#TEXT_STMBDZ411_02734_OCHIMI_000_001", "hash": "3556D2102A95CCA1", "target": "Dwór jest na południowy zachód od Namai. Mieszkała tam kiedyś zamożna rodzina. Wszyscy zginęli podczas najazdu Imperium." },
     { "gameKey": "quest/027/StmBdz411_02734#TEXT_STMBDZ411_02734_OCHIMI_000_002", "hash": "22239E012E6147C9", "target": "Teraz mieszkają tam Namazu. Czasami wpadają do Namai handlować rybami. Zauważyłam, że spodobały im się nasze drzewa, więc chcę im podarować sadzonkę." },

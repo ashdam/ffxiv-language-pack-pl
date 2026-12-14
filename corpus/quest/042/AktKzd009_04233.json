@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKzd009_04233#TEXT_AKTKZD009_04233_SEQ_00", "hash": "AE518123C2BFB18F", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Sierżant Maelstromu Makago Nokago spogląda na ciebie błagalnie. Obok niego przeraźliwie szlocha dziecko." },
-    { "gameKey": "quest/042/AktKzd009_04233#TEXT_AKTKZD009_04233_TODO_00", "hash": "C4DEB39318CD74D1", "target": "Uspokoić dziewczynkę gestem Uspokajanie (/soothe)" },
-    { "gameKey": "quest/042/AktKzd009_04233#TEXT_AKTKZD009_04233_TODO_01", "hash": "134BE32ECC573A56", "target": "Porozmawiać z dziewczynką i pójść za nią, żeby uratować uwięzioną kobietę" },
-    { "gameKey": "quest/042/AktKzd009_04233#TEXT_AKTKZD009_04233_TODO_02", "hash": "86320F9C648621AB", "target": "Porozmawiać z Makago Nokago" },
+    { "gameKey": "quest/042/AktKzd009_04233#TEXT_AKTKZD009_04233_TODO_00", "hash": "C4DEB39318CD74D1", "target": "Uspokój dziewczynkę gestem Uspokajanie (/soothe)" },
+    { "gameKey": "quest/042/AktKzd009_04233#TEXT_AKTKZD009_04233_TODO_01", "hash": "134BE32ECC573A56", "target": "Porozmawiaj z dziewczynką i pójdź za nią, żeby uratować uwięzioną kobietę" },
+    { "gameKey": "quest/042/AktKzd009_04233#TEXT_AKTKZD009_04233_TODO_02", "hash": "86320F9C648621AB", "target": "Porozmawiaj z Makago Nokago" },
     { "gameKey": "quest/042/AktKzd009_04233#TEXT_AKTKZD009_04233_MAKAGONAKAGO_000_000", "hash": "EB04FA9A22440148", "target": "Poczekaj, masz chwilę?" },
     { "gameKey": "quest/042/AktKzd009_04233#TEXT_AKTKZD009_04233_MAKAGONAKAGO_000_001", "hash": "ED69C8F0D5D84AA6", "target": "Ta mała przyszła aż ze stolicy Imperium. Chyba zupełnie sama. Chciałem zapytać, co się stało, ale tak płacze, że nie może złapać oddechu, a co dopiero mówić." },
     { "gameKey": "quest/042/AktKzd009_04233#TEXT_AKTKZD009_04233_MAKAGONAKAGO_000_002", "hash": "E5EB8AF76536E97D", "target": "Nie umiem rozmawiać z dziećmi. Zawsze powiem coś nie tak. Może tobie pójdzie lepiej? Spróbujesz użyć gestu <colortype(500)><edgecolortype(501)>Uspokajanie<edgecolortype(0)><colortype(0)>?" },

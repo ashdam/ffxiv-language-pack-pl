@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/050/KinGzb001_05030#TEXT_KINGZB001_05030_SEQ_00", "hash": "9A3EFC654BBF87C6", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Tsivlu odlicza dni do wznowienia handlu." },
-    { "gameKey": "quest/050/KinGzb001_05030#TEXT_KINGZB001_05030_TODO_00", "hash": "AE8A2D8C7727F3F9", "target": "Sprawdzić uszkodzone wozy karawany" },
-    { "gameKey": "quest/050/KinGzb001_05030#TEXT_KINGZB001_05030_TODO_01", "hash": "72CF5F8AB8704BE3", "target": "Porozmawiać z Tsivlu" },
+    { "gameKey": "quest/050/KinGzb001_05030#TEXT_KINGZB001_05030_TODO_00", "hash": "AE8A2D8C7727F3F9", "target": "Sprawdź uszkodzone wozy karawany" },
+    { "gameKey": "quest/050/KinGzb001_05030#TEXT_KINGZB001_05030_TODO_01", "hash": "72CF5F8AB8704BE3", "target": "Porozmawiaj z Tsivlu" },
     { "gameKey": "quest/050/KinGzb001_05030#TEXT_KINGZB001_05030_TSIVLU_000_000", "hash": "6B3A08FEE9A042F2", "target": "Ach, to ty jesteś <if(gnum4,rzemieślniczką,rzemieślnikiem)> z Tuliyollalu! W samą porę. Musimy jak najszybciej sprawdzić, co burza zrobiła z wozami. Możesz się od razu do tego zabrać?" },
     { "gameKey": "quest/050/KinGzb001_05030#TEXT_KINGZB001_05030_TSIVLU_000_001", "hash": "B739CBE1F72CECB4", "target": "Pewnie dobrze wiesz, na co patrzeć, ale upewnij się, czy ramy nie popękały, plandeki są całe, a balony po bokach nie mają dziur." },
     { "gameKey": "quest/050/KinGzb001_05030#TEXT_KINGZB001_05030_TSIVLU_000_002", "hash": "75EA299327243EFE", "target": "Dopóki nie wiemy, czy wozy nadają się do jazdy, nie możemy ich ruszyć. Obejrzyj je uważnie." },

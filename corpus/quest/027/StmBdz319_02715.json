@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz319_02715#TEXT_STMBDZ319_02715_SEQ_00", "hash": "C3DEEC70A17F8572", "target": "Motogoe chce wysłać cię na wyprawę." },
-    { "gameKey": "quest/027/StmBdz319_02715#TEXT_STMBDZ319_02715_TODO_00", "hash": "B0D1B2D4477DF3FE", "target": "Zdobyć kamień błogosławieństwa" },
-    { "gameKey": "quest/027/StmBdz319_02715#TEXT_STMBDZ319_02715_TODO_01", "hash": "08302C1DE6854AE8", "target": "Zanieść Motogoe kamień błogosławieństwa" },
+    { "gameKey": "quest/027/StmBdz319_02715#TEXT_STMBDZ319_02715_TODO_00", "hash": "B0D1B2D4477DF3FE", "target": "Zdobądź kamień błogosławieństwa" },
+    { "gameKey": "quest/027/StmBdz319_02715#TEXT_STMBDZ319_02715_TODO_01", "hash": "08302C1DE6854AE8", "target": "Zanieś Motogoe kamień błogosławieństwa" },
     { "gameKey": "quest/027/StmBdz319_02715#TEXT_STMBDZ319_02715_MOTOGOE_000_000", "hash": "A9052D7A0A42619E", "target": "O, <if(gnum4,poszukiwaczka przygód,poszukiwacz przygód)>! Co <if(gnum4,pani,pan)> na małe poszukiwania skarbów?" },
     { "gameKey": "quest/027/StmBdz319_02715#TEXT_STMBDZ319_02715_MOTOGOE_000_001", "hash": "7E5928FA80C0DA2E", "target": "To, czego szukam, można znaleźć tylko na odległych wyspach. Rozsądni ludzie omijają je z daleka, bo aż roi się na nich od bestii. Ale <if(gnum4,pani chyba lubi,pan chyba lubi)> takie wyzwania." },
     { "gameKey": "quest/027/StmBdz319_02715#TEXT_STMBDZ319_02715_MOTOGOE_000_002", "hash": "B336FA5CE0B49F86", "target": "Proszę popłynąć na Wyspę Bekko. Mało kto ma odwagę tam postawić stopę. Czasem tylko wychodzą tam z morza Błękitni Kojin." },

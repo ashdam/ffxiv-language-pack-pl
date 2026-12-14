@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/030/SubCts610_03005#TEXT_SUBCTS610_03005_SEQ_00", "hash": "02F56F1352ED0192", "target": "Galiena szuka kogoś zaradnego do pewnego zadania." },
-    { "gameKey": "quest/030/SubCts610_03005#TEXT_SUBCTS610_03005_TODO_00", "hash": "2CC7DA1AAB73A22E", "target": "Porozmawiać z M'naago" },
+    { "gameKey": "quest/030/SubCts610_03005#TEXT_SUBCTS610_03005_TODO_00", "hash": "2CC7DA1AAB73A22E", "target": "Porozmawiaj z M'naago" },
     { "gameKey": "quest/030/SubCts610_03005#TEXT_SUBCTS610_03005_GALIENA_000_000", "hash": "4888128A13A8E295", "target": "Ciocia Rowena mówiła, że zna się <if(gnum4,pani,pan)> na rzemiośle jak mało kto. Jeśli miała rację, mam pewną propozycję." },
     { "gameKey": "quest/030/SubCts610_03005#TEXT_SUBCTS610_03005_GALIENA_000_001", "hash": "C2E13214B4E5448C", "target": "Jak już mówiłam, i my, i mieszkańcy Rhalgr's Reach korzystamy na tej współpracy. Dajemy ludziom pracę, żeby łatwiej im było stanąć na nogi." },
     { "gameKey": "quest/030/SubCts610_03005#TEXT_SUBCTS610_03005_GALIENA_000_002", "hash": "BC24CD288E60590B", "target": "Zna <if(gnum4,pani,pan)> M'naago z dowództwa Ruchu Oporu? Popiera to, co robimy, i sama wzięła się za handel przedmiotami kolekcjonerskimi." },

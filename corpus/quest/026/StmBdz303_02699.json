@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/026/StmBdz303_02699#TEXT_STMBDZ303_02699_SEQ_00", "hash": "A1BD3F1C7E8AA55C", "target": "Mine węszy z lekkim uśmiechem." },
-    { "gameKey": "quest/026/StmBdz303_02699#TEXT_STMBDZ303_02699_TODO_00", "hash": "2D3AF8E95B33A67E", "target": "Zdobyć rdzenie żywiołaków wody, pokonując stworzenia o nazwie „apa”" },
-    { "gameKey": "quest/026/StmBdz303_02699#TEXT_STMBDZ303_02699_TODO_01", "hash": "A3CD41F246EE333D", "target": "Zanieść Mine rdzenie żywiołaków wody" },
+    { "gameKey": "quest/026/StmBdz303_02699#TEXT_STMBDZ303_02699_TODO_00", "hash": "2D3AF8E95B33A67E", "target": "Zdobądź rdzenie żywiołaków wody, pokonując stworzenia o nazwie „apa”" },
+    { "gameKey": "quest/026/StmBdz303_02699#TEXT_STMBDZ303_02699_TODO_01", "hash": "A3CD41F246EE333D", "target": "Zanieś Mine rdzenie żywiołaków wody" },
     { "gameKey": "quest/026/StmBdz303_02699#TEXT_STMBDZ303_02699_MINE_000_000", "hash": "D4CC833214F7A41F", "target": "\\<węszy> \\<węszy> Ten zapach... Wciąż czuć od <if(gnum4,pani,pana)> słońce i niebo. Cudowna woń." },
     { "gameKey": "quest/026/StmBdz303_02699#TEXT_STMBDZ303_02699_MINE_000_001", "hash": "530ADBCFCDB34BA8", "target": "Mogę prosić o przysługę? Potrzebuję czegoś z powierzchni. Oczywiście wynagrodzę <if(gnum4,pani,panu)> trud." },
     { "gameKey": "quest/026/StmBdz303_02699#TEXT_STMBDZ303_02699_MINE_000_002", "hash": "02BCA550EA6CFF55", "target": "Potrzeba nam trzech rdzeni żywiołaków wody. Można je zdobyć w Hells' Lid, pokonując apy. Wyglądają niepozornie, ale w walce łatwo się na tym przejechać." },

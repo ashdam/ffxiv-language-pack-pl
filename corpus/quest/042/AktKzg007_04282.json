@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKzg007_04282#TEXT_AKTKZG007_04282_SEQ_00", "hash": "DE90FC50B2BAC817", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Paramonos właśnie znalazł kogoś, na kogo może zrzucić niebezpieczne zadanie." },
-    { "gameKey": "quest/042/AktKzg007_04282#TEXT_AKTKZG007_04282_TODO_00", "hash": "CBF1251A040B76BA", "target": "Osłabić stworzenia ophion i schwytać je wyjątkowo grubą liną eteryczną" },
-    { "gameKey": "quest/042/AktKzg007_04282#TEXT_AKTKZG007_04282_TODO_01", "hash": "CDB18F2330261A08", "target": "Zanieść schwytane stworzenia ophion Paramonosowi" },
+    { "gameKey": "quest/042/AktKzg007_04282#TEXT_AKTKZG007_04282_TODO_00", "hash": "CBF1251A040B76BA", "target": "Osłab stworzenia ophion i schwytaj je wyjątkowo grubą liną eteryczną" },
+    { "gameKey": "quest/042/AktKzg007_04282#TEXT_AKTKZG007_04282_TODO_01", "hash": "CDB18F2330261A08", "target": "Zanieś schwytane stworzenia ophion Paramonosowi" },
     { "gameKey": "quest/042/AktKzg007_04282#TEXT_AKTKZG007_04282_PARAMONOS_000_000", "hash": "B2D264A02FC02F98", "target": "Ciekawe... Chowaniec z bronią? Musisz być naprawdę <if(gnum4,wyjątkowa,wyjątkowy)>." },
     { "gameKey": "quest/042/AktKzg007_04282#TEXT_AKTKZG007_04282_PARAMONOS_000_001", "hash": "D00303860C17AA3D", "target": "A tak się składa, że mam dla ciebie robotę. Złapiesz dla mnie kilka stworzeń ophion? Rzecz jasna coś ci za to dam." },
     { "gameKey": "quest/042/AktKzg007_04282#TEXT_AKTKZG007_04282_PARAMONOS_000_002", "hash": "5C982306A3162B09", "target": "Muszę cię ostrzec, że te bestie rzadko współpracują. Zamiast tego z miejsca się na ciebie rzucają. Wszystkie chowańce, które wcześniej po nie wysłałem, skończyły marnie. Cóż za strata... Ale nie ma co o tym rozmyślać." },

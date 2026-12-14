@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/051/KinGzf002_05150#TEXT_KINGZF002_05150_SEQ_00", "hash": "79C31A21020C4CFA", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Pawkwena nie może się zdecydować, jakie warzywo podać na kolację." },
-    { "gameKey": "quest/051/KinGzf002_05150#TEXT_KINGZF002_05150_TODO_00", "hash": "2851D51916EF1D3C", "target": "Porozmawiać z Shepimenye" },
-    { "gameKey": "quest/051/KinGzf002_05150#TEXT_KINGZF002_05150_TODO_01", "hash": "2E42540CEF9CD730", "target": "Wybrać warzywo" },
-    { "gameKey": "quest/051/KinGzf002_05150#TEXT_KINGZF002_05150_TODO_02", "hash": "EF70F6A865F2637A", "target": "Zanieść worek z warzywkiem Pawkwenie" },
+    { "gameKey": "quest/051/KinGzf002_05150#TEXT_KINGZF002_05150_TODO_00", "hash": "2851D51916EF1D3C", "target": "Porozmawiaj z Shepimenye" },
+    { "gameKey": "quest/051/KinGzf002_05150#TEXT_KINGZF002_05150_TODO_01", "hash": "2E42540CEF9CD730", "target": "Wybierz warzywo" },
+    { "gameKey": "quest/051/KinGzf002_05150#TEXT_KINGZF002_05150_TODO_02", "hash": "EF70F6A865F2637A", "target": "Zanieś worek z warzywkiem Pawkwenie" },
     { "gameKey": "quest/051/KinGzf002_05150#TEXT_KINGZF002_05150_PAWKWENA_000_000", "hash": "780419A1B7ADA74E", "target": "Nie wiem, co <if(gnum4,panią,pana)> tu sprowadza, ale darowanemu rroneekowi w zęby się nie zagląda. Mogę prosić o przyniesienie warzywa?" },
     { "gameKey": "quest/051/KinGzf002_05150#TEXT_KINGZF002_05150_PAWKWENA_000_001", "hash": "7B1EFE6C99B64686", "target": "Eee... Już wyjaśniam. Chcę zaplanować kolację, ale za nic nie mogę się zdecydować, co ugotować!" },
     { "gameKey": "quest/051/KinGzf002_05150#TEXT_KINGZF002_05150_PAWKWENA_000_002", "hash": "B49434909BDB1FC0", "target": "To naprawdę drobiazg. Proszę zajrzeć do Aureoli Yyupye i porozmawiać z Shepimenye─na pewno ma jakieś warzywa prosto z pola." },

@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_SEQ_00", "hash": "F18E5AFE6CDC15EE", "target": "Zukinowi zaginęła młoda Kojin.<br><br>※Poziom trudności zadania został dostosowany do twojego obecnego poziomu. Do kontynuowania zadania wymagana jest ta sama klasa lub ten sam job co w chwili jego przyjęcia." },
-    { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_TODO_00", "hash": "A5CE7D92D60AFFBF", "target": "We wskazanym miejscu wpisać na czacie <colortype(500)><edgecolortype(501)>Say<edgecolortype(0)><colortype(0)> dowolną wiadomość zawierającą „Itomaki”, by zawołać zaginioną Kojin" },
-    { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_TODO_01", "hash": "D99552DCA2896CB1", "target": "Odszukać Itomaki" },
-    { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_TODO_02", "hash": "CBC6D0D7AA6D6045", "target": "Zdać raport Zukinowi" },
+    { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_TODO_00", "hash": "A5CE7D92D60AFFBF", "target": "We wskazanym miejscu wpisz na czacie <colortype(500)><edgecolortype(501)>Say<edgecolortype(0)><colortype(0)> dowolną wiadomość zawierającą „Itomaki”, by zawołać zaginioną Kojin" },
+    { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_TODO_01", "hash": "D99552DCA2896CB1", "target": "Odszukaj Itomaki" },
+    { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_TODO_02", "hash": "CBC6D0D7AA6D6045", "target": "Zdaj raport Zukinowi" },
     { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_ZUKIN_000_000", "hash": "1707B129269B7A99", "target": "<split(<string(gstr1)>, ,1)>, wyświadczysz mi przysługę? Młoda Itomaki wybrała się szukać skarbów przy wraku <italic(1)>Kobayashi Maru<italic(0)> i wciąż nie wróciła." },
     { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_ZUKIN_000_001", "hash": "C3FE796C3F8D2582", "target": "Powiesz jej, żeby wracała, zanim naprawdę wpakuje się w jakieś kłopoty?" },
     { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_SAYTODO_000_015", "hash": "1C2739C50201DC42", "target": "Itomaki" },

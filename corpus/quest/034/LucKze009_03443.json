@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/034/LucKze009_03443#TEXT_LUCKZE009_03443_SEQ_00", "hash": "C3D043F9AA2FCB13", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Vondia ma zaparzyć herbatę, ale właśnie zabrakło jej składnika." },
-    { "gameKey": "quest/034/LucKze009_03443#TEXT_LUCKZE009_03443_TODO_00", "hash": "419D32BF966F6CD8", "target": "Spryskać grzyby herbaciane środkiem konserwującym" },
-    { "gameKey": "quest/034/LucKze009_03443#TEXT_LUCKZE009_03443_TODO_01", "hash": "13A38E8671E5A4CA", "target": "Zebrać spryskane grzyby herbaciane" },
-    { "gameKey": "quest/034/LucKze009_03443#TEXT_LUCKZE009_03443_TODO_02", "hash": "3DA70C7FA839A2A8", "target": "Zanieść grzyby herbaciane Vondii" },
+    { "gameKey": "quest/034/LucKze009_03443#TEXT_LUCKZE009_03443_TODO_00", "hash": "419D32BF966F6CD8", "target": "Spryskaj grzyby herbaciane środkiem konserwującym" },
+    { "gameKey": "quest/034/LucKze009_03443#TEXT_LUCKZE009_03443_TODO_01", "hash": "13A38E8671E5A4CA", "target": "Zbierz spryskane grzyby herbaciane" },
+    { "gameKey": "quest/034/LucKze009_03443#TEXT_LUCKZE009_03443_TODO_02", "hash": "3DA70C7FA839A2A8", "target": "Zanieś grzyby herbaciane Vondii" },
     { "gameKey": "quest/034/LucKze009_03443#TEXT_LUCKZE009_03443_VONDIA_000_001", "hash": "4BC7E83B3E954523", "target": "Przepraszam, czy to <if(gnum4,pani przybyła,pan przybył)> w gościnę z Crystarium? Wiem, że pytam tak znienacka, ale czy mogę prosić o zebranie czegoś przy okazji następnej wyprawy do lasu?" },
     { "gameKey": "quest/034/LucKze009_03443#TEXT_LUCKZE009_03443_VONDIA_000_002", "hash": "394C4D9A324CF9A0", "target": "Zaprosiłam gości na herbatę <if([gnum11<12],<if([gnum11<4],na jutro,na dziś po południu)>,<if([gnum11<17],na dzisiejszy wieczór,na jutro)>)> i dopiero teraz sobie przypomniałam, że skończyły mi się grzyby herbaciane." },
     { "gameKey": "quest/034/LucKze009_03443#TEXT_LUCKZE009_03443_VONDIA_000_003", "hash": "7C5097529947AAF6", "target": "Za wiele nie mam, ale wynagrodzę taki trud jak należy." },

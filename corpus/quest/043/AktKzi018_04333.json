@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/043/AktKzi018_04333#TEXT_AKTKZI018_04333_SEQ_00", "hash": "95989566B54BE8C4", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Operator reaktora z niecierpliwością na kogoś czeka." },
-    { "gameKey": "quest/043/AktKzi018_04333#TEXT_AKTKZI018_04333_TODO_00", "hash": "846FB08394A5FAE9", "target": "Odnaleźć zbieracza stworzeń roślinnych" },
-    { "gameKey": "quest/043/AktKzi018_04333#TEXT_AKTKZI018_04333_TODO_01", "hash": "0694E43B193C4C5E", "target": "Porozmawiać z operatorem reaktora żywiołów" },
+    { "gameKey": "quest/043/AktKzi018_04333#TEXT_AKTKZI018_04333_TODO_00", "hash": "846FB08394A5FAE9", "target": "Odnajdź zbieracza stworzeń roślinnych" },
+    { "gameKey": "quest/043/AktKzi018_04333#TEXT_AKTKZI018_04333_TODO_01", "hash": "0694E43B193C4C5E", "target": "Porozmawiaj z operatorem reaktora żywiołów" },
     { "gameKey": "quest/043/AktKzi018_04333#TEXT_AKTKZI018_04333_REACTORSTAFF04333_000_000", "hash": "FB1C7A2B20C9989D", "target": "Przepraszam, ma <if(gnum4,pani,pan)> chwilę? Szukam pewnego człowieka. Może mi <if(gnum4,pani,pan)> pomoże?" },
     { "gameKey": "quest/043/AktKzi018_04333#TEXT_AKTKZI018_04333_REACTORSTAFF04333_000_001", "hash": "FE4841A060938F80", "target": "Miałem odebrać dwa stworzenia z Saint Mocianne's Arboretum, ale zbieracz, który ma je dostarczyć, wciąż się nie zjawił. Dość już się naczekałem." },
     { "gameKey": "quest/043/AktKzi018_04333#TEXT_AKTKZI018_04333_REACTORSTAFF04333_000_002", "hash": "31913C1C22985903", "target": "Próbowałem się z nim połączyć przez linkpearl, ale nie odpowiada. Sam bym poszedł go szukać, tylko co, jeśli wtedy przyjdzie? Pomoże mi <if(gnum4,pani,pan)> go znaleźć?" },

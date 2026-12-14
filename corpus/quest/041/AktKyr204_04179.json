@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/041/AktKyr204_04179#TEXT_AKTKYR204_04179_SEQ_00", "hash": "2B770DDEB44FCEDE", "target": "Northota nie może wyjść z podziwu, że radzisz sobie w każdej sytuacji." },
-    { "gameKey": "quest/041/AktKyr204_04179#TEXT_AKTKYR204_04179_TODO_00", "hash": "ED5C09A2BFE2A4DF", "target": "Porozmawiać z J'lakshai" },
+    { "gameKey": "quest/041/AktKyr204_04179#TEXT_AKTKYR204_04179_TODO_00", "hash": "ED5C09A2BFE2A4DF", "target": "Porozmawiaj z J'lakshai" },
     { "gameKey": "quest/041/AktKyr204_04179#TEXT_AKTKYR204_04179_NORTHOTA_000_001", "hash": "94602AF797E91C1D", "target": "Pomyśleć, <split(<string(gstr1)>, ,1)>, że <if(gnum4,dotarła pani,dotarł pan)> aż na kraniec wszechświata i <if(gnum4,stawiła pani,stawił pan)> czoła Thaliak jeden wie czemu. A nadal ciekawią <if(gnum4,panią,pana)> osobliwości z naszych zleceń. Jest <if(gnum4,pani,pan)> <italic(1)>naprawdę<italic(0)> <if(gnum4,jedyna,jedyny)> w swoim rodzaju!" },
     { "gameKey": "quest/041/AktKyr204_04179#TEXT_AKTKYR204_04179_NORTHOTA_000_002", "hash": "AE9807E6A965E4E2", "target": "Niektórzy powiedzą, że jest <if(gnum4,pani odważna,pan odważny)>, inni, że <if(gnum4,lekkomyślna,lekkomyślny)>... A <italic(1)>moim<italic(0)> zdaniem robi <if(gnum4,pani,pan)> po prostu to, co trzeba." },
     { "gameKey": "quest/041/AktKyr204_04179#TEXT_AKTKYR204_04179_NORTHOTA_000_003", "hash": "0752BCFC9FF328CB", "target": "Tak czy inaczej, mamy kilka polowań, przy których trzeba trochę szaleńczej odwagi. Chętnie powierzymy je <if(gnum4,pani,panu)>. Szczerze mówiąc, aż dziw, że nie zaproponowałam ich wcześniej." },

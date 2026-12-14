@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/052/BanPel128_05226#TEXT_BANPEL128_05226_SEQ_00", "hash": "A6D23C7FDCC32450", "target": "Yubli prosi cię o pomoc przy zabawie alpak.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
-    { "gameKey": "quest/052/BanPel128_05226#TEXT_BANPEL128_05226_TODO_00", "hash": "D39B2C0FEDD332B7", "target": "Porozmawiać z Miisul Ja i dosiąść punutiy" },
-    { "gameKey": "quest/052/BanPel128_05226#TEXT_BANPEL128_05226_TODO_01", "hash": "BB24281CFF1A5764", "target": "Dosiąść punutiy i wykonać Bosom Brook przy alpakach" },
-    { "gameKey": "quest/052/BanPel128_05226#TEXT_BANPEL128_05226_TODO_02", "hash": "0776D5B676752B44", "target": "Porozmawiać z Yubli" },
+    { "gameKey": "quest/052/BanPel128_05226#TEXT_BANPEL128_05226_TODO_00", "hash": "D39B2C0FEDD332B7", "target": "Porozmawiaj z Miisul Ja i dosiądź punutiy" },
+    { "gameKey": "quest/052/BanPel128_05226#TEXT_BANPEL128_05226_TODO_01", "hash": "BB24281CFF1A5764", "target": "Dosiądź punutiy i wykonaj Bosom Brook przy alpakach" },
+    { "gameKey": "quest/052/BanPel128_05226#TEXT_BANPEL128_05226_TODO_02", "hash": "0776D5B676752B44", "target": "Porozmawiaj z Yubli" },
     { "gameKey": "quest/052/BanPel128_05226#TEXT_BANPEL128_05226_YUBLI_000_000", "hash": "16A09DE7B7AFE89E", "target": "Jeden z opiekunów zabrał alpaki nad wodę, żeby się tam pobawiły. Miisul Ja wpadła na pomysł, żeby i punutiy miały coś z tej zabawy." },
     { "gameKey": "quest/052/BanPel128_05226#TEXT_BANPEL128_05226_YUBLI_000_001", "hash": "85F9B1B901389DD8", "target": "Mówi, że punutiy patrzą na alpaki z zazdrością. Chciałaby dać im okazję, żeby się nawzajem obwąchały. I jedne, i drugie są strasznie ciekawskie, więc może coś z tego będzie." },
     { "gameKey": "quest/052/BanPel128_05226#TEXT_BANPEL128_05226_YUBLI_100_001", "hash": "3EC532FBA9E7A01B", "target": "Zwierzęta lgną do <if(gnum4,pani,pana)>, więc przydałaby się nam pomoc w zapoznaniu ich ze sobą. Jeśli <if(gnum4,pani,pan)> ma ochotę, proszę porozmawiać z Miisul Ja w zagrodzie punutiy." },

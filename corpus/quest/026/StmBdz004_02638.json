@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/026/StmBdz004_02638#TEXT_STMBDZ004_02638_SEQ_00", "hash": "286F19FD172399CB", "target": "Ciemnoskóry bojownik ruchu oporu nie ma już pojęcia, co robić." },
-    { "gameKey": "quest/026/StmBdz004_02638#TEXT_STMBDZ004_02638_TODO_00", "hash": "297C755DA25F4DD7", "target": "Poszukać talizmanu Niszczyciela zgubionego przez ciemnoskórego bojownika" },
-    { "gameKey": "quest/026/StmBdz004_02638#TEXT_STMBDZ004_02638_TODO_01", "hash": "96A8B1856A8F3BF8", "target": "Oddać talizman Niszczyciela ciemnoskóremu bojownikowi" },
+    { "gameKey": "quest/026/StmBdz004_02638#TEXT_STMBDZ004_02638_TODO_00", "hash": "297C755DA25F4DD7", "target": "Poszukaj talizmanu Niszczyciela zgubionego przez ciemnoskórego bojownika" },
+    { "gameKey": "quest/026/StmBdz004_02638#TEXT_STMBDZ004_02638_TODO_01", "hash": "96A8B1856A8F3BF8", "target": "Oddaj talizman Niszczyciela ciemnoskóremu bojownikowi" },
     { "gameKey": "quest/026/StmBdz004_02638#TEXT_STMBDZ004_02638_BURLYPRIVATE02638_000_000", "hash": "16A011113258EAF0", "target": "Niech to szlag! Gdzie się to podziało?!" },
     { "gameKey": "quest/026/StmBdz004_02638#TEXT_STMBDZ004_02638_BURLYPRIVATE02638_000_001", "hash": "980C71D884FCA43D", "target": "O! Eee, wybacz, <if(gnum4,towarzyszko,towarzyszu)> w walce o wolność i sprawiedliwość. Nie rzucił ci się w oczy talizman Niszczyciela? Może gdzieś na ziemi, jakby jakiś cholerny idiota go upuścił?" },
     { "gameKey": "quest/026/StmBdz004_02638#TEXT_STMBDZ004_02638_BURLYPRIVATE02638_000_002", "hash": "E3430AB8AD7E96C5", "target": "Tak, tym idiotą jestem ja. Jeszcze dziś rano go miałem, tego jestem pewny. Od tamtej pory nie wychodziłem z Rhalgr's Reach, więc musi tu gdzieś być." },

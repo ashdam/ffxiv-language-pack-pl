@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/045/SubCts672_04525#TEXT_SUBCTS672_04525_SEQ_00", "hash": "2BC9ACBAF2A66270", "target": "Meryld przygląda ci się uważnie, a jej uśmiech niepokojąco przypomina ci Tataru." },
-    { "gameKey": "quest/045/SubCts672_04525#TEXT_SUBCTS672_04525_TODO_00", "hash": "98C903E48B20B474", "target": "Porozmawiać ze służącą rodu Leveilleur" },
+    { "gameKey": "quest/045/SubCts672_04525#TEXT_SUBCTS672_04525_TODO_00", "hash": "98C903E48B20B474", "target": "Porozmawiaj ze służącą rodu Leveilleur" },
     { "gameKey": "quest/045/SubCts672_04525#TEXT_SUBCTS672_04525_MERYLD_000_001", "hash": "145A54CF3053E0D0", "target": "<if(gnum4,Pani,Panie)> <split(<string(gstr1)>, ,2)>! Co za miła niespodzianka. Jak zwykle zjawia się <if(gnum4,pani,pan)> w samą porę." },
     { "gameKey": "quest/045/SubCts672_04525#TEXT_SUBCTS672_04525_MERYLD_000_002", "hash": "AA15133FE783FBE7", "target": "Pani Ameliance zostawiła u mnie podarunek dla <if(gnum4,pani,pana)>. To strój, który, mamy nadzieję, przypadnie <if(gnum4,pani,panu)> do gustu." },
     { "gameKey": "quest/045/SubCts672_04525#TEXT_SUBCTS672_04525_MERYLD_000_003", "hash": "E2526A367FF93170", "target": "Chciałabym tylko sprawdzić, czy strój dobrze leży, zanim go wręczę. Czy mogę prosić, żeby <if(gnum4,pani zamieniła,pan zamienił)> słowo z tamtą służącą?" },

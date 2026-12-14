@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/051/KinGzg004_05167#TEXT_KINGZG004_05167_SEQ_00", "hash": "BC4EAB6B703BBED0", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Przybity młodzieniec wpatruje się w dal, pogrążony w myślach." },
-    { "gameKey": "quest/051/KinGzg004_05167#TEXT_KINGZG004_05167_TODO_00", "hash": "CE39C32D0CBF7871", "target": "Pokazać Delii grawerowaną metalową zawieszkę w kawiarni Mosaic" },
-    { "gameKey": "quest/051/KinGzg004_05167#TEXT_KINGZG004_05167_TODO_01", "hash": "0699DD4F7518D98F", "target": "Zanieść Melancholy grawerowaną metalową zawieszkę do baru Neon Stein" },
-    { "gameKey": "quest/051/KinGzg004_05167#TEXT_KINGZG004_05167_TODO_02", "hash": "F32B26EE5F661063", "target": "Zanieść butelkę luksusowego trunku i wiadomość przybitemu młodzieńcowi" },
+    { "gameKey": "quest/051/KinGzg004_05167#TEXT_KINGZG004_05167_TODO_00", "hash": "CE39C32D0CBF7871", "target": "Pokaż Delii grawerowaną metalową zawieszkę w kawiarni Mosaic" },
+    { "gameKey": "quest/051/KinGzg004_05167#TEXT_KINGZG004_05167_TODO_01", "hash": "0699DD4F7518D98F", "target": "Zanieś Melancholy grawerowaną metalową zawieszkę do baru Neon Stein" },
+    { "gameKey": "quest/051/KinGzg004_05167#TEXT_KINGZG004_05167_TODO_02", "hash": "F32B26EE5F661063", "target": "Zanieś butelkę luksusowego trunku i wiadomość przybitemu młodzieńcowi" },
     { "gameKey": "quest/051/KinGzg004_05167#TEXT_KINGZG004_05167_MOB05167_000_000", "hash": "D6206516D8CBD41A", "target": "Chyba <if(gnum4,panią,pana)> poznaję... Kiedy Zoraal Ja zaatakował ze swoimi wojskami, <if(gnum4,ryzykowała pani,ryzykował pan)> życie w naszej obronie. Głupio mi prosić, ale czy mogę liczyć na pomoc?" },
     { "gameKey": "quest/051/KinGzg004_05167#TEXT_KINGZG004_05167_MOB05167_000_001", "hash": "DF39C75539FE358B", "target": "Jestem przewodnikiem zmarłych. Czuwam przy umierających i zabieram ciała tych, którym wyczerpał się zapas dusz. Niedawno odwoziłem do zakładu ciało pewnego starszego mężczyzny..." },
     { "gameKey": "quest/051/KinGzg004_05167#TEXT_KINGZG004_05167_MOB05167_000_002", "hash": "A5C9A134CAE7078C", "target": "Od tamtej pory jego twarz nie daje mi spokoju. A co gorsza─i sam nie wiem, co mnie podkusiło─<italic(1)>ukradłem<italic(0)> jedną z jego pamiątek... Ten mały metalowy drobiazg." },

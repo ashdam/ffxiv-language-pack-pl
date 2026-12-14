@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKzc004_04213#TEXT_AKTKZC004_04213_SEQ_00", "hash": "773CAA194F566658", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Nieśmiały student z zaciekawieniem przypatruje się czemuś, co stoi tuż przed nim." },
-    { "gameKey": "quest/042/AktKzc004_04213#TEXT_AKTKZC004_04213_TODO_00", "hash": "ACF5A65D7073952A", "target": "Odszukać dziwne stworzenie" },
-    { "gameKey": "quest/042/AktKzc004_04213#TEXT_AKTKZC004_04213_TODO_01", "hash": "690D3BB4A84D9E56", "target": "Porozmawiać z nieśmiałym studentem, mając przy sobie dziwne stworzenie" },
+    { "gameKey": "quest/042/AktKzc004_04213#TEXT_AKTKZC004_04213_TODO_00", "hash": "ACF5A65D7073952A", "target": "Odszukaj dziwne stworzenie" },
+    { "gameKey": "quest/042/AktKzc004_04213#TEXT_AKTKZC004_04213_TODO_01", "hash": "690D3BB4A84D9E56", "target": "Porozmawiaj z nieśmiałym studentem, mając przy sobie dziwne stworzenie" },
     { "gameKey": "quest/042/AktKzc004_04213#TEXT_AKTKZC004_04213_COLLEGESTUDENT04213_000_000", "hash": "677B4F38047BBFF7", "target": "Od razu widać, że przygody to <if(gnum4,pani,pana)> żywioł, prawda? Przepraszam, że tak od razu pytam, ale czy w podróży <if(gnum4,widziała pani,widział pan)> kiedyś coś takiego jak to stworzenie?" },
     { "gameKey": "quest/042/AktKzc004_04213#TEXT_AKTKZC004_04213_GIANTBEAVER04213_000_001", "hash": "5DA2CF649D5A7206", "target": "\\<piszczy> \\<piszczy> \\<piszczy>" },
     { "gameKey": "quest/042/AktKzc004_04213#TEXT_AKTKZC004_04213_COLLEGESTUDENT04213_000_002", "hash": "B68A168341FB47A8", "target": "Ojej, uciekło! Nawet nie wiedziałem, że potrafi tak szybko biegać." },

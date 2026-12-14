@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/052/BanPel105_05203#TEXT_BANPEL105_05203_SEQ_00", "hash": "B1487A4D87ED2E77", "target": "Yubli potrzebuje pomocy przy alpakach.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
-    { "gameKey": "quest/052/BanPel105_05203#TEXT_BANPEL105_05203_TODO_00", "hash": "746A15EC11185FCA", "target": "Skropić grzbiety czekających alpak środkiem odstraszającym owady" },
-    { "gameKey": "quest/052/BanPel105_05203#TEXT_BANPEL105_05203_TODO_01", "hash": "60B254561D02E8CF", "target": "Porozmawiać z Yubli" },
+    { "gameKey": "quest/052/BanPel105_05203#TEXT_BANPEL105_05203_TODO_00", "hash": "746A15EC11185FCA", "target": "Skrop grzbiety czekających alpak środkiem odstraszającym owady" },
+    { "gameKey": "quest/052/BanPel105_05203#TEXT_BANPEL105_05203_TODO_01", "hash": "60B254561D02E8CF", "target": "Porozmawiaj z Yubli" },
     { "gameKey": "quest/052/BanPel105_05203#TEXT_BANPEL105_05203_YUBLI_000_000", "hash": "48D69946CAC14FEF", "target": "Czy zechce <if(gnum4,pani,pan)> pomóc przy alpakach? W taki upał i wilgoć trzeba szczególnie dbać o te puchate stworzenia." },
     { "gameKey": "quest/052/BanPel105_05203#TEXT_BANPEL105_05203_YUBLI_000_001", "hash": "568D1D8FCDD3A168", "target": "Żeby alpaki nie chorowały, kupcy regularnie stosują środek odstraszający owady. Przepis dostaliśmy od Hanuhanu." },
     { "gameKey": "quest/052/BanPel105_05203#TEXT_BANPEL105_05203_YUBLI_000_002", "hash": "09B8999CEF4C866B", "target": "Dam <if(gnum4,pani,panu)> tyle środka, ile potrzeba. Proszę zajrzeć do zagrody i skropić grzbiet każdej alpaki. To wszystko!" },

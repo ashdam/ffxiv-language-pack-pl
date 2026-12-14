@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/038/BanQiq118_03823#TEXT_BANQIQ118_03823_SEQ_00", "hash": "9F454C0FDE008D50", "target": "Qhoterl Pasol liczy na pomoc z niebios.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
-    { "gameKey": "quest/038/BanQiq118_03823#TEXT_BANQIQ118_03823_TODO_00", "hash": "F99E44B98C005438", "target": "Porozmawiać z Uterl Matl." },
-    { "gameKey": "quest/038/BanQiq118_03823#TEXT_BANQIQ118_03823_TODO_01", "hash": "D755483E22AFD750", "target": "Wsiąść na Wielkie Naczynie Ronki i użyć umiejętności „Peculiar Light” na wyczerpanych Opiekunach." },
-    { "gameKey": "quest/038/BanQiq118_03823#TEXT_BANQIQ118_03823_TODO_02", "hash": "8664A1481B2C2C89", "target": "Wrócić do Qhoterl Pasol z wieściami." },
+    { "gameKey": "quest/038/BanQiq118_03823#TEXT_BANQIQ118_03823_TODO_00", "hash": "F99E44B98C005438", "target": "Porozmawiaj z Uterl Matl." },
+    { "gameKey": "quest/038/BanQiq118_03823#TEXT_BANQIQ118_03823_TODO_01", "hash": "D755483E22AFD750", "target": "Wsiądź na Wielkie Naczynie Ronki i użyj umiejętności „Peculiar Light” na wyczerpanych Opiekunach." },
+    { "gameKey": "quest/038/BanQiq118_03823#TEXT_BANQIQ118_03823_TODO_02", "hash": "8664A1481B2C2C89", "target": "Wróć do Qhoterl Pasol z wieściami." },
     { "gameKey": "quest/038/BanQiq118_03823#TEXT_BANQIQ118_03823_QHOTERLPASOL_000_000", "hash": "B75BD0C3CB016FA2", "target": "Nasi badacze dzielnie się uwijają i wydobywają relikt za reliktem. Widzę jednak, że niektórym zaczyna już brakować sił." },
     { "gameKey": "quest/038/BanQiq118_03823#TEXT_BANQIQ118_03823_QHOTERLPASOL_000_001", "hash": "D54C5DA83F2C4D74", "target": "Trzeba im dodać animuszu! Na szczęście mam chytry plan... Uterl Matl już się zgodził pomóc. Proszę z nim porozmawiać, a wszystko wyjaśni." },
     { "gameKey": "quest/038/BanQiq118_03823#TEXT_BANQIQ118_03823_UTERLMATL_000_010", "hash": "AD6F52D145B9CA95", "target": "Witam, <if(gnum4,szanowna pani,szanowny panie)>! Czy to Qhoterl Pasol <if(gnum4,panią,pana)> przysłała? Otóż głęboko w jaskini wykopaliśmy coś niezwykłego. Niby urna, ale drugiej takiej nie ma." },

@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/039/LucKsa104_03944#TEXT_LUCKSA104_03944_SEQ_00", "hash": "E1117324CD3F381C", "target": "Dmitar chce przekazać wieści o osobliwym znalezisku na południowym froncie." },
-    { "gameKey": "quest/039/LucKsa104_03944#TEXT_LUCKSA104_03944_TODO_00", "hash": "680E4AADF62CB4EA", "target": "<if([lnum1<lnum2],Zdobyć zapomniany fragment wprawy,Pokazać zapomniany fragment wprawy Dmitarowi)>" },
+    { "gameKey": "quest/039/LucKsa104_03944#TEXT_LUCKSA104_03944_TODO_00", "hash": "680E4AADF62CB4EA", "target": "<if([lnum1<lnum2],Zdobądź zapomniany fragment wprawy,Pokaż zapomniany fragment wprawy Dmitarowi)>" },
     { "gameKey": "quest/039/LucKsa104_03944#TEXT_LUCKSA104_03944_SYSTEM_100_000", "hash": "2B5A7343C866ABED", "target": "Aby kontynuować zadanie, osiągnij co najmniej <num(lnum1)>. rangę Ruchu Oporu." },
     { "gameKey": "quest/039/LucKsa104_03944#TEXT_LUCKSA104_03944_SYSTEM_100_001", "hash": "7176AFC49ADDFA39", "target": "Aby awansować, zdobądź odpowiednią liczbę punktów męstwa, a następnie zamelduj się u dowódcy Ruchu Oporu." },
     { "gameKey": "quest/039/LucKsa104_03944#TEXT_LUCKSA104_03944_DMITAR_000_000", "hash": "0A05DAFF1ECACAF9", "target": "W samą porę, Ostrze <split(<string(gstr1)>, ,2)>! Właśnie otrzymałem ciekawy meldunek." },

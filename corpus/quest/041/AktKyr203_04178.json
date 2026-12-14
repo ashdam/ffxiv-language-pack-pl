@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/041/AktKyr203_04178#TEXT_AKTKYR203_04178_SEQ_00", "hash": "E9E1FD2406ED91DC", "target": "Ogłoszenie Forum nie daje Northocie spokoju." },
-    { "gameKey": "quest/041/AktKyr203_04178#TEXT_AKTKYR203_04178_TODO_00", "hash": "C50DECA51F04984B", "target": "Porozmawiać z J'lakshai" },
+    { "gameKey": "quest/041/AktKyr203_04178#TEXT_AKTKYR203_04178_TODO_00", "hash": "C50DECA51F04984B", "target": "Porozmawiaj z J'lakshai" },
     { "gameKey": "quest/041/AktKyr203_04178#TEXT_AKTKYR203_04178_SYSTEM_100_001", "hash": "488C08AB259E2ED2", "target": "Zlecenia łowieckie kolegium dla zaawansowanych odblokujesz po dojściu do odpowiedniego etapu głównego scenariusza Endwalkera." },
     { "gameKey": "quest/041/AktKyr203_04178#TEXT_AKTKYR203_04178_NORTHOTA_000_001", "hash": "8D647BBE2A2AF6EB", "target": "Miło <if(gnum4,panią,pana)> widzieć, <split(<string(gstr1)>, ,1)>! Od kiedy Forum ogłosiło plany masowej ewakuacji, między uczonymi aż wrze. Pomyśleć, że może naprawdę postawimy stopę na księżycu..." },
     { "gameKey": "quest/041/AktKyr203_04178#TEXT_AKTKYR203_04178_NORTHOTA_000_002", "hash": "72684DBA9F667D23", "target": "Spodziewaliśmy się, że po tych wieściach posypie się więcej próśb o próbki z księżyca niż zwykle. Ale <italic(1)>nie<italic(0)> sądziliśmy, że zaleje nas taki potok niedorzeczności." },

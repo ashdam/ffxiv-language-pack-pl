@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/043/AktKzh019_04314#TEXT_AKTKZH019_04314_SEQ_00", "hash": "03228F755149977F", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Wyrozumiały gość przygląda ci się z zaciekawieniem." },
-    { "gameKey": "quest/043/AktKzh019_04314#TEXT_AKTKZH019_04314_TODO_00", "hash": "221B6C95C8876D3E", "target": "Porozmawiać ze skrybą Ktisis Hyperboreia" },
-    { "gameKey": "quest/043/AktKzh019_04314#TEXT_AKTKZH019_04314_TODO_01", "hash": "23BABC63C16D65CF", "target": "Zanieść protokół z obrad wyrozumiałemu gościowi" },
-    { "gameKey": "quest/043/AktKzh019_04314#TEXT_AKTKZH019_04314_TODO_02", "hash": "480E630D9E147BCD", "target": "Porozmawiać z wyrozumiałym gościem" },
+    { "gameKey": "quest/043/AktKzh019_04314#TEXT_AKTKZH019_04314_TODO_00", "hash": "221B6C95C8876D3E", "target": "Porozmawiaj ze skrybą Ktisis Hyperboreia" },
+    { "gameKey": "quest/043/AktKzh019_04314#TEXT_AKTKZH019_04314_TODO_01", "hash": "23BABC63C16D65CF", "target": "Zanieś protokół z obrad wyrozumiałemu gościowi" },
+    { "gameKey": "quest/043/AktKzh019_04314#TEXT_AKTKZH019_04314_TODO_02", "hash": "480E630D9E147BCD", "target": "Porozmawiaj z wyrozumiałym gościem" },
     { "gameKey": "quest/043/AktKzh019_04314#TEXT_AKTKZH019_04314_FOREIGNER04314_000_000", "hash": "CA3F67384247A647", "target": "Jaki uroczy chowaniec! Powiedz mi, do kogo należysz?" },
     { "gameKey": "quest/043/AktKzh019_04314#TEXT_AKTKZH019_04314_FOREIGNER04314_000_001", "hash": "0CB7D96C3962A757", "target": "Ach, do <if(gnum4,Azem,Azema)>? To dobra dusza, prawda? Gdzie tylko ktoś ma kłopoty, zaraz się zjawia i spieszy z pomocą. A że teraz mam kłopot ja, pewnie nie będzie <if(gnum4,miała,miał)> nic przeciwko, jeśli poproszę cię o małą przysługę." },
     { "gameKey": "quest/043/AktKzh019_04314#TEXT_AKTKZH019_04314_FOREIGNER04314_000_002", "hash": "70C07CE382F462E0", "target": "W Ktisis Hyperboreia długo debatowano o tym, jak oceniać nowe stworzenia. Spisano z obrad szczegółowy protokół. Możesz mi go przynieść?" },

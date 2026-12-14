@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKzd015_04239#TEXT_AKTKZD015_04239_SEQ_00", "hash": "3C8F11A91208D114", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Zwiadowca kontyngentu szuka kogoś, kto nie boi się wsiąść do zbroi magitek." },
-    { "gameKey": "quest/042/AktKzd015_04239#TEXT_AKTKZD015_04239_TODO_00", "hash": "5EBAD39621FF2585", "target": "Porozmawiać z pilotem magitek" },
-    { "gameKey": "quest/042/AktKzd015_04239#TEXT_AKTKZD015_04239_TODO_01", "hash": "4E8C4CE768CA6FAC", "target": "Ponownie porozmawiać z pilotem magitek" },
-    { "gameKey": "quest/042/AktKzd015_04239#TEXT_AKTKZD015_04239_TODO_02", "hash": "005BC795F823C316", "target": "Porozmawiać ze zwiadowcą kontyngentu" },
+    { "gameKey": "quest/042/AktKzd015_04239#TEXT_AKTKZD015_04239_TODO_00", "hash": "5EBAD39621FF2585", "target": "Porozmawiaj z pilotem magitek" },
+    { "gameKey": "quest/042/AktKzd015_04239#TEXT_AKTKZD015_04239_TODO_01", "hash": "4E8C4CE768CA6FAC", "target": "Ponownie porozmawiaj z pilotem magitek" },
+    { "gameKey": "quest/042/AktKzd015_04239#TEXT_AKTKZD015_04239_TODO_02", "hash": "005BC795F823C316", "target": "Porozmawiaj ze zwiadowcą kontyngentu" },
     { "gameKey": "quest/042/AktKzd015_04239#TEXT_AKTKZD015_04239_ILSABARDSCOUT04239_000_000", "hash": "6A56F1ACB99B68D8", "target": "Witam, <split(<string(gstr1)>, ,1)>. Proszę wybaczyć tak nagłe pytanie, ale... czy <if(gnum4,siedziała już pani,siedział już pan)> za sterami zbroi magitek?" },
     { "gameKey": "quest/042/AktKzd015_04239#TEXT_AKTKZD015_04239_ILSABARDSCOUT04239_000_001", "hash": "17733B821973043C", "target": "Doskonale. Jeśli ktoś miał mieć takie doświadczenie, to właśnie <if(gnum4,pani,pan)>. Pytam, bo chcemy obejrzeć miasto z powietrza i oszacować zniszczenia." },
     { "gameKey": "quest/042/AktKzd015_04239#TEXT_AKTKZD015_04239_ILSABARDSCOUT04239_000_002", "hash": "BFDC471FE4C50392", "target": "Pilot z I Legionu sam zaproponował, żebyśmy polecieli jedną z ich zbroi magitek." },

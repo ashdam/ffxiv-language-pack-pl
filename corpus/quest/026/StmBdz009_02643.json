@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/026/StmBdz009_02643#TEXT_STMBDZ009_02643_SEQ_00", "hash": "E034635079E6E6C3", "target": "Sierżant Żmii Lucinne ma najwyraźniej ręce pełne roboty." },
-    { "gameKey": "quest/026/StmBdz009_02643#TEXT_STMBDZ009_02643_TODO_00", "hash": "64392BFA2D39D11C", "target": "Pobrać próbki gleby" },
-    { "gameKey": "quest/026/StmBdz009_02643#TEXT_STMBDZ009_02643_TODO_01", "hash": "965A4615131F4FF9", "target": "Pobrać próbkę wody z rzeki" },
-    { "gameKey": "quest/026/StmBdz009_02643#TEXT_STMBDZ009_02643_TODO_02", "hash": "49952A2D63BBC88F", "target": "Porozmawiać z Lucinne" },
+    { "gameKey": "quest/026/StmBdz009_02643#TEXT_STMBDZ009_02643_TODO_00", "hash": "64392BFA2D39D11C", "target": "Pobierz próbki gleby" },
+    { "gameKey": "quest/026/StmBdz009_02643#TEXT_STMBDZ009_02643_TODO_01", "hash": "965A4615131F4FF9", "target": "Pobierz próbkę wody z rzeki" },
+    { "gameKey": "quest/026/StmBdz009_02643#TEXT_STMBDZ009_02643_TODO_02", "hash": "49952A2D63BBC88F", "target": "Porozmawiaj z Lucinne" },
     { "gameKey": "quest/026/StmBdz009_02643#TEXT_STMBDZ009_02643_LUCINNE_000_000", "hash": "D2242E0302CA9A3D", "target": "Sierżant Żmii Lucinne, do usług... Przepraszam, ale ledwie znajduję chwilę na rozmowę. Mam zbadać, jak garleańska okupacja wpłynęła na przyrodę Gyr Abanii." },
     { "gameKey": "quest/026/StmBdz009_02643#TEXT_STMBDZ009_02643_LUCINNE_000_001", "hash": "99427141F3EC2A1D", "target": "Tylko pracy tyle, że się nie wyrabiam, a przełożeni ani pomyśleli, żeby kogoś przysłać do pomocy. Wyobraża to sobie <if(gnum4,pani,pan)>?" },
     { "gameKey": "quest/026/StmBdz009_02643#TEXT_STMBDZ009_02643_LUCINNE_000_002", "hash": "13A835A9ED3FEC04", "target": "\\<wzdycha> W tym tempie nigdy nie skończę. Chyba że... może uda się <if(gnum4,pani,panu)> zebrać dla mnie kilka próbek?" },

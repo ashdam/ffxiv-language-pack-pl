@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/052/BanPel117_05215#TEXT_BANPEL117_05215_SEQ_00", "hash": "6A55C0DECDB48C8D", "target": "Yubli prosi cię o pracę z punutiy.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
-    { "gameKey": "quest/052/BanPel117_05215#TEXT_BANPEL117_05215_TODO_00", "hash": "A1DE355F8B317478", "target": "Porozmawiać z Miisul Ja" },
-    { "gameKey": "quest/052/BanPel117_05215#TEXT_BANPEL117_05215_TODO_01", "hash": "82CEB4092EB58A96", "target": "Dosiąść punutiy i użyć Bosom Brook przy turystach czekających w Chwili Wytchnienia" },
-    { "gameKey": "quest/052/BanPel117_05215#TEXT_BANPEL117_05215_TODO_02", "hash": "C23D35C66946E981", "target": "Porozmawiać z Yubli" },
+    { "gameKey": "quest/052/BanPel117_05215#TEXT_BANPEL117_05215_TODO_00", "hash": "A1DE355F8B317478", "target": "Porozmawiaj z Miisul Ja" },
+    { "gameKey": "quest/052/BanPel117_05215#TEXT_BANPEL117_05215_TODO_01", "hash": "82CEB4092EB58A96", "target": "Dosiądź punutiy i użyj Bosom Brook przy turystach czekających w Chwili Wytchnienia" },
+    { "gameKey": "quest/052/BanPel117_05215#TEXT_BANPEL117_05215_TODO_02", "hash": "C23D35C66946E981", "target": "Porozmawiaj z Yubli" },
     { "gameKey": "quest/052/BanPel117_05215#TEXT_BANPEL117_05215_YUBLI_000_000", "hash": "D137D56B7CBC5580", "target": "Lubi <if(gnum4,pani,pan)> punutiy, <split(<string(gstr1)>, ,1)>? Nasi goście za nimi przepadają. Odkąd oprowadzamy ludzi po Chwili Wytchnienia, ciągle ktoś pyta, czy da się pobyć z nimi z bliska." },
     { "gameKey": "quest/052/BanPel117_05215#TEXT_BANPEL117_05215_YUBLI_000_001", "hash": "6DC7D5601CCB3433", "target": "Czy mogę znów prosić o pomoc <if(gnum4,naszą specjalną doradczynię,naszego specjalnego doradcę)>? Chcemy spełnić te prośby i zobaczyć, jak gościom się spodoba." },
     { "gameKey": "quest/052/BanPel117_05215#TEXT_BANPEL117_05215_YUBLI_000_002", "hash": "87E3B0E8F632E861", "target": "Co <if(gnum4,pani,pan)> na to, <split(<string(gstr1)>, ,1)>? Czas znów wskoczyć na punutiy? W biurze wszyscy chcą spróbować, ale chyba nikt nie dogaduje się z nimi tak dobrze jak <if(gnum4,pani,pan)>." },

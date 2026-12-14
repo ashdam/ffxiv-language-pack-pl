@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_SEQ_00", "hash": "5588C81A2A3948E6", "target": "Lucinne znów przydałaby się pomoc." },
-    { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_TODO_00", "hash": "6A147D693C427C02", "target": "Pobrać próbki ziemi z Ogona Komety" },
-    { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_TODO_01", "hash": "D49BEB1BEF0AE9CF", "target": "Pobrać próbkę wody z Ogona Komety" },
-    { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_TODO_02", "hash": "D7945B93280968AC", "target": "Dostarczyć próbki Lucinne" },
+    { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_TODO_00", "hash": "6A147D693C427C02", "target": "Pobierz próbki ziemi z Ogona Komety" },
+    { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_TODO_01", "hash": "D49BEB1BEF0AE9CF", "target": "Pobierz próbkę wody z Ogona Komety" },
+    { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_TODO_02", "hash": "D7945B93280968AC", "target": "Dostarcz próbki Lucinne" },
     { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_LUCINNE_000_000", "hash": "C43B9CC4DE46AF6F", "target": "A, to <if(gnum4,pani,pan)>! Szuka <if(gnum4,pani,pan)> jeszcze jakiegoś zajęcia? Bardzo by mi się przydała pomoc." },
     { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_LUCINNE_000_001", "hash": "81E6FA259AD77489", "target": "Badanie tamtych próbek idzie całkiem dobrze, ale jest jeszcze jedno miejsce, któremu chciałabym się przyjrzeć." },
     { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_LUCINNE_000_002", "hash": "D14123D9E4D51556", "target": "Na południowy wschód stąd jest grota zwana Ogonem Komety. W ścianach i sklepieniu błyszczy ruda, jakby sami bogowie uwięzili w niej światło gwiazd. Stąd ta nazwa." },

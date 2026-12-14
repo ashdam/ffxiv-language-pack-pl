@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/041/AktKza003_04182#TEXT_AKTKZA003_04182_SEQ_00", "hash": "CFBFB61F2FB91433", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Toffwyb się cieszy, że spotyka <if(gnum4,prawdziwą poszukiwaczkę,prawdziwego poszukiwacza)> przygód." },
-    { "gameKey": "quest/041/AktKza003_04182#TEXT_AKTKZA003_04182_TODO_00", "hash": "596FC678C47FC9C6", "target": "Roznieść zamówione książki" },
-    { "gameKey": "quest/041/AktKza003_04182#TEXT_AKTKZA003_04182_TODO_01", "hash": "ACA0F59F15C33F9E", "target": "Porozmawiać z Toffwyb" },
+    { "gameKey": "quest/041/AktKza003_04182#TEXT_AKTKZA003_04182_TODO_00", "hash": "596FC678C47FC9C6", "target": "Roznieś zamówione książki" },
+    { "gameKey": "quest/041/AktKza003_04182#TEXT_AKTKZA003_04182_TODO_01", "hash": "ACA0F59F15C33F9E", "target": "Porozmawiaj z Toffwyb" },
     { "gameKey": "quest/041/AktKza003_04182#TEXT_AKTKZA003_04182_TOFFWYB_000_001", "hash": "47F9332DC44D80CA", "target": "Czy ty... Czy ty naprawdę żyjesz z poszukiwania przygód? Świetnie! Mam dla ciebie akurat taki sprawunek, jakie poszukiwacze przygód uwielbiają! Tak przynajmniej słyszałam." },
     { "gameKey": "quest/041/AktKza003_04182#TEXT_AKTKZA003_04182_TOFFWYB_000_002", "hash": "5D1679840088FE2A", "target": "Odłożyłam klientom kilka zamówionych książek, ale wszyscy nagle chcą dostawy do domu. Potrzebuję więc chłopca na posyłki... znaczy, kogoś do pomocy. Może się skusisz?" },
     { "gameKey": "quest/041/AktKza003_04182#TEXT_AKTKZA003_04182_TOFFWYB_000_003", "hash": "467834976EAB4B30", "target": "Hurra! Już mówię, co i jak. Do rozniesienia są trzy książki." },

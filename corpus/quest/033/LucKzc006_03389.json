@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/033/LucKzc006_03389#TEXT_LUCKZC006_03389_SEQ_00", "hash": "A31944B42849DC31", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Sai-Qesh martwi się o morale w twierdzy Ostall Imperative." },
-    { "gameKey": "quest/033/LucKzc006_03389#TEXT_LUCKZC006_03389_TODO_00", "hash": "56A17139965E47D1", "target": "Rozdać żołnierzom butelki piwa „Wzdęty nieznajomy”" },
-    { "gameKey": "quest/033/LucKzc006_03389#TEXT_LUCKZC006_03389_TODO_01", "hash": "366AC7FFC45DB9E3", "target": "Porozmawiać z Sai-Qeshem" },
+    { "gameKey": "quest/033/LucKzc006_03389#TEXT_LUCKZC006_03389_TODO_00", "hash": "56A17139965E47D1", "target": "Rozdaj żołnierzom butelki piwa „Wzdęty nieznajomy”" },
+    { "gameKey": "quest/033/LucKzc006_03389#TEXT_LUCKZC006_03389_TODO_01", "hash": "366AC7FFC45DB9E3", "target": "Porozmawiaj z Sai-Qeshem" },
     { "gameKey": "quest/033/LucKzc006_03389#TEXT_LUCKZC006_03389_SAIQESH_000_000", "hash": "A73C062298609AE0", "target": "Bywają gorsze zajęcia niż pilnowanie twierdzy. Co nie znaczy, że tu wszystko jest w porządku. Od żołnierzy się oczekuje, że wszystko zniosą. Tylko że przecież nie jesteśmy z kamienia." },
     { "gameKey": "quest/033/LucKzc006_03389#TEXT_LUCKZC006_03389_SAIQESH_000_001", "hash": "F256DB50C1185A45", "target": "Niektórzy uważają, że tylko słabi narzekają i się martwią. Udają, że nic ich nie rusza. Innemu strażnikowi za nic się nie zwierzą. Może komuś spoza straży powiedzą, co ich gryzie." },
     { "gameKey": "quest/033/LucKzc006_03389#TEXT_LUCKZC006_03389_SAIQESH_000_002", "hash": "9E18AF1004EB15A7", "target": "Parę łyków piwa „Wzdęty nieznajomy” powinno rozwiązać im języki. Proszę się do mnie nie czepiać, nie ja to piwo nazwałem! Jeśli dowie się <if(gnum4,pani,pan)>, co naprawdę myślą o służbie tutaj, odwdzięczę się." },

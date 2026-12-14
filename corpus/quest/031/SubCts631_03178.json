@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_SEQ_00", "hash": "91DD5F06E6E45D0F", "target": "Melodie dowiedziała się czegoś o tajemniczym przybyszu w Idyllshire." },
-    { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_TODO_00", "hash": "2F97B6806E482432", "target": "Porozmawiać z Buluganem" },
-    { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_TODO_01", "hash": "9322E7558B0C4D1B", "target": "Ponownie porozmawiać z Buluganem" },
+    { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_TODO_00", "hash": "2F97B6806E482432", "target": "Porozmawiaj z Buluganem" },
+    { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_TODO_01", "hash": "9322E7558B0C4D1B", "target": "Ponownie porozmawiaj z Buluganem" },
     { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_MELODIE_000_000", "hash": "73423D2E2093860B", "target": "Witam, <split(<string(gstr1)>, ,1)>. W czym mogę pomóc? Hm? Chodzi o tego Xaela, którego widziałam? Już opowiadam." },
     { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_MELODIE_000_001", "hash": "ACD26FF30889094C", "target": "Miał na sobie osobliwy strój, podobny do tych, jakie noszą Alghu i Teleboge. Wyglądało na to, że czegoś szuka. Albo kogoś." },
     { "gameKey": "quest/031/SubCts631_03178#TEXT_SUBCTS631_03178_MELODIE_000_002", "hash": "B9D7033CE607F2D6", "target": "Jak <if(gnum4,pani sądzi,pan sądzi)>, może zna pana Adkiragha?" },

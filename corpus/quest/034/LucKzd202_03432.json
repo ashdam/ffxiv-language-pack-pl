@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/034/LucKzd202_03432#TEXT_LUCKZD202_03432_SEQ_00", "hash": "1024334213D5F63D", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Thon An chce ci powierzyć starą mapę." },
-    { "gameKey": "quest/034/LucKzd202_03432#TEXT_LUCKZD202_03432_TODO_00", "hash": "8252EA4B7EB9D3B3", "target": "Poszukać dowodu w okolicy Leśnej Toni" },
-    { "gameKey": "quest/034/LucKzd202_03432#TEXT_LUCKZD202_03432_TODO_01", "hash": "D00813F2AC574E4F", "target": "Zanieść zamykaną skrzynkę z Voeburtu do Thon An" },
+    { "gameKey": "quest/034/LucKzd202_03432#TEXT_LUCKZD202_03432_TODO_00", "hash": "8252EA4B7EB9D3B3", "target": "Poszukaj dowodu w okolicy Leśnej Toni" },
+    { "gameKey": "quest/034/LucKzd202_03432#TEXT_LUCKZD202_03432_TODO_01", "hash": "D00813F2AC574E4F", "target": "Zanieś zamykaną skrzynkę z Voeburtu do Thon An" },
     { "gameKey": "quest/034/LucKzd202_03432#TEXT_LUCKZD202_03432_THONAN_000_001", "hash": "ADBA8E2FDDC2846D", "target": "O, na <if(gnum4,takiej podróżniczce,takim podróżniku)> chyba można polegać. Spójrz na tę mapę. Należała do mojego pana, rycerza z Voeburtu. Zaznaczył na niej miejsce, w którym miał znaleźć dowód w pewnej sprawie." },
     { "gameKey": "quest/034/LucKzd202_03432#TEXT_LUCKZD202_03432_THONAN_000_002", "hash": "414B07EE69EEDFC1", "target": "Mój pan od dawna nie żyje, a to miejsce zalały wody Jeziora Długiego Zwierciadła. My, amaro, kiepsko sobie radzimy w wodzie. Jeśli umiesz dobrze pływać, zajrzysz tam za mnie?" },
     { "gameKey": "quest/034/LucKzd202_03432#TEXT_LUCKZD202_03432_THONAN_000_003", "hash": "650ED6802D5E9D46", "target": "Dziękuję! Miejsce na mapie leży niedaleko Leśnej Toni. Zanurkuj tam i zobacz, co da się znaleźć." },

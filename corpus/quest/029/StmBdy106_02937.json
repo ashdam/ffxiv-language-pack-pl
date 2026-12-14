@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/029/StmBdy106_02937#TEXT_STMBDY106_02937_SEQ_00", "hash": "374F21EF61014A3C", "target": "Estrild z zajazdu Shiokaze Hostelry znów wypatruje rekrutów wśród przechodniów." },
-    { "gameKey": "quest/029/StmBdy106_02937#TEXT_STMBDY106_02937_TODO_00", "hash": "10E863236FDDB15E", "target": "Porozmawiać z Wlvevą" },
+    { "gameKey": "quest/029/StmBdy106_02937#TEXT_STMBDY106_02937_TODO_00", "hash": "10E863236FDDB15E", "target": "Porozmawiaj z Wlvevą" },
     { "gameKey": "quest/029/StmBdy106_02937#TEXT_STMBDY106_02937_ESTRILD_000_001", "hash": "44A0C235630EB83E", "target": "Na bogów! Nieczęsto widuję kogoś, kto wygląda na równie silnego. Jestem Estrild z klanu Centurio. Chcesz z nami zapolować?" },
     { "gameKey": "quest/029/StmBdy106_02937#TEXT_STMBDY106_02937_ESTRILD_000_002", "hash": "EACC63482F77D389", "target": "O, znam tę twarz! <if(gnum4,To ta rozrabiaka,To ten rozrabiaka)>, co przez wybryki wciąż tkwi na najniższym szczeblu klanu. <split(<string(gstr1)>, ,1)>, prawda?" },
     { "gameKey": "quest/029/StmBdy106_02937#TEXT_STMBDY106_02937_ESTRILD_000_003", "hash": "32FF6BC42ECFE6D1", "target": "Dawno się nie widzieliśmy. Masz teraz inny wzrok. Dobry znak. Pewnie nieraz od tamtej pory <if(gnum4,otarłaś się,otarłeś się)> o śmierć." },

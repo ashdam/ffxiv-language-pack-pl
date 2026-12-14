@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/047/AktKva310_04790#TEXT_AKTKVA310_04790_SEQ_00", "hash": "8645A7474F577C99", "target": "Kalika aż się pali, żeby opowiedzieć, co się ostatnio wydarzyło." },
-    { "gameKey": "quest/047/AktKva310_04790#TEXT_AKTKVA310_04790_TODO_00", "hash": "2FED023DC13C5D17", "target": "Zaczekać we wskazanym miejscu" },
-    { "gameKey": "quest/047/AktKva310_04790#TEXT_AKTKVA310_04790_TODO_01", "hash": "5172FA552260A98E", "target": "Porozmawiać z Kaliką" },
+    { "gameKey": "quest/047/AktKva310_04790#TEXT_AKTKVA310_04790_TODO_00", "hash": "2FED023DC13C5D17", "target": "Zaczekaj we wskazanym miejscu" },
+    { "gameKey": "quest/047/AktKva310_04790#TEXT_AKTKVA310_04790_TODO_01", "hash": "5172FA552260A98E", "target": "Porozmawiaj z Kaliką" },
     { "gameKey": "quest/047/AktKva310_04790#TEXT_AKTKVA310_04790_KALIKA_000_000", "hash": "9987E60864216876", "target": "<split(<string(gstr1)>, ,1)>, dobre wieści! Wiemy już, co to za ryba, którą pan Matsya przywiózł ze świątyni na Aloalo!" },
     { "gameKey": "quest/047/AktKva310_04790#TEXT_AKTKVA310_04790_KALIKA_000_001", "hash": "35CB01CC916B0324", "target": "Chociaż mówię „my”, muszę przyznać, że większość zasług przypada Pasasunowi. Ale żeby mógł się do tego zabrać, najpierw <italic(1)>ja<italic(0)> musiałem zaryzykować życie!" },
     { "gameKey": "quest/047/AktKva310_04790#TEXT_AKTKVA310_04790_KALIKA_000_002", "hash": "138AC99BCF9B0DAC", "target": "Tak czy inaczej, odnalazł wzmiankę o tej rybie w pradawnych zapiskach. Dzięki temu wiemy, co w niej takiego niezwykłego." },

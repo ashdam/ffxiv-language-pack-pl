@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKzc014_04223#TEXT_AKTKZC014_04223_SEQ_00", "hash": "0DACC521EFD93357", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Po lodowych polach grasują niedźwiedzie ludojady. Iliette chce się na nie zasadzić, i to w dość osobliwy sposób." },
-    { "gameKey": "quest/042/AktKzc014_04223#TEXT_AKTKZC014_04223_TODO_00", "hash": "A2EFFDE9889C505C", "target": "Rozłożyć dziczyznę ze środkiem nasennym we wskazanych miejscach" },
-    { "gameKey": "quest/042/AktKzc014_04223#TEXT_AKTKZC014_04223_TODO_01", "hash": "205CFBFAC07D4FA8", "target": "Zdać raport Iliette" },
+    { "gameKey": "quest/042/AktKzc014_04223#TEXT_AKTKZC014_04223_TODO_00", "hash": "A2EFFDE9889C505C", "target": "Rozłóż dziczyznę ze środkiem nasennym we wskazanych miejscach" },
+    { "gameKey": "quest/042/AktKzc014_04223#TEXT_AKTKZC014_04223_TODO_01", "hash": "205CFBFAC07D4FA8", "target": "Zdaj raport Iliette" },
     { "gameKey": "quest/042/AktKzc014_04223#TEXT_AKTKZC014_04223_ILIETTE_000_000", "hash": "2989671339773E97", "target": "Dobrze, że jesteś! Masz ochotę na małe polowanie?" },
     { "gameKey": "quest/042/AktKzc014_04223#TEXT_AKTKZC014_04223_ILIETTE_000_001", "hash": "4EB77438CF36D578", "target": "Na niedźwiedzie. Jeśli nigdy nie <if(gnum4,próbowałaś,próbowałeś)> ich mięsa, szczerze polecam! Trudno je upolować, ale przecież zdarzali ci się gorsi przeciwnicy." },
     { "gameKey": "quest/042/AktKzc014_04223#TEXT_AKTKZC014_04223_ILIETTE_000_002", "hash": "805D30560187B539", "target": "Jeśli się piszesz, zwabimy je tą dziczyzną ze środkiem nasennym. Potem wystarczy podejść i dobić je, jak ci wygodnie. Nic prostszego, prawda?" },

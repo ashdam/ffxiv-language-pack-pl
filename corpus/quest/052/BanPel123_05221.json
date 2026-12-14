@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/052/BanPel123_05221#TEXT_BANPEL123_05221_SEQ_00", "hash": "A433F7C7AB786BF5", "target": "Yubli chce poprosić cię o rozmowę z towarzyszami Wawkesy.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
-    { "gameKey": "quest/052/BanPel123_05221#TEXT_BANPEL123_05221_TODO_00", "hash": "0528BE239069C8F7", "target": "Porozmawiać z życzliwym przewodnikiem" },
-    { "gameKey": "quest/052/BanPel123_05221#TEXT_BANPEL123_05221_TODO_01", "hash": "E20572C4518C74C1", "target": "Porozmawiać z Yubli" },
+    { "gameKey": "quest/052/BanPel123_05221#TEXT_BANPEL123_05221_TODO_00", "hash": "0528BE239069C8F7", "target": "Porozmawiaj z życzliwym przewodnikiem" },
+    { "gameKey": "quest/052/BanPel123_05221#TEXT_BANPEL123_05221_TODO_01", "hash": "E20572C4518C74C1", "target": "Porozmawiaj z Yubli" },
     { "gameKey": "quest/052/BanPel123_05221#TEXT_BANPEL123_05221_YUBLI_000_001", "hash": "5256198150D7547A", "target": "Kto by pomyślał, że dawni bandyci tak się przyłożą do roboty? Przyznam, że bałem się ich zatrudnić, a teraz nie wiem, jak bym sobie bez nich poradził." },
     { "gameKey": "quest/052/BanPel123_05221#TEXT_BANPEL123_05221_YUBLI_000_002", "hash": "4EC1AA090541194F", "target": "Zastanawiam się tylko, czy coś ich nie martwi w nowej pracy. Jak <if(gnum4,pani,pan)> wie, wspiera nas Skrzydło Refleksji. Musimy im mówić, jak nam idzie... Czy może <if(gnum4,pani,pan)> pomóc nam porozmawiać z pracownikami?" },
     { "gameKey": "quest/052/BanPel123_05221#TEXT_BANPEL123_05221_YUBLI_000_003", "hash": "E4C1D42755122004", "target": "Nasi dawni bandyci jak zawsze uwijają się przy robocie. Aż miło patrzeć, jak nabierają wprawy w oprowadzaniu gości." },

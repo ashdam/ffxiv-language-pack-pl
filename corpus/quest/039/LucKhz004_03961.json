@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/039/LucKhz004_03961#TEXT_LUCKHZ004_03961_SEQ_00", "hash": "B661C178E50AFE15", "target": "Posępny żołnierz rozgląda się z niepokojem." },
-    { "gameKey": "quest/039/LucKhz004_03961#TEXT_LUCKHZ004_03961_TODO_00", "hash": "DEAAE78C9AD20AA0", "target": "Położyć na ulicy przynętę z sakiewki rośliny cloudcrawler, żeby zwabić gaelicat." },
-    { "gameKey": "quest/039/LucKhz004_03961#TEXT_LUCKHZ004_03961_TODO_01", "hash": "18A73BC9C3C58A5D", "target": "Zaczekać, aż gaelicat da się zwabić." },
-    { "gameKey": "quest/039/LucKhz004_03961#TEXT_LUCKHZ004_03961_TODO_02", "hash": "5C6E93E8F0FBB483", "target": "Odnaleźć gaelicata." },
+    { "gameKey": "quest/039/LucKhz004_03961#TEXT_LUCKHZ004_03961_TODO_00", "hash": "DEAAE78C9AD20AA0", "target": "Połóż na ulicy przynętę z sakiewki rośliny cloudcrawler, żeby zwabić gaelicat." },
+    { "gameKey": "quest/039/LucKhz004_03961#TEXT_LUCKHZ004_03961_TODO_01", "hash": "18A73BC9C3C58A5D", "target": "Zaczekaj, aż gaelicat da się zwabić." },
+    { "gameKey": "quest/039/LucKhz004_03961#TEXT_LUCKHZ004_03961_TODO_02", "hash": "5C6E93E8F0FBB483", "target": "Odnajdź gaelicata." },
     { "gameKey": "quest/039/LucKhz004_03961#TEXT_LUCKHZ004_03961_FIRMAMENT03961_000_000", "hash": "9DC27F1129D4DF24", "target": "Ależ to <if(gnum4,wybawicielka,wybawiciel)> Ishgardu! <if(gnum4,Pomogła,Pomógł)> nam <if(gnum4,pani,pan)> ostatnio z tym zabłąkanym gaelikotkiem!" },
     { "gameKey": "quest/039/LucKhz004_03961#TEXT_LUCKHZ004_03961_FIRMAMENT03961_000_001", "hash": "49AB9AFFF828D955", "target": "Zjawia się <if(gnum4,pani,pan)> w samą porę. Nie mam pojęcia dlaczego, ale jeden z tych przeklętych kotów wrócił. I chyba nie sam." },
     { "gameKey": "quest/039/LucKhz004_03961#TEXT_LUCKHZ004_03961_FIRMAMENT03961_000_002", "hash": "E7641FE79D2745E6", "target": "Przynajmniej tak mi powiedziano. Sami nie bardzo wiemy, co z tym zrobić." },

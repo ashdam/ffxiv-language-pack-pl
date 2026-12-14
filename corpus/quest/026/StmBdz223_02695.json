@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/026/StmBdz223_02695#TEXT_STMBDZ223_02695_SEQ_00", "hash": "C369D2E16FD32F66", "target": "Kefusan mierzy cię wzrokiem." },
-    { "gameKey": "quest/026/StmBdz223_02695#TEXT_STMBDZ223_02695_TODO_00", "hash": "D902686237559D0B", "target": "W trybie czatu <colortype(500)><edgecolortype(501)>Say<edgecolortype(0)><colortype(0)> wpisać „Jest tu kto?”, by zwrócić uwagę ducha" },
-    { "gameKey": "quest/026/StmBdz223_02695#TEXT_STMBDZ223_02695_TODO_01", "hash": "5C17A09BBDE9E7A2", "target": "Złożyć raport Kefusanowi" },
+    { "gameKey": "quest/026/StmBdz223_02695#TEXT_STMBDZ223_02695_TODO_00", "hash": "D902686237559D0B", "target": "W trybie czatu <colortype(500)><edgecolortype(501)>Say<edgecolortype(0)><colortype(0)> wpisz „Jest tu kto?”, by zwrócić uwagę ducha" },
+    { "gameKey": "quest/026/StmBdz223_02695#TEXT_STMBDZ223_02695_TODO_01", "hash": "5C17A09BBDE9E7A2", "target": "Złóż raport Kefusanowi" },
     { "gameKey": "quest/026/StmBdz223_02695#TEXT_STMBDZ223_02695_KEFUSAN_000_000", "hash": "11E06442AA0757FA", "target": "A, <if(gnum4,poszukiwaczko przygód,poszukiwaczu przygód)>! W samą porę. Mówi ci coś nazwa Zatoka Skarbów?" },
     { "gameKey": "quest/026/StmBdz223_02695#TEXT_STMBDZ223_02695_KEFUSAN_000_001", "hash": "957C88B10319C006", "target": "Stara legenda mówi, że pewien pirat z Hingashi schował w zatoczce na Ruby Sea cały swój majątek. Więcej złota, niż mają królowie! Podobno nikt dotąd nie znalazł kryjówki, ale nam chyba udało się trafić na ślaaad!" },
     { "gameKey": "quest/026/StmBdz223_02695#TEXT_STMBDZ223_02695_KEFUSAN_000_002", "hash": "F745CDF02630C285", "target": "Na południe stąd jest mała zatoczka. Ilekroć do niej podpływamy, zrywa się wiatr i słychać jakiś gniewny głos. „Precz! Precz stąd!” Jestem pewien, że to duch pirata. Nawet po śmierci nie przestał pilnować skarbów." },

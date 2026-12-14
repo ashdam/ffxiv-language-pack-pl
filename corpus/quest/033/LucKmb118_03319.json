@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/033/LucKmb118_03319#TEXT_LUCKMB118_03319_SEQ_00", "hash": "10EBADE389708ED4", "target": "Seto ma do ciebie osobistą prośbę." },
-    { "gameKey": "quest/033/LucKmb118_03319#TEXT_LUCKMB118_03319_TODO_00", "hash": "CDF12CCFFD1F90C3", "target": "Poszukać medalionu Seta" },
-    { "gameKey": "quest/033/LucKmb118_03319#TEXT_LUCKMB118_03319_TODO_01", "hash": "6993769B391A5CEA", "target": "Oddać medalion Setowi" },
+    { "gameKey": "quest/033/LucKmb118_03319#TEXT_LUCKMB118_03319_TODO_00", "hash": "CDF12CCFFD1F90C3", "target": "Poszukaj medalionu Seta" },
+    { "gameKey": "quest/033/LucKmb118_03319#TEXT_LUCKMB118_03319_TODO_01", "hash": "6993769B391A5CEA", "target": "Oddaj medalion Setowi" },
     { "gameKey": "quest/033/LucKmb118_03319#TEXT_LUCKMB118_03319_THANCRED_000_000", "hash": "1D1C25E8C8D106F8", "target": "Urianger mówi, że rozmawiasz z Setem. To właśnie ty <if(gnum4,powinnaś,powinieneś)> spróbować go przekonać. Samą gadką nic bym tu nie wskórał." },
     { "gameKey": "quest/033/LucKmb118_03319#TEXT_LUCKMB118_03319_RYNE_000_005", "hash": "AA48629AA9069146", "target": "Słyszałam przerażający ryk... Wszystko w porządku?" },
     { "gameKey": "quest/033/LucKmb118_03319#TEXT_LUCKMB118_03319_URIANGER_000_010", "hash": "69B5D8A945C122AB", "target": "Cokolwiek Seto dla ciebie szykuje, niech bogowie ci sprzyjają." },

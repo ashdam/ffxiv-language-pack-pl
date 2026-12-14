@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/045/BanArk122_04572#TEXT_BANARK122_04572_SEQ_00", "hash": "DAA6F2CC7E7DEE1A", "target": "Maru szuka kogoś, kto odważy się zapolować w dziczy.<br><br>※Poziom trudności tego zadania został dostosowany do twojego aktualnego poziomu. Możesz je kontynuować tylko w klasie lub jobie, w których je przyjęto." },
-    { "gameKey": "quest/045/BanArk122_04572#TEXT_BANARK122_04572_TODO_00", "hash": "BE40E1D193289116", "target": "Rozejrzeć się we wskazanych miejscach i pokonać stworzenia odqan, które się pojawią" },
-    { "gameKey": "quest/045/BanArk122_04572#TEXT_BANARK122_04572_TODO_01", "hash": "1B843423DCFE449B", "target": "Dostarczyć Maru odłamki stworzeń odqan" },
+    { "gameKey": "quest/045/BanArk122_04572#TEXT_BANARK122_04572_TODO_00", "hash": "BE40E1D193289116", "target": "Rozejrzyj się we wskazanych miejscach i pokonaj stworzenia odqan, które się pojawią" },
+    { "gameKey": "quest/045/BanArk122_04572#TEXT_BANARK122_04572_TODO_01", "hash": "1B843423DCFE449B", "target": "Dostarcz Maru odłamki stworzeń odqan" },
     { "gameKey": "quest/045/BanArk122_04572#TEXT_BANARK122_04572_MARU_000_000", "hash": "0CD49B13C8480CC3", "target": "Tym razem chodzi o polowanie. Ja się do tego zupełnie nie nadaję, ale <if(gnum4,ty jesteś do tego stworzona,ty jesteś do tego stworzony)>." },
     { "gameKey": "quest/045/BanArk122_04572#TEXT_BANARK122_04572_MARU_000_001", "hash": "4CA7203957D241BD", "target": "Nawet najodważniejsi żołnierze Promienistego Zastępu podobno się ich boją… albo coś w tym rodzaju. Sam nie wiem, ale założę się, że tobie aż krew szybciej krąży na myśl o takim przeciwniku." },
     { "gameKey": "quest/045/BanArk122_04572#TEXT_BANARK122_04572_MARU_000_002", "hash": "87AE5296B83DBD1D", "target": "Weź broń i ruszaj do Całunu Samgha. Wypatruj stworzeń odqan. Zapoluj na nie i przynieś dwa odłamki ich stwardniałej skóry. …Podoba ci się taki pomysł, prawda?" },

@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/034/LucKze013_03447#TEXT_LUCKZE013_03447_SEQ_00", "hash": "152D2EBB42384B0D", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Alsa wyraźnie się cieszy, że cię widzi." },
-    { "gameKey": "quest/034/LucKze013_03447#TEXT_LUCKZE013_03447_TODO_00", "hash": "2398A3E0C819606F", "target": "Rozstawić świece o niebieskim płomieniu" },
-    { "gameKey": "quest/034/LucKze013_03447#TEXT_LUCKZE013_03447_TODO_01", "hash": "88C914D002DFD22B", "target": "Porozmawiać z Alsą" },
+    { "gameKey": "quest/034/LucKze013_03447#TEXT_LUCKZE013_03447_TODO_00", "hash": "2398A3E0C819606F", "target": "Rozstaw świece o niebieskim płomieniu" },
+    { "gameKey": "quest/034/LucKze013_03447#TEXT_LUCKZE013_03447_TODO_01", "hash": "88C914D002DFD22B", "target": "Porozmawiaj z Alsą" },
     { "gameKey": "quest/034/LucKze013_03447#TEXT_LUCKZE013_03447_ALSA_000_001", "hash": "5D34E4AC769E9BDD", "target": "Ach, to <if(gnum4,pani,pan)> gości u mistrzyni Matoi. W samą porę!" },
     { "gameKey": "quest/034/LucKze013_03447#TEXT_LUCKZE013_03447_ALSA_000_002", "hash": "EDF908CF32C61555", "target": "Miałam właśnie obejść Slitherbough i zająć się świecami. Może zechce mi <if(gnum4,pani pomóc,pan pomóc)>? Trudno o lepszą okazję, żeby nas trochę poznać." },
     { "gameKey": "quest/034/LucKze013_03447#TEXT_LUCKZE013_03447_ALSA_000_003", "hash": "FBDA9491FC370253", "target": "Proszę wziąć te trzy świece i wymienić te, które już się dopalają. Niby prosta rzecz, ale wiele może rozjaśnić." },

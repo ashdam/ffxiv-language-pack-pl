@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/034/LucKzf010_03469#TEXT_LUCKZF010_03469_SEQ_00", "hash": "5A4EF1B61E20CDF6", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Surowa strażniczka wpatruje się w dal z przygnębioną miną." },
-    { "gameKey": "quest/034/LucKzf010_03469#TEXT_LUCKZF010_03469_TODO_00", "hash": "4FE59B12AF2786A0", "target": "Porozmawiać z przerażoną praktykantką" },
-    { "gameKey": "quest/034/LucKzf010_03469#TEXT_LUCKZF010_03469_TODO_01", "hash": "F026A41C98023BC8", "target": "Pomóc przerażonej praktykantce" },
-    { "gameKey": "quest/034/LucKzf010_03469#TEXT_LUCKZF010_03469_TODO_02", "hash": "75EE06E9A46D11CC", "target": "Wrócić do surowej strażniczki" },
+    { "gameKey": "quest/034/LucKzf010_03469#TEXT_LUCKZF010_03469_TODO_00", "hash": "4FE59B12AF2786A0", "target": "Porozmawiaj z przerażoną praktykantką" },
+    { "gameKey": "quest/034/LucKzf010_03469#TEXT_LUCKZF010_03469_TODO_01", "hash": "F026A41C98023BC8", "target": "Pomóż przerażonej praktykantce" },
+    { "gameKey": "quest/034/LucKzf010_03469#TEXT_LUCKZF010_03469_TODO_02", "hash": "75EE06E9A46D11CC", "target": "Wróć do surowej strażniczki" },
     { "gameKey": "quest/034/LucKzf010_03469#TEXT_LUCKZF010_03469_OLDERSISTERVIIS03469_000_000", "hash": "0D2C7C2282062FA0", "target": "Tak? Och, proszę wybaczyć, nie zauważyłam <if(gnum4,pani,pana)>. Czekam, aż wróci moja siostra." },
     { "gameKey": "quest/034/LucKzf010_03469#TEXT_LUCKZF010_03469_OLDERSISTERVIIS03469_000_001", "hash": "70F05E469B4EB634", "target": "Szkoli się na łowczynię. Dziś pierwszy raz wysłałam ją samą do lasu. Chciałam wierzyć, że jest gotowa... Teraz boję się, że to był straszny błąd." },
     { "gameKey": "quest/034/LucKzf010_03469#TEXT_LUCKZF010_03469_OLDERSISTERVIIS03469_000_002", "hash": "CEEAEEE752AA826C", "target": "Nadal słyszę, jak jej krzyk niesie się po lesie. Ale nasze prawo zabrania pomagać początkującym łowczyniom podczas prób." },

@@ -5,7 +5,7 @@
     { "gameKey": "quest/010/GaiUsc612_01012#TEXT_GAIUSC612_01012_SEQ_00", "hash": "9FCECB9908B117D0", "target": "Simmie chce ci powierzyć przesyłkę." },
     { "gameKey": "quest/010/GaiUsc612_01012#TEXT_GAIUSC612_01012_SEQ_01", "hash": "7D765951643D997A", "target": "Dzięki twojej pomocy Simmie kończy raport o widmowym jeźdźcu z Całunu. Wie już, że to bożek Odyn. Wróć do Przebudzonych Piasków i zanieś Uriangerowi kopię raportu." },
     { "gameKey": "quest/010/GaiUsc612_01012#TEXT_GAIUSC612_01012_SEQ_02", "hash": "426A24A0D68AE521", "target": "Urianger czyta raport i dzieli się z tobą wątpliwościami, czy święte pisma wiernie oddają historię. Niełatwo dociec, co naprawdę wydarzyło się przed wiekami." },
-    { "gameKey": "quest/010/GaiUsc612_01012#TEXT_GAIUSC612_01012_TODO_00", "hash": "F299571EAAFD5A8E", "target": "Dostarczyć raport o Odynie Uriangerowi" },
+    { "gameKey": "quest/010/GaiUsc612_01012#TEXT_GAIUSC612_01012_TODO_00", "hash": "F299571EAAFD5A8E", "target": "Dostarcz raport o Odynie Uriangerowi" },
     { "gameKey": "quest/010/GaiUsc612_01012#TEXT_GAIUSC612_01012_SIMMIE_000_000", "hash": "79B0DB183DC82BA1", "target": "Bardzo <if(gnum4,pani,panu)> dziękujemy za pomoc. Bez niej nasze śledztwo by utknęło." },
     { "gameKey": "quest/010/GaiUsc612_01012#TEXT_GAIUSC612_01012_SIMMIE_000_001", "hash": "B4C8972A6F4C8C05", "target": "Z <if(gnum4,pani,pana)> pomocą wreszcie ukończyłam raport. Zebrałam w nim relacje świadków i najbardziej wiarygodne wyjaśnienia, dlaczego Mroczne Bóstwo pojawiło się w Całunie." },
     { "gameKey": "quest/010/GaiUsc612_01012#TEXT_GAIUSC612_01012_SIMMIE_000_002", "hash": "D11F27F8A454B680", "target": "Kopie raportu dla brata O<-->App<-->Pesi i arcyłucznika Lewina zamierzam dostarczyć osobiście." },

@@ -5,7 +5,7 @@
     { "gameKey": "quest/000/SubSea906_00059#TEXT_SUBSEA906_00059_SEQ_00", "hash": "93D283E50CE6FA63", "target": "Swygskyf uważa, że możesz już wziąć udział w zadaniu gildyjnym." },
     { "gameKey": "quest/000/SubSea906_00059#TEXT_SUBSEA906_00059_SEQ_01", "hash": "6A5BBFBE27459545", "target": "Zadania gildyjne to specjalne akcje, które Gildia Poszukiwaczy Przygód powierza drużynom. Czuwają nad nimi nadzorcy bojowi. Więcej dowiesz się od Tiroro w Swiftperch." },
     { "gameKey": "quest/000/SubSea906_00059#TEXT_SUBSEA906_00059_SEQ_02", "hash": "77AA15F0F4B11AA8", "target": "Tiroro wyjaśnia, że w zadaniach gildyjnych liczy się współpraca. Jeśli zechcesz spróbować, wystarczy znów z nią porozmawiać." },
-    { "gameKey": "quest/000/SubSea906_00059#TEXT_SUBSEA906_00059_TODO_00", "hash": "92C88EFBE4BAC283", "target": "Porozmawiać z nadzorczynią bojową Tiroro" },
+    { "gameKey": "quest/000/SubSea906_00059#TEXT_SUBSEA906_00059_TODO_00", "hash": "92C88EFBE4BAC283", "target": "Porozmawiaj z nadzorczynią bojową Tiroro" },
     { "gameKey": "quest/000/SubSea906_00059#TEXT_SUBSEA906_00059_SWYGSKYF_000_01", "hash": "E10798DEF7D95A5C", "target": "A tak przy okazji, skoro masz tyle krzepy, może spróbujesz sił w zadaniach gildyjnych?" },
     { "gameKey": "quest/000/SubSea906_00059#TEXT_SUBSEA906_00059_SWYGSKYF_000_02", "hash": "126CA84EC24392CA", "target": "Pogadaj z nadzorczynią bojową Tiroro. Ona ci wszystko wyjaśni. I bez obaw, <if(gnum4,dziewczyno,chłopcze)>. Jakby miała wątpliwości, powiem jej, na co cię stać." },
     { "gameKey": "quest/000/SubSea906_00059#TEXT_SUBSEA906_00059_TIRORO_000_01", "hash": "2DC86BE6911289F2", "target": "Wieści szybko rozchodzą się po Swiftperch. Chce <if(gnum4,pani,pan)> dowiedzieć się czegoś o zadaniach gildyjnych, prawda?" },

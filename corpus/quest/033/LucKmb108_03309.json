@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_SEQ_00", "hash": "72C675384558BAF8", "target": "Oul Sigun aż się prosi o odrobinę życzliwości." },
-    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_TODO_00", "hash": "2D4F9FAC4E0D83F1", "target": "Nabrać wody z Jeziora Długiego Zwierciadła" },
-    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_TODO_01", "hash": "C8AAB956BBD52A4E", "target": "Podlać liściarzy" },
-    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_TODO_02", "hash": "0A6B861077053BE2", "target": "Porozmawiać z Oul Sigun" },
+    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_TODO_00", "hash": "2D4F9FAC4E0D83F1", "target": "Nabierz wody z Jeziora Długiego Zwierciadła" },
+    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_TODO_01", "hash": "C8AAB956BBD52A4E", "target": "Podlej liściarzy" },
+    { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_TODO_02", "hash": "0A6B861077053BE2", "target": "Porozmawiaj z Oul Sigun" },
     { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_OULSIGUN_000_000", "hash": "F32A4DD7E0A8EB9D", "target": "<if(gnum4,Śmiertelniczko,Śmiertelniku)>, hej, posłuchaj! Naszym kochanym dzieciom chce się pić. Przyniesiesz im wody?" },
     { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_OULSIGUN_000_001", "hash": "2A380C1038A8BB6D", "target": "Kim są nasze dzieci? Widzisz tych liściarzy, którzy stoją tu i tam? To oni! Uroczy, prawda?" },
     { "gameKey": "quest/033/LucKmb108_03309#TEXT_LUCKMB108_03309_OULSIGUN_000_002", "hash": "D13044F615125A99", "target": "Nabierz wody z Jeziora Długiego Zwierciadła. A potem porządnie podlej dzieci, dobrze?" },

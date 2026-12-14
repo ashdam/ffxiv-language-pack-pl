@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/047/BanLop118_04704#TEXT_BANLOP118_04704_SEQ_00", "hash": "FABADCB264E06DFF", "target": "Managingway ma dla ciebie zadanie. Chodzi o reklamę kuchni.<br><br>※Poziom trudności tego zadania został dostosowany do twojego aktualnego poziomu. Możesz je kontynuować tylko w klasie lub jobie, w których je przyjęto." },
-    { "gameKey": "quest/047/BanLop118_04704#TEXT_BANLOP118_04704_TODO_00", "hash": "E47BB0120D8BD6F6", "target": "Porozmawiać z Keepingwayem" },
-    { "gameKey": "quest/047/BanLop118_04704#TEXT_BANLOP118_04704_TODO_01", "hash": "39BE2F4457DA63A9", "target": "Rozdać próbki potraw w Carrotorium" },
-    { "gameKey": "quest/047/BanLop118_04704#TEXT_BANLOP118_04704_TODO_02", "hash": "A775BBE18472A69D", "target": "Zdać relację Managingwayowi" },
+    { "gameKey": "quest/047/BanLop118_04704#TEXT_BANLOP118_04704_TODO_00", "hash": "E47BB0120D8BD6F6", "target": "Porozmawiaj z Keepingwayem" },
+    { "gameKey": "quest/047/BanLop118_04704#TEXT_BANLOP118_04704_TODO_01", "hash": "39BE2F4457DA63A9", "target": "Rozdaj próbki potraw w Carrotorium" },
+    { "gameKey": "quest/047/BanLop118_04704#TEXT_BANLOP118_04704_TODO_02", "hash": "A775BBE18472A69D", "target": "Zdaj relację Managingwayowi" },
     { "gameKey": "quest/047/BanLop118_04704#TEXT_BANLOP118_04704_MANAGINGWAY_000_001", "hash": "2C569B0F6731DA01", "target": "Dzięki <if(gnum4,pani,panu)> pracownia Cookingwaya kręci się aż miło. Gdy jednak patrzę z perspektywy kierownika, widzę, że zagląda do nas tylko garstka tych, którzy mogliby tu jeść…" },
     { "gameKey": "quest/047/BanLop118_04704#TEXT_BANLOP118_04704_MANAGINGWAY_000_002", "hash": "4BD66B5CE4CA2B2F", "target": "Dzięki <if(gnum4,pani,panu)> pracownia kulinarna jest wciąż tak popularna jak na początku. Ale może kolejna akcja promocyjna ściągnęłaby jeszcze więcej klientów?" },
     { "gameKey": "quest/047/BanLop118_04704#TEXT_BANLOP118_04704_MANAGINGWAY_000_003", "hash": "FA9A75D5033C7B89", "target": "Cookingway pomyślał o tym samym i przygotował porcje na spróbowanie. A któż lepiej je rozda niż <italic(1)><if(gnum4,pani,pan)><italic(0)>? Nikt z naszego ludu nie odmówi gościowi z Etheirys!" },

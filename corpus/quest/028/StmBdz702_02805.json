@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz702_02805#TEXT_STMBDZ702_02805_SEQ_00", "hash": "841C7B0242ECDAC0", "target": "Yagoro musi zdobyć rzadkie materiały w miejscu, do którego trudno się dostać." },
-    { "gameKey": "quest/028/StmBdz702_02805#TEXT_STMBDZ702_02805_TODO_00", "hash": "3DEE64923ED2F071", "target": "Zdobyć kryształ z Jeziora Pryzmatów przy pomarańczowym stawie" },
-    { "gameKey": "quest/028/StmBdz702_02805#TEXT_STMBDZ702_02805_TODO_01", "hash": "5F2609517BBDF4B9", "target": "Napełnić flaszkę wodą z zielonego stawu w Jeziorze Pryzmatów" },
-    { "gameKey": "quest/028/StmBdz702_02805#TEXT_STMBDZ702_02805_TODO_02", "hash": "C559E1D4F8B88D5B", "target": "Zanieść kryształ i wodę z Jeziora Pryzmatów do Yagoro" },
+    { "gameKey": "quest/028/StmBdz702_02805#TEXT_STMBDZ702_02805_TODO_00", "hash": "3DEE64923ED2F071", "target": "Zdobądź kryształ z Jeziora Pryzmatów przy pomarańczowym stawie" },
+    { "gameKey": "quest/028/StmBdz702_02805#TEXT_STMBDZ702_02805_TODO_01", "hash": "5F2609517BBDF4B9", "target": "Napełnij flaszkę wodą z zielonego stawu w Jeziorze Pryzmatów" },
+    { "gameKey": "quest/028/StmBdz702_02805#TEXT_STMBDZ702_02805_TODO_02", "hash": "C559E1D4F8B88D5B", "target": "Zanieś kryształ i wodę z Jeziora Pryzmatów do Yagoro" },
     { "gameKey": "quest/028/StmBdz702_02805#TEXT_STMBDZ702_02805_YAGORO_000_000", "hash": "44967B8A398E3C3E", "target": "Czy to <split(<string(gstr1)>, ,1)>? Mam prośbę. Proszę mnie przez chwilę wysłuchać." },
     { "gameKey": "quest/028/StmBdz702_02805#TEXT_STMBDZ702_02805_YAGORO_000_001", "hash": "DB9C82C899691FCC", "target": "Może tego po mnie nie widać, ale z zawodu jestem rzemieślnikiem. Frontowi wiecznie brakuje ludzi, więc robię po trochu wszystko. Teraz mam zdobyć pewne rzadkie materiały, ale tym razem sam sobie nie poradzę. Już mówię, w czym rzecz." },
     { "gameKey": "quest/028/StmBdz702_02805#TEXT_STMBDZ702_02805_YAGORO_000_002", "hash": "796B348D9103B2B7", "target": "Na północ od nas znajduje się Jezioro Pryzmatów. Na powierzchni można tam znaleźć złoża bardzo czystych kryształów. To pewnie ich żywioły jakoś sprawiły, że woda mieni się wszystkimi kolorami tęczy." },

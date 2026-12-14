@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKze012_04251#TEXT_AKTKZE012_04251_SEQ_00", "hash": "CCC304EF8E0DF3F2", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Żwawy przedstawiciel ludu Loporrit chce cię poprosić o opinię." },
-    { "gameKey": "quest/042/AktKze012_04251#TEXT_AKTKZE012_04251_TODO_00", "hash": "784E9A6F68AD7BC8", "target": "Porozmawiać z żwawym przedstawicielem ludu Loporrit" },
-    { "gameKey": "quest/042/AktKze012_04251#TEXT_AKTKZE012_04251_TODO_01", "hash": "4074739E752D5AB6", "target": "Wybrać kwiat" },
-    { "gameKey": "quest/042/AktKze012_04251#TEXT_AKTKZE012_04251_TODO_02", "hash": "756F60AF8C03FD81", "target": "Porozmawiać z żwawym przedstawicielem ludu Loporrit" },
+    { "gameKey": "quest/042/AktKze012_04251#TEXT_AKTKZE012_04251_TODO_00", "hash": "784E9A6F68AD7BC8", "target": "Porozmawiaj z żwawym przedstawicielem ludu Loporrit" },
+    { "gameKey": "quest/042/AktKze012_04251#TEXT_AKTKZE012_04251_TODO_01", "hash": "4074739E752D5AB6", "target": "Wybierz kwiat" },
+    { "gameKey": "quest/042/AktKze012_04251#TEXT_AKTKZE012_04251_TODO_02", "hash": "756F60AF8C03FD81", "target": "Porozmawiaj z żwawym przedstawicielem ludu Loporrit" },
     { "gameKey": "quest/042/AktKze012_04251#TEXT_AKTKZE012_04251_HAPPYLOPORRIT04251_000_000", "hash": "1E3564EF56B0D712", "target": "Właśnie na <if(gnum4,panią,pana)> liczę! Mam pytanie, jeśli znajdzie się chwilka." },
     { "gameKey": "quest/042/AktKze012_04251#TEXT_AKTKZE012_04251_HAPPYLOPORRIT04251_000_001", "hash": "1A1C2E01444409C2", "target": "Sam park wygląda trochę ponuro, prawda? Chcę posadzić trochę kwiatów, żeby go ożywić." },
     { "gameKey": "quest/042/AktKze012_04251#TEXT_AKTKZE012_04251_HAPPYLOPORRIT04251_000_002", "hash": "34F1A196BF6AB764", "target": "Tylko że mnie mogą się podobać zupełnie inne rzeczy niż mieszkańcom Etheirys. W Ulubieńcach Lovingway mamy piękne rośliny. Bardzo by mi pomogło, gdyby <if(gnum4,pani wybrała,pan wybrał)> kwiaty do parku." },

@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/026/StmBdz118_02668#TEXT_STMBDZ118_02668_SEQ_00", "hash": "F4A9DD94BF994BF9", "target": "Dziewczyna z obcych stron rozgląda się po Kugane ze śmiertelnie poważną miną." },
-    { "gameKey": "quest/026/StmBdz118_02668#TEXT_STMBDZ118_02668_TODO_00", "hash": "B35EC7AE37AA118E", "target": "Na podstawie wskazówek odszukać miejsca, z których namalowano obraz pięknego dzwonu i obraz wspaniałej bramy" },
-    { "gameKey": "quest/026/StmBdz118_02668#TEXT_STMBDZ118_02668_TODO_01", "hash": "C1CA12AAAF8E3F38", "target": "Porozmawiać z dziewczyną z obcych stron" },
+    { "gameKey": "quest/026/StmBdz118_02668#TEXT_STMBDZ118_02668_TODO_00", "hash": "B35EC7AE37AA118E", "target": "Na podstawie wskazówek odszukaj miejsca, z których namalowano obraz pięknego dzwonu i obraz wspaniałej bramy" },
+    { "gameKey": "quest/026/StmBdz118_02668#TEXT_STMBDZ118_02668_TODO_01", "hash": "C1CA12AAAF8E3F38", "target": "Porozmawiaj z dziewczyną z obcych stron" },
     { "gameKey": "quest/026/StmBdz118_02668#TEXT_STMBDZ118_02668_PRETTYGIRL02668_100_000", "hash": "A34913EAE9459604", "target": "W tej misji dziennik i lista zadań nie podpowiedzą ci, dokąd iść. Czytaj uważnie i korzystaj ze wskazówek, żeby ustalić, co zrobić dalej." },
     { "gameKey": "quest/026/StmBdz118_02668#TEXT_STMBDZ118_02668_PRETTYGIRL02668_000_000", "hash": "38DEB0DBACAA1E33", "target": "Ej, ty! Tak, ty, <if(gnum4,wiejśniaczko,wiejśniaku)>! Nie wytrzeszczaj tak tych swoich małych oczek." },
     { "gameKey": "quest/026/StmBdz118_02668#TEXT_STMBDZ118_02668_PRETTYGIRL02668_000_001", "hash": "465921591A66B206", "target": "Chodź, zerknij na te obrazy. Próbuję ustalić, gdzie je namalowano." },

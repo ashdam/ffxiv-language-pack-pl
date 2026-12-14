@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/029/BanKjn302_02980#TEXT_BANKJN302_02980_SEQ_00", "hash": "2456284188477B3A", "target": "Zukin potrzebuje pereł, i to natychmiast.<br><br>※Poziom trudności zadania został dostosowany do twojego obecnego poziomu. Do kontynuowania zadania wymagana jest ta sama klasa lub ten sam job co w chwili jego przyjęcia." },
-    { "gameKey": "quest/029/BanKjn302_02980#TEXT_BANKJN302_02980_TODO_00", "hash": "7A95173C0E118C4B", "target": "Zebrać nieskazitelne perły z perłopławów" },
-    { "gameKey": "quest/029/BanKjn302_02980#TEXT_BANKJN302_02980_TODO_01", "hash": "9683659A9CEE4ED1", "target": "Dostarczyć perły przedstawicielowi Kompanii Handlowej Wschodniego Aldenardu w The Ruby Price" },
-    { "gameKey": "quest/029/BanKjn302_02980#TEXT_BANKJN302_02980_TODO_02", "hash": "93A2B5AAA378A6EB", "target": "Dostarczyć pękatą sakiewkę Zukinowi" },
+    { "gameKey": "quest/029/BanKjn302_02980#TEXT_BANKJN302_02980_TODO_00", "hash": "7A95173C0E118C4B", "target": "Zbierz nieskazitelne perły z perłopławów" },
+    { "gameKey": "quest/029/BanKjn302_02980#TEXT_BANKJN302_02980_TODO_01", "hash": "9683659A9CEE4ED1", "target": "Dostarcz perły przedstawicielowi Kompanii Handlowej Wschodniego Aldenardu w The Ruby Price" },
+    { "gameKey": "quest/029/BanKjn302_02980#TEXT_BANKJN302_02980_TODO_02", "hash": "93A2B5AAA378A6EB", "target": "Dostarcz pękatą sakiewkę Zukinowi" },
     { "gameKey": "quest/029/BanKjn302_02980#TEXT_BANKJN302_02980_ZUKIN_000_000", "hash": "29D1AED0EF2102DF", "target": "<split(<string(gstr1)>, ,1)>, Kompania Handlowa Wschodniego Aldenardu pilnie potrzebuje pereł! Nie ma na co czekać, ruszaj po nie. Zaznaczę ci miejsce na mapie." },
     { "gameKey": "quest/029/BanKjn302_02980#TEXT_BANKJN302_02980_ZUKIN_000_001", "hash": "ACFE4FCFD9B45E05", "target": "Zanim wyruszysz, pamiętaj o jednym: żeby nie zakłócić równowagi w morzu, starszy pozwala otworzyć tylko trzy perłopławy na jeden połów. Wybieraj z głową." },
     { "gameKey": "quest/029/BanKjn302_02980#TEXT_BANKJN302_02980_ZUKIN_000_002", "hash": "B76254277FC6B31E", "target": "Gdy będziesz mieć trzy perły, zanieś je prosto do The Ruby Price. Przedstawiciel kompanii już tam czeka. Niech kami ci sprzyjają!" },

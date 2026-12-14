@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/030/BanKjn604_03000#TEXT_BANKJN604_03000_SEQ_00", "hash": "88440B619F5ADB8A", "target": "Zukin znalazł nowe zastosowanie dla starych skrzyń.<br><br>※Poziom trudności zadania został dostosowany do twojego obecnego poziomu. Do kontynuowania zadania wymagana jest ta sama klasa lub ten sam job co w chwili jego przyjęcia." },
-    { "gameKey": "quest/030/BanKjn604_03000#TEXT_BANKJN604_03000_TODO_00", "hash": "A1DBD769ECED59B0", "target": "Sprawdzić pułapki na ośmiornice przy wraku <italic(1)>Adventure<italic(0)> i złapać ośmiornicę" },
-    { "gameKey": "quest/030/BanKjn604_03000#TEXT_BANKJN604_03000_TODO_01", "hash": "20F6B6091EC4E3DA", "target": "Dostarczyć Zukinowi olbrzymią ośmiornicę koromo" },
+    { "gameKey": "quest/030/BanKjn604_03000#TEXT_BANKJN604_03000_TODO_00", "hash": "A1DBD769ECED59B0", "target": "Sprawdź pułapki na ośmiornice przy wraku <italic(1)>Adventure<italic(0)> i złap ośmiornicę" },
+    { "gameKey": "quest/030/BanKjn604_03000#TEXT_BANKJN604_03000_TODO_01", "hash": "20F6B6091EC4E3DA", "target": "Dostarcz Zukinowi olbrzymią ośmiornicę koromo" },
     { "gameKey": "quest/030/BanKjn604_03000#TEXT_BANKJN604_03000_ZUKIN_000_000", "hash": "F34E40B271C836F8", "target": "Mieliśmy parę starych skrzyń na skarby. Stały tylko i zbierały kurz, więc trochę pokombinowałem i zrobiłem z nich pułapki na ośmiornice. Nieskromnie powiem, że spisują się znakomicie." },
     { "gameKey": "quest/030/BanKjn604_03000#TEXT_BANKJN604_03000_ZUKIN_000_001", "hash": "81F47512D4FFAA0A", "target": "Chcę dać naszym przyjaciołom z kuźni Kokajiya coś prosto z połowu. Zajrzysz do pułapek?" },
     { "gameKey": "quest/030/BanKjn604_03000#TEXT_BANKJN604_03000_ZUKIN_000_002", "hash": "659CA601DE98C20C", "target": "Trzy zostawiłem przy wraku na południowy zachód stąd. Na pewno któraś już ma w środku ośmiornicę. Z góry dzięki, <split(<string(gstr1)>, ,1)>!" },

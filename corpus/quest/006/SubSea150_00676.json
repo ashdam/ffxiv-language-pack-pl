@@ -5,7 +5,7 @@
     { "gameKey": "quest/006/SubSea150_00676#TEXT_SUBSEA150_00676_SEQ_00", "hash": "02330D4AD435ADD4", "target": "Baderon ma wieści o nowym zadaniu." },
     { "gameKey": "quest/006/SubSea150_00676#TEXT_SUBSEA150_00676_SEQ_01", "hash": "5E449AE0A18FE510", "target": "Baderon mówi, że Gildia Poszukiwaczy Przygód w Gridanii szuka kogoś do pewnego zadania. Szczegóły zna Miounne, która prowadzi Carline Canopy." },
     { "gameKey": "quest/006/SubSea150_00676#TEXT_SUBSEA150_00676_SEQ_02", "hash": "A52730EB6168A615", "target": "Miounne wie już, że zadanie cię interesuje. Daj jej znać, gdy zechcesz poznać szczegóły." },
-    { "gameKey": "quest/006/SubSea150_00676#TEXT_SUBSEA150_00676_TODO_00", "hash": "310B7670EFB0AD14", "target": "Porozmawiać z Miounne w Carline Canopy w Gridanii" },
+    { "gameKey": "quest/006/SubSea150_00676#TEXT_SUBSEA150_00676_TODO_00", "hash": "310B7670EFB0AD14", "target": "Porozmawiaj z Miounne w Carline Canopy w Gridanii" },
     { "gameKey": "quest/006/SubSea150_00676#TEXT_SUBSEA150_00676_BADERON_000_1", "hash": "0D249BA2A04FBFBC", "target": "To co, chcesz usłyszeć o tej robocie? Jak mówiłem, odezwała się nasza gildia w Gridanii." },
     { "gameKey": "quest/006/SubSea150_00676#TEXT_SUBSEA150_00676_BADERON_000_2", "hash": "2E4973572B1061D0", "target": "I tyle wiem. Ale po tym, co <if(gnum4,przetrwałaś,przetrwałeś)> w Sastasha, raczej niczym cię nie zaskoczą." },
     { "gameKey": "quest/006/SubSea150_00676#TEXT_SUBSEA150_00676_BADERON_000_3", "hash": "36EE16B0BA362695", "target": "Jak cię to ciekawi, pogadaj z Mateczką Miounne. To ona prowadzi gildię w Gridanii. Powodzenia, <if(gnum4,dziewczyno,kolego)>!" },

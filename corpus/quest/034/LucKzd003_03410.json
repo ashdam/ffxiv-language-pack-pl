@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/034/LucKzd003_03410#TEXT_LUCKZD003_03410_SEQ_00", "hash": "4707975C05DB4AEB", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Kucharz Nu Mou nie może się uporać z pewnym szkodnikiem." },
-    { "gameKey": "quest/034/LucKzd003_03410#TEXT_LUCKZD003_03410_TODO_00", "hash": "B9E6E2522E52100B", "target": "Ustawić miskę zupy z podsmażanych grzybów jako przynętę" },
-    { "gameKey": "quest/034/LucKzd003_03410#TEXT_LUCKZD003_03410_TODO_01", "hash": "B0B52C59787460C8", "target": "Zaczaić się na szkodnika i pokonać go" },
-    { "gameKey": "quest/034/LucKzd003_03410#TEXT_LUCKZD003_03410_TODO_02", "hash": "A1486B340EC4E01C", "target": "Wrócić do kucharza Nu Mou" },
+    { "gameKey": "quest/034/LucKzd003_03410#TEXT_LUCKZD003_03410_TODO_00", "hash": "B9E6E2522E52100B", "target": "Ustaw miskę zupy z podsmażanych grzybów jako przynętę" },
+    { "gameKey": "quest/034/LucKzd003_03410#TEXT_LUCKZD003_03410_TODO_01", "hash": "B0B52C59787460C8", "target": "Zaczaj się na szkodnika i pokonaj go" },
+    { "gameKey": "quest/034/LucKzd003_03410#TEXT_LUCKZD003_03410_TODO_02", "hash": "A1486B340EC4E01C", "target": "Wróć do kucharza Nu Mou" },
     { "gameKey": "quest/034/LucKzd003_03410#TEXT_LUCKZD003_03410_NUMOU03410_000_000", "hash": "276EAE6093E209E7", "target": "Nieee, znowu! Wrrr, a niech tego szkodnika zaraza weźmie!" },
     { "gameKey": "quest/034/LucKzd003_03410#TEXT_LUCKZD003_03410_NUMOU03410_000_001", "hash": "BAB4957540CC58C3", "target": "O! Zjawia się <if(gnum4,pani,pan)> akurat, kiedy potrzeba mi pomocy! Zupełnie jak Nu Mou!" },
     { "gameKey": "quest/034/LucKzd003_03410#TEXT_LUCKZD003_03410_NUMOU03410_000_002", "hash": "35EE4CEA91349B17", "target": "Chodzi o grzyby, moje ukochane, wypielęgnowane grzybki! Jakiś bezczelny szkodnik je wyjada!" },

@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/050/KinGza011_05027#TEXT_KINGZA011_05027_SEQ_00", "hash": "0D05FAAC7BD360A3", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Obrotna stajenna nie może się doliczyć jednej czy dwóch alpak." },
-    { "gameKey": "quest/050/KinGza011_05027#TEXT_KINGZA011_05027_TODO_00", "hash": "1FC1DAEB118E0E68", "target": "Użyć /soothe na uciekających alpakach" },
-    { "gameKey": "quest/050/KinGza011_05027#TEXT_KINGZA011_05027_TODO_01", "hash": "8C6E3AE1F14AA980", "target": "Porozmawiać z obrotną stajenną" },
+    { "gameKey": "quest/050/KinGza011_05027#TEXT_KINGZA011_05027_TODO_00", "hash": "1FC1DAEB118E0E68", "target": "Użyj /soothe na uciekających alpakach" },
+    { "gameKey": "quest/050/KinGza011_05027#TEXT_KINGZA011_05027_TODO_01", "hash": "8C6E3AE1F14AA980", "target": "Porozmawiaj z obrotną stajenną" },
     { "gameKey": "quest/050/KinGza011_05027#TEXT_KINGZA011_05027_PERUPERU05027_000_001", "hash": "785765BFFB6DCA29", "target": "<split(<string(gstr1)>, ,1)>, prawda? Słyszałam, że mało kto tak dobrze radzi sobie z alpakami! Mój kuzyn pracuje na ranczu w Wachunpelo ─ nie mógł się nachwalić." },
     { "gameKey": "quest/050/KinGza011_05027#TEXT_KINGZA011_05027_PERUPERU05027_000_002", "hash": "10F623419F41A7F2", "target": "Tak się składa, że przydałaby mi się taka pomoc. Podczas ostatniego ataku na miasto część stada się rozbiegła. Większość już sprowadziłam, ale brakuje jeszcze dwóch alpak." },
     { "gameKey": "quest/050/KinGza011_05027#TEXT_KINGZA011_05027_PERUPERU05027_000_003", "hash": "B507C9866085D433", "target": "Nikt nie widział, żeby przemknęły przez bramę. Muszą się gdzieś kryć w mieście. Co <if(gnum4,pani,pan)> na to? Mogę prosić o pomoc w ich sprowadzeniu?" },

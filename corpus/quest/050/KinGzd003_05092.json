@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/050/KinGzd003_05092#TEXT_KINGZD003_05092_SEQ_00", "hash": "60DDFCE16A7683B7", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Zatroskana wieśniaczka wypatruje przyjaciela, który wciąż nie wraca." },
-    { "gameKey": "quest/050/KinGzd003_05092#TEXT_KINGZD003_05092_TODO_00", "hash": "CBE575F439397C75", "target": "Odnaleźć początkującego rybaka i w razie potrzeby odeprzeć atak potworów" },
-    { "gameKey": "quest/050/KinGzd003_05092#TEXT_KINGZD003_05092_TODO_01", "hash": "1E0519922777DDFA", "target": "Pomóc początkującemu rybakowi" },
-    { "gameKey": "quest/050/KinGzd003_05092#TEXT_KINGZD003_05092_TODO_02", "hash": "DEF8D35D41C0E5B0", "target": "Porozmawiać z zatroskaną wieśniaczką" },
+    { "gameKey": "quest/050/KinGzd003_05092#TEXT_KINGZD003_05092_TODO_00", "hash": "CBE575F439397C75", "target": "Odnajdź początkującego rybaka i w razie potrzeby odeprzyj atak potworów" },
+    { "gameKey": "quest/050/KinGzd003_05092#TEXT_KINGZD003_05092_TODO_01", "hash": "1E0519922777DDFA", "target": "Pomóż początkującemu rybakowi" },
+    { "gameKey": "quest/050/KinGzd003_05092#TEXT_KINGZD003_05092_TODO_02", "hash": "DEF8D35D41C0E5B0", "target": "Porozmawiaj z zatroskaną wieśniaczką" },
     { "gameKey": "quest/050/KinGzd003_05092#TEXT_KINGZD003_05092_XBRAALGIRL05092_000_000", "hash": "8A23CAF1B316BAAA", "target": "...O! Dzień dobry. Widać, że umie <if(gnum4,pani,pan)> sobie radzić nawet w trudnych sytuacjach... Błagam, jeśli ma <if(gnum4,pani,pan)> chwilę, pilnie potrzebuję pomocy!" },
     { "gameKey": "quest/050/KinGzd003_05092#TEXT_KINGZD003_05092_XBRAALGIRL05092_000_001", "hash": "4CE50E45950E3E2D", "target": "Mój przyjaciel wybierał się na ryby do cenoty i od dłuższego czasu go nie ma. W dobrym miejscu można złowić mnóstwo ryb, ale tam, gdzie są ryby, są też głodne bestie. Boję się, że coś mu się stało..." },
     { "gameKey": "quest/050/KinGzd003_05092#TEXT_KINGZD003_05092_XBRAALGIRL05092_000_002", "hash": "92647D8EAA3EA4A1", "target": "Nie wiem, gdzie poszedł. Proszę poszukać go w Iq Rrax Tsoly, na wschód od lądowiska sterowców. Ja sprawdzę inną cenotę ─ oby udało się go znaleźć!" },

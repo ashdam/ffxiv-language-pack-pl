@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/052/BanMam122_05282#TEXT_BANMAM122_05282_SEQ_00", "hash": "B348698D165541FC", "target": "Kageel Ja ma ochotę zrobić kompost.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
-    { "gameKey": "quest/052/BanMam122_05282#TEXT_BANMAM122_05282_TODO_00", "hash": "F55A0FC723695B02", "target": "Porozmawiać z Ziraal Ja" },
-    { "gameKey": "quest/052/BanMam122_05282#TEXT_BANMAM122_05282_TODO_01", "hash": "EE9E4AEB42C9C759", "target": "Na grzbiecie gałęzionoścy dotrzeć do grządek kompostowych i użyć Shrouded Luminescence" },
-    { "gameKey": "quest/052/BanMam122_05282#TEXT_BANMAM122_05282_TODO_02", "hash": "013CE71B6ADAD139", "target": "Porozmawiać z Kageel Ja" },
+    { "gameKey": "quest/052/BanMam122_05282#TEXT_BANMAM122_05282_TODO_00", "hash": "F55A0FC723695B02", "target": "Porozmawiaj z Ziraal Ja" },
+    { "gameKey": "quest/052/BanMam122_05282#TEXT_BANMAM122_05282_TODO_01", "hash": "EE9E4AEB42C9C759", "target": "Na grzbiecie gałęzionoścy dotrzyj do grządek kompostowych i użyj Shrouded Luminescence" },
+    { "gameKey": "quest/052/BanMam122_05282#TEXT_BANMAM122_05282_TODO_02", "hash": "013CE71B6ADAD139", "target": "Porozmawiaj z Kageel Ja" },
     { "gameKey": "quest/052/BanMam122_05282#TEXT_BANMAM122_05282_KAGEELJA_000_000", "hash": "6580A965EEAF0912", "target": "<split(<string(gstr1)>, ,1)>, masz ochotę popracować z gałęzionoścą? Dzięki niemu nasz kompost zrobi się jeszcze żyźniejszy." },
     { "gameKey": "quest/052/BanMam122_05282#TEXT_BANMAM122_05282_KAGEELJA_000_001", "hash": "45969CCEAA3FE23F", "target": "Z badań Anggir wynika, że światło gałęzionośców wzbogaca rozkładającą się materię w składniki odżywcze. Chcę to sprawdzić na naszych grządkach kompostowych." },
     { "gameKey": "quest/052/BanMam122_05282#TEXT_BANMAM122_05282_KAGEELJA_000_002", "hash": "76505549D11B501F", "target": "To właściwie doły, do których wrzucamy opadłe liście, resztki ryb, odchody i tym podobne rzeczy. Potem przykrywamy je ziemią i czekamy, aż maleńkie żyjątka przerobią resztki na żyzny kompost. Mamy kilka takich dołów u stóp drzew wokół gospodarstwa." },

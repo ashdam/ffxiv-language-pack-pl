@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz927_02883#TEXT_STMBDZ927_02883_SEQ_00", "hash": "6D6FD3B6B7D325D3", "target": "J'zula Tia ma niewdzięczne zadanie dla kogoś doświadczonego." },
-    { "gameKey": "quest/028/StmBdz927_02883#TEXT_STMBDZ927_02883_TODO_00", "hash": "DD07C6D3D042D681", "target": "Schwytać osłabione stworzenia yabby w wytrzymałe konopne worki" },
-    { "gameKey": "quest/028/StmBdz927_02883#TEXT_STMBDZ927_02883_TODO_01", "hash": "08B6D1033BD66F62", "target": "Zanieść wierzgające konopne worki J'zuli Tii" },
+    { "gameKey": "quest/028/StmBdz927_02883#TEXT_STMBDZ927_02883_TODO_00", "hash": "DD07C6D3D042D681", "target": "Schwytaj osłabione stworzenia yabby w wytrzymałe konopne worki" },
+    { "gameKey": "quest/028/StmBdz927_02883#TEXT_STMBDZ927_02883_TODO_01", "hash": "08B6D1033BD66F62", "target": "Zanieś wierzgające konopne worki J'zuli Tii" },
     { "gameKey": "quest/028/StmBdz927_02883#TEXT_STMBDZ927_02883_JZULATIA_000_000", "hash": "170B7B377ADF8AA2", "target": "Ty jesteś <split(<string(gstr1)>, ,1)>, prawda? <if(gnum4,Ta słynna żołnierka i poszukiwaczka przygód,Ten słynny żołnierz i poszukiwacz przygód)>? Wiem, że to może zbyt śmiała prośba, ale przydałaby mi się twoja pomoc." },
     { "gameKey": "quest/028/StmBdz927_02883#TEXT_STMBDZ927_02883_JZULATIA_000_001", "hash": "56D9958B1A53D154", "target": "Mam złapać dwie paskudne wodne bestie. Muszę przyznać, że sobie z nimi nie radzę. Dla ciebie to pewnie tylko rozgrzewka przed <if([gnum11<12],<if([gnum11<4],kolacją,śniadaniem)>,<if([gnum11<17],obiadem,kolacją)>)>." },
     { "gameKey": "quest/028/StmBdz927_02883#TEXT_STMBDZ927_02883_JZULATIA_000_002", "hash": "4CB250F383112953", "target": "Widzisz, co łazi na południe od Białej Alei? To yabby. Dam ci duże konopne worki, żeby je tu przywlec. Przedtem porządnie je zmęcz. Jak im zostanie choć trochę siły, rozprują worki kolczastymi ogonami." },

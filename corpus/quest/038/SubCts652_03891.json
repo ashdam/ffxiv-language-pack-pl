@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/038/SubCts652_03891#TEXT_SUBCTS652_03891_SEQ_00", "hash": "CE29449279CA886E", "target": "Hautdilong aż się niecierpliwi, żeby ci coś powiedzieć." },
-    { "gameKey": "quest/038/SubCts652_03891#TEXT_SUBCTS652_03891_TODO_00", "hash": "A77394B0DA6584C2", "target": "Porozmawiać z Arvide'em." },
+    { "gameKey": "quest/038/SubCts652_03891#TEXT_SUBCTS652_03891_TODO_00", "hash": "A77394B0DA6584C2", "target": "Porozmawiaj z Arvide'em." },
     { "gameKey": "quest/038/SubCts652_03891#TEXT_SUBCTS652_03891_HAUTDLONG_000_000", "hash": "A4579595C4D3678C", "target": "<if(gnum4,Pani,Panie)> <split(<string(gstr1)>, ,2)>! Razem z Ehll Tou zastanawialiśmy się, jak odwdzięczyć się za całą <if(gnum4,pani,pańską)> pomoc." },
     { "gameKey": "quest/038/SubCts652_03891#TEXT_SUBCTS652_03891_HAUTDLONG_000_001", "hash": "A622F7BB05972F3B", "target": "Długo o tym myśleliśmy. W końcu poprosiliśmy mistrza Arvide'a, żeby pomógł nam zrobić coś specjalnie dla <if(gnum4,pani,pana)>. Mam nadzieję, że się nie wygadał." },
     { "gameKey": "quest/038/SubCts652_03891#TEXT_SUBCTS652_03891_HAUTDLONG_000_002", "hash": "A90D5C4E2C7BFFE1", "target": "Ostatnio mówił, że już prawie skończył. Może prezent jest już gotowy? Oby się spodobał!" },

@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/051/KinGze019_05137#TEXT_KINGZE019_05137_SEQ_00", "hash": "EA2A580AE5D56B4A", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Przy takim widoku na Pustkowia Eshceyaani łatwo zapomnieć, że ma się iść do pracy." },
-    { "gameKey": "quest/051/KinGze019_05137#TEXT_KINGZE019_05137_TODO_00", "hash": "D074CABE626F518B", "target": "Porozmawiać z inżynierką kolejową na Górze Loazensasaya" },
-    { "gameKey": "quest/051/KinGze019_05137#TEXT_KINGZE019_05137_TODO_01", "hash": "DB9F5B8EFE088114", "target": "Podziwiać widok" },
-    { "gameKey": "quest/051/KinGze019_05137#TEXT_KINGZE019_05137_TODO_02", "hash": "D0596BCB30CF68FD", "target": "Porozmawiać z brygadzistą kolejowym na Stacji Shaaloani" },
+    { "gameKey": "quest/051/KinGze019_05137#TEXT_KINGZE019_05137_TODO_00", "hash": "D074CABE626F518B", "target": "Porozmawiaj z inżynierką kolejową na Górze Loazensasaya" },
+    { "gameKey": "quest/051/KinGze019_05137#TEXT_KINGZE019_05137_TODO_01", "hash": "DB9F5B8EFE088114", "target": "Podziwiaj widok" },
+    { "gameKey": "quest/051/KinGze019_05137#TEXT_KINGZE019_05137_TODO_02", "hash": "D0596BCB30CF68FD", "target": "Porozmawiaj z brygadzistą kolejowym na Stacji Shaaloani" },
     { "gameKey": "quest/051/KinGze019_05137#TEXT_KINGZE019_05137_DIRECTOR05137_000_000", "hash": "99187A33F027468B", "target": "Dzień dobry. Mogę zająć <if(gnum4,pani,panu)> chwilę? Koleżanka nie przyszła na zmianę. Pewnie znów się zamyśliła na Górze Loazensasaya." },
     { "gameKey": "quest/051/KinGze019_05137#TEXT_KINGZE019_05137_DIRECTOR05137_000_001", "hash": "6282663699E7BE15", "target": "Sam bym po nią poszedł, ale nie mogę odejść od kolei─tyle tu jeszcze roboty. Czy zechce <if(gnum4,pani,pan)> mnie wyręczyć?" },
     { "gameKey": "quest/051/KinGze019_05137#TEXT_KINGZE019_05137_DIRECTOR05137_000_002", "hash": "F81EAB7382F71B38", "target": "Góra Loazensasaya jest na zachód stąd. To taka wielka skała─nie da się jej przeoczyć." },

@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/039/LucKsa108_03948#TEXT_LUCKSA108_03948_SEQ_00", "hash": "9487C3447F331012", "target": "Dmitar ma kolejne dobre wieści z południowego frontu." },
-    { "gameKey": "quest/039/LucKsa108_03948#TEXT_LUCKSA108_03948_TODO_00", "hash": "43C70BA6D3E183C9", "target": "Porozmawiać z Dmitarem" },
+    { "gameKey": "quest/039/LucKsa108_03948#TEXT_LUCKSA108_03948_TODO_00", "hash": "43C70BA6D3E183C9", "target": "Porozmawiaj z Dmitarem" },
     { "gameKey": "quest/039/LucKsa108_03948#TEXT_LUCKSA108_03948_SYSTEM_100_000", "hash": "76BFE1DF181BAA3F", "target": "Aby kontynuować zadanie, osiągnij co najmniej <num(lnum1)>. rangę Ruchu Oporu." },
     { "gameKey": "quest/039/LucKsa108_03948#TEXT_LUCKSA108_03948_DMITAR_000_000", "hash": "D572BD9AD5DA08C1", "target": "Mam dobre wieści. Nasi żołnierze zadali wojskom Imperium kolejny dotkliwy cios." },
     { "gameKey": "quest/039/LucKsa108_03948#TEXT_LUCKSA108_03948_DMITAR_000_001", "hash": "0C7DDB579430BFB9", "target": "Znowu przesunęliśmy linię frontu i zdobyliśmy kolejną placówkę w Starej Bozji. Dowódca prosił, żebym <if(gnum4,panią,pana)> tam zaprowadził. Proszę za mną." },

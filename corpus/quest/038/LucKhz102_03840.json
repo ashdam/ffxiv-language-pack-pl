@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_SEQ_00", "hash": "858A06E23682DE85", "target": "Na twój widok Peyraquile'owi rozbłyskują oczy." },
-    { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_TODO_00", "hash": "95F821B5831FEAC4", "target": "Porozmawiać z Julchiezainem przed stanowiskiem zleceń Rycerzy Świątynnych." },
-    { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_TODO_01", "hash": "37175B734F320D5D", "target": "Porozmawiać z Achardem w dzielnicy The Firmament." },
-    { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_TODO_02", "hash": "4EC3048BA746871D", "target": "Dostarczyć Julchiezainowi wiązkę odzyskanych ścinków drewna." },
+    { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_TODO_00", "hash": "95F821B5831FEAC4", "target": "Porozmawiaj z Julchiezainem przed stanowiskiem zleceń Rycerzy Świątynnych." },
+    { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_TODO_01", "hash": "37175B734F320D5D", "target": "Porozmawiaj z Achardem w dzielnicy The Firmament." },
+    { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_TODO_02", "hash": "4EC3048BA746871D", "target": "Dostarcz Julchiezainowi wiązkę odzyskanych ścinków drewna." },
     { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_PEYRAQUILE_000_010", "hash": "E156F6E885F671F8", "target": "Ooo! To z tobą rozmawiali Rasequin i reszta! <if(gnum4,Prawdziwa bohaterka,Prawdziwy bohater)>!" },
     { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_PEYRAQUILE_000_011", "hash": "9942EE60D06ED892", "target": "My troje jesteśmy najstarsi w całym sierocińcu." },
     { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_PEYRAQUILE_000_012", "hash": "F1B9BAAD8D0CFE4D", "target": "Nasi opiekunowie tyle dla nas robią… Chcemy im trochę pomóc, tylko nie wiemy jak. Masz jakiś pomysł?" },

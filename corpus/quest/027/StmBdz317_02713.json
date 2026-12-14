@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz317_02713#TEXT_STMBDZ317_02713_SEQ_00", "hash": "5809D2622A8D7BF6", "target": "Abiki mierzy cię wzrokiem." },
-    { "gameKey": "quest/027/StmBdz317_02713#TEXT_STMBDZ317_02713_TODO_00", "hash": "DCC075CEFF95C97B", "target": "Rozejrzeć się we wskazanych miejscach i zabić isonade, które się pojawią" },
-    { "gameKey": "quest/027/StmBdz317_02713#TEXT_STMBDZ317_02713_TODO_01", "hash": "E2C8DD04D097C753", "target": "Złożyć raport Abiki" },
+    { "gameKey": "quest/027/StmBdz317_02713#TEXT_STMBDZ317_02713_TODO_00", "hash": "DCC075CEFF95C97B", "target": "Rozejrzyj się we wskazanych miejscach i zabij isonade, które się pojawią" },
+    { "gameKey": "quest/027/StmBdz317_02713#TEXT_STMBDZ317_02713_TODO_01", "hash": "E2C8DD04D097C753", "target": "Złóż raport Abiki" },
     { "gameKey": "quest/027/StmBdz317_02713#TEXT_STMBDZ317_02713_ABIKI_000_000", "hash": "773D816ACA6F57D7", "target": "A, to pewnie ktoś z tych... Jak im tam? Poszukiwacze przygód? Tak, widzę to w oczach. Walka to dla <if(gnum4,pani,pana)> nic nowego. Chyba nawet sprawia przyjemność." },
     { "gameKey": "quest/027/StmBdz317_02713#TEXT_STMBDZ317_02713_ABIKI_000_001", "hash": "D73E36EBB96589FC", "target": "My tu na wyspie jesteśmy zwykłymi rybakami. Nie umiemy walczyć. A od jakiegoś czasu jakieś okropne bestie wyżerają ryby z sieci. Jak mamy się z tego utrzymać?" },
     { "gameKey": "quest/027/StmBdz317_02713#TEXT_STMBDZ317_02713_ABIKI_000_002", "hash": "DA6A22F6CEBBDA15", "target": "Ledwie parę dni temu zniszczyły nasze łowiska koło Onokoro. Jeśli to się nie skończy, cała wioska z tego nie wyżyje." },

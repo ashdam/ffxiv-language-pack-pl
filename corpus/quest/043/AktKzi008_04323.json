@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/043/AktKzi008_04323#TEXT_AKTKZI008_04323_SEQ_00", "hash": "49D8ADAFF87EF49B", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Badacz Studium najwyraźniej potrzebuje pomocy." },
-    { "gameKey": "quest/043/AktKzi008_04323#TEXT_AKTKZI008_04323_TODO_00", "hash": "577C8C149EB81FF5", "target": "Odszukać zabłąkanego Karbunkuła za pomocą kryształu przewodniego" },
-    { "gameKey": "quest/043/AktKzi008_04323#TEXT_AKTKZI008_04323_TODO_01", "hash": "919DF253F75396E2", "target": "Użyć /soothe na zabłąkanym Karbunkule" },
-    { "gameKey": "quest/043/AktKzi008_04323#TEXT_AKTKZI008_04323_TODO_02", "hash": "C27FD76FEEA2F4BF", "target": "Zanieść zabłąkane stworzenie Karbunkuł badaczowi" },
+    { "gameKey": "quest/043/AktKzi008_04323#TEXT_AKTKZI008_04323_TODO_00", "hash": "577C8C149EB81FF5", "target": "Odszukaj zabłąkanego Karbunkuła za pomocą kryształu przewodniego" },
+    { "gameKey": "quest/043/AktKzi008_04323#TEXT_AKTKZI008_04323_TODO_01", "hash": "919DF253F75396E2", "target": "Użyj /soothe na zabłąkanym Karbunkule" },
+    { "gameKey": "quest/043/AktKzi008_04323#TEXT_AKTKZI008_04323_TODO_02", "hash": "C27FD76FEEA2F4BF", "target": "Zanieś zabłąkane stworzenie Karbunkuł badaczowi" },
     { "gameKey": "quest/043/AktKzi008_04323#TEXT_AKTKZI008_04323_SYSTEM_100_000", "hash": "ABD318741C877539", "target": "W tym zadaniu dziennik i lista celów nie podpowiedzą ci, co dalej robić. Czytaj uważnie i rozszyfruj wskazówki." },
     { "gameKey": "quest/043/AktKzi008_04323#TEXT_AKTKZI008_04323_RESEARCHER04323_000_000", "hash": "4E1E3B92A658A7FC", "target": "Przepraszam, wygląda <if(gnum4,pani,pan)> na kogoś, kto potrafi sobie poradzić w terenie. Pomoże mi <if(gnum4,pani,pan)> znaleźć zaginionego Karbunkuła?" },
     { "gameKey": "quest/043/AktKzi008_04323#TEXT_AKTKZI008_04323_RESEARCHER04323_000_001", "hash": "42D5EB83A1BE6C8B", "target": "Karbunkuł zwykle nie oddala się od arkanisty. Tego znaleziono samego na odludziu w La Noscea, więc sprowadziłem go tu na badania." },

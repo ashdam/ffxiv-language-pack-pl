@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/026/StmBdz104_02654#TEXT_STMBDZ104_02654_SEQ_00", "hash": "F18284E16BA6BDA4", "target": "Pechowy kupiec nie wie już, gdzie szukać pomocy." },
-    { "gameKey": "quest/026/StmBdz104_02654#TEXT_STMBDZ104_02654_TODO_00", "hash": "32B5B152D53DAD57", "target": "Odzyskać skradziony worek" },
-    { "gameKey": "quest/026/StmBdz104_02654#TEXT_STMBDZ104_02654_TODO_01", "hash": "872553917529AFE2", "target": "Zanieść skradziony worek Ansgerowi" },
-    { "gameKey": "quest/026/StmBdz104_02654#TEXT_STMBDZ104_02654_TODO_02", "hash": "3BF3782D051BCFC8", "target": "Zanieść skrzynię minerałów pechowemu kupcowi" },
+    { "gameKey": "quest/026/StmBdz104_02654#TEXT_STMBDZ104_02654_TODO_00", "hash": "32B5B152D53DAD57", "target": "Odzyskaj skradziony worek" },
+    { "gameKey": "quest/026/StmBdz104_02654#TEXT_STMBDZ104_02654_TODO_01", "hash": "872553917529AFE2", "target": "Zanieś skradziony worek Ansgerowi" },
+    { "gameKey": "quest/026/StmBdz104_02654#TEXT_STMBDZ104_02654_TODO_02", "hash": "3BF3782D051BCFC8", "target": "Zanieś skrzynię minerałów pechowemu kupcowi" },
     { "gameKey": "quest/026/StmBdz104_02654#TEXT_STMBDZ104_02654_PITYMERCHANT02654_000_000", "hash": "D4E8A589C59481BF", "target": "Ach, witam serdecznie! Znajdzie <if(gnum4,pani,pan)> może chwilę dla człowieka w potrzebie?" },
     { "gameKey": "quest/026/StmBdz104_02654#TEXT_STMBDZ104_02654_PITYMERCHANT02654_000_001", "hash": "2BC6E7E535DDA607", "target": "Przyjechałem tu po minerały, które obiecałem dostarczyć ruchowi oporu, ale po drodze bandyci Qiqirn ukradli mi wszystkie gile!" },
     { "gameKey": "quest/026/StmBdz104_02654#TEXT_STMBDZ104_02654_PITYMERCHANT02654_000_002", "hash": "AF577E0BE829A554", "target": "Kto jeszcze zechce coś u mnie zamówić, jeśli zawalę dostawę? Proszę, niech <if(gnum4,pani,pan)> odzyska moje pieniądze. Bandyci zabrali je do Mleka Momoroona." },

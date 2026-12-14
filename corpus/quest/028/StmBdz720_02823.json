@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz720_02823#TEXT_STMBDZ720_02823_SEQ_00", "hash": "44F5A79C4B151D6C", "target": "M'gizzoh aż pali się do polowania." },
-    { "gameKey": "quest/028/StmBdz720_02823#TEXT_STMBDZ720_02823_TODO_00", "hash": "6716A2736A4AA5D5", "target": "Rozejrzeć się we wskazanym miejscu i pokonać strzaskane bhuty, które się pojawią" },
-    { "gameKey": "quest/028/StmBdz720_02823#TEXT_STMBDZ720_02823_TODO_01", "hash": "A4E927BB558B2E50", "target": "Wrócić do M'gizzoh" },
+    { "gameKey": "quest/028/StmBdz720_02823#TEXT_STMBDZ720_02823_TODO_00", "hash": "6716A2736A4AA5D5", "target": "Rozejrzyj się we wskazanym miejscu i pokonaj strzaskane bhuty, które się pojawią" },
+    { "gameKey": "quest/028/StmBdz720_02823#TEXT_STMBDZ720_02823_TODO_01", "hash": "A4E927BB558B2E50", "target": "Wróć do M'gizzoh" },
     { "gameKey": "quest/028/StmBdz720_02823#TEXT_STMBDZ720_02823_MGIZZOH_000_000", "hash": "A58D4F879C1D7963", "target": "<if([gnum11<12],<if([gnum11<4],Piękna noc,Świetny dzień)>,<if([gnum11<17],Świetny dzień,Piękna noc)>)> na łowy, co? Zwłaszcza odkąd Garleańczycy zwiali z podkulonymi ogonami. Dawniej człowiek ledwie wyszedł z Peering Stones, a już lądował w samym środku bójki między nimi a ruchem oporu." },
     { "gameKey": "quest/028/StmBdz720_02823#TEXT_STMBDZ720_02823_MGIZZOH_000_001", "hash": "07B5826366D27F4D", "target": "Teraz wróciłyśmy na stare łowiska i mam kłopot. Kiedy nas nie było, w moim ulubionym miejscu zalęgła się gromada bhutów." },
     { "gameKey": "quest/028/StmBdz720_02823#TEXT_STMBDZ720_02823_MGIZZOH_000_002", "hash": "306B8C6DB3B14C9F", "target": "Chowają się zawsze na szczytach urwisk. Nie sięgnę ich strzałą, a one spadają na mnie, jak tylko się odwrócę. Żebym tylko miała skrzydła, to bym za nimi poleciała!" },

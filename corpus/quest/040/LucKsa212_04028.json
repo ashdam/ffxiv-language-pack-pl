@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/040/LucKsa212_04028#TEXT_LUCKSA212_04028_SEQ_00", "hash": "3EA9E3558108402A", "target": "Annes szuka pewnego rodzaju reliktów. Podejrzewa, że wiesz, gdzie ich szukać." },
-    { "gameKey": "quest/040/LucKsa212_04028#TEXT_LUCKSA212_04028_TODO_00", "hash": "16DC5CAC8C0FEAE8", "target": "Wejść do Delubrum Reginae" },
-    { "gameKey": "quest/040/LucKsa212_04028#TEXT_LUCKSA212_04028_TODO_01", "hash": "24D11A1C9C768BA5", "target": "Dostarczyć Annes zagadkowy relikt z Bozji" },
+    { "gameKey": "quest/040/LucKsa212_04028#TEXT_LUCKSA212_04028_TODO_00", "hash": "16DC5CAC8C0FEAE8", "target": "Wejdź do Delubrum Reginae" },
+    { "gameKey": "quest/040/LucKsa212_04028#TEXT_LUCKSA212_04028_TODO_01", "hash": "24D11A1C9C768BA5", "target": "Dostarcz Annes zagadkowy relikt z Bozji" },
     { "gameKey": "quest/040/LucKsa212_04028#TEXT_LUCKSA212_04028_SYSTEM_100_000", "hash": "3CE29BE09A486F27", "target": "Aby przyjąć zadanie, zgromadź <kilo(lnum2,<nbsp>)> punktów męstwa." },
     { "gameKey": "quest/040/LucKsa212_04028#TEXT_LUCKSA212_04028_SYSTEM_100_001", "hash": "778E632952104C05", "target": "Masz <kilo(lnum2,<nbsp>)> punktów męstwa." },
     { "gameKey": "quest/040/LucKsa212_04028#TEXT_LUCKSA212_04028_ANNES_000_000", "hash": "03621DECAA679E3D", "target": "Ostrze <split(<string(gstr1)>, ,2)>! Miło mi <if(gnum4,panią,pana)> poznać. Nazywam się Annes." },

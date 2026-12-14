@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/026/StmBdz011_02645#TEXT_STMBDZ011_02645_SEQ_00", "hash": "13BC9D8730E2F0AC", "target": "Ansger martwi się o zaopatrzenie wioski w wodę." },
-    { "gameKey": "quest/026/StmBdz011_02645#TEXT_STMBDZ011_02645_TODO_00", "hash": "8708B732484C9738", "target": "Zabić trzy stworzenia typu dust anila i zdobyć rdzenie anili" },
-    { "gameKey": "quest/026/StmBdz011_02645#TEXT_STMBDZ011_02645_TODO_01", "hash": "020A64A0F55DB7F5", "target": "Dostarczyć rdzenie anili Ansgerowi" },
+    { "gameKey": "quest/026/StmBdz011_02645#TEXT_STMBDZ011_02645_TODO_00", "hash": "8708B732484C9738", "target": "Zabij trzy stworzenia typu dust anila i zdobądź rdzenie anili" },
+    { "gameKey": "quest/026/StmBdz011_02645#TEXT_STMBDZ011_02645_TODO_01", "hash": "020A64A0F55DB7F5", "target": "Dostarcz rdzenie anili Ansgerowi" },
     { "gameKey": "quest/026/StmBdz011_02645#TEXT_STMBDZ011_02645_ANSGER_000_000", "hash": "EAEB7FC5520BCFC0", "target": "<if([gnum11<12],<if([gnum11<4],Dobry wieczór,Dzień dobry)>,<if([gnum11<17],Dzień dobry,Dobry wieczór)>)>, <if(gnum4,dziewczyno,chłopcze)>. Na oko umiesz się bić. Pomożesz mi?" },
     { "gameKey": "quest/026/StmBdz011_02645#TEXT_STMBDZ011_02645_ANSGER_000_001", "hash": "E937391B11CDB734", "target": "Ala Gannha słynęła kiedyś z kamieniołomu. Potem jedno zaczęło się sypać za drugim i wydobycie stanęło. W tej chwili kłopot mamy między innymi z wodą." },
     { "gameKey": "quest/026/StmBdz011_02645#TEXT_STMBDZ011_02645_ANSGER_000_002", "hash": "C1A16E1D082DC408", "target": "Do pracy w kamieniołomie schodzi mnóstwo wody, a potem zostaje z niej brudna breja. Jak to spłynie do zbiornika przy wiosce, przepadnie nam jedyne źródło wody pitnej." },

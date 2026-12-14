@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/041/AktKyr202_04177#TEXT_AKTKYR202_04177_SEQ_00", "hash": "37ACD933C2C0989C", "target": "Northota wygląda, jakby aż ją rozpierało zadowolenie." },
-    { "gameKey": "quest/041/AktKyr202_04177#TEXT_AKTKYR202_04177_TODO_00", "hash": "30B9F167240A1AE0", "target": "Porozmawiać z J'lakshai" },
+    { "gameKey": "quest/041/AktKyr202_04177#TEXT_AKTKYR202_04177_TODO_00", "hash": "30B9F167240A1AE0", "target": "Porozmawiaj z J'lakshai" },
     { "gameKey": "quest/041/AktKyr202_04177#TEXT_AKTKYR202_04177_SYSTEM_100_001", "hash": "7EE6FDF4062E5CDE", "target": "Zlecenia łowieckie kolegium dla średnio zaawansowanych odblokujesz po dojściu do odpowiedniego etapu głównego scenariusza Endwalkera." },
     { "gameKey": "quest/041/AktKyr202_04177#TEXT_AKTKYR202_04177_NORTHOTA_000_001", "hash": "A46145E67CA9DA32", "target": "<split(<string(gstr1)>, ,1)>, miło znów <if(gnum4,panią,pana)> widzieć. Słyszałam sporo o <if(gnum4,pani,pana)> ostatnich wyczynach. Jak zresztą wszyscy!" },
     { "gameKey": "quest/041/AktKyr202_04177#TEXT_AKTKYR202_04177_NORTHOTA_000_002", "hash": "65AF019F51ECAAD0", "target": "Dlatego bez wahania polecę <if(gnum4,panią,pana)> do polowań dla średnio zaawansowanych. Teraz zrobi się znacznie trudniej, ale myślę, że <if(gnum4,pani,pan)> sobie poradzi. Do tej pory nic nie wskazywało na to, żeby miało być inaczej!" },

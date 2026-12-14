@@ -5,7 +5,7 @@
     { "gameKey": "quest/000/ManFst001_00039#TEXT_MANFST001_00039_SEQ_00", "hash": "2D1FEBF331FB4981", "target": "Żeby w Gridanii uznano cię za <if(gnum4,poszukiwaczkę,poszukiwacza)> przygód, musisz najpierw zapisać się do Gildii Poszukiwaczy Przygód." },
     { "gameKey": "quest/000/ManFst001_00039#TEXT_MANFST001_00039_SEQ_01", "hash": "7C0273BAF6D41DF9", "target": "Bertennant z Leśnych Płaczków radzi ci zajrzeć do gospody Carline Canopy, zanim ruszysz poznawać miasto. Porozmawiaj tam z właścicielką, Matką Miounne." },
     { "gameKey": "quest/000/ManFst001_00039#TEXT_MANFST001_00039_SEQ_02", "hash": "87242EF3D4D8B5F0", "target": "Masz już wpis w księdze gildii i możesz ruszyć w miasto. Porozmawiaj jeszcze z Miounne. Opowie ci o Gridanii i podpowie, od czego zacząć." },
-    { "gameKey": "quest/000/ManFst001_00039#TEXT_MANFST001_00039_TODO_00", "hash": "ACFB959400595A51", "target": "Porozmawiać z Miounne" },
+    { "gameKey": "quest/000/ManFst001_00039#TEXT_MANFST001_00039_TODO_00", "hash": "ACFB959400595A51", "target": "Porozmawiaj z Miounne" },
     { "gameKey": "quest/000/ManFst001_00039#TEXT_MANFST001_00039_BERTENNANT_000_1", "hash": "5BFCD734ECF871E9", "target": "<if(gnum4,Kolejna nowicjuszka,Kolejny nowicjusz)>, jak mniemam?" },
     { "gameKey": "quest/000/ManFst001_00039#TEXT_MANFST001_00039_BERTENNANT_000_2", "hash": "9C2BE59BD88495C0", "target": "Tak myślałem. Nie możemy pozwolić, żeby po Gridanii kręcili się ludzie, o których nic nie wiemy." },
     { "gameKey": "quest/000/ManFst001_00039#TEXT_MANFST001_00039_BERTENNANT_000_3", "hash": "3248B0CC48CC7E5D", "target": "Zanim zaczniesz zaczepiać co drugiego przechodnia z pytaniem o robotę, zamelduj się w Carline Canopy. Tam urzęduje tutejsza Gildia Poszukiwaczy Przygód." },

@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKza022_04201#TEXT_AKTKZA022_04201_SEQ_00", "hash": "0D71640C42311E12", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Nashrifhal chce pomóc współpracownikom z The Great Work, ale w pojedynkę sobie nie poradzi." },
-    { "gameKey": "quest/042/AktKza022_04201#TEXT_AKTKZA022_04201_TODO_00", "hash": "1B1C6FECDEC60154", "target": "Przywitać alchemików gestem /greet i zapytać, czego potrzebują" },
-    { "gameKey": "quest/042/AktKza022_04201#TEXT_AKTKZA022_04201_TODO_01", "hash": "10C1A9201B8DFA69", "target": "Porozmawiać z Nashrifhalem" },
+    { "gameKey": "quest/042/AktKza022_04201#TEXT_AKTKZA022_04201_TODO_00", "hash": "1B1C6FECDEC60154", "target": "Przywitaj alchemików gestem /greet i zapytaj, czego potrzebują" },
+    { "gameKey": "quest/042/AktKza022_04201#TEXT_AKTKZA022_04201_TODO_01", "hash": "10C1A9201B8DFA69", "target": "Porozmawiaj z Nashrifhalem" },
     { "gameKey": "quest/042/AktKza022_04201#TEXT_AKTKZA022_04201_NASHRIFHAL_000_001", "hash": "1CB989DC43A69EFA", "target": "Witaj, <if(gnum4,poszukiwaczko,poszukiwaczu)> przygód! Pomożesz mi? Trzeba popytać ludzi, czy czegoś im nie brakuje." },
     { "gameKey": "quest/042/AktKza022_04201#TEXT_AKTKZA022_04201_NASHRIFHAL_000_002", "hash": "1A0795CFD15FF802", "target": "Sam bym ich zapytał, ale wszyscy mamy tu tyle pracy, że głupio nam zawracać sobie głowę własnymi sprawami. A tobie, komuś z zewnątrz, może powiedzą, czego im potrzeba." },
     { "gameKey": "quest/042/AktKza022_04201#TEXT_AKTKZA022_04201_NASHRIFHAL_000_003", "hash": "B848CCB9432C3965", "target": "Bardzo proszę. Muszę uzupełnić zapasy, a w tym tempie nigdy się nie dowiem, co zamówić. Będę ci wdzięczny za pomoc." },

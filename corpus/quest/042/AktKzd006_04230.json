@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKzd006_04230#TEXT_AKTKZD006_04230_SEQ_00", "hash": "E53D42B171B4ABA5", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Delegatka plemienia Mol szuka kogoś, kto nie boi się zapuścić w miasto." },
-    { "gameKey": "quest/042/AktKzd006_04230#TEXT_AKTKZD006_04230_TODO_00", "hash": "401E87FFA03705B8", "target": "Odszukać rannego żołnierza i obezwładnić napotkanych napastników z Imperium proszkiem odrętwiającym" },
-    { "gameKey": "quest/042/AktKzd006_04230#TEXT_AKTKZD006_04230_TODO_01", "hash": "43A2D9596BEF31A9", "target": "Uratować rannego żołnierza" },
-    { "gameKey": "quest/042/AktKzd006_04230#TEXT_AKTKZD006_04230_TODO_02", "hash": "2AEEEE72A6B81F64", "target": "Zdać raport delegatce plemienia Mol" },
+    { "gameKey": "quest/042/AktKzd006_04230#TEXT_AKTKZD006_04230_TODO_00", "hash": "401E87FFA03705B8", "target": "Odszukaj rannego żołnierza i obezwładnij napotkanych napastników z Imperium proszkiem odrętwiającym" },
+    { "gameKey": "quest/042/AktKzd006_04230#TEXT_AKTKZD006_04230_TODO_01", "hash": "43A2D9596BEF31A9", "target": "Uratuj rannego żołnierza" },
+    { "gameKey": "quest/042/AktKzd006_04230#TEXT_AKTKZD006_04230_TODO_02", "hash": "2AEEEE72A6B81F64", "target": "Zdaj raport delegatce plemienia Mol" },
     { "gameKey": "quest/042/AktKzd006_04230#TEXT_AKTKZD006_04230_MOLSOLDIER04230_000_000", "hash": "46BA09BFB38B46E4", "target": "Całe szczęście, że <if(gnum4,pani tu jest,pan tu jest)>! Jeden z naszych właśnie przez linkpearl wezwał pomocy." },
     { "gameKey": "quest/042/AktKzd006_04230#TEXT_AKTKZD006_04230_MOLSOLDIER04230_000_001", "hash": "97E3EF6BF7B79E39", "target": "Nie udało nam się ustalić, gdzie jest. W tle słychać było odgłosy zaciekłej walki. Posłaliśmy zwiadowców, ale mamy ich niewielu. Czy mogę prosić o pomoc w poszukiwaniach?" },
     { "gameKey": "quest/042/AktKzd006_04230#TEXT_AKTKZD006_04230_MOLSOLDIER04230_000_002", "hash": "5E43BFAC31121CF1", "target": "Dziękuję. Proszę zacząć od okolic Senaculum Imperialis. Nasi ludzie jeszcze tam nie dotarli." },

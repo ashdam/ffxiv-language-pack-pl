@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_SEQ_00", "hash": "7BA6D22FD5C09AB0", "target": "Po minie łowcy widać, że ma ochotę na kolejne polowanie." },
-    { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_TODO_00", "hash": "D8E2BF385CDECDE0", "target": "Porozmawiać z pełnym życia łowcą" },
+    { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_TODO_00", "hash": "D8E2BF385CDECDE0", "target": "Porozmawiaj z pełnym życia łowcą" },
     { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_RIVALMOBHUNTER_000_001", "hash": "8C250C3D78A5ACA2", "target": "No proszę, wraca <if(gnum4,wielka łowczyni,wielki łowca)>! Nieźle ci poszło z Rathalosem." },
     { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_RIVALMOBHUNTER_000_002", "hash": "6DFDD975B0337B60", "target": "Ale powiedz, dał ci w kość? Aż echo po górach niosło, gdy szpony zgrzytały o stal?" },
     { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_Q1_000_000", "hash": "EF146DA7D983C934", "target": "Co powiesz?" },

@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/052/BanPel122_05220#TEXT_BANPEL122_05220_SEQ_00", "hash": "E3C518B8C7B65922", "target": "Yubli chciałby pomóc jadłodajni Wawkesy.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
-    { "gameKey": "quest/052/BanPel122_05220#TEXT_BANPEL122_05220_TODO_00", "hash": "D2DFD2C6906B9B97", "target": "Użyć wabika na ptactwo łowne we wskazanym miejscu i zdobyć udo młodego ptaka z Ligaka" },
-    { "gameKey": "quest/052/BanPel122_05220#TEXT_BANPEL122_05220_TODO_01", "hash": "0FFBA9DA86C5F59C", "target": "Dostarczyć udo młodego ptaka z Ligaka Wawkesie" },
-    { "gameKey": "quest/052/BanPel122_05220#TEXT_BANPEL122_05220_TODO_02", "hash": "E73FDC1CCB761293", "target": "Porozmawiać z Yubli" },
+    { "gameKey": "quest/052/BanPel122_05220#TEXT_BANPEL122_05220_TODO_00", "hash": "D2DFD2C6906B9B97", "target": "Użyj wabika na ptactwo łowne we wskazanym miejscu i zdobądź udo młodego ptaka z Ligaka" },
+    { "gameKey": "quest/052/BanPel122_05220#TEXT_BANPEL122_05220_TODO_01", "hash": "0FFBA9DA86C5F59C", "target": "Dostarcz udo młodego ptaka z Ligaka Wawkesie" },
+    { "gameKey": "quest/052/BanPel122_05220#TEXT_BANPEL122_05220_TODO_02", "hash": "E73FDC1CCB761293", "target": "Porozmawiaj z Yubli" },
     { "gameKey": "quest/052/BanPel122_05220#TEXT_BANPEL122_05220_YUBLI_000_001", "hash": "F677EE0492AB9009", "target": "Wawkesa prosi o mięso pewnego ptasiego potwora znad górnego biegu rzeki w Kozama'uka. Zna to mięso jeszcze z czasów, kiedy tam mieszkał." },
     { "gameKey": "quest/052/BanPel122_05220#TEXT_BANPEL122_05220_YUBLI_000_002", "hash": "6B4908B54F304375", "target": "To dobry pomysł, żeby podawać w jadłodajni więcej różnych dań. Pomyślałem, że po takie mięso najlepiej posłać <if(gnum4,najbardziej doświadczoną wojowniczkę,najbardziej doświadczonego wojownika)>. Co <if(gnum4,pani,pan)> na to?" },
     { "gameKey": "quest/052/BanPel122_05220#TEXT_BANPEL122_05220_YUBLI_000_003", "hash": "121FE7BADECA9D4B", "target": "Wawkesa znów prosi o udo młodego ptaka z Ligaka. Danie tak smakowało gościom, że już skończyło mu się mięso!" },

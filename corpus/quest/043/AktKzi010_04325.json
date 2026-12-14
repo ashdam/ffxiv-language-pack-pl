@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/043/AktKzi010_04325#TEXT_AKTKZI010_04325_SEQ_00", "hash": "DB5438E2A9160525", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Zdeterminowany Archiwista potrzebuje pomocy w sprawie naukowej." },
-    { "gameKey": "quest/043/AktKzi010_04325#TEXT_AKTKZI010_04325_TODO_00", "hash": "307F483C499686EF", "target": "Podnieść stos tomów i tekstów" },
-    { "gameKey": "quest/043/AktKzi010_04325#TEXT_AKTKZI010_04325_TODO_01", "hash": "4CDF9E174881B209", "target": "Zanieść tomy i teksty ostrożnej Uczennicy Baldesiona" },
-    { "gameKey": "quest/043/AktKzi010_04325#TEXT_AKTKZI010_04325_TODO_02", "hash": "2050821522C7B623", "target": "Porozmawiać ze zdeterminowanym Archiwistą" },
+    { "gameKey": "quest/043/AktKzi010_04325#TEXT_AKTKZI010_04325_TODO_00", "hash": "307F483C499686EF", "target": "Podnieś stos tomów i tekstów" },
+    { "gameKey": "quest/043/AktKzi010_04325#TEXT_AKTKZI010_04325_TODO_01", "hash": "4CDF9E174881B209", "target": "Zanieś tomy i teksty ostrożnej Uczennicy Baldesiona" },
+    { "gameKey": "quest/043/AktKzi010_04325#TEXT_AKTKZI010_04325_TODO_02", "hash": "2050821522C7B623", "target": "Porozmawiaj ze zdeterminowanym Archiwistą" },
     { "gameKey": "quest/043/AktKzi010_04325#TEXT_AKTKZI010_04325_BIBLIOTHEC04325_000_000", "hash": "E864E29BD251FBF5", "target": "Przepraszam, <if(gnum4,poszukiwaczko,poszukiwaczu)> przygód! Czy ma <if(gnum4,pani,pan)> chwilę? Widzi <if(gnum4,pani,pan)> te książki? Proszę je zanieść w moim imieniu do kogoś z Uczniów Baldesiona." },
     { "gameKey": "quest/043/AktKzi010_04325#TEXT_AKTKZI010_04325_Q1_000_000", "hash": "A6E12D5064F1EFA2", "target": "Co powiesz?" },
     { "gameKey": "quest/043/AktKzi010_04325#TEXT_AKTKZI010_04325_A1_000_001", "hash": "82CD4F0369E6459F", "target": "Nie może pan sam ich zanieść?" },

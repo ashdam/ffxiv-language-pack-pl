@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/045/BanArk112_04562#TEXT_BANARK112_04562_SEQ_00", "hash": "24BBD039DC56050A", "target": "U Maru nic się nie marnuje.<br><br>※Poziom trudności tego zadania został dostosowany do twojego aktualnego poziomu. Możesz je kontynuować tylko w klasie lub jobie, w których je przyjęto." },
-    { "gameKey": "quest/045/BanArk112_04562#TEXT_BANARK112_04562_TODO_00", "hash": "FCCA275342EFFBFA", "target": "Rozwieźć worki z odpadkami kuchennymi" },
-    { "gameKey": "quest/045/BanArk112_04562#TEXT_BANARK112_04562_TODO_01", "hash": "44965C22A2AC4C25", "target": "Zdać sprawę Maru" },
+    { "gameKey": "quest/045/BanArk112_04562#TEXT_BANARK112_04562_TODO_00", "hash": "FCCA275342EFFBFA", "target": "Rozwieź worki z odpadkami kuchennymi" },
+    { "gameKey": "quest/045/BanArk112_04562#TEXT_BANARK112_04562_TODO_01", "hash": "44965C22A2AC4C25", "target": "Zdaj sprawę Maru" },
     { "gameKey": "quest/045/BanArk112_04562#TEXT_BANARK112_04562_MARU_000_001", "hash": "76692965B50D787C", "target": "<split(<string(gstr1)>, ,1)>! Właśnie <if(gnum4,takiej dziewczyny,takiego chłopa)> mi trzeba. Nie brzydzisz się byle czego, prawda?" },
     { "gameKey": "quest/045/BanArk112_04562#TEXT_BANARK112_04562_MARU_000_002", "hash": "6F6F3787129D9A5F", "target": "Mam dwa worki odpadków z kuchni. Rozwieziesz je?" },
     { "gameKey": "quest/045/BanArk112_04562#TEXT_BANARK112_04562_MARU_000_003", "hash": "9475CD7F87BE3E85", "target": "…Nie patrz tak na mnie! Dla jednego to śmieci, dla drugiego skarb. Chociaż, wiesz co, wcale nie chcę wiedzieć, co z nimi zrobią. Jeden worek jest dla alchemika z The Great Work, drugi dla opiekunki hamsa w Palaka's Stand. Szybko, zanim zaczną przeciekać!" },

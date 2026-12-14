@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/035/LucKzj004_03567#TEXT_LUCKZJ004_03567_SEQ_00", "hash": "12C5CEC151964F01", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Instruktor musztry martwi się o jednego z nowych rekrutów." },
-    { "gameKey": "quest/035/LucKzj004_03567#TEXT_LUCKZJ004_03567_TODO_00", "hash": "1CE4CF2333CFF8FC", "target": "Dać kanapkę na pocieszenie początkującemu strażnikowi w Sadzie Słodkiego Sita" },
-    { "gameKey": "quest/035/LucKzj004_03567#TEXT_LUCKZJ004_03567_TODO_01", "hash": "9AC6A4E483120DE9", "target": "Porozmawiać z instruktorem musztry w Ballistics" },
+    { "gameKey": "quest/035/LucKzj004_03567#TEXT_LUCKZJ004_03567_TODO_00", "hash": "1CE4CF2333CFF8FC", "target": "Daj kanapkę na pocieszenie początkującemu strażnikowi w Sadzie Słodkiego Sita" },
+    { "gameKey": "quest/035/LucKzj004_03567#TEXT_LUCKZJ004_03567_TODO_01", "hash": "9AC6A4E483120DE9", "target": "Porozmawiaj z instruktorem musztry w Ballistics" },
     { "gameKey": "quest/035/LucKzj004_03567#TEXT_LUCKZJ004_03567_PLATOONLEADER03567_000_000", "hash": "DB051B4A9754C059", "target": "Może kanapka... Wszyscy lubią kanapki..." },
     { "gameKey": "quest/035/LucKzj004_03567#TEXT_LUCKZJ004_03567_PLATOONLEADER03567_000_001", "hash": "FA52135BFB1EB738", "target": "Och! To <if(gnum4,Wojowniczka,Wojownik)> Ciemności! W samą porę." },
     { "gameKey": "quest/035/LucKzj004_03567#TEXT_LUCKZJ004_03567_PLATOONLEADER03567_000_002", "hash": "711472447693E471", "target": "Chodzi o jednego z naszych rekrutów. Mieszkał w Holminster Switch. Po ataku zgłosił się do straży, żeby móc lepiej chronić bliskich…" },

@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/031/SubCts620_03139#TEXT_SUBCTS620_03139_SEQ_00", "hash": "1E16B5C7AA113397", "target": "Najemnik Kojin przygląda ci się z wyraźnym zainteresowaniem." },
-    { "gameKey": "quest/031/SubCts620_03139#TEXT_SUBCTS620_03139_TODO_00", "hash": "4C4A34637AB0A309", "target": "Porozmawiać z damą dworu w Tamamizu" },
+    { "gameKey": "quest/031/SubCts620_03139#TEXT_SUBCTS620_03139_TODO_00", "hash": "4C4A34637AB0A309", "target": "Porozmawiaj z damą dworu w Tamamizu" },
     { "gameKey": "quest/031/SubCts620_03139#TEXT_SUBCTS620_03139_KOUJIN03139_000_000", "hash": "D061E2ABA93B12CB", "target": "Przepraszam, czy jest <if(gnum4,pani poszukiwaczką przygód,pan poszukiwaczem przygód)>? Może zna <if(gnum4,pani,pan)> kogoś po fachu o imieniu <string(gstr1)>? Podobno to <if(gnum4,wielka bohaterka,wielki bohater)>." },
     { "gameKey": "quest/031/SubCts620_03139#TEXT_SUBCTS620_03139_KOUJIN03139_000_001", "hash": "9AAC3A83EB32A205", "target": "Co takiego? To <italic(1)><if(gnum4,pani,pan)><italic(0)> jest <string(gstr1)>? <if(gnum4,Słynna wyzwolicielka,Słynny wyzwoliciel)> narodów, postrach Cesarstwa? Sami kami musieli <if(gnum4,panią,pana)> tu przyprowadzić!" },
     { "gameKey": "quest/031/SubCts620_03139#TEXT_SUBCTS620_03139_KOUJIN03139_000_002", "hash": "CF9DA21696D43D2C", "target": "To dama dworu z Sui<-->no<-->Sato prosiła mnie o odszukanie <if(gnum4,pani,pana)>. Razem z innymi Błękitnymi Kojin pomagam mieszkańcom w pewnej sprawie, ale pojawiły się trudności." },

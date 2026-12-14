@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/051/KinGzd101_05100#TEXT_KINGZD101_05100_SEQ_00", "hash": "5C20328E031F78A0", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Quroll Ja chętnie opowie ci o błogosławionym rodzeństwie." },
-    { "gameKey": "quest/051/KinGzd101_05100#TEXT_KINGZD101_05100_TODO_00", "hash": "2730E79354FBFD03", "target": "Przyjrzeć się posągowi błogosławionego rodzeństwa" },
-    { "gameKey": "quest/051/KinGzd101_05100#TEXT_KINGZD101_05100_TODO_01", "hash": "390E967C9CC7AB82", "target": "Porozmawiać z Qurollem Ja" },
+    { "gameKey": "quest/051/KinGzd101_05100#TEXT_KINGZD101_05100_TODO_00", "hash": "2730E79354FBFD03", "target": "Przyjrzyj się posągowi błogosławionego rodzeństwa" },
+    { "gameKey": "quest/051/KinGzd101_05100#TEXT_KINGZD101_05100_TODO_01", "hash": "390E967C9CC7AB82", "target": "Porozmawiaj z Qurollem Ja" },
     { "gameKey": "quest/051/KinGzd101_05100#TEXT_KINGZD101_05100_QUROLLJA_000_000", "hash": "D80ADED9EDBEBCC7", "target": "Należy <if(gnum4,pani,pan)> do świty Trzeciej Pretendentki, prawda? Cieszy mnie, że nasze zwyczaje wzbudziły <if(gnum4,pani,pana)> ciekawość." },
     { "gameKey": "quest/051/KinGzd101_05100#TEXT_KINGZD101_05100_QUROLLJA_000_001", "hash": "70B48250A178627F", "target": "Może zechce <if(gnum4,pani,pan)> dowiedzieć się o nas czegoś więcej? Chętnie opowiem." },
     { "gameKey": "quest/051/KinGzd101_05100#TEXT_KINGZD101_05100_QUROLLJA_000_002", "hash": "B05D104827582B0F", "target": "Ten posąg za mną wiele dla nas znaczy. Proszę się nie krępować i pytać, jeśli coś przykuje uwagę." },

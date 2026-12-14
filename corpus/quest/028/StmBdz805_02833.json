@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz805_02833#TEXT_STMBDZ805_02833_SEQ_00", "hash": "CA53BED4914260FE", "target": "J'nairoh martwi się o siostrę." },
-    { "gameKey": "quest/028/StmBdz805_02833#TEXT_STMBDZ805_02833_TODO_00", "hash": "BD5EA7F7B293477C", "target": "Odszukać dziewczynę z plemienia J" },
-    { "gameKey": "quest/028/StmBdz805_02833#TEXT_STMBDZ805_02833_TODO_01", "hash": "1A8982A36FCD6753", "target": "Pomóc dziewczynie z plemienia J" },
-    { "gameKey": "quest/028/StmBdz805_02833#TEXT_STMBDZ805_02833_TODO_02", "hash": "27EEC5696A1956D7", "target": "Wrócić do J'nairoh" },
+    { "gameKey": "quest/028/StmBdz805_02833#TEXT_STMBDZ805_02833_TODO_00", "hash": "BD5EA7F7B293477C", "target": "Odszukaj dziewczynę z plemienia J" },
+    { "gameKey": "quest/028/StmBdz805_02833#TEXT_STMBDZ805_02833_TODO_01", "hash": "1A8982A36FCD6753", "target": "Pomóż dziewczynie z plemienia J" },
+    { "gameKey": "quest/028/StmBdz805_02833#TEXT_STMBDZ805_02833_TODO_02", "hash": "27EEC5696A1956D7", "target": "Wróć do J'nairoh" },
     { "gameKey": "quest/028/StmBdz805_02833#TEXT_STMBDZ805_02833_JNAIROH_000_000", "hash": "D4356F8E787E4F97", "target": "O, to o <if(gnum4,pani,panu)> wszyscy mówią, prawda? Chciałabym prosić o małą przysługę." },
     { "gameKey": "quest/028/StmBdz805_02833#TEXT_STMBDZ805_02833_JNAIROH_000_001", "hash": "30804AA1D545056B", "target": "Odkąd ruch oporu wyzwolił Ala Ghiri, moja siostra co rusz wymyka się ćwiczyć walkę włócznią. Uparła się, że zostanie kopijniczką. Myślałam, że jej przejdzie, a ona wraca coraz później." },
     { "gameKey": "quest/028/StmBdz805_02833#TEXT_STMBDZ805_02833_JNAIROH_000_002", "hash": "8290E717E83B3592", "target": "Zaraz zaczynamy pracę w gospodzie, a jej jeszcze nie ma. Nigdy się nie spóźniała. Zaczynam się martwić. Czy może <if(gnum4,pani,pan)> sprawdzić, czy nic jej nie jest?" },

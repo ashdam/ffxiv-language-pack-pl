@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/043/AktKzi001_04316#TEXT_AKTKZI001_04316_SEQ_00", "hash": "CDEAD76EB1E25606", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Pracownik Ostatniego Bastionu potrzebuje pomocy przy przygotowaniu puddingu." },
-    { "gameKey": "quest/043/AktKzi001_04316#TEXT_AKTKZI001_04316_TODO_00", "hash": "D92AA073335AD8D4", "target": "Porozmawiać z Puddingwayem i poprosić go o towarzystwo" },
-    { "gameKey": "quest/043/AktKzi001_04316#TEXT_AKTKZI001_04316_TODO_01", "hash": "E5A8C1E2F7F8B77E", "target": "Zdobyć produkty w towarzystwie Puddingwaya" },
-    { "gameKey": "quest/043/AktKzi001_04316#TEXT_AKTKZI001_04316_TODO_02", "hash": "E318C6AB30FAA964", "target": "W towarzystwie Puddingwaya zanieść produkty pracownikowi Ostatniego Bastionu" },
+    { "gameKey": "quest/043/AktKzi001_04316#TEXT_AKTKZI001_04316_TODO_00", "hash": "D92AA073335AD8D4", "target": "Porozmawiaj z Puddingwayem i poproś go o towarzystwo" },
+    { "gameKey": "quest/043/AktKzi001_04316#TEXT_AKTKZI001_04316_TODO_01", "hash": "E5A8C1E2F7F8B77E", "target": "Zdobądź produkty w towarzystwie Puddingwaya" },
+    { "gameKey": "quest/043/AktKzi001_04316#TEXT_AKTKZI001_04316_TODO_02", "hash": "E318C6AB30FAA964", "target": "W towarzystwie Puddingwaya zanieś produkty pracownikowi Ostatniego Bastionu" },
     { "gameKey": "quest/043/AktKzi001_04316#TEXT_AKTKZI001_04316_CAFESTAFF04316_000_000", "hash": "6E6D7ABFAC2A85E2", "target": "O, jest <if(gnum4,pani,pan)> z Uczniami Baldesiona, prawda? Co za szczęście! Potrzebuję pomocy." },
     { "gameKey": "quest/043/AktKzi001_04316#TEXT_AKTKZI001_04316_CAFESTAFF04316_000_001", "hash": "87F7BEF991B8A4F6", "target": "Pamięta <if(gnum4,pani,pan)> te urocze, rozgadane króliczki, które ostatnio przybyły z waszą grupą?" },
     { "gameKey": "quest/043/AktKzi001_04316#TEXT_AKTKZI001_04316_CAFESTAFF04316_000_002", "hash": "8B1CBD702EF4D4F1", "target": "Jeden z nich, niejaki Puddingway, wstąpił później na... ekhm, pudding. Tyle że nie miał jak zapłacić." },

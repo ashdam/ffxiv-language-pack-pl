@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/025/StmBda505_02523#TEXT_STMBDA505_02523_SEQ_00", "hash": "A1FACFE34DCB0777", "target": "Hien wie już, co musi zrobić dla Domy." },
-    { "gameKey": "quest/025/StmBda505_02523#TEXT_STMBDA505_02523_TODO_00", "hash": "6B871AD47C11CEFA", "target": "Porozmawiać z Alphinaudem w House of the Fierce" },
-    { "gameKey": "quest/025/StmBda505_02523#TEXT_STMBDA505_02523_TODO_01", "hash": "7950B71257A8E9D1", "target": "Porozmawiać z towarzyszami" },
-    { "gameKey": "quest/025/StmBda505_02523#TEXT_STMBDA505_02523_TODO_02", "hash": "757816684547BCD0", "target": "Ponownie porozmawiać z Alphinaudem" },
+    { "gameKey": "quest/025/StmBda505_02523#TEXT_STMBDA505_02523_TODO_00", "hash": "6B871AD47C11CEFA", "target": "Porozmawiaj z Alphinaudem w House of the Fierce" },
+    { "gameKey": "quest/025/StmBda505_02523#TEXT_STMBDA505_02523_TODO_01", "hash": "7950B71257A8E9D1", "target": "Porozmawiaj z towarzyszami" },
+    { "gameKey": "quest/025/StmBda505_02523#TEXT_STMBDA505_02523_TODO_02", "hash": "757816684547BCD0", "target": "Ponownie porozmawiaj z Alphinaudem" },
     { "gameKey": "quest/025/StmBda505_02523#TEXT_STMBDA505_02523_ALPHINAUD_000_000", "hash": "D5B6E46C84502C59", "target": "Księżycowe Bramy Dairyu strzegły drogi do Doma Castle na długo przed imperialną okupacją." },
     { "gameKey": "quest/025/StmBda505_02523#TEXT_STMBDA505_02523_ALPHINAUD_000_001", "hash": "ECB498544EA93679", "target": "Domańczycy znają tam każdy zakamarek, więc wejście nie powinno być trudne. Gorzej, jeśli ktoś nas zauważy. Ale shinobi na pewno sobie z tym poradzą." },
     { "gameKey": "quest/025/StmBda505_02523#TEXT_STMBDA505_02523_ALISAIE_000_005", "hash": "D2EAE51D5FF320A9", "target": "O, jesteś. Widziałam, jak wcześniej <if(gnum4,wychodziłaś,wychodziłeś)> z lordem Hienem. Gdzie on jest?" },

@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_SEQ_00", "hash": "E200EC77ACFAC3E1", "target": "Agujamowi nie daje spokoju to, co czai się pod piaskiem." },
-    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_TODO_00", "hash": "61DF693677CBF920", "target": "Zabić straszliwe roztocze, które pojawią się wśród skał na zachodzie" },
-    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_TODO_01", "hash": "42BCB9AE9D3E710F", "target": "Wrócić do Agujama" },
+    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_TODO_00", "hash": "61DF693677CBF920", "target": "Zabij straszliwe roztocze, które pojawią się wśród skał na zachodzie" },
+    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_TODO_01", "hash": "42BCB9AE9D3E710F", "target": "Wróć do Agujama" },
     { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_000", "hash": "1FEDCAF463206A4A", "target": "Czy te przeklęte stwory nigdy nie dają spokoju?!" },
     { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_001", "hash": "F6628F834DAE0BD8", "target": "O, <if(gnum4,podróżniczko,podróżniku)>! Jeśli masz chwilę, przyda mi się twoja pomoc." },
     { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_002", "hash": "4B82BC80F39522F8", "target": "Ostatnio roi się tu od straszliwych roztoczy. Włażą tu po każdej burzy piaskowej. Pal sześć, gdyby chciały walczyć uczciwie. Ale kryją się w piachu i czekają, aż człowiek straci czujność." },

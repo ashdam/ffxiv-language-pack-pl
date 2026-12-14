@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz809_02837#TEXT_STMBDZ809_02837_SEQ_00", "hash": "F53B851217F3647C", "target": "Zuzudesu potrzebuje kogoś, kto pomoże mu odzyskać towar." },
-    { "gameKey": "quest/028/StmBdz809_02837#TEXT_STMBDZ809_02837_TODO_00", "hash": "2EC0AAD58B1D5CFF", "target": "Odszukać i pokonać rabusiów Qiqirn Meatcarrier w pobliżu Specula Imperatoris" },
-    { "gameKey": "quest/028/StmBdz809_02837#TEXT_STMBDZ809_02837_TODO_01", "hash": "DDCBC24F97247BF4", "target": "Odzyskać skrzynie skradzionych towarów" },
-    { "gameKey": "quest/028/StmBdz809_02837#TEXT_STMBDZ809_02837_TODO_02", "hash": "E5AC16820FE3CCA4", "target": "Zanieść skrzynie skradzionych towarów do Zuzudesu" },
+    { "gameKey": "quest/028/StmBdz809_02837#TEXT_STMBDZ809_02837_TODO_00", "hash": "2EC0AAD58B1D5CFF", "target": "Odszukaj i pokonaj rabusiów Qiqirn Meatcarrier w pobliżu Specula Imperatoris" },
+    { "gameKey": "quest/028/StmBdz809_02837#TEXT_STMBDZ809_02837_TODO_01", "hash": "DDCBC24F97247BF4", "target": "Odzyskaj skrzynie skradzionych towarów" },
+    { "gameKey": "quest/028/StmBdz809_02837#TEXT_STMBDZ809_02837_TODO_02", "hash": "E5AC16820FE3CCA4", "target": "Zanieś skrzynie skradzionych towarów do Zuzudesu" },
     { "gameKey": "quest/028/StmBdz809_02837#TEXT_STMBDZ809_02837_ZUZUDESU_000_000", "hash": "B8C4C57D8180F41A", "target": "Hmm... Tak, <if(gnum4,pani,pan)> się nada w sam raz." },
     { "gameKey": "quest/028/StmBdz809_02837#TEXT_STMBDZ809_02837_ZUZUDESU_000_001", "hash": "DE2463A8891CAD67", "target": "Zuzudesu, do usług. Jestem markietanem przy ruchu oporu. Po <if(gnum4,pani,panu)> widać, że niejeden kraj już <if(gnum4,pani zwiedziła,pan zwiedził)>. Pewnie nie muszę tłumaczyć, że mam zlecenie." },
     { "gameKey": "quest/028/StmBdz809_02837#TEXT_STMBDZ809_02837_ZUZUDESU_000_002", "hash": "A6034223C1A1E572", "target": "Wiozłem dostawę do Ala Ghiri, jak zwykle, kiedy na mój wóz napadła banda Qiqirn. Zabrali cały towar." },

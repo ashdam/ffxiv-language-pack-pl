@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/033/LucKza003_03345#TEXT_LUCKZA003_03345_SEQ_00", "hash": "42C75BF59FB0A831", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Darlfort wygląda na zmartwionego." },
-    { "gameKey": "quest/033/LucKza003_03345#TEXT_LUCKZA003_03345_TODO_00", "hash": "C2DA7A2AF27B66D8", "target": "Odebrać od Eidith butelkę mocnego alkoholu" },
-    { "gameKey": "quest/033/LucKza003_03345#TEXT_LUCKZA003_03345_TODO_01", "hash": "1066C448D0104D11", "target": "Zanieść butelkę mocnego alkoholu zarządcy kwater The Catenaries" },
-    { "gameKey": "quest/033/LucKza003_03345#TEXT_LUCKZA003_03345_TODO_02", "hash": "1A9850946A6FF325", "target": "Porozmawiać z Darlfortem" },
+    { "gameKey": "quest/033/LucKza003_03345#TEXT_LUCKZA003_03345_TODO_00", "hash": "C2DA7A2AF27B66D8", "target": "Odbierz od Eidith butelkę mocnego alkoholu" },
+    { "gameKey": "quest/033/LucKza003_03345#TEXT_LUCKZA003_03345_TODO_01", "hash": "1066C448D0104D11", "target": "Zanieś butelkę mocnego alkoholu zarządcy kwater The Catenaries" },
+    { "gameKey": "quest/033/LucKza003_03345#TEXT_LUCKZA003_03345_TODO_02", "hash": "1A9850946A6FF325", "target": "Porozmawiaj z Darlfortem" },
     { "gameKey": "quest/033/LucKza003_03345#TEXT_LUCKZA003_03345_DARLFORT_000_000", "hash": "0475B1638CDE8819", "target": "Dzień dobry. Niezręcznie mi prosić o przysługę, ale czy zechce <if(gnum4,pani,pan)> coś dla mnie dostarczyć?" },
     { "gameKey": "quest/033/LucKza003_03345#TEXT_LUCKZA003_03345_DARLFORT_000_001", "hash": "78A9B1E3C7E07EA0", "target": "Wczoraj zajrzał tu gość, chyba spoza Crystarium, bo widziałem go pierwszy raz. Pytał o mocny trunek, z którego słyniemy. Akurat się skończył, więc powiedziałem mu, że nowa dostawa będzie dzisiaj." },
     { "gameKey": "quest/033/LucKza003_03345#TEXT_LUCKZA003_03345_DARLFORT_000_002", "hash": "D2DD29B555F2C09C", "target": "To mu odpowiadało, byle dostarczyć butelkę do jego kwatery. Zapłacił z góry i to niemało… a potem wypił duszkiem ze sześć kufli piwa, jeśli nie więcej, i wyszedł." },

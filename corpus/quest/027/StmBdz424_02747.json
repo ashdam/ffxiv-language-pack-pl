@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz424_02747#TEXT_STMBDZ424_02747_SEQ_00", "hash": "E70D47C6B41B6A18", "target": "Gyoshu z Dworu Yuzuka szuka kogoś, kto zaniesie wiadomość do wioski ludzi." },
-    { "gameKey": "quest/027/StmBdz424_02747#TEXT_STMBDZ424_02747_TODO_00", "hash": "B995A1B82E544E4B", "target": "Porozmawiać z Yamakage" },
-    { "gameKey": "quest/027/StmBdz424_02747#TEXT_STMBDZ424_02747_TODO_01", "hash": "506B522E45C9AD92", "target": "Porozmawiać z Gyoshu" },
-    { "gameKey": "quest/027/StmBdz424_02747#TEXT_STMBDZ424_02747_TODO_02", "hash": "00CA37B3D8521CD5", "target": "Porozmawiać z Yamakage" },
+    { "gameKey": "quest/027/StmBdz424_02747#TEXT_STMBDZ424_02747_TODO_00", "hash": "B995A1B82E544E4B", "target": "Porozmawiaj z Yamakage" },
+    { "gameKey": "quest/027/StmBdz424_02747#TEXT_STMBDZ424_02747_TODO_01", "hash": "506B522E45C9AD92", "target": "Porozmawiaj z Gyoshu" },
+    { "gameKey": "quest/027/StmBdz424_02747#TEXT_STMBDZ424_02747_TODO_02", "hash": "00CA37B3D8521CD5", "target": "Porozmawiaj z Yamakage" },
     { "gameKey": "quest/027/StmBdz424_02747#TEXT_STMBDZ424_02747_GYOSHU_000_000", "hash": "7EEFEEF263FC5B52", "target": "Podejmuje się <if(gnum4,pani,pan)> drobnych zleceń? Bo mam jedno. Tak, tak." },
     { "gameKey": "quest/027/StmBdz424_02747#TEXT_STMBDZ424_02747_GYOSHU_000_001", "hash": "8605B51C1120A21D", "target": "W Namai mieszka niejaki Yamakage. Proszę go odnaleźć i przekazać mu ode mnie: „Mam twoją córkę”." },
     { "gameKey": "quest/027/StmBdz424_02747#TEXT_STMBDZ424_02747_GYOSHU_000_002", "hash": "1600E5394A102868", "target": "Proszę odnaleźć Yamakage w Namai i przekazać mu ode mnie: „Mam twoją córkę”." },

@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/052/BanPel116_05214#TEXT_BANPEL116_05214_SEQ_00", "hash": "E7AD9648178A5937", "target": "Yubli prosi cię o wypróbowanie najnowszej wycieczki.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
-    { "gameKey": "quest/052/BanPel116_05214#TEXT_BANPEL116_05214_TODO_00", "hash": "78DAA1D288288DF0", "target": "Porozmawiać z przewodnikiem Moblinów" },
-    { "gameKey": "quest/052/BanPel116_05214#TEXT_BANPEL116_05214_TODO_01", "hash": "85643C1EBEDA8B05", "target": "Porozmawiać z przewodnikiem Moblinów" },
-    { "gameKey": "quest/052/BanPel116_05214#TEXT_BANPEL116_05214_TODO_02", "hash": "42D920B2F74E2D47", "target": "Porozmawiać z Yubli" },
+    { "gameKey": "quest/052/BanPel116_05214#TEXT_BANPEL116_05214_TODO_00", "hash": "78DAA1D288288DF0", "target": "Porozmawiaj z przewodnikiem Moblinów" },
+    { "gameKey": "quest/052/BanPel116_05214#TEXT_BANPEL116_05214_TODO_01", "hash": "85643C1EBEDA8B05", "target": "Porozmawiaj z przewodnikiem Moblinów" },
+    { "gameKey": "quest/052/BanPel116_05214#TEXT_BANPEL116_05214_TODO_02", "hash": "42D920B2F74E2D47", "target": "Porozmawiaj z Yubli" },
     { "gameKey": "quest/052/BanPel116_05214#TEXT_BANPEL116_05214_YUBLI_000_001", "hash": "895772053584342A", "target": "Witam, <split(<string(gstr1)>, ,1)>. Czy ma <if(gnum4,pani,pan)> ochotę na wycieczkę w górę rzeki w Kozama'uka?" },
     { "gameKey": "quest/052/BanPel116_05214#TEXT_BANPEL116_05214_YUBLI_000_0002", "hash": "DE6F2BB4993F2A31", "target": "Jeden z Moblinów zgłosił się do oprowadzania gości w górze rzeki. Prosił o spotkanie z <if(gnum4,naszą specjalną doradczynią,naszym specjalnym doradcą)>. Chciałby się wprawić w oprowadzaniu i opowiedzieć o swoich rodzinnych stronach." },
     { "gameKey": "quest/052/BanPel116_05214#TEXT_BANPEL116_05214_YUBLI_000_003", "hash": "351E26ABD6EA96EE", "target": "Moblin, który oprowadza gości w górze rzeki, znów chciałby się spotkać z <if(gnum4,naszą specjalną doradczynią,naszym specjalnym doradcą)>. Przyda mu się jeszcze jedna próba." },

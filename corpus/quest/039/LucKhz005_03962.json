@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/039/LucKhz005_03962#TEXT_LUCKHZ005_03962_SEQ_00", "hash": "D00C7BBBD08450E0", "target": "Philestiaux uważnie przygląda się budynkowi." },
-    { "gameKey": "quest/039/LucKhz005_03962#TEXT_LUCKHZ005_03962_TODO_00", "hash": "0458B0BE215D24DC", "target": "Porozmawiać z poszukiwaczami przygód." },
-    { "gameKey": "quest/039/LucKhz005_03962#TEXT_LUCKHZ005_03962_TODO_01", "hash": "16DC58A6FB8D9B79", "target": "Porozmawiać z Philestiaux." },
+    { "gameKey": "quest/039/LucKhz005_03962#TEXT_LUCKHZ005_03962_TODO_00", "hash": "0458B0BE215D24DC", "target": "Porozmawiaj z poszukiwaczami przygód." },
+    { "gameKey": "quest/039/LucKhz005_03962#TEXT_LUCKHZ005_03962_TODO_01", "hash": "16DC58A6FB8D9B79", "target": "Porozmawiaj z Philestiaux." },
     { "gameKey": "quest/039/LucKhz005_03962#TEXT_LUCKHZ005_03962_PHILESTIAUX_000_000", "hash": "E3EE3E2CD3D56AB1", "target": "Ależ to <if(gnum4,wybawicielka,wybawiciel)> Ishgardu! Co za przyjemność i zaszczyt widzieć <if(gnum4,panią,pana)> w naszej dzielnicy. Akurat w pewnej sprawie przydałaby mi się rada kogoś tak obytego w świecie przygód." },
     { "gameKey": "quest/039/LucKhz005_03962#TEXT_LUCKHZ005_03962_PHILESTIAUX_000_001", "hash": "9A9B942CA7F31F76", "target": "Ach, gdzie moje maniery? Nazywam się Philestiaux. Z polecenia lorda Francela pomagam nowym mieszkańcom dzielnicy The Firmament załatwiać formalności." },
     { "gameKey": "quest/039/LucKhz005_03962#TEXT_LUCKHZ005_03962_PHILESTIAUX_000_002", "hash": "4A371A218F94B44F", "target": "W dużej mierze dzięki <if(gnum4,pani,pańskiej)> pomocy osiedliło się tu mnóstwo poszukiwaczy przygód, kupców i robotników z całej Eorzei. Teraz, gdy oddano do użytku Hoarfrost Hall, wszyscy mają gdzie mieszkać." },

@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/046/AktKva110_04649#TEXT_AKTKVA110_04649_SEQ_00", "hash": "1135952B1E8ACB2B", "target": "Kokoshu chce ci przekazać wiadomość." },
-    { "gameKey": "quest/046/AktKva110_04649#TEXT_AKTKVA110_04649_TODO_00", "hash": "0118B10C73C80CF3", "target": "Porozmawiać z Kokoshu w Dzielnicy Rządowej" },
-    { "gameKey": "quest/046/AktKva110_04649#TEXT_AKTKVA110_04649_TODO_01", "hash": "58788ECC44C71DB7", "target": "Ponownie porozmawiać z Kokoshu" },
+    { "gameKey": "quest/046/AktKva110_04649#TEXT_AKTKVA110_04649_TODO_00", "hash": "0118B10C73C80CF3", "target": "Porozmawiaj z Kokoshu w Dzielnicy Rządowej" },
+    { "gameKey": "quest/046/AktKva110_04649#TEXT_AKTKVA110_04649_TODO_01", "hash": "58788ECC44C71DB7", "target": "Ponownie porozmawiaj z Kokoshu" },
     { "gameKey": "quest/046/AktKva110_04649#TEXT_AKTKVA110_04649_KOKOSHU_000_001", "hash": "40711CDA5D83AA02", "target": "<if(gnum4,Pani,Panie)> <split(<string(gstr1)>, ,2)>. Mam dobrą wiadomość. Zakończyliśmy spisywanie zawartości skarbca, który <if(gnum4,pani odkryła,pan odkrył)>." },
     { "gameKey": "quest/046/AktKva110_04649#TEXT_AKTKVA110_04649_KOKOSHU_000_002", "hash": "E2D897A637182519", "target": "Tak jak wcześniej zapowiadała, Jej Wysokość pragnie omówić z <if(gnum4,panią,panem)> wyniki osobiście." },
     { "gameKey": "quest/046/AktKva110_04649#TEXT_AKTKVA110_04649_KOKOSHU_000_003", "hash": "20F03B3D1E912E1B", "target": "Czy zechce <if(gnum4,pani,pan)> wypić herbatę z sułtanką?" },

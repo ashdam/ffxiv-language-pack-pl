@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_SEQ_00", "hash": "5EAADDAC0B6591A8", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Lad Kenn bardzo się o kogoś martwi." },
-    { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_TODO_00", "hash": "8E7D3858E12A2F8F", "target": "Odszukać Kenn Gyuf i porozmawiać" },
-    { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_TODO_01", "hash": "036823EA549E7F9F", "target": "We wskazanym miejscu zawołać Kenn Gyuf. W trybie czatu <colortype(500)><edgecolortype(501)>Say<edgecolortype(0)><colortype(0)> wpisać dowolną wiadomość z imieniem „Kenn Gyuf”" },
-    { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_TODO_02", "hash": "E65BF2FDFD8C9688", "target": "Wrócić do Lad Kenn w Lydha Lran" },
+    { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_TODO_00", "hash": "8E7D3858E12A2F8F", "target": "Odszukaj Kenn Gyuf i porozmawiaj" },
+    { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_TODO_01", "hash": "036823EA549E7F9F", "target": "We wskazanym miejscu zawołaj Kenn Gyuf. W trybie czatu <colortype(500)><edgecolortype(501)>Say<edgecolortype(0)><colortype(0)> wpisz dowolną wiadomość z imieniem „Kenn Gyuf”" },
+    { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_TODO_02", "hash": "E65BF2FDFD8C9688", "target": "Wróć do Lad Kenn w Lydha Lran" },
     { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_LADKENN_000_000", "hash": "EAD488AC5EFB41F4", "target": "Pomocy! Błagam, pomóż! Kenn Gyuf wybiera się do Phisor Lran. Mówią nam, że pod żadnym pozorem nie wolno tam latać…" },
     { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_LADKENN_000_001", "hash": "27A8704B03559634", "target": "Chcę lecieć za Kenn Gyuf, ale boję się, że wpadnę na… na to <italic(1)>coś<italic(0)>." },
     { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_LADKENN_000_002", "hash": "2AC395D33B958A47", "target": "A ty? <if(gnum4,Taka duża i odważna,Taki duży i odważny)>! Chyba się nie boisz takich rzeczy, co? Błagam, zawróć Kenn Gyuf! Jeśli się pospieszysz, może zdążysz, zanim dotrze do Phisor Lran!" },

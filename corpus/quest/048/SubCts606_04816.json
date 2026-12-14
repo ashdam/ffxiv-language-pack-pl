@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/048/SubCts606_04816#TEXT_SUBCTS606_04816_SEQ_00", "hash": "E3B8ABEC65C1305C", "target": "Margrat rozgląda się w zamyśleniu." },
-    { "gameKey": "quest/048/SubCts606_04816#TEXT_SUBCTS606_04816_TODO_00", "hash": "6B0A080DAD19294D", "target": "Porozmawiać z Theopauldinem" },
-    { "gameKey": "quest/048/SubCts606_04816#TEXT_SUBCTS606_04816_TODO_01", "hash": "1108697E61E5ED24", "target": "Porozmawiać z Margrat" },
-    { "gameKey": "quest/048/SubCts606_04816#TEXT_SUBCTS606_04816_TODO_02", "hash": "6F6D3B9629C822AF", "target": "Ponownie porozmawiać z Margrat" },
+    { "gameKey": "quest/048/SubCts606_04816#TEXT_SUBCTS606_04816_TODO_00", "hash": "6B0A080DAD19294D", "target": "Porozmawiaj z Theopauldinem" },
+    { "gameKey": "quest/048/SubCts606_04816#TEXT_SUBCTS606_04816_TODO_01", "hash": "1108697E61E5ED24", "target": "Porozmawiaj z Margrat" },
+    { "gameKey": "quest/048/SubCts606_04816#TEXT_SUBCTS606_04816_TODO_02", "hash": "6F6D3B9629C822AF", "target": "Ponownie porozmawiaj z Margrat" },
     { "gameKey": "quest/048/SubCts606_04816#TEXT_SUBCTS606_04816_MARGRAT_000_000", "hash": "9114AE1DA67C3A61", "target": "...Widzę, że ostatni niezadowoleni petenci przestali już szturmować Thesauros. To chyba <if(gnum4,pani,pana)> zasługa." },
     { "gameKey": "quest/048/SubCts606_04816#TEXT_SUBCTS606_04816_MARGRAT_000_001", "hash": "92517536408D6257", "target": "Za taki wyczyn sypnąć tylko bonami? Trochę to bezosobowe. Po cichu przygotowałam coś jeszcze." },
     { "gameKey": "quest/048/SubCts606_04816#TEXT_SUBCTS606_04816_MARGRAT_000_002", "hash": "0E29687C89AB72EE", "target": "Zanim jednak wręczę podarunek, czy mogę prosić, żeby <if(gnum4,pani zajrzała,pan zajrzał)> do Theopauldina?" },

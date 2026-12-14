@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_SEQ_00", "hash": "3875453DEDE3D312", "target": "Ehll Tou chciałaby się czegoś dowiedzieć." },
-    { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_TODO_00", "hash": "5A8BFA5000E98972", "target": "Porozmawiać z Ehll Tou przy gmachu The Vault." },
-    { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_TODO_01", "hash": "004BBC4BD64D9840", "target": "Porozmawiać z Ehll Tou w Falcon's Nest." },
-    { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_TODO_02", "hash": "938DC32882F729B5", "target": "Porozmawiać z Ehll Tou w dzielnicy The Firmament." },
+    { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_TODO_00", "hash": "5A8BFA5000E98972", "target": "Porozmawiaj z Ehll Tou przy gmachu The Vault." },
+    { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_TODO_01", "hash": "004BBC4BD64D9840", "target": "Porozmawiaj z Ehll Tou w Falcon's Nest." },
+    { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_TODO_02", "hash": "938DC32882F729B5", "target": "Porozmawiaj z Ehll Tou w dzielnicy The Firmament." },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_000", "hash": "93C253CEFBC9BEDB", "target": "O, <if(gnum4,bohaterko,bohaterze)>! Dobrze, że jesteś. Chcę cię o coś zapytać." },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_001", "hash": "1E6833D22E202867", "target": "Wiesz już, że jestem potomkinią Ratatoskr. Tak jak ona chcę, żeby na niebie rozbrzmiewały piękne pieśni." },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_002", "hash": "DEAB8FDA659D137D", "target": "Ale najpierw muszę poznać historię tak dobrze, jakbym sama tam była! Dlatego chcę porozmawiać z kimś, kto zakończył Wojnę Smoczej Pieśni. Wiesz, gdzie szukać tej sławnej osoby?" },

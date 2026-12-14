@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/047/AktKva210_04734#TEXT_AKTKVA210_04734_SEQ_00", "hash": "17DB607B9FB5AD34", "target": "Tsubaki ma dobre wieści." },
-    { "gameKey": "quest/047/AktKva210_04734#TEXT_AKTKVA210_04734_TODO_00", "hash": "20E9420A5138A54D", "target": "Zaczekać we wskazanym miejscu" },
-    { "gameKey": "quest/047/AktKva210_04734#TEXT_AKTKVA210_04734_TODO_01", "hash": "FEF74F1CD01E32EA", "target": "Porozmawiać z Tsubaki" },
+    { "gameKey": "quest/047/AktKva210_04734#TEXT_AKTKVA210_04734_TODO_00", "hash": "20E9420A5138A54D", "target": "Zaczekaj we wskazanym miejscu" },
+    { "gameKey": "quest/047/AktKva210_04734#TEXT_AKTKVA210_04734_TODO_01", "hash": "FEF74F1CD01E32EA", "target": "Porozmawiaj z Tsubaki" },
     { "gameKey": "quest/047/AktKva210_04734#TEXT_AKTKVA210_04734_TSUBAKI_000_000", "hash": "38ACEEB061563D81", "target": "Ach, <if(gnum4,pani,panie)> <split(<string(gstr1)>, ,1)>. Czy mogę prosić o chwilę uwagi?" },
     { "gameKey": "quest/047/AktKva210_04734#TEXT_AKTKVA210_04734_TSUBAKI_000_001", "hash": "3B8A9954450B23F2", "target": "Gdy lord Uzumibi dowiedział się, że pokonano tsukumogami z przeklętej fajki, wysłał żołnierzy na zwiad na Mount Rokkon. Z radością donoszę, że wszyscy wrócili cali i zdrowi." },
     { "gameKey": "quest/047/AktKva210_04734#TEXT_AKTKVA210_04734_TSUBAKI_000_002", "hash": "E217BBD6A3FDD79A", "target": "Mój pan i jego żołnierze sporo się dowiedzieli, badając świątynię. Uznałam, że dobrze będzie opowiedzieć o ich odkryciach panu Hancockowi. Sądziłam, że go ucieszą, ale… trudno mi ocenić jego reakcję. Prosił, bym powiadomiła go zaraz po <if(gnum4,pani,pana)> przybyciu." },

@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/026/StmBdz117_02667#TEXT_STMBDZ117_02667_SEQ_00", "hash": "0599302327517846", "target": "Skromna panna w Kugane wypatruje kogoś obytego w świecie." },
-    { "gameKey": "quest/026/StmBdz117_02667#TEXT_STMBDZ117_02667_TODO_00", "hash": "0310128619EFEAA3", "target": "Użyć emotki /angry, kierując ją do Ibary" },
-    { "gameKey": "quest/026/StmBdz117_02667#TEXT_STMBDZ117_02667_TODO_01", "hash": "F82E7DD7DB56BEFD", "target": "Ponownie użyć emotki /angry, kierując ją do Ibary" },
-    { "gameKey": "quest/026/StmBdz117_02667#TEXT_STMBDZ117_02667_TODO_02", "hash": "F55B32EF905C7F99", "target": "Porozmawiać ze skromną panną" },
+    { "gameKey": "quest/026/StmBdz117_02667#TEXT_STMBDZ117_02667_TODO_00", "hash": "0310128619EFEAA3", "target": "Użyj emotki /angry, kierując ją do Ibary" },
+    { "gameKey": "quest/026/StmBdz117_02667#TEXT_STMBDZ117_02667_TODO_01", "hash": "F82E7DD7DB56BEFD", "target": "Ponownie użyj emotki /angry, kierując ją do Ibary" },
+    { "gameKey": "quest/026/StmBdz117_02667#TEXT_STMBDZ117_02667_TODO_02", "hash": "F55B32EF905C7F99", "target": "Porozmawiaj ze skromną panną" },
     { "gameKey": "quest/026/StmBdz117_02667#TEXT_STMBDZ117_02667_TIMIDWOMAN02667_000_000", "hash": "EAA86AC4E4775AE6", "target": "P-przepraszam. Czy <if(gnum4,jest pani poszukiwaczką,jest pan poszukiwaczem)> przygód? Tak mi się wydawało. Czy <if(gnum4,mogłaby mnie pani wysłuchać,mógłby mnie pan wysłuchać)>? Bardzo potrzebuję pomocy." },
     { "gameKey": "quest/026/StmBdz117_02667#TEXT_STMBDZ117_02667_TIMIDWOMAN02667_000_001", "hash": "0CEE49043EE4D162", "target": "Służę we dworze. Mój pan posłał mnie na targ, żebym coś dla niego kupiła. Dopiero potem dowiedziałam się, że zapłaciłam dużo więcej, niż to było warte. Wróciłam po różnicę, ale sklepikarka nawet nie chciała mnie wysłuchać." },
     { "gameKey": "quest/026/StmBdz117_02667#TEXT_STMBDZ117_02667_TIMIDWOMAN02667_000_002", "hash": "E269C6800D25F129", "target": "Mój pan jest surowy. Boję się, że potrąci mi z wypłaty to, co stracił. Czy <if(gnum4,mogłaby pani,mógłby pan)> z nią porozmawiać? Musi oddać to, co mi zabrała." },

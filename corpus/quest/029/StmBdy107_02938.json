@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/029/StmBdy107_02938#TEXT_STMBDY107_02938_SEQ_00", "hash": "7A03607EA800E886", "target": "Estrild z zajazdu Shiokaze Hostelry nadal wypatruje rekrutów." },
-    { "gameKey": "quest/029/StmBdy107_02938#TEXT_STMBDY107_02938_TODO_00", "hash": "3E010DFFEDCA73BD", "target": "Porozmawiać z Wlvevą" },
+    { "gameKey": "quest/029/StmBdy107_02938#TEXT_STMBDY107_02938_TODO_00", "hash": "3E010DFFEDCA73BD", "target": "Porozmawiaj z Wlvevą" },
     { "gameKey": "quest/029/StmBdy107_02938#TEXT_STMBDY107_02938_ESTRILD_000_001", "hash": "FDBF026764501801", "target": "No proszę, to <split(<string(gstr1)>, ,1)>. Podejdź bliżej. Zobaczymy, ile się od ostatniego razu <if(gnum4,nauczyłaś,nauczyłeś)>." },
     { "gameKey": "quest/029/StmBdy107_02938#TEXT_STMBDY107_02938_ESTRILD_000_002", "hash": "C06221DA7D5CE2C8", "target": "Tak myślałam. Od ostatniego razu przybyło ci sił. Polowania ci służą. Oby klan też miał z nich tyle pożytku co ty!" },
     { "gameKey": "quest/029/StmBdy107_02938#TEXT_STMBDY107_02938_ESTRILD_000_003", "hash": "4DCC43FC97CC3652", "target": "Pora na groźniejszą zwierzynę. Czekają trzy gwiazdki. Pogadaj z Wlvevą. Oby bogowie pozwolili ci wrócić z życiem." },

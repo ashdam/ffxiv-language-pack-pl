@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/051/KinGze013_05131#TEXT_KINGZE013_05131_SEQ_00", "hash": "AD1D26AC985EE8A9", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Po tych wszystkich wędrówkach po pustyni wreszcie jest okazja do bohaterskiego czynu." },
-    { "gameKey": "quest/051/KinGze013_05131#TEXT_KINGZE013_05131_TODO_00", "hash": "118C5E17E45B6FAF", "target": "Odszukać brata dziewczyny i pokonać yeheheceyaa" },
-    { "gameKey": "quest/051/KinGze013_05131#TEXT_KINGZE013_05131_TODO_01", "hash": "61BF1E861E9F6C5C", "target": "Pomóc krzepkiemu młodemu chłopakowi" },
-    { "gameKey": "quest/051/KinGze013_05131#TEXT_KINGZE013_05131_TODO_02", "hash": "BFBAD8CE968F0DAB", "target": "Porozmawiać z krzepkim młodym chłopakiem" },
+    { "gameKey": "quest/051/KinGze013_05131#TEXT_KINGZE013_05131_TODO_00", "hash": "118C5E17E45B6FAF", "target": "Odszukaj brata dziewczyny i pokonaj yeheheceyaa" },
+    { "gameKey": "quest/051/KinGze013_05131#TEXT_KINGZE013_05131_TODO_01", "hash": "61BF1E861E9F6C5C", "target": "Pomóż krzepkiemu młodemu chłopakowi" },
+    { "gameKey": "quest/051/KinGze013_05131#TEXT_KINGZE013_05131_TODO_02", "hash": "BFBAD8CE968F0DAB", "target": "Porozmawiaj z krzepkim młodym chłopakiem" },
     { "gameKey": "quest/051/KinGze013_05131#TEXT_KINGZE013_05131_SISTER05131_000_000", "hash": "EBE66390D36B6774", "target": "Proszę, niech ktoś pomoże!" },
     { "gameKey": "quest/051/KinGze013_05131#TEXT_KINGZE013_05131_SISTER05131_000_001", "hash": "D394381050F9E1CE", "target": "Łowiliśmy z bratem w morzu chmur, kiedy napadł na nas yeheheceyaa! Brat kazał mi uciekać, a sam został i walczy z bestią!" },
     { "gameKey": "quest/051/KinGze013_05131#TEXT_KINGZE013_05131_SISTER05131_000_002", "hash": "7B7639400761F8CE", "target": "Wciąż jest tam, przy urwisku! Jeśli się <if(gnum4,pani,pan)> pospieszy, jeszcze zdąży! Pomoże mu <if(gnum4,pani,pan)>, prawda?" },

@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_SEQ_00", "hash": "035C6D557D1EBEC4", "target": "Estrild z zajazdu Shiokaze Hostelry przygląda się przechodniom. Chyba szuka rekrutów." },
-    { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_TODO_00", "hash": "20695CAB32D7EAC6", "target": "Porozmawiać z Wlvevą" },
+    { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_TODO_00", "hash": "20695CAB32D7EAC6", "target": "Porozmawiaj z Wlvevą" },
     { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_ESTRILD_000_001", "hash": "BDAC70A7A0EDDC3C", "target": "Hej, ty! Tak, do ciebie mówię. Wyglądasz na kogoś, kto ma parę w rękach. Jestem Estrild z klanu Centurio. Chcesz z nami zapolować?" },
     { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_ESTRILD_000_002", "hash": "6415C0741ABC2930", "target": "Chwila... Przecież <if(gnum4,niedawno dołączyłaś,niedawno dołączyłeś)> do klanu Centurio, prawda? <split(<string(gstr1)>, ,1)>, zgadza się?" },
     { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_ESTRILD_000_003", "hash": "607BB12607B40D39", "target": "Tak myślałam! Ardolain mi o tobie opowiadał. Z tego, co mówił, <if(gnum4,świetna z ciebie łowczyni,świetny z ciebie łowca)>." },

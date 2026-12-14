@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/026/StmBdz209_02681#TEXT_STMBDZ209_02681_SEQ_00", "hash": "209F8076CE67673A", "target": "Afumi nie ma cierpliwości do piratów, którym dokucza choroba morska." },
-    { "gameKey": "quest/026/StmBdz209_02681#TEXT_STMBDZ209_02681_TODO_00", "hash": "C23BCABA331C6267", "target": "Porozmawiać z Aokumo" },
-    { "gameKey": "quest/026/StmBdz209_02681#TEXT_STMBDZ209_02681_TODO_01", "hash": "0785E5F0993A82CD", "target": "Dać lekarstwo domańskiemu rekrutowi z chorobą morską" },
-    { "gameKey": "quest/026/StmBdz209_02681#TEXT_STMBDZ209_02681_TODO_02", "hash": "AED2D39D68E5A1E5", "target": "Porozmawiać z Afumi" },
+    { "gameKey": "quest/026/StmBdz209_02681#TEXT_STMBDZ209_02681_TODO_00", "hash": "C23BCABA331C6267", "target": "Porozmawiaj z Aokumo" },
+    { "gameKey": "quest/026/StmBdz209_02681#TEXT_STMBDZ209_02681_TODO_01", "hash": "0785E5F0993A82CD", "target": "Daj lekarstwo domańskiemu rekrutowi z chorobą morską" },
+    { "gameKey": "quest/026/StmBdz209_02681#TEXT_STMBDZ209_02681_TODO_02", "hash": "AED2D39D68E5A1E5", "target": "Porozmawiaj z Afumi" },
     { "gameKey": "quest/026/StmBdz209_02681#TEXT_STMBDZ209_02681_AFUMI_000_000", "hash": "BE5E14B1F60C20C3", "target": "Niech mnie kami porwą! Co to za pirat, któremu niedobrze, jak tylko trochę zakołysze?!" },
     { "gameKey": "quest/026/StmBdz209_02681#TEXT_STMBDZ209_02681_AFUMI_000_001", "hash": "FBC45CAE2813F9C9", "target": "Hm? <if(gnum4,Nowa rekrutka,Nowy rekrut)> zza siedmiu mórz? To słuchaj, mam dla ciebie zadanie." },
     { "gameKey": "quest/026/StmBdz209_02681#TEXT_STMBDZ209_02681_AFUMI_000_002", "hash": "783DD84F0D2FF91B", "target": "Najpierw zejdź na dół do Aokumo po worek Najlepszego Kumpla Szczura Lądowego. To środek na chorobę morską." },

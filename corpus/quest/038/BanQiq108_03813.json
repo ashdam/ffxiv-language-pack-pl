@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/038/BanQiq108_03813#TEXT_BANQIQ108_03813_SEQ_00", "hash": "67670D5ED4054AD3", "target": "Qhoterl Pasol wie, że dobry podarunek nie zaszkodzi. Ani trzy.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
-    { "gameKey": "quest/038/BanQiq108_03813#TEXT_BANQIQ108_03813_TODO_00", "hash": "87E1A4B46CB35FE4", "target": "Zanieść jadeitowe ozdoby mieszkańcom Fanow." },
-    { "gameKey": "quest/038/BanQiq108_03813#TEXT_BANQIQ108_03813_TODO_01", "hash": "3A55A89933C0DF16", "target": "Opowiedzieć Qhoterl Pasol o wizycie w Fanow." },
+    { "gameKey": "quest/038/BanQiq108_03813#TEXT_BANQIQ108_03813_TODO_00", "hash": "87E1A4B46CB35FE4", "target": "Zanieś jadeitowe ozdoby mieszkańcom Fanow." },
+    { "gameKey": "quest/038/BanQiq108_03813#TEXT_BANQIQ108_03813_TODO_01", "hash": "3A55A89933C0DF16", "target": "Opowiedz Qhoterl Pasol o wizycie w Fanow." },
     { "gameKey": "quest/038/BanQiq108_03813#TEXT_BANQIQ108_03813_QHOTERLPASOL_000_000", "hash": "8B03F57C0F2B5009", "target": "Podczas ostatnich wykopalisk natrafiliśmy na piękne jadeitowe ozdoby. Na każdym kamieniu wyryto podobiznę Viis. Muszą pochodzić z czasów imperium Ronki." },
     { "gameKey": "quest/038/BanQiq108_03813#TEXT_BANQIQ108_03813_QHOTERLPASOL_100_001", "hash": "64C9C228D1D0BC1E", "target": "Chciałabym podarować je mieszkańcom Fanow na znak przyjaźni. Myślę jednak, że tym chętniej przyjmą dar, jeśli wręczy go <if(gnum4,pani,pan)>, <if(gnum4,sojuszniczka,sojusznik)> Ronki." },
     { "gameKey": "quest/038/BanQiq108_03813#TEXT_BANQIQ108_03813_QHOTERLPASOL_000_001", "hash": "4C1525A3A2562D73", "target": "Czy zechce <if(gnum4,pani,pan)> wręczyć te trzy ozdoby w moim imieniu? Będę ogromnie wdzięczna, <if(gnum4,szanowna pani,szanowny panie)>." },

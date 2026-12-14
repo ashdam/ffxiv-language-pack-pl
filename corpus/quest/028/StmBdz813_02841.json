@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz813_02841#TEXT_STMBDZ813_02841_SEQ_00", "hash": "6EEE65ACC8E7B09C", "target": "Matka o dobrych intencjach ma już za dużo na głowie." },
-    { "gameKey": "quest/028/StmBdz813_02841#TEXT_STMBDZ813_02841_TODO_00", "hash": "2A2AC5761465B37A", "target": "Użyć /doubt wobec obu synów i zapytać, co robią" },
-    { "gameKey": "quest/028/StmBdz813_02841#TEXT_STMBDZ813_02841_TODO_01", "hash": "57D8BFA8B76A5443", "target": "Wrócić do matki o dobrych intencjach" },
+    { "gameKey": "quest/028/StmBdz813_02841#TEXT_STMBDZ813_02841_TODO_00", "hash": "2A2AC5761465B37A", "target": "Użyj /doubt wobec obu synów i zapytaj, co robią" },
+    { "gameKey": "quest/028/StmBdz813_02841#TEXT_STMBDZ813_02841_TODO_01", "hash": "57D8BFA8B76A5443", "target": "Wróć do matki o dobrych intencjach" },
     { "gameKey": "quest/028/StmBdz813_02841#TEXT_STMBDZ813_02841_WORRYMOTHER02841_000_000", "hash": "5EA254DB6AFC1EB8", "target": "Na bogów, gdzie ci chłopcy się znowu podziali?" },
     { "gameKey": "quest/028/StmBdz813_02841#TEXT_STMBDZ813_02841_WORRYMOTHER02841_000_001", "hash": "9C75FFC90E3714F4", "target": "Przepraszam <if(gnum4,panią,pana)>. Wszędzie szukałam i nigdzie nie mogę znaleźć synów. Pomoże mi <if(gnum4,pani,pan)> ich poszukać?" },
     { "gameKey": "quest/028/StmBdz813_02841#TEXT_STMBDZ813_02841_WORRYMOTHER02841_000_002", "hash": "87B4CBDF94AAC232", "target": "Tyle mam pracy, że prawie się z nimi nie widuję. A jak już znajdę chwilę, żadnego nie ma w domu. Bogowie wiedzą, co robią." },

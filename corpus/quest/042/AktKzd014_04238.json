@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKzd014_04238#TEXT_AKTKZD014_04238_SEQ_00", "hash": "79A9ABB0C954B355", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Talon odebrał wezwanie od towarzysza, który wpadł w poważne tarapaty w mieście." },
-    { "gameKey": "quest/042/AktKzd014_04238#TEXT_AKTKZD014_04238_TODO_00", "hash": "B9FE326C31CF0A2C", "target": "Podać rannemu żołnierzowi silną tynkturę" },
-    { "gameKey": "quest/042/AktKzd014_04238#TEXT_AKTKZD014_04238_TODO_01", "hash": "E534BA40CD8EEEC7", "target": "Porozmawiać z Talonem" },
+    { "gameKey": "quest/042/AktKzd014_04238#TEXT_AKTKZD014_04238_TODO_00", "hash": "B9FE326C31CF0A2C", "target": "Podaj rannemu żołnierzowi silną tynkturę" },
+    { "gameKey": "quest/042/AktKzd014_04238#TEXT_AKTKZD014_04238_TODO_01", "hash": "E534BA40CD8EEEC7", "target": "Porozmawiaj z Talonem" },
     { "gameKey": "quest/042/AktKzd014_04238#TEXT_AKTKZD014_04238_TALON_000_000", "hash": "0FCCE9018AAE5CDB", "target": "<if([gnum52>0],<split(<string(gstr1)>, ,1)>,<if([gnum53>0],<head(<if([gnum52>0],<if(gnum4,<sheet(GCRankLimsaFemaleText,gnum52,8)>,<sheet(GCRankLimsaMaleText,gnum52,8)>)>,)><if([gnum53>0],<if(gnum4,<sheet(GCRankGridaniaFemaleText,gnum53,8)>,<sheet(GCRankGridaniaMaleText,gnum53,8)>)>,)><if([gnum54>0],<if(gnum4,<sheet(GCRankUldahFemaleText,gnum54,8)>,<sheet(GCRankUldahMaleText,gnum54,8)>)>,)>)> <split(<string(gstr1)>, ,2)>,<split(<string(gstr1)>, ,1)>)>)>. Przed chwilą dostaliśmy pilne wezwanie. Jeden z naszych najlepszych ludzi znalazł cywila. Chciał go odprowadzić w bezpieczne miejsce, ale wpadł w zasadzkę." },
     { "gameKey": "quest/042/AktKzd014_04238#TEXT_AKTKZD014_04238_TALON_000_001", "hash": "D3DCF1175691C725", "target": "Ostrzelała ich machina magitek. Nasz człowiek oberwał." },
     { "gameKey": "quest/042/AktKzd014_04238#TEXT_AKTKZD014_04238_TALON_000_002", "hash": "48C57A374C848B22", "target": "Dość gadania, pilnie potrzebują pomocy. Po tych ulicach trudno przejść bezpiecznie, jeśli się ich nie zna. Dlatego chcę powierzyć to zadanie tobie. Mogą na ciebie liczyć?" },

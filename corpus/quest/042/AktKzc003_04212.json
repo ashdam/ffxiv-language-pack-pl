@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKzc003_04212#TEXT_AKTKZC003_04212_SEQ_00", "hash": "2FD9C5E9F017D9C9", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Fraisoinne rozgląda się gorączkowo i mamrocze pod nosem." },
-    { "gameKey": "quest/042/AktKzc003_04212#TEXT_AKTKZC003_04212_TODO_00", "hash": "9FF76C1BF10EEA83", "target": "Odszukać eleganckiego mammeta przy Ostatnim Bastionie" },
-    { "gameKey": "quest/042/AktKzc003_04212#TEXT_AKTKZC003_04212_TODO_01", "hash": "94D7E10910B99BD7", "target": "Dostarczyć eleganckiego mammeta Fraisoinne" },
+    { "gameKey": "quest/042/AktKzc003_04212#TEXT_AKTKZC003_04212_TODO_00", "hash": "9FF76C1BF10EEA83", "target": "Odszukaj eleganckiego mammeta przy Ostatnim Bastionie" },
+    { "gameKey": "quest/042/AktKzc003_04212#TEXT_AKTKZC003_04212_TODO_01", "hash": "94D7E10910B99BD7", "target": "Dostarcz eleganckiego mammeta Fraisoinne" },
     { "gameKey": "quest/042/AktKzc003_04212#TEXT_AKTKZC003_04212_FRAISOINNE_000_001", "hash": "4423EDFC0A213C8E", "target": "Moja miłości, moje światło, gdzie jesteś? Bez ciebie jestem niczym." },
     { "gameKey": "quest/042/AktKzc003_04212#TEXT_AKTKZC003_04212_FRAISOINNE_000_002", "hash": "D0DE506027480C17", "target": "Och! Proszę wybaczyć, w ferworze poszukiwań nie zwróciłam na <if(gnum4,panią,pana)> uwagi. Gdzieś zniknął mój mammet, bez którego nie sposób prowadzić badań nad tajemnicami eteru." },
     { "gameKey": "quest/042/AktKzc003_04212#TEXT_AKTKZC003_04212_FRAISOINNE_000_003", "hash": "EA2B5841CBA79B24", "target": "Może wydałam jej złe polecenie. A może nawet uraziłam jej uczucia? Ma takie wrażliwe serce. W każdym razie już dawno wyszła załatwić dla mnie pewną sprawę. Czy mogę prosić o pomoc?" },

@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKzd004_04228#TEXT_AKTKZD004_04228_SEQ_00", "hash": "CD231DD2F180A354", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Ktoś z Maelstromu postanowił wyręczyć pocztowego moogle'a. Niezbyt mu to wychodzi." },
-    { "gameKey": "quest/042/AktKzd004_04228#TEXT_AKTKZD004_04228_TODO_00", "hash": "8198246C9FE903AE", "target": "Pokazać list ludziom w pobliżu stacji" },
-    { "gameKey": "quest/042/AktKzd004_04228#TEXT_AKTKZD004_04228_TODO_01", "hash": "2D85FC954C4FEA9E", "target": "Zdać raport A'telihgo" },
+    { "gameKey": "quest/042/AktKzd004_04228#TEXT_AKTKZD004_04228_TODO_00", "hash": "8198246C9FE903AE", "target": "Pokaż list ludziom w pobliżu stacji" },
+    { "gameKey": "quest/042/AktKzd004_04228#TEXT_AKTKZD004_04228_TODO_01", "hash": "2D85FC954C4FEA9E", "target": "Zdaj raport A'telihgo" },
     { "gameKey": "quest/042/AktKzd004_04228#TEXT_AKTKZD004_04228_DISPATCHEDLABOR04228_000_000", "hash": "59DAE642F5B7A537", "target": "Czyż to nie <if(gnum4,sama Wojowniczka,sam Wojownik)> Światła? Sama Nawigatorka zsyła nam pomoc! Mamy tu zagadkę. Może <if(gnum4,pani ją rozwiąże,pan ją rozwiąże)>?" },
     { "gameKey": "quest/042/AktKzd004_04228#TEXT_AKTKZD004_04228_DISPATCHEDLABOR04228_000_001", "hash": "79BF6294EA7C7FBF", "target": "Chodzi o ten list bez adresu. Znaleźliśmy go przy grzebaniu zmarłych. Pewnie wypadł któremuś z kieszeni." },
     { "gameKey": "quest/042/AktKzd004_04228#TEXT_AKTKZD004_04228_DISPATCHEDLABOR04228_000_002", "hash": "42B6996033AB4313", "target": "Chcę, żeby list trafił we właściwe ręce. Zmarły też ma prawo powiedzieć, co mu leży na sercu. Tylko że dostałam rozkaz wymarszu i sama nie dam rady się tym zająć. Można prosić o zastępstwo?" },

@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz822_02850#TEXT_STMBDZ822_02850_SEQ_00", "hash": "5318D27A76979AF1", "target": "Godafre potrzebuje kogoś, kto umie trzymać język za zębami." },
-    { "gameKey": "quest/028/StmBdz822_02850#TEXT_STMBDZ822_02850_TODO_00", "hash": "0A2DD72DDB5018A7", "target": "Odzyskać nieciężką paczkę" },
-    { "gameKey": "quest/028/StmBdz822_02850#TEXT_STMBDZ822_02850_TODO_01", "hash": "0C750825A7F0015B", "target": "Zanieść nieciężką paczkę do Godafre" },
+    { "gameKey": "quest/028/StmBdz822_02850#TEXT_STMBDZ822_02850_TODO_00", "hash": "0A2DD72DDB5018A7", "target": "Odzyskaj nieciężką paczkę" },
+    { "gameKey": "quest/028/StmBdz822_02850#TEXT_STMBDZ822_02850_TODO_01", "hash": "0C750825A7F0015B", "target": "Zanieś nieciężką paczkę do Godafre" },
     { "gameKey": "quest/028/StmBdz822_02850#TEXT_STMBDZ822_02850_GODAFRE_000_000", "hash": "D54A8DB868365ED2", "target": "Cholera jasna...<br>Bez towaru wszystko szlag trafi. Jak ja mam tam wejść i wyjść, żeby nikt mnie nie..." },
     { "gameKey": "quest/028/StmBdz822_02850#TEXT_STMBDZ822_02850_GODAFRE_000_001", "hash": "3F7EEB42806CA272", "target": "Do diabła, skąd się tu <if(gnum4,wzięłaś,wziąłeś)>?! A, nieważne. Umiesz trzymać gębę na kłódkę?" },
     { "gameKey": "quest/028/StmBdz822_02850#TEXT_STMBDZ822_02850_GODAFRE_000_002", "hash": "3BDC28768EA1F0A1", "target": "Schowałem paczkę w Specula Imperatoris. Potrzebuję kogoś, kto się po nią przejdzie i nie będzie o tym trąbił." },

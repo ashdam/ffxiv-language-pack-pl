@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKzf001_04256#TEXT_AKTKZF001_04256_SEQ_00", "hash": "077C0B96E01EC3C7", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Viraban z niepokoju załamuje ręce." },
-    { "gameKey": "quest/042/AktKzf001_04256#TEXT_AKTKZF001_04256_TODO_00", "hash": "43415E01113ACC4E", "target": "Odzyskać sfatygowany amulet od hulmana" },
-    { "gameKey": "quest/042/AktKzf001_04256#TEXT_AKTKZF001_04256_TODO_01", "hash": "66854FE80433AB27", "target": "Dostarczyć sfatygowany amulet Viraban" },
+    { "gameKey": "quest/042/AktKzf001_04256#TEXT_AKTKZF001_04256_TODO_00", "hash": "43415E01113ACC4E", "target": "Odzyskaj sfatygowany amulet od hulmana" },
+    { "gameKey": "quest/042/AktKzf001_04256#TEXT_AKTKZF001_04256_TODO_01", "hash": "66854FE80433AB27", "target": "Dostarcz sfatygowany amulet Viraban" },
     { "gameKey": "quest/042/AktKzf001_04256#TEXT_AKTKZF001_04256_VIRABAN_000_000", "hash": "67F4FA550F193766", "target": "Aj, moje kolana... Starość daje się we znaki." },
     { "gameKey": "quest/042/AktKzf001_04256#TEXT_AKTKZF001_04256_VIRABAN_000_001", "hash": "4DCD6548F9ABB0F5", "target": "Hej, <if(gnum4,podróżniczko,podróżniku)>! Masz chwilę dla starej panny? Jak uciekałam przed tym całym zamieszaniem, paskudnie się przewróciłam. I wtedy zgubiłam swój najdroższy amulet." },
     { "gameKey": "quest/042/AktKzf001_04256#TEXT_AKTKZF001_04256_VIRABAN_000_002", "hash": "637E4D49DE2271AA", "target": "I wyobraź sobie, porwał go jeden z tych zapchlonych hulmanów! Podniósł go z ziemi i czmychnął w las." },

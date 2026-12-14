@@ -5,7 +5,7 @@
     { "gameKey": "quest/006/ManWil006_00628#TEXT_MANWIL006_00628_SEQ_00", "hash": "4B06BD9B63E9FF31", "target": "Fufulupa chce ci powierzyć pilną sprawę." },
     { "gameKey": "quest/006/ManWil006_00628#TEXT_MANWIL006_00628_SEQ_01", "hash": "B4DBAEEB120C4B96", "target": "W rzeczach byłego kapitana Fufulupa znalazł zapieczętowany list do Owyne. Adresat służy wśród Przysięgłych Sułtanki. Fufulupa nie wie, co o tym sądzić, i prosi, żeby zanieść list do Momodi w Quicksand. Na jej wierności rodzinie królewskiej można polegać." },
     { "gameKey": "quest/006/ManWil006_00628#TEXT_MANWIL006_00628_SEQ_02", "hash": "5A1870D8247EAB08", "target": "Momodi zapewnia cię bez wahania, że Owyne nigdy nie zdradziłby sułtanki. Sam list budzi jednak jej podejrzenia..." },
-    { "gameKey": "quest/006/ManWil006_00628#TEXT_MANWIL006_00628_TODO_00", "hash": "5EAC889AAC5AF441", "target": "Pokazać Momodi list do Owyne" },
+    { "gameKey": "quest/006/ManWil006_00628#TEXT_MANWIL006_00628_TODO_00", "hash": "5EAC889AAC5AF441", "target": "Pokaż Momodi list do Owyne" },
     { "gameKey": "quest/006/ManWil006_00628#TEXT_MANWIL006_00628_FUFULUPA_000_1", "hash": "67DEB107ECBD3439", "target": "Witam, <if(gnum4,szanowna przyjaciółko,szanowny przyjacielu)>. Jako pełniący obowiązki kapitana mam do <if(gnum4,pani,pana)> osobistą prośbę." },
     { "gameKey": "quest/006/ManWil006_00628#TEXT_MANWIL006_00628_FUFULUPA_000_2", "hash": "1A347AB31ED1F89C", "target": "Melduję, że przejrzeliśmy prywatne listy byłego kapitana, żeby się dowiedzieć, jak daleko sięgała jego korupcja." },
     { "gameKey": "quest/006/ManWil006_00628#TEXT_MANWIL006_00628_FUFULUPA_000_3", "hash": "9FD28F7C8409C495", "target": "Wśród nich znaleźliśmy ten zapieczętowany list do niejakiego Owyne'a." },

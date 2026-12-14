@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/031/BanNam507_03121#TEXT_BANNAM507_03121_SEQ_00", "hash": "D902BFC75535136A", "target": "Seigetsu the Enlightened liczy na to, że zdołasz zwerbować paru ochotników.<br><br>※Poziom trudności zadania został dostosowany do twojego obecnego poziomu. Do kontynuowania zadania wymagana jest ta sama klasa lub ten sam job co w chwili jego przyjęcia." },
-    { "gameKey": "quest/031/BanNam507_03121#TEXT_BANNAM507_03121_TODO_00", "hash": "B294497A527E2D14", "target": "Porozmawiać z Gyotaku" },
-    { "gameKey": "quest/031/BanNam507_03121#TEXT_BANNAM507_03121_TODO_01", "hash": "5BB1F24C6CACAEC1", "target": "Dosiąść mikoshi, udać się na obrzeża Ustronia Nhaamy i użyć umiejętności Wasshoi dla zbieraczy Namazu" },
-    { "gameKey": "quest/031/BanNam507_03121#TEXT_BANNAM507_03121_TODO_02", "hash": "A832D2C81E8D4326", "target": "Zdać raport Seigetsu the Enlightened" },
+    { "gameKey": "quest/031/BanNam507_03121#TEXT_BANNAM507_03121_TODO_00", "hash": "B294497A527E2D14", "target": "Porozmawiaj z Gyotaku" },
+    { "gameKey": "quest/031/BanNam507_03121#TEXT_BANNAM507_03121_TODO_01", "hash": "5BB1F24C6CACAEC1", "target": "Dosiądź mikoshi, udaj się na obrzeża Ustronia Nhaamy i użyj umiejętności Wasshoi dla zbieraczy Namazu" },
+    { "gameKey": "quest/031/BanNam507_03121#TEXT_BANNAM507_03121_TODO_02", "hash": "A832D2C81E8D4326", "target": "Zdaj raport Seigetsu the Enlightened" },
     { "gameKey": "quest/031/BanNam507_03121#TEXT_BANNAM507_03121_KOFUINSEIGETSU_000_000", "hash": "A0EA27A99B3F8123", "target": "Mikoshi, które udało nam się zbudować z twoją pomocą, zachwyciło naszych pobratymców. Budujemy już następne, ale bez chętnych do noszenia niewiele z nich pożytku..." },
     { "gameKey": "quest/031/BanNam507_03121#TEXT_BANNAM507_03121_KOFUINSEIGETSU_000_001", "hash": "3C35CA92C342B99E", "target": "Na szczęście znam swój lud. Wystarczy pokazać im mikoshi w całej okazałości, a zaraz będą się przekrzykiwać, komu przypadnie zaszczyt dźwigania." },
     { "gameKey": "quest/031/BanNam507_03121#TEXT_BANNAM507_03121_KOFUINSEIGETSU_000_002", "hash": "7F24553A7B8A6C4B", "target": "Idź teraz do Gyotaku, <split(<string(gstr1)>, ,1)>. Weź mikoshi i pomknij przez step do naszych zbieraczy pracujących na obrzeżach Ustronia Nhaamy. Nikt nie oprze się czarowi twojego gromkiego „wasshoi”!" },

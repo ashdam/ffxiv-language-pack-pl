@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_SEQ_00", "hash": "BF4445C919402728", "target": "Uin Nee ma kłopot z porxie.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
-    { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_TODO_00", "hash": "3AE403FBCFD8F66E", "target": "Porozmawiać z Lugg Aenc" },
-    { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_TODO_01", "hash": "FD7831A7361507AD", "target": "Na grzbiecie porxie użyć Siphon Snout na zielu z Voeburtu na południu Pla Enni" },
-    { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_TODO_02", "hash": "0443D596FDB6FF40", "target": "Zdać raport Uin Nee" },
+    { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_TODO_00", "hash": "3AE403FBCFD8F66E", "target": "Porozmawiaj z Lugg Aenc" },
+    { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_TODO_01", "hash": "FD7831A7361507AD", "target": "Na grzbiecie porxie użyj Siphon Snout na zielu z Voeburtu na południu Pla Enni" },
+    { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_TODO_02", "hash": "0443D596FDB6FF40", "target": "Zdaj raport Uin Nee" },
     { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_UINNEE_000_001", "hash": "FFAF9A9B31D6F0BC", "target": "<if(gnum4,Śmiertelniczko,Śmiertelniku)>! Nasz porxie od zbierania nektaru ma kłopot! A skoro on ma kłopot, to teraz ja też!" },
     { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_UINNEE_000_002", "hash": "B4487DE7DA1CEC15", "target": "Chyba ma zatkany nos. Podtykam mu kwiaty, a on tylko trąca je ryjkiem. Raz za razem. I ani kropli nektaru!" },
     { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_UINNEE_000_003", "hash": "9ABA6DB756102BCA", "target": "Możesz go zabrać, żeby powąchał ziele z Voeburtu? Nu Mou ciągle mi mówią, że świetnie odtyka nos, a oni się na tym znają!" },

@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/029/BanKjn403_02987#TEXT_BANKJN403_02987_SEQ_00", "hash": "C765F56C506E0B5D", "target": "Jeden ze starszych już od dawna nie wraca.<br><br>※Poziom trudności zadania został dostosowany do twojego obecnego poziomu. Do kontynuowania zadania wymagana jest ta sama klasa lub ten sam job co w chwili jego przyjęcia." },
-    { "gameKey": "quest/029/BanKjn403_02987#TEXT_BANKJN403_02987_TODO_00", "hash": "CF0CA6D2DC5996E8", "target": "Porozmawiać ze starszym handlarzem Kojin" },
-    { "gameKey": "quest/029/BanKjn403_02987#TEXT_BANKJN403_02987_TODO_01", "hash": "19198718C2B848F2", "target": "Dostarczyć słoiki balsamu długowłosym piratom" },
-    { "gameKey": "quest/029/BanKjn403_02987#TEXT_BANKJN403_02987_TODO_02", "hash": "F42ABF0D8866BD13", "target": "Zdać raport Zukinowi" },
+    { "gameKey": "quest/029/BanKjn403_02987#TEXT_BANKJN403_02987_TODO_00", "hash": "CF0CA6D2DC5996E8", "target": "Porozmawiaj ze starszym handlarzem Kojin" },
+    { "gameKey": "quest/029/BanKjn403_02987#TEXT_BANKJN403_02987_TODO_01", "hash": "19198718C2B848F2", "target": "Dostarcz słoiki balsamu długowłosym piratom" },
+    { "gameKey": "quest/029/BanKjn403_02987#TEXT_BANKJN403_02987_TODO_02", "hash": "F42ABF0D8866BD13", "target": "Zdaj raport Zukinowi" },
     { "gameKey": "quest/029/BanKjn403_02987#TEXT_BANKJN403_02987_ZUKIN_000_000", "hash": "B129CB7A468DD479", "target": "<split(<string(gstr1)>, ,1)>, pomożesz jednemu z naszych starszych? Popłynął na Onokoro handlować z miejscowymi, a ostatnio coraz częściej zawodzi go pamięć." },
     { "gameKey": "quest/029/BanKjn403_02987#TEXT_BANKJN403_02987_ZUKIN_000_001", "hash": "F391E998B14C68A6", "target": "Z tamtejszymi piratami żyjemy w zgodzie, ale licho nie śpi. Ktoś mógłby wykorzystać jego niepamięć. Dobrze by było, gdyby ktoś mu pomógł." },
     { "gameKey": "quest/029/BanKjn403_02987#TEXT_BANKJN403_02987_OLDTURTLE02987_000_010", "hash": "51CBB2D966D5954B", "target": "Dzień dobry, <if(gnum4,szanowna klientko,szanowny kliencie)>! Przyniosłem zamówienie, zgodnie z poleceniem." },

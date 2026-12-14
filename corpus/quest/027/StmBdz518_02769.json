@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_SEQ_00", "hash": "A2D67B545CCDB7A1", "target": "Caur potrzebuje pomocy <if(gnum4,silnej kobiety,silnego mężczyzny)>." },
-    { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_TODO_00", "hash": "E945A3D7D8A402DF", "target": "Wydobyć słup namiotowy z ruin namiotu" },
-    { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_TODO_01", "hash": "9904411AB071DF3F", "target": "Zanieść słup namiotowy Caur" },
+    { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_TODO_00", "hash": "E945A3D7D8A402DF", "target": "Wydobądź słup namiotowy z ruin namiotu" },
+    { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_TODO_01", "hash": "9904411AB071DF3F", "target": "Zanieś słup namiotowy Caur" },
     { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_CAUR_000_000", "hash": "86A7627360ED45A6", "target": "Czy mogę cię prosić o pomoc w naprawie naszego namiotu?" },
     { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_CAUR_000_001", "hash": "531ADA1DA9E181E3", "target": "Główny słup od paru miesięcy jest w coraz gorszym stanie. Boję się, że niedługo nie utrzyma namiotu." },
     { "gameKey": "quest/027/StmBdz518_02769#TEXT_STMBDZ518_02769_CAUR_000_002", "hash": "31ED89DC4182C12E", "target": "Ostatnio trochę na południe stąd widziałam słup w świetnym stanie. Leży w rumowisku po namiocie plemienia Kahkol. Zniszczyli go wojownicy Buduga." },

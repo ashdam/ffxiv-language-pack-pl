@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/026/StmBdz115_02665#TEXT_STMBDZ115_02665_SEQ_00", "hash": "689F4848A0904D2F", "target": "Kupiec z Bliskiego Wschodu w Kugane ma do ciebie pilną sprawę." },
-    { "gameKey": "quest/026/StmBdz115_02665#TEXT_STMBDZ115_02665_TODO_00", "hash": "FCD4EE6CC47D9A21", "target": "Porozmawiać ze skromnym służącym" },
-    { "gameKey": "quest/026/StmBdz115_02665#TEXT_STMBDZ115_02665_TODO_01", "hash": "5E4DA88C511C20DA", "target": "Odszukać doświadczonego wytwórcę lampionów" },
-    { "gameKey": "quest/026/StmBdz115_02665#TEXT_STMBDZ115_02665_TODO_02", "hash": "DFE7233A3C9141BF", "target": "Zanieść skrzynię z papierowym lampionem kupcowi z Bliskiego Wschodu" },
+    { "gameKey": "quest/026/StmBdz115_02665#TEXT_STMBDZ115_02665_TODO_00", "hash": "FCD4EE6CC47D9A21", "target": "Porozmawiaj ze skromnym służącym" },
+    { "gameKey": "quest/026/StmBdz115_02665#TEXT_STMBDZ115_02665_TODO_01", "hash": "5E4DA88C511C20DA", "target": "Odszukaj doświadczonego wytwórcę lampionów" },
+    { "gameKey": "quest/026/StmBdz115_02665#TEXT_STMBDZ115_02665_TODO_02", "hash": "DFE7233A3C9141BF", "target": "Zanieś skrzynię z papierowym lampionem kupcowi z Bliskiego Wschodu" },
     { "gameKey": "quest/026/StmBdz115_02665#TEXT_STMBDZ115_02665_NEAREASTMERCHANT02665_000_000", "hash": "FAC9E05787548E49", "target": "Witam, <if(gnum4,łaskawa pani,łaskawy panie)>! Jeśli mnie oczy nie mylą, mam przed sobą <if(gnum4,poszukiwaczkę,poszukiwacza)> przygód. Czy mogę prosić o chwilę uwagi? Ot, zachcianka strapionego kupca z Thavnairu." },
     { "gameKey": "quest/026/StmBdz115_02665#TEXT_STMBDZ115_02665_NEAREASTMERCHANT02665_000_001", "hash": "A29C502DC7A74766", "target": "Złożyłem specjalne zamówienie i posłałem służącego, żeby je odebrał w Rakuza District. Pół dnia już minęło, a po nim ani śladu. To cenny przedmiot. Z każdym dzwonem coraz bardziej się niepokoję." },
     { "gameKey": "quest/026/StmBdz115_02665#TEXT_STMBDZ115_02665_NEAREASTMERCHANT02665_000_002", "hash": "9F6C0F39623EE6CD", "target": "Proszę odszukać mojego służącego. Ten nicpoń na pewno obija się gdzieś w Rakuza District. Jak już się znajdzie, proszę mu przetrzepać tyłek. Zapłacę za fatygę." },

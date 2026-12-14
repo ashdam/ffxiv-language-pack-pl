@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/051/KinGzg009_05172#TEXT_KINGZG009_05172_SEQ_00", "hash": "0882D0779331AC60", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Zmartwiona kobieta szuka kota, który dał drapaka." },
-    { "gameKey": "quest/051/KinGzg009_05172#TEXT_KINGZG009_05172_TODO_00", "hash": "9C703CDB4A04665F", "target": "Rozejrzeć się za śladami zbiegłego kota" },
-    { "gameKey": "quest/051/KinGzg009_05172#TEXT_KINGZG009_05172_TODO_01", "hash": "32ADCF0EA9974F8D", "target": "Pobiec za zbiegłym kotem i go złapać" },
-    { "gameKey": "quest/051/KinGzg009_05172#TEXT_KINGZG009_05172_TODO_02", "hash": "6A8F7F44D3764C36", "target": "Oddać zbiegłego kota zmartwionej kobiecie" },
+    { "gameKey": "quest/051/KinGzg009_05172#TEXT_KINGZG009_05172_TODO_00", "hash": "9C703CDB4A04665F", "target": "Rozejrzyj się za śladami zbiegłego kota" },
+    { "gameKey": "quest/051/KinGzg009_05172#TEXT_KINGZG009_05172_TODO_01", "hash": "32ADCF0EA9974F8D", "target": "Pobiegnij za zbiegłym kotem i go złap" },
+    { "gameKey": "quest/051/KinGzg009_05172#TEXT_KINGZG009_05172_TODO_02", "hash": "6A8F7F44D3764C36", "target": "Oddaj zbiegłego kota zmartwionej kobiecie" },
     { "gameKey": "quest/051/KinGzg009_05172#TEXT_KINGZG009_05172_CATWOMEN05172_000_000", "hash": "8E19BA63A5F187D7", "target": "Przepraszam! Czy <if(gnum4,widziała tu pani,widział tu pan)> czarną kotkę? Taką z czerwoną obrożą i dużym dzwoneczkiem?" },
     { "gameKey": "quest/051/KinGzg009_05172#TEXT_KINGZG009_05172_CATWOMEN05172_000_001", "hash": "DC6BEFB7833E8A00", "target": "Uciekła mi w tym ostatnim zamieszaniu, ale przed chwilą mignęła mi gdzieś tutaj! Próbowałam ją uspokoić, ale nie dała się podejść..." },
     { "gameKey": "quest/051/KinGzg009_05172#TEXT_KINGZG009_05172_Q1_000_000", "hash": "1A7A415C7B1DD4DC", "target": "Co powiesz?" },

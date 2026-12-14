@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/051/KinGzg005_05168#TEXT_KINGZG005_05168_SEQ_00", "hash": "76BDAEBE16B99398", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Przytłoczony urzędnik nie nadąża za zgłoszeniami od mieszkańców." },
-    { "gameKey": "quest/051/KinGzg005_05168#TEXT_KINGZG005_05168_TODO_00", "hash": "6152181F6B4DCD5C", "target": "Wysłuchać spraw mieszkańców" },
-    { "gameKey": "quest/051/KinGzg005_05168#TEXT_KINGZG005_05168_TODO_01", "hash": "39B7F5E6A9AB7511", "target": "Przekazać zgłoszenia przytłoczonemu urzędnikowi" },
+    { "gameKey": "quest/051/KinGzg005_05168#TEXT_KINGZG005_05168_TODO_00", "hash": "6152181F6B4DCD5C", "target": "Wysłuchaj spraw mieszkańców" },
+    { "gameKey": "quest/051/KinGzg005_05168#TEXT_KINGZG005_05168_TODO_01", "hash": "39B7F5E6A9AB7511", "target": "Przekaż zgłoszenia przytłoczonemu urzędnikowi" },
     { "gameKey": "quest/051/KinGzg005_05168#TEXT_KINGZG005_05168_BUSYFACILITATOR05168_000_000", "hash": "7E69400D1482534E", "target": "Jest <if(gnum4,pani,pan)> gościem królowej Sphene, prawda? Słyszałem, że z <if(gnum4,pani,pana)> pomocą udało się odeprzeć mechanicznych żołnierzy. Bardzo za to dziękuję." },
     { "gameKey": "quest/051/KinGzg005_05168#TEXT_KINGZG005_05168_BUSYFACILITATOR05168_000_001", "hash": "CA548E3EF62708A4", "target": "Właściwie może mi <if(gnum4,pani,pan)> jeszcze w czymś pomóc. Od czasu ataku nie nadążamy z przyjmowaniem skarg od mieszkańców." },
     { "gameKey": "quest/051/KinGzg005_05168#TEXT_KINGZG005_05168_BUSYFACILITATOR05168_000_002", "hash": "D64DE54873893CDC", "target": "Rozpatruję zgłoszenia po kolei, ale chciałbym wysłuchać jak najwięcej osób. Tyle że o pewnych sprawach trudno mówić wprost urzędnikowi." },

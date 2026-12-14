@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/046/BanOmi115_04621#TEXT_BANOMI115_04621_SEQ_00", "hash": "C8CBBEA10B9C0CC3", "target": "Stigma-4 ma elektryzującą prośbę.<br><br>※Poziom trudności zadania został dostosowany do twojego obecnego poziomu. Do kontynuowania zadania wymagana jest ta sama klasa lub ten sam job co w chwili jego przyjęcia." },
-    { "gameKey": "quest/046/BanOmi115_04621#TEXT_BANOMI115_04621_TODO_00", "hash": "B9D93DDC2DF4B735", "target": "Porozmawiać z opiekuńczą istotą Ea i dosiąść Miw Miisv" },
-    { "gameKey": "quest/046/BanOmi115_04621#TEXT_BANOMI115_04621_TODO_01", "hash": "33243390A4D5A0F2", "target": "Użyć Electric Flux, aby porazić intelektualistów prądem" },
-    { "gameKey": "quest/046/BanOmi115_04621#TEXT_BANOMI115_04621_TODO_02", "hash": "069CABF4F9297162", "target": "Zdać raport Stigma-4" },
+    { "gameKey": "quest/046/BanOmi115_04621#TEXT_BANOMI115_04621_TODO_00", "hash": "B9D93DDC2DF4B735", "target": "Porozmawiaj z opiekuńczą istotą Ea i dosiądź Miw Miisv" },
+    { "gameKey": "quest/046/BanOmi115_04621#TEXT_BANOMI115_04621_TODO_01", "hash": "33243390A4D5A0F2", "target": "Użyj Electric Flux, aby porazić intelektualistów prądem" },
+    { "gameKey": "quest/046/BanOmi115_04621#TEXT_BANOMI115_04621_TODO_02", "hash": "069CABF4F9297162", "target": "Zdaj raport Stigma-4" },
     { "gameKey": "quest/046/BanOmi115_04621#TEXT_BANOMI115_04621_STIGMA4_000_001", "hash": "34A974029E189479", "target": "Rozpoczynam raport o stanie Miw Miisv. Analiza młodych osobników na Elysion wskazuje, że z dużą wprawą wytwarzają bodźce elektryczne." },
     { "gameKey": "quest/046/BanOmi115_04621#TEXT_BANOMI115_04621_STIGMA4_000_002", "hash": "416F263CF73A872A", "target": "Zdaniem opiekuna z ludu Ea kontakt z takim dwumodalnym wyładowaniem wywołuje u istot bezcielesnych wyraźne „doznania”. Przewiduje się pozytywny wpływ tych subiektywnych doświadczeń na tutejsze dynamis." },
     { "gameKey": "quest/046/BanOmi115_04621#TEXT_BANOMI115_04621_STIGMA4_000_003", "hash": "2C78344FE1733658", "target": "Potrzebna pomoc najbliższej organicznej formy życia. <split(<string(gstr1)>, ,1)>, zgłoś się do Abode of the Ea po instrukcje, jak porazić prądem bezcielesne istoty, które same się na to zgodziły." },

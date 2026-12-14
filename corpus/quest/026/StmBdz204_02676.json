@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/026/StmBdz204_02676#TEXT_STMBDZ204_02676_SEQ_00", "hash": "2B7C477609552578", "target": "Kumoji ze wstydu nie wie, co ze sobą zrobić." },
-    { "gameKey": "quest/026/StmBdz204_02676#TEXT_STMBDZ204_02676_TODO_00", "hash": "A25E2828F533D56A", "target": "Odszukać słoiki oleju lnianego Kumoji na wschód od Sakazuki" },
-    { "gameKey": "quest/026/StmBdz204_02676#TEXT_STMBDZ204_02676_TODO_01", "hash": "EB9D44E5D819173D", "target": "Oddać słoiki oleju lnianego Kumoji" },
+    { "gameKey": "quest/026/StmBdz204_02676#TEXT_STMBDZ204_02676_TODO_00", "hash": "A25E2828F533D56A", "target": "Odszukaj słoiki oleju lnianego Kumoji na wschód od Sakazuki" },
+    { "gameKey": "quest/026/StmBdz204_02676#TEXT_STMBDZ204_02676_TODO_01", "hash": "EB9D44E5D819173D", "target": "Oddaj słoiki oleju lnianego Kumoji" },
     { "gameKey": "quest/026/StmBdz204_02676#TEXT_STMBDZ204_02676_KUMOZI_000_000", "hash": "243789AFAF04D450", "target": "Przepraszam, ma <if(gnum4,pani,pan)> chwilę? Chciałbym prosić o przysługę." },
     { "gameKey": "quest/026/StmBdz204_02676#TEXT_STMBDZ204_02676_KUMOZI_000_001", "hash": "C109845B296992F9", "target": "Sprowadzili mnie z Kugane, żebym sprawdził, czy działa są sprawne. Tylko że tak nas bujało, że słoiki oleju lnianego powypadały ze skrzyni prosto do morza!" },
     { "gameKey": "quest/026/StmBdz204_02676#TEXT_STMBDZ204_02676_KUMOZI_000_002", "hash": "4F398C50BB191B14", "target": "Głupio się przyznać, ale nie umiem pływać. Sam ich nie wyłowię. Za to <if(gnum4,pani wygląda na urodzoną nurkinię,pan wygląda na urodzonego nurka)>. Czy mogę prosić o pomoc?" },

@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKzc012_04221#TEXT_AKTKZC012_04221_SEQ_00", "hash": "EBF44BDE69DFEA16", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Leczenie zniewolonych trwa, ale kto się zatroszczy o uzdrowicieli?" },
-    { "gameKey": "quest/042/AktKzc012_04221#TEXT_AKTKZC012_04221_TODO_00", "hash": "B73AD99E3BEA3555", "target": "Dostarczyć uzdrowicielom butelki rozgrzewającego eteru" },
-    { "gameKey": "quest/042/AktKzc012_04221#TEXT_AKTKZC012_04221_TODO_01", "hash": "C97BEF758E21672C", "target": "Zdać raport June" },
+    { "gameKey": "quest/042/AktKzc012_04221#TEXT_AKTKZC012_04221_TODO_00", "hash": "B73AD99E3BEA3555", "target": "Dostarcz uzdrowicielom butelki rozgrzewającego eteru" },
+    { "gameKey": "quest/042/AktKzc012_04221#TEXT_AKTKZC012_04221_TODO_01", "hash": "C97BEF758E21672C", "target": "Zdaj raport June" },
     { "gameKey": "quest/042/AktKzc012_04221#TEXT_AKTKZC012_04221_JUNE_000_000", "hash": "768C5C6A4E7D00CF", "target": "Czy mogę prosić o chwilę?" },
     { "gameKey": "quest/042/AktKzc012_04221#TEXT_AKTKZC012_04221_JUNE_000_001", "hash": "81EB905F21F113FB", "target": "Sytuacja jest poważna. Nasi uzdrowiciele wciąż leczą żołnierzy Imperium znalezionych na równinie Magna Glacies. Leczą ich magią już tak długo, że nie mają na nic siły." },
     { "gameKey": "quest/042/AktKzc012_04221#TEXT_AKTKZC012_04221_JUNE_000_002", "hash": "0F675117EDFDC0F5", "target": "A ciągłe przebywanie wśród zniewolonych też ich kosztuje. Pacjenci bredzą, szarpią się... Myślę, że kilka słów otuchy od <if(gnum4,bohaterki,bohatera)> Eorzei dobrze by im zrobiło." },

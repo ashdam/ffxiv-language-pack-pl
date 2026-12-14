@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/026/StmBdz122_02672#TEXT_STMBDZ122_02672_SEQ_00", "hash": "F19E1A3D74357808", "target": "Handlarz osobliwości z Kugane jest czymś wyraźnie zmartwiony." },
-    { "gameKey": "quest/026/StmBdz122_02672#TEXT_STMBDZ122_02672_TODO_00", "hash": "F8DFA25523C7573B", "target": "Zaczerpnąć wody z Gorących Źródeł Bokaisen" },
-    { "gameKey": "quest/026/StmBdz122_02672#TEXT_STMBDZ122_02672_TODO_01", "hash": "78F9ECCC349F0191", "target": "Zanieść wodę z Gorących Źródeł Bokaisen strażnikowi przy Garlean Consulate" },
-    { "gameKey": "quest/026/StmBdz122_02672#TEXT_STMBDZ122_02672_TODO_02", "hash": "21BC9F0050156720", "target": "Porozmawiać z handlarzem osobliwości" },
+    { "gameKey": "quest/026/StmBdz122_02672#TEXT_STMBDZ122_02672_TODO_00", "hash": "F8DFA25523C7573B", "target": "Zaczerpnij wody z Gorących Źródeł Bokaisen" },
+    { "gameKey": "quest/026/StmBdz122_02672#TEXT_STMBDZ122_02672_TODO_01", "hash": "78F9ECCC349F0191", "target": "Zanieś wodę z Gorących Źródeł Bokaisen strażnikowi przy Garlean Consulate" },
+    { "gameKey": "quest/026/StmBdz122_02672#TEXT_STMBDZ122_02672_TODO_02", "hash": "21BC9F0050156720", "target": "Porozmawiaj z handlarzem osobliwości" },
     { "gameKey": "quest/026/StmBdz122_02672#TEXT_STMBDZ122_02672_JACKOFALLTRADES02672_000_000", "hash": "5F5F4ACACE34C283", "target": "Ależ ma <if(gnum4,pani,pan)> krzepę! Och, proszę wybaczyć, zabrzmiało to chyba niezręcznie. Po prostu szukam kogoś do roboty i mam wrażenie, że świetnie sobie <if(gnum4,pani,pan)> poradzi." },
     { "gameKey": "quest/026/StmBdz122_02672#TEXT_STMBDZ122_02672_JACKOFALLTRADES02672_000_001", "hash": "01EB588897DD7C6E", "target": "W tym mieście znają mnie jako handlarza osobliwości. Zdobędę wszystko, choćby najdziwniejsze i najrzadsze. Niosłem właśnie wodę z Gorących Źródeł Bokaisen strażnikowi przy Garlean Consulate, kiedy coś mi strzeliło w plecach. Cała się rozlała." },
     { "gameKey": "quest/026/StmBdz122_02672#TEXT_STMBDZ122_02672_JACKOFALLTRADES02672_000_002", "hash": "0EEB2FC780E1CD3B", "target": "Jak zawiodę klientów, będzie po moim interesie. Nie mogę ich teraz zostawić bez dostawy. Czy <if(gnum4,mogłaby pani,mógłby pan)> zaczerpnąć za mnie wody z Gorących Źródeł Bokaisen?" },

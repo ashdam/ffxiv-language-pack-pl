@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_SEQ_00", "hash": "D2A4B8CF1B4DB4E2", "target": "Eshana potrzebuje pomocy gryfa.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
-    { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_TODO_00", "hash": "2A21A2B7DFEEB926", "target": "Porozmawiać z Giffem" },
-    { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_TODO_01", "hash": "E5C313EC1F63DA5E", "target": "Rozpędzić oszalałe roje umiejętnością Buffet gryfa" },
-    { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_TODO_02", "hash": "34CDA99F05EE152F", "target": "Zdać raport Eshanie" },
+    { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_TODO_00", "hash": "2A21A2B7DFEEB926", "target": "Porozmawiaj z Giffem" },
+    { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_TODO_01", "hash": "E5C313EC1F63DA5E", "target": "Rozpędź oszalałe roje umiejętnością Buffet gryfa" },
+    { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_TODO_02", "hash": "34CDA99F05EE152F", "target": "Zdaj raport Eshanie" },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_ESHANA_000_000", "hash": "AB139AA8B35E2D18", "target": "Ach, właśnie ciebie chciałam zobaczyć. Nasi żołnierze na wspólnych manewrach przysłali prośbę o pomoc." },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_ESHANA_000_001", "hash": "6CE4AB9127F8CB61", "target": "Do tego zadania przyda ci się gryf. Giff wyjaśni resztę." },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_GIFF_000_010", "hash": "D69F9D226F9B2190", "target": "Do pomocy, <if(gnum4,dziewczyno,chłopcze)>? Nie wiem, co ci mówiła Eshana, ale nasi są podobno oblepieni robactwem. Całe <italic(1)>roje<italic(0)> tego latającego paskudztwa." },

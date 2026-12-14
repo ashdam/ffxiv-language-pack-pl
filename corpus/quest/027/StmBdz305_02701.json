@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz305_02701#TEXT_STMBDZ305_02701_SEQ_00", "hash": "A928C105413E3A9F", "target": "Dziewczyna o szafirowych włosach cieszy się na twój widok." },
-    { "gameKey": "quest/027/StmBdz305_02701#TEXT_STMBDZ305_02701_TODO_00", "hash": "5957A7E396E968D5", "target": "Zebrać mozuku" },
-    { "gameKey": "quest/027/StmBdz305_02701#TEXT_STMBDZ305_02701_TODO_01", "hash": "5C3A9413176C3C2B", "target": "Zanieść mozuku dziewczynie o szafirowych włosach" },
+    { "gameKey": "quest/027/StmBdz305_02701#TEXT_STMBDZ305_02701_TODO_00", "hash": "5957A7E396E968D5", "target": "Zbierz mozuku" },
+    { "gameKey": "quest/027/StmBdz305_02701#TEXT_STMBDZ305_02701_TODO_01", "hash": "5C3A9413176C3C2B", "target": "Zanieś mozuku dziewczynie o szafirowych włosach" },
     { "gameKey": "quest/027/StmBdz305_02701#TEXT_STMBDZ305_02701_AOGAMI_000_000", "hash": "46E760ACD9CFF6C4", "target": "Ach, wiedziałam, że skądś znam tę twarz! Pamięta mnie <if(gnum4,pani,pan)>? To mnie <if(gnum4,pani uratowała,pan uratował)> przed meduzami przy brzegu Onokoro." },
     { "gameKey": "quest/027/StmBdz305_02701#TEXT_STMBDZ305_02701_AOGAMI_000_001", "hash": "0EE0A3D690774A71", "target": "To niespodzianka, że jestem z Sui<-->no<-->Sato>? Rzeczywiście rzadko oddalamy się od wioski, ale czasem trzeba wypłynąć po jedzenie." },
     { "gameKey": "quest/027/StmBdz305_02701#TEXT_STMBDZ305_02701_AOGAMI_000_002", "hash": "92D9F552C6F1F08C", "target": "Tego dnia wypłynęłam po mozuku. Nie zdążyłam nic zebrać, bo rzuciły się na mnie te okropne meduzy." },

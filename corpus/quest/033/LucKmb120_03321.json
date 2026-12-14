@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_SEQ_00", "hash": "A3F785F8F0331FE7", "target": "Thancred chce pomówić z <if(gnum4,bohaterką,bohaterem)> dnia." },
-    { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_TODO_00", "hash": "167DA32ABD83CE2F", "target": "Porozmawiać z Alisaie w Crystarium" },
-    { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_TODO_01", "hash": "D81483DADD87DC0D", "target": "Porozmawiać z Alisaie" },
-    { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_TODO_02", "hash": "8A28871D6E936FCB", "target": "Porozmawiać z zarządcą apartamentów w The Pendants" },
+    { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_TODO_00", "hash": "167DA32ABD83CE2F", "target": "Porozmawiaj z Alisaie w Crystarium" },
+    { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_TODO_01", "hash": "D81483DADD87DC0D", "target": "Porozmawiaj z Alisaie" },
+    { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_TODO_02", "hash": "8A28871D6E936FCB", "target": "Porozmawiaj z zarządcą apartamentów w The Pendants" },
     { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_ALPHINAUD_000_000", "hash": "3D509BD94E0F3830", "target": "Ledwie zdołaliśmy zatrzymać wojsko Eulmore na tyle długo, żeby dać ci szansę. Ale chyba należy nam się odrobina szczęścia. Generał Ran'jit pewnie znów stanie nam na drodze. Wolę jednak, żeby to starcie poczekało." },
     { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_ALISAIE_000_005", "hash": "94FFA37F72591B48", "target": "Chyba nie doceniłam Feo Ul. Gdyby nie ona, przyszłoby ci teraz harcować z wróżkami." },
     { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_RYNE_000_010", "hash": "86544D517F3566F4", "target": "Będę więcej ćwiczyć. Po tym, czego <if(gnum4,dokonałaś,dokonałeś)>, to najmniej, co mogę zrobić." },

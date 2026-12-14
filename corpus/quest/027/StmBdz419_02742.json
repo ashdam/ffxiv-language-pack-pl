@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz419_02742#TEXT_STMBDZ419_02742_SEQ_00", "hash": "9BFAB0993D3B0487", "target": "Gyoen z Dworu Yuzuka szuka kogoś do pomocy." },
-    { "gameKey": "quest/027/StmBdz419_02742#TEXT_STMBDZ419_02742_TODO_00", "hash": "DAEE11CE76E0A90B", "target": "Zanieść Sentei w Pijanej Ropusze pakunek owoców suszonych na słońcu" },
-    { "gameKey": "quest/027/StmBdz419_02742#TEXT_STMBDZ419_02742_TODO_01", "hash": "B9305A97BB4DBB25", "target": "Zebrać maleńkie kamyki" },
-    { "gameKey": "quest/027/StmBdz419_02742#TEXT_STMBDZ419_02742_TODO_02", "hash": "92A02B5DB9D5F15B", "target": "Zanieść Gyoenowi pudełko niedokończonych dzwonków i maleńkie kamyki" },
+    { "gameKey": "quest/027/StmBdz419_02742#TEXT_STMBDZ419_02742_TODO_00", "hash": "DAEE11CE76E0A90B", "target": "Zanieś Sentei w Pijanej Ropusze pakunek owoców suszonych na słońcu" },
+    { "gameKey": "quest/027/StmBdz419_02742#TEXT_STMBDZ419_02742_TODO_01", "hash": "B9305A97BB4DBB25", "target": "Zbierz maleńkie kamyki" },
+    { "gameKey": "quest/027/StmBdz419_02742#TEXT_STMBDZ419_02742_TODO_02", "hash": "92A02B5DB9D5F15B", "target": "Zanieś Gyoenowi pudełko niedokończonych dzwonków i maleńkie kamyki" },
     { "gameKey": "quest/027/StmBdz419_02742#TEXT_STMBDZ419_02742_GYOEN_000_000", "hash": "8DCC32E300ABA867", "target": "Od razu widać, że lubi <if(gnum4,pani,pan)> ludzi! Tak, tak. Może i jestem Namazu, ale znam się na ludziach jak mało kto. Zresztą mniejsza z tym. Jest robota!" },
     { "gameKey": "quest/027/StmBdz419_02742#TEXT_STMBDZ419_02742_GYOEN_000_001", "hash": "1888992470AC10CE", "target": "My, Namazu z tego dworu, bardzo się staramy być cywilizowani. Niech <if(gnum4,pani spojrzy,pan spojrzy)> na mój dzwonek. Całkiem cywilizowany, prawda? Tak, tak." },
     { "gameKey": "quest/027/StmBdz419_02742#TEXT_STMBDZ419_02742_GYOEN_000_002", "hash": "D7994CDC613D502F", "target": "Robił je pewien poczciwy rzemieślnik. Ile razy rodził się mały Namazu, dostawał od niego taki dzwonek na urodziny." },

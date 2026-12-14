@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz923_02879#TEXT_STMBDZ923_02879_SEQ_00", "hash": "CCFC8CE8B63B5C10", "target": "Supriya chciałaby zdobyć bażancie pióra." },
-    { "gameKey": "quest/028/StmBdz923_02879#TEXT_STMBDZ923_02879_TODO_00", "hash": "6ECF20B743456A91", "target": "Zdobyć pióra bażanta" },
-    { "gameKey": "quest/028/StmBdz923_02879#TEXT_STMBDZ923_02879_TODO_01", "hash": "A7E14C90E3087347", "target": "Zanieść pióra bażanta Supriyi" },
+    { "gameKey": "quest/028/StmBdz923_02879#TEXT_STMBDZ923_02879_TODO_00", "hash": "6ECF20B743456A91", "target": "Zdobądź pióra bażanta" },
+    { "gameKey": "quest/028/StmBdz923_02879#TEXT_STMBDZ923_02879_TODO_01", "hash": "A7E14C90E3087347", "target": "Zanieś pióra bażanta Supriyi" },
     { "gameKey": "quest/028/StmBdz923_02879#TEXT_STMBDZ923_02879_SUPRIYA_000_000", "hash": "BD8A3B767D68CBCE", "target": "Sss... To ty <if(gnum4,zgładziłaś,zgładziłeś)> Sri Lakshmi, <if(gnum4,krocząca,kroczący)>...<br>Wysłuchasz mojej prośby?" },
     { "gameKey": "quest/028/StmBdz923_02879#TEXT_STMBDZ923_02879_SUPRIYA_000_001", "hash": "D457C0DF3C019F4C", "target": "Sss... Słyszałam o ptakach, które nazywacie bażantami. Chciałabym zdobyć kilka piór, ale mam rozkaz trzymać posterunek. Muszę tu zostać." },
     { "gameKey": "quest/028/StmBdz923_02879#TEXT_STMBDZ923_02879_SUPRIYA_000_002", "hash": "558F336989B071FA", "target": "Sss... Moje siostry widziały piękne ptaki nad górskimi ścieżkami, kiedy tamtędy szły na patrol. Może gdzieś na szlaku zostało kilka piór." },

@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/034/LucKzf006_03465#TEXT_LUCKZF006_03465_SEQ_00", "hash": "3B7F8DCA51171BEF", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Nymet najwyraźniej coś trapi." },
-    { "gameKey": "quest/034/LucKzf006_03465#TEXT_LUCKZF006_03465_TODO_00", "hash": "0E7AA76AB78F4736", "target": "Zerwać konwalię z Ronki" },
-    { "gameKey": "quest/034/LucKzf006_03465#TEXT_LUCKZF006_03465_TODO_01", "hash": "99D4005D45EAA83D", "target": "Zanieść rzeźbione drewniane kolczyki i konwalię z Ronki dziewczynce z kitkami" },
-    { "gameKey": "quest/034/LucKzf006_03465#TEXT_LUCKZF006_03465_TODO_02", "hash": "F2E73104F3424456", "target": "Zanieść rzeźbiony drewniany pierścionek do Nymet" },
+    { "gameKey": "quest/034/LucKzf006_03465#TEXT_LUCKZF006_03465_TODO_00", "hash": "0E7AA76AB78F4736", "target": "Zerwij konwalię z Ronki" },
+    { "gameKey": "quest/034/LucKzf006_03465#TEXT_LUCKZF006_03465_TODO_01", "hash": "99D4005D45EAA83D", "target": "Zanieś rzeźbione drewniane kolczyki i konwalię z Ronki dziewczynce z kitkami" },
+    { "gameKey": "quest/034/LucKzf006_03465#TEXT_LUCKZF006_03465_TODO_02", "hash": "F2E73104F3424456", "target": "Zanieś rzeźbiony drewniany pierścionek do Nymet" },
     { "gameKey": "quest/034/LucKzf006_03465#TEXT_LUCKZF006_03465_NYMET_000_000", "hash": "5D9645218C87A7F4", "target": "Witaj, <if(gnum4,sojuszniczko,sojuszniku)> Ronki. W samą porę. Mam sprawę, w której przydałaby mi się pomoc kogoś spoza lasu." },
     { "gameKey": "quest/034/LucKzf006_03465#TEXT_LUCKZF006_03465_NYMET_000_001", "hash": "32050E3309EF5193", "target": "Parę dni temu natknęłyśmy się na dziewczynkę w lesie. Wypuściłyśmy kilka strzał na ostrzeżenie i uciekła, skąd przyszła. W pośpiechu zgubiła te kolczyki." },
     { "gameKey": "quest/034/LucKzf006_03465#TEXT_LUCKZF006_03465_NYMET_000_002", "hash": "D2AEB3B66BA7737F", "target": "Nie mam do niej żalu i chciałabym je oddać, ale nie mogę stąd odejść. Jeśli to nie kłopot, zaniesiesz je właścicielce?" },

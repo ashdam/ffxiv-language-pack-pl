@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz523_02774#TEXT_STMBDZ523_02774_SEQ_00", "hash": "0FC7EB858BA39262", "target": "Abaka przygląda ci się z niedowierzaniem." },
-    { "gameKey": "quest/027/StmBdz523_02774#TEXT_STMBDZ523_02774_TODO_00", "hash": "EEB83B7B4E98A974", "target": "Zabić stwory Khun Chuluu" },
-    { "gameKey": "quest/027/StmBdz523_02774#TEXT_STMBDZ523_02774_TODO_01", "hash": "4181BF8F32D27313", "target": "Wrócić do Abaki" },
+    { "gameKey": "quest/027/StmBdz523_02774#TEXT_STMBDZ523_02774_TODO_00", "hash": "EEB83B7B4E98A974", "target": "Zabij stwory Khun Chuluu" },
+    { "gameKey": "quest/027/StmBdz523_02774#TEXT_STMBDZ523_02774_TODO_01", "hash": "4181BF8F32D27313", "target": "Wróć do Abaki" },
     { "gameKey": "quest/027/StmBdz523_02774#TEXT_STMBDZ523_02774_ABAKA_000_000", "hash": "9A830BE04DB48421", "target": "Ej, ty! Zaczekaj. To <if(gnum4,ty przeszłaś,ty przeszedłeś)> próbę Bardam's Mettle, jak wszyscy mówią?" },
     { "gameKey": "quest/027/StmBdz523_02774#TEXT_STMBDZ523_02774_ABAKA_000_001", "hash": "D1859B8F14807EE9", "target": "Trudno mi uwierzyć, że akurat <italic(1)>tobie<italic(0)>, komuś spoza stepu, udało się przejść próbę, z którą mają kłopot nawet nasi wojownicy. Jeśli naprawdę jest w tobie taka siła, mój mały sprawdzian pójdzie ci jak z płatka." },
     { "gameKey": "quest/027/StmBdz523_02774#TEXT_STMBDZ523_02774_ABAKA_000_002", "hash": "44CD4771195B5FB6", "target": "Na północnym zachodzie żyją khun chuluu. Zabij cztery, to może uwierzę, że w tych plotkach jest trochę prawdy. A jeśli nie dasz rady, będzie jasne, że cię przecenili." },

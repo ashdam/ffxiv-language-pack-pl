@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/040/LucKta521_04050#TEXT_LUCKTA521_04050_SEQ_00", "hash": "FA05EEA75F514E59", "target": "Krasnolud wieszczący zagładę chce wysłać cię po części maszyn. Oby nie na zgubę." },
-    { "gameKey": "quest/040/LucKta521_04050#TEXT_LUCKTA521_04050_TODO_00", "hash": "B9F783CACF71403F", "target": "Odzyskać części maszyn w The Copied Factory" },
-    { "gameKey": "quest/040/LucKta521_04050#TEXT_LUCKTA521_04050_TODO_01", "hash": "B8000CE55824069B", "target": "Zanieść odzyskane części krasnoludowi wieszczącemu zagładę" },
+    { "gameKey": "quest/040/LucKta521_04050#TEXT_LUCKTA521_04050_TODO_00", "hash": "B9F783CACF71403F", "target": "Odzyskaj części maszyn w The Copied Factory" },
+    { "gameKey": "quest/040/LucKta521_04050#TEXT_LUCKTA521_04050_TODO_01", "hash": "B8000CE55824069B", "target": "Zanieś odzyskane części krasnoludowi wieszczącemu zagładę" },
     { "gameKey": "quest/040/LucKta521_04050#TEXT_LUCKTA521_04050_VILLAGERD03954_000_001", "hash": "72BB95A6957F39BD", "target": "<if(gnum4,Gotowa pani,Gotowy pan)> ruszyć ku zgubie... eee, to znaczy do pracy? Dobrze, dobrze." },
     { "gameKey": "quest/040/LucKta521_04050#TEXT_LUCKTA521_04050_VILLAGERD03954_000_002", "hash": "524F9A3828BA1771", "target": "Kierownik chce, żeby zbierać wszystko, co zostało po maszynach i może się przydać przy odbudowie." },
     { "gameKey": "quest/040/LucKta521_04050#TEXT_LUCKTA521_04050_VILLAGERD03954_000_003", "hash": "977E86D6FB9C1446", "target": "Wie <if(gnum4,pani,pan)>, gdzie tego szukać?" },

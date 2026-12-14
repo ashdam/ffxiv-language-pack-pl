@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/050/KinGza009_05025#TEXT_KINGZA009_05025_SEQ_00", "hash": "640790491659FCEE", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Zdeterminowany przyrodnik prosi cię o pomoc w pewnej drobnej, acz futrzastej sprawie." },
-    { "gameKey": "quest/050/KinGza009_05025#TEXT_KINGZA009_05025_TODO_00", "hash": "BF66CF7D5F9036E0", "target": "Porozmawiać z hałaśliwym szkodnikiem, żeby oba zwierzęta poszły z tobą" },
-    { "gameKey": "quest/050/KinGza009_05025#TEXT_KINGZA009_05025_TODO_01", "hash": "C17CEED6C5BA7625", "target": "Porozmawiać ze zdeterminowanym przyrodnikiem w towarzystwie hałaśliwego szkodnika i jego towarzysza" },
+    { "gameKey": "quest/050/KinGza009_05025#TEXT_KINGZA009_05025_TODO_00", "hash": "BF66CF7D5F9036E0", "target": "Porozmawiaj z hałaśliwym szkodnikiem, żeby oba zwierzęta poszły z tobą" },
+    { "gameKey": "quest/050/KinGza009_05025#TEXT_KINGZA009_05025_TODO_01", "hash": "C17CEED6C5BA7625", "target": "Porozmawiaj ze zdeterminowanym przyrodnikiem w towarzystwie hałaśliwego szkodnika i jego towarzysza" },
     { "gameKey": "quest/050/KinGza009_05025#TEXT_KINGZA009_05025_SCHOLAR05025_000_001", "hash": "BBB4B2BFDCE25C64", "target": "A to ci dopiero... Pomyśleć, że spotykam <if(gnum4,panią,pana)> akurat w Tuliyollalu! Pracuję na Wydziale Biologii w Studium. Widziałem już <if(gnum4,panią,pana)> w Old Sharlayan." },
     { "gameKey": "quest/050/KinGza009_05025#TEXT_KINGZA009_05025_SCHOLAR05025_000_002", "hash": "86B58C57B805298E", "target": "A właśnie! Proszę wybaczyć śmiałość, ale przydałaby mi się pomoc w pewnej sprawie. Badam tutejszą przyrodę i szukam jednego konkretnego zwierzęcia." },
     { "gameKey": "quest/050/KinGza009_05025#TEXT_KINGZA009_05025_SCHOLAR05025_000_003", "hash": "7C28D44C8A7777B1", "target": "Trafiłem na nie zaraz po zejściu na ląd. Chciałem je schwytać, żeby mu się przyjrzeć z bliska, ale niestety mi uciekło..." },

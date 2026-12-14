@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz710_02813#TEXT_STMBDZ710_02813_SEQ_00", "hash": "4B52576191C88129", "target": "Keisetsu z Kugane potrzebuje pomocy kogoś z zagranicy." },
-    { "gameKey": "quest/028/StmBdz710_02813#TEXT_STMBDZ710_02813_TODO_00", "hash": "A31478D3C892CBF2", "target": "Odszukać zagranicznych kupców odwiedzających Kugane i wręczyć im ulotki o wyprzedaży tkanin" },
-    { "gameKey": "quest/028/StmBdz710_02813#TEXT_STMBDZ710_02813_TODO_01", "hash": "C7CF83902D840993", "target": "Wrócić do Keisetsu" },
+    { "gameKey": "quest/028/StmBdz710_02813#TEXT_STMBDZ710_02813_TODO_00", "hash": "A31478D3C892CBF2", "target": "Odszukaj zagranicznych kupców odwiedzających Kugane i wręcz im ulotki o wyprzedaży tkanin" },
+    { "gameKey": "quest/028/StmBdz710_02813#TEXT_STMBDZ710_02813_TODO_01", "hash": "C7CF83902D840993", "target": "Wróć do Keisetsu" },
     { "gameKey": "quest/028/StmBdz710_02813#TEXT_STMBDZ710_02813_KEISETSU_000_000", "hash": "74F492D184791F94", "target": "Przepraszam, czy <if(gnum4,pani,pan)> przybywa z zagranicy? Miałbym w takim razie małą prośbę." },
     { "gameKey": "quest/028/StmBdz710_02813#TEXT_STMBDZ710_02813_KEISETSU_000_001", "hash": "85410E264078E4DC", "target": "Nazywam się Keisetsu. Jestem na służbie w domu kupieckim. Mój pan sprzedaje teraz wyborny jedwab po okazyjnej cenie, a ja mam rozdawać przechodniom te ulotki. Tylko nikt nie chce ich ode mnie brać." },
     { "gameKey": "quest/028/StmBdz710_02813#TEXT_STMBDZ710_02813_KEISETSU_000_002", "hash": "05C3F0A39DA7160F", "target": "Chcemy sprzedać trochę jedwabiu gościom, którzy przypłynęli do Kugane zza morza. Chyba mi jednak nie ufają. Może prędzej wezmą ulotkę od kogoś, kto też jest tu przyjezdny?" },

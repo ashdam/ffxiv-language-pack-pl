@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz913_02869#TEXT_STMBDZ913_02869_SEQ_00", "hash": "B283490C1744A0A3", "target": "Wiekowy szeregowy szuka córki." },
-    { "gameKey": "quest/028/StmBdz913_02869#TEXT_STMBDZ913_02869_TODO_00", "hash": "C2703F1D7645A288", "target": "Porozmawiać z żołnierzami w Castrum Oriens" },
-    { "gameKey": "quest/028/StmBdz913_02869#TEXT_STMBDZ913_02869_TODO_01", "hash": "9C9F1890C44E7AE3", "target": "Porozmawiać z rekrutem Zakonu Dwóch Żmij" },
+    { "gameKey": "quest/028/StmBdz913_02869#TEXT_STMBDZ913_02869_TODO_00", "hash": "C2703F1D7645A288", "target": "Porozmawiaj z żołnierzami w Castrum Oriens" },
+    { "gameKey": "quest/028/StmBdz913_02869#TEXT_STMBDZ913_02869_TODO_01", "hash": "9C9F1890C44E7AE3", "target": "Porozmawiaj z rekrutem Zakonu Dwóch Żmij" },
     { "gameKey": "quest/028/StmBdz913_02869#TEXT_STMBDZ913_02869_ELDERLYPRIVATE02869_000_000", "hash": "490D79D9978AD5FE", "target": "Wybaczy <if(gnum4,pani,pan)>, że zawracam głowę. Pomoże mi <if(gnum4,pani,pan)> odnaleźć córkę? Poszła w stronę Castrum Oriens i już dawno powinna być w domu." },
     { "gameKey": "quest/028/StmBdz913_02869#TEXT_STMBDZ913_02869_ELDERLYPRIVATE02869_000_001", "hash": "DCC45AD1B40BD818", "target": "Zechce <if(gnum4,pani,pan)> spytać tamtejszych żołnierzy Sojuszu, czy jej nie widzieli?" },
     { "gameKey": "quest/028/StmBdz913_02869#TEXT_STMBDZ913_02869_ELDERLYPRIVATE02869_000_002", "hash": "08173A1FB505245B", "target": "Ma jasne włosy i brązowe oczy. Słyszałem, że wysłano ją do walki pod Baelsar's Wall. Błagam, niech <if(gnum4,pani,pan)> sprowadzi ją do domu!" },

@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKze004_04243#TEXT_AKTKZE004_04243_SEQ_00", "hash": "3FE031A6C4694700", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Dociekliwy przedstawiciel ludu Loporrit chce się czegoś dowiedzieć o ludziach." },
-    { "gameKey": "quest/042/AktKze004_04243#TEXT_AKTKZE004_04243_TODO_00", "hash": "1ABD27C5AEC1CD34", "target": "Zaczekać we wskazanym miejscu" },
-    { "gameKey": "quest/042/AktKze004_04243#TEXT_AKTKZE004_04243_TODO_01", "hash": "FDB68CD506CE991E", "target": "Porozmawiać z dociekliwym przedstawicielem ludu Loporrit" },
+    { "gameKey": "quest/042/AktKze004_04243#TEXT_AKTKZE004_04243_TODO_00", "hash": "1ABD27C5AEC1CD34", "target": "Zaczekaj we wskazanym miejscu" },
+    { "gameKey": "quest/042/AktKze004_04243#TEXT_AKTKZE004_04243_TODO_01", "hash": "FDB68CD506CE991E", "target": "Porozmawiaj z dociekliwym przedstawicielem ludu Loporrit" },
     { "gameKey": "quest/042/AktKze004_04243#TEXT_AKTKZE004_04243_LOPORRITSA04243_000_000", "hash": "F090FA26BF092ECA", "target": "Aha! Wiedziałem, że w końcu kogoś z was spotkam. Ma <if(gnum4,pani,pan)> chwilę na rozmowę? Mam tyle pytań!" },
     { "gameKey": "quest/042/AktKze004_04243#TEXT_AKTKZE004_04243_LOPORRITSA04243_000_001", "hash": "2ADA98BF003B4A07", "target": "Dzięki naszym współpracownikom na Etheirys wiemy już o was całkiem sporo. Ale okazuje się, że pominęli sporo istotnych rzeczy. Na przykład to, jak mało urośliście." },
     { "gameKey": "quest/042/AktKze004_04243#TEXT_AKTKZE004_04243_LOPORRITSA04243_000_002", "hash": "90B93E94029C93CD", "target": "Zamiast zgadywać, co jeszcze nam umknęło, wolimy spytać u źródła. Czy mogę prosić o kilka odpowiedzi?" },

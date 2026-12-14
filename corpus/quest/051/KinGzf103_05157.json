@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/051/KinGzf103_05157#TEXT_KINGZF103_05157_SEQ_00", "hash": "2139F599C8BB5373", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Zilekke nie może dłużej czekać." },
-    { "gameKey": "quest/051/KinGzf103_05157#TEXT_KINGZF103_05157_TODO_00", "hash": "4F90EF9ADFD798B0", "target": "Zwrócić uwagę zafascynowanej kurierki za pomocą /poke" },
-    { "gameKey": "quest/051/KinGzf103_05157#TEXT_KINGZF103_05157_TODO_01", "hash": "962E2EAF4C1E5142", "target": "Porozmawiać z Zilekke" },
+    { "gameKey": "quest/051/KinGzf103_05157#TEXT_KINGZF103_05157_TODO_00", "hash": "4F90EF9ADFD798B0", "target": "Zwróć uwagę zafascynowanej kurierki za pomocą /poke" },
+    { "gameKey": "quest/051/KinGzf103_05157#TEXT_KINGZF103_05157_TODO_01", "hash": "962E2EAF4C1E5142", "target": "Porozmawiaj z Zilekke" },
     { "gameKey": "quest/051/KinGzf103_05157#TEXT_KINGZF103_05157_ZILEKKE_000_000", "hash": "1EE4349C45709E84", "target": "O, dzień dobry. Wędruje <if(gnum4,pani,pan)> w poszukiwaniu przygód, prawda? Być może zainteresuje <if(gnum4,panią,pana)> drobna robota." },
     { "gameKey": "quest/051/KinGzf103_05157#TEXT_KINGZF103_05157_ZILEKKE_000_001", "hash": "192928DB30ECD146", "target": "Dziś mamy wysłać ładunek electrope, a kurierka, która miała go zabrać, najwyraźniej nie widzi powodu, żeby się spieszyć." },
     { "gameKey": "quest/051/KinGzf103_05157#TEXT_KINGZF103_05157_ZILEKKE_000_002", "hash": "31011C14A8C0E85A", "target": "Jak się spóźnimy, staną fabryki w Everkeep. Sam nie mogę stąd odejść. Czy mogę prosić, żeby przypomnieć jej o dostawie?" },

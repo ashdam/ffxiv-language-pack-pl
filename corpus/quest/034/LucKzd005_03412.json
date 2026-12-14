@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/034/LucKzd005_03412#TEXT_LUCKZD005_03412_SEQ_00", "hash": "D1795FA4513363D5", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Chory z miłości Nu Mou nie wie, jaki wybrać prezent." },
-    { "gameKey": "quest/034/LucKzd005_03412#TEXT_LUCKZD005_03412_TODO_00", "hash": "B936D7CBAC91BE31", "target": "Popytać Nu Mou, jakie prezenty lubią" },
-    { "gameKey": "quest/034/LucKzd005_03412#TEXT_LUCKZD005_03412_TODO_01", "hash": "BCB48781A7E7EF65", "target": "Wrócić do chorego z miłości Nu Mou" },
+    { "gameKey": "quest/034/LucKzd005_03412#TEXT_LUCKZD005_03412_TODO_00", "hash": "B936D7CBAC91BE31", "target": "Popytaj Nu Mou, jakie prezenty lubią" },
+    { "gameKey": "quest/034/LucKzd005_03412#TEXT_LUCKZD005_03412_TODO_01", "hash": "BCB48781A7E7EF65", "target": "Wróć do chorego z miłości Nu Mou" },
     { "gameKey": "quest/034/LucKzd005_03412#TEXT_LUCKZD005_03412_WORRYNUMOU03412_000_000", "hash": "97AABB38464FB6A6", "target": "Może to… A może tamto? Ach, nie umiem się zdecydować!" },
     { "gameKey": "quest/034/LucKzd005_03412#TEXT_LUCKZD005_03412_WORRYNUMOU03412_000_001", "hash": "36067E9E4F02C5D8", "target": "Ktoś mi się podoba, chcę dać prezent, ale nie wiem jaki… Myślałem, że podpytam innych, co sami chcieliby dostać. Tylko że jeszcze sobie pomyślą, że to do nich się zalecam!" },
     { "gameKey": "quest/034/LucKzd005_03412#TEXT_LUCKZD005_03412_WORRYNUMOU03412_000_002", "hash": "91089545B2E94F5F", "target": "Ale jak to pytanie zada <if(gnum4,pani,pan)>, nikt sobie niczego nie pomyśli. Czy <if(gnum4,mogłaby pani,mógłby pan)> popytać za mnie?" },

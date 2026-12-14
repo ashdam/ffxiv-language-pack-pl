@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKzc015_04224#TEXT_AKTKZC015_04224_SEQ_00", "hash": "9062EA05BA5299AC", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Ambaghai potrzebuje kogoś, kto umie rozwiązywać zagadki. Albo przynajmniej podpowie, od czego zacząć." },
-    { "gameKey": "quest/042/AktKzc015_04224#TEXT_AKTKZC015_04224_TODO_00", "hash": "04AC7D887981BC5D", "target": "Porozmawiać z wiecznie zaniepokojonym oficerem Maelstromu" },
-    { "gameKey": "quest/042/AktKzc015_04224#TEXT_AKTKZC015_04224_TODO_01", "hash": "251273C7C61DB5B9", "target": "Zebrać informacje i porozmawiać z wiecznie zaniepokojonym oficerem Maelstromu" },
-    { "gameKey": "quest/042/AktKzc015_04224#TEXT_AKTKZC015_04224_TODO_02", "hash": "98C04858B66BA8D4", "target": "Zdać raport Ambaghai" },
+    { "gameKey": "quest/042/AktKzc015_04224#TEXT_AKTKZC015_04224_TODO_00", "hash": "04AC7D887981BC5D", "target": "Porozmawiaj z wiecznie zaniepokojonym oficerem Maelstromu" },
+    { "gameKey": "quest/042/AktKzc015_04224#TEXT_AKTKZC015_04224_TODO_01", "hash": "251273C7C61DB5B9", "target": "Zbierz informacje i porozmawiaj z wiecznie zaniepokojonym oficerem Maelstromu" },
+    { "gameKey": "quest/042/AktKzc015_04224#TEXT_AKTKZC015_04224_TODO_02", "hash": "98C04858B66BA8D4", "target": "Zdaj raport Ambaghai" },
     { "gameKey": "quest/042/AktKzc015_04224#TEXT_AKTKZC015_04224_AMBAGHAI_000_000", "hash": "6DA26200534EC11E", "target": "Yyy... Proszę wybaczyć, słyszałem, że niejeden zakątek świata już <if(gnum4,pani widziała,pan widział)>. Mamy mały problem. To doświadczenie mogłoby się przydać." },
     { "gameKey": "quest/042/AktKzc015_04224#TEXT_AKTKZC015_04224_AMBAGHAI_000_001", "hash": "1A56F83035BC4569", "target": "Najpierw poproszono mnie, ale na niczym poza walką się nie znam. Obiecałem znaleźć kogoś, kto sobie poradzi, więc na coś się jeszcze zdam." },
     { "gameKey": "quest/042/AktKzc015_04224#TEXT_AKTKZC015_04224_AMBAGHAI_000_002", "hash": "6D8032E1B5B25400", "target": "Ten człowiek z Maelstromu stoi przy magazynie. Pewnie ciągle łamie sobie głowę nad tym, co zrobić. Myślę, że <if(gnum4,pani,pan)> znajdzie jakieś wyjście." },

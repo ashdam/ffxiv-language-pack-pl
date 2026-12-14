@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/040/LucKsa311_04092#TEXT_LUCKSA311_04092_SEQ_00", "hash": "A64386A9639850C8", "target": "Dmitar ma dobre wieści z pola bitwy." },
-    { "gameKey": "quest/040/LucKsa311_04092#TEXT_LUCKSA311_04092_TODO_00", "hash": "E6946626BF908563", "target": "Porozmawiać z Dmitarem na Południowym Płaskowyżu" },
+    { "gameKey": "quest/040/LucKsa311_04092#TEXT_LUCKSA311_04092_TODO_00", "hash": "E6946626BF908563", "target": "Porozmawiaj z Dmitarem na Południowym Płaskowyżu" },
     { "gameKey": "quest/040/LucKsa311_04092#TEXT_LUCKSA311_04092_SYSTEM_100_000", "hash": "857E8A3364BAA8FD", "target": "Aby kontynuować zadanie, osiągnij co najmniej <num(lnum1)>. rangę Ruchu Oporu." },
     { "gameKey": "quest/040/LucKsa311_04092#TEXT_LUCKSA311_04092_DMITAR_000_000", "hash": "AF29671C1D762968", "target": "Ostrze <split(<string(gstr1)>, ,2)>! Dobrze <if(gnum4,panią,pana)> widzieć. Jak zwykle wieści o <if(gnum4,pani,pana)> zasługach nas wyprzedziły. Właśnie dostaliśmy meldunek, że bariera nad nową placówką działa." },
     { "gameKey": "quest/040/LucKsa311_04092#TEXT_LUCKSA311_04092_DMITAR_000_002", "hash": "A62C98044C268C69", "target": "Wreszcie możemy przesunąć linię frontu. Bez <if(gnum4,pani,pana)> i pomocy Kuźni byśmy tego nie zrobili." },

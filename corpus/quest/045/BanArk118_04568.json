@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_SEQ_00", "hash": "6E803367FE055D8C", "target": "Maru szuka głodnego uciekiniera.<br><br>※Poziom trudności tego zadania został dostosowany do twojego aktualnego poziomu. Możesz je kontynuować tylko w klasie lub jobie, w których je przyjęto." },
-    { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_TODO_00", "hash": "5571A3394C9BDB06", "target": "Wybrać karmę dla hipopotama" },
-    { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_TODO_01", "hash": "6BEE379042CB1474", "target": "Nakarmić głodnego hipopotama" },
-    { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_TODO_02", "hash": "797BC8512E80A76D", "target": "Zdać sprawę Maru" },
+    { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_TODO_00", "hash": "5571A3394C9BDB06", "target": "Wybierz karmę dla hipopotama" },
+    { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_TODO_01", "hash": "6BEE379042CB1474", "target": "Nakarm głodnego hipopotama" },
+    { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_TODO_02", "hash": "797BC8512E80A76D", "target": "Zdaj sprawę Maru" },
     { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_MARU_000_000", "hash": "5E7B9A5DAB6F04F7", "target": "Mamy uciekiniera, <split(<string(gstr1)>, ,1)>. Tyle że na czterech nogach. Uciekł nam hipopotam…" },
     { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_MARU_000_001", "hash": "139F5FCAEA2F36DB", "target": "Jeden z naszych hipciów zawsze miał porządny apetyt, ale ostatnio zrobił się trochę <italic(1)>za<italic(0)> porządny. Zaczęliśmy mu dawać mniejsze porcje, bo przejadanie się szkodzi. A on się obraził i uciekł." },
     { "gameKey": "quest/045/BanArk118_04568#TEXT_BANARK118_04568_MARU_000_002", "hash": "0A340CDBD0EDAC06", "target": "Jeden z jeźdźców widział, jak popędził do dżungli. Chyba się na nas wszystkich obraził, ale może tobie uda się przemówić mu do rozsądku?" },

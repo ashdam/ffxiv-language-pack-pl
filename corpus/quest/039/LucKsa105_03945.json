@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/039/LucKsa105_03945#TEXT_LUCKSA105_03945_SEQ_00", "hash": "A16262DAF6E00E0A", "target": "Dmitar ma dobre wieści z południowego frontu." },
-    { "gameKey": "quest/039/LucKsa105_03945#TEXT_LUCKSA105_03945_TODO_00", "hash": "9D6700202B208677", "target": "Porozmawiać z Dmitarem" },
+    { "gameKey": "quest/039/LucKsa105_03945#TEXT_LUCKSA105_03945_TODO_00", "hash": "9D6700202B208677", "target": "Porozmawiaj z Dmitarem" },
     { "gameKey": "quest/039/LucKsa105_03945#TEXT_LUCKSA105_03945_SYSTEM_100_000", "hash": "4674C234DD8AEDC1", "target": "Aby kontynuować zadanie, osiągnij co najmniej <num(lnum1)>. rangę Ruchu Oporu." },
     { "gameKey": "quest/039/LucKsa105_03945#TEXT_LUCKSA105_03945_DMITAR_000_000", "hash": "DDAA2E0275E175CA", "target": "Ostrze <split(<string(gstr1)>, ,2)>! Właśnie przyszedł meldunek z frontu. Wojska Imperium się wycofały!" },
     { "gameKey": "quest/039/LucKsa105_03945#TEXT_LUCKSA105_03945_DMITAR_000_001", "hash": "E54084CA95E41E7E", "target": "Nasi żołnierze zdołali zająć wrogi obóz niedaleko południowych okopów." },

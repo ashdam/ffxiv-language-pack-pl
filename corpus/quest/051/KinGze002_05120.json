@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/051/KinGze002_05120#TEXT_KINGZE002_05120_SEQ_00", "hash": "7BAFCD8D9DBE0F36", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Yamehwi ma już dosyć niesfornych gości." },
-    { "gameKey": "quest/051/KinGze002_05120#TEXT_KINGZE002_05120_TODO_00", "hash": "676EE21D29583688", "target": "Nabrać wody ze studni" },
-    { "gameKey": "quest/051/KinGze002_05120#TEXT_KINGZE002_05120_TODO_01", "hash": "8761DE57E3B09E01", "target": "Otrzeźwić awanturujących się gości wodą ze studni" },
-    { "gameKey": "quest/051/KinGze002_05120#TEXT_KINGZE002_05120_TODO_02", "hash": "F37B941E2E773234", "target": "Porozmawiać z Yamehwi" },
+    { "gameKey": "quest/051/KinGze002_05120#TEXT_KINGZE002_05120_TODO_00", "hash": "676EE21D29583688", "target": "Nabierz wody ze studni" },
+    { "gameKey": "quest/051/KinGze002_05120#TEXT_KINGZE002_05120_TODO_01", "hash": "8761DE57E3B09E01", "target": "Otrzeźwij awanturujących się gości wodą ze studni" },
+    { "gameKey": "quest/051/KinGze002_05120#TEXT_KINGZE002_05120_TODO_02", "hash": "F37B941E2E773234", "target": "Porozmawiaj z Yamehwi" },
     { "gameKey": "quest/051/KinGze002_05120#TEXT_KINGZE002_05120_YANEHWI_000_001", "hash": "5A70927A38FB6F52", "target": "\\<wzdycha> I co ja mam teraz zrobić?" },
     { "gameKey": "quest/051/KinGze002_05120#TEXT_KINGZE002_05120_YANEHWI_000_002", "hash": "794DABA9B10817F5", "target": "O, budzi <if(gnum4,pani,pan)> respekt. Mogę prosić o przysługę?" },
     { "gameKey": "quest/051/KinGze002_05120#TEXT_KINGZE002_05120_YANEHWI_000_003", "hash": "5780382C9D3C3A23", "target": "Kilku stałych bywalców wypiło o jeden kieliszek za dużo. Taki robią hałas, że goście już od progu zawracają. Wyprosić się nie dadzą, a jak zacznę nalegać, jeszcze będzie awantura." },

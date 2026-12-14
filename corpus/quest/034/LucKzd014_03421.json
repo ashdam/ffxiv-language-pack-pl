@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/034/LucKzd014_03421#TEXT_LUCKZD014_03421_SEQ_00", "hash": "163974E7F27CA27F", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Rozgniewany amaro ma już dość wybryków Fuath." },
-    { "gameKey": "quest/034/LucKzd014_03421#TEXT_LUCKZD014_03421_TODO_00", "hash": "F7E1AEB7C163037F", "target": "Zaczaić się na Fuath" },
-    { "gameKey": "quest/034/LucKzd014_03421#TEXT_LUCKZD014_03421_TODO_01", "hash": "32716BD1978F5BC6", "target": "Porozmawiać z rozgniewanym amaro" },
-    { "gameKey": "quest/034/LucKzd014_03421#TEXT_LUCKZD014_03421_TODO_02", "hash": "9C01C1D7D07E5465", "target": "Ponownie porozmawiać z rozgniewanym amaro" },
+    { "gameKey": "quest/034/LucKzd014_03421#TEXT_LUCKZD014_03421_TODO_00", "hash": "F7E1AEB7C163037F", "target": "Zaczaj się na Fuath" },
+    { "gameKey": "quest/034/LucKzd014_03421#TEXT_LUCKZD014_03421_TODO_01", "hash": "32716BD1978F5BC6", "target": "Porozmawiaj z rozgniewanym amaro" },
+    { "gameKey": "quest/034/LucKzd014_03421#TEXT_LUCKZD014_03421_TODO_02", "hash": "9C01C1D7D07E5465", "target": "Ponownie porozmawiaj z rozgniewanym amaro" },
     { "gameKey": "quest/034/LucKzd014_03421#TEXT_LUCKZD014_03421_ANGRYAMARO03421_000_000", "hash": "E385C6FE61492B48", "target": "O, <if(gnum4,pani wygląda na świetną wojowniczkę,pan wygląda na świetnego wojownika)>! Czy mogę prosić o pomoc?" },
     { "gameKey": "quest/034/LucKzd014_03421#TEXT_LUCKZD014_03421_ANGRYAMARO03421_000_001", "hash": "BC080043F70AF7FD", "target": "Ostatnio mało kto z ludzi zagląda do Il Mheg. Więc Fuath wzięli się za nas, amaro." },
     { "gameKey": "quest/034/LucKzd014_03421#TEXT_LUCKZD014_03421_ANGRYAMARO03421_000_002", "hash": "E191D9AA50BD2F43", "target": "Tyle czasu znosiliśmy te ich wybryki, ale teraz ukradli nam jajo! Tego już za wiele!" },

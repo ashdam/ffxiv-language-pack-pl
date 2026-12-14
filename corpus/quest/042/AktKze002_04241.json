@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKze002_04241#TEXT_AKTKZE002_04241_SEQ_00", "hash": "1724FCD75B0DB40F", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Yawningway potrzebuje pomocy przy zwołaniu mieszkańców Carrotorium na posiłek." },
-    { "gameKey": "quest/042/AktKze002_04241#TEXT_AKTKZE002_04241_TODO_00", "hash": "70F482C90F6E8C6C", "target": "Wpisać „marchew szczęścia” na czacie w trybie <colortype(500)><edgecolortype(501)>Say<edgecolortype(0)><colortype(0)>, by zawołać mieszkańców Carrotorium" },
-    { "gameKey": "quest/042/AktKze002_04241#TEXT_AKTKZE002_04241_TODO_01", "hash": "6CBEF8B96E976679", "target": "Porozmawiać z Yawningwayem" },
+    { "gameKey": "quest/042/AktKze002_04241#TEXT_AKTKZE002_04241_TODO_00", "hash": "70F482C90F6E8C6C", "target": "Wpisz „marchew szczęścia” na czacie w trybie <colortype(500)><edgecolortype(501)>Say<edgecolortype(0)><colortype(0)>, by zawołać mieszkańców Carrotorium" },
+    { "gameKey": "quest/042/AktKze002_04241#TEXT_AKTKZE002_04241_TODO_01", "hash": "6CBEF8B96E976679", "target": "Porozmawiaj z Yawningwayem" },
     { "gameKey": "quest/042/AktKze002_04241#TEXT_AKTKZE002_04241_YAWNINGWAY_000_000", "hash": "DC1E49D98D638EE4", "target": "No i kłopot... \\<ziewa> Nigdzie ich nie ma, a już prawie pora jeść." },
     { "gameKey": "quest/042/AktKze002_04241#TEXT_AKTKZE002_04241_YAWNINGWAY_000_001", "hash": "3979B545E793CAD4", "target": "Mmm, przepraszam... Jeśli ma <if(gnum4,pani,pan)> po drodze Carrotorium, można prosić, żeby moim kolegom powiedzieć, że pora jeść? Póki nie zjemy, nie będzie drzemki..." },
     { "gameKey": "quest/042/AktKze002_04241#TEXT_AKTKZE002_04241_YAWNINGWAY_000_002", "hash": "1CC2C8C6CB5DF7F5", "target": "Wielkie dzięki... \\<ziewa> Wystarczy wspomnieć o marchwi szczęścia. Proszę powiedzieć te dwa magiczne słowa, „marchew szczęścia”, a zaraz tu przybiegną." },

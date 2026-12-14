@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKzb004_04209#TEXT_AKTKZB004_04209_SEQ_00", "hash": "87E3A92E1ED5DC1A", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Kusuma najwyraźniej waha się, czy do ciebie zagadnąć." },
-    { "gameKey": "quest/042/AktKzb004_04209#TEXT_AKTKZB004_04209_TODO_00", "hash": "0A45B267E723E245", "target": "Zeskrobać korę z drzewa na zboczu za pomocą noża z rudy giantsgall" },
-    { "gameKey": "quest/042/AktKzb004_04209#TEXT_AKTKZB004_04209_TODO_01", "hash": "B0B978A2201E45B5", "target": "Zanieść Kusumie skrawki kory i nóż z rudy giantsgall" },
+    { "gameKey": "quest/042/AktKzb004_04209#TEXT_AKTKZB004_04209_TODO_00", "hash": "0A45B267E723E245", "target": "Zeskrob korę z drzewa na zboczu za pomocą noża z rudy giantsgall" },
+    { "gameKey": "quest/042/AktKzb004_04209#TEXT_AKTKZB004_04209_TODO_01", "hash": "B0B978A2201E45B5", "target": "Zanieś Kusumie skrawki kory i nóż z rudy giantsgall" },
     { "gameKey": "quest/042/AktKzb004_04209#TEXT_AKTKZB004_04209_KUSUMA_100_000", "hash": "55F891408D071611", "target": "Przepraszam, <if(gnum4,odkrywczyni,odkrywco)>... <if(gnum4,najemniczko,najemniku)>... osobo od przygód! Normalnie nie zawracałabym ci głowy, ale żołnierze Promienistego Zastępu mają teraz dość własnych zajęć." },
     { "gameKey": "quest/042/AktKzb004_04209#TEXT_AKTKZB004_04209_KUSUMA_100_001", "hash": "4652630075B2B88F", "target": "Brakuje mi jednego składnika do badań. Zebrać go nietrudno. Gorzej, jeśli po drodze zeżrą cię jakieś bestie." },
     { "gameKey": "quest/042/AktKzb004_04209#TEXT_AKTKZB004_04209_KUSUMA_100_002", "hash": "4DA182599AAF0022", "target": "Pójdziesz na wzgórza i przyniesiesz mi trochę kory z tamtejszego drzewa? Masz, pożyczę ci specjalny nóż do zeskrobywania kory!" },

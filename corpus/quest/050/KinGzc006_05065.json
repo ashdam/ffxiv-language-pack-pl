@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/050/KinGzc006_05065#TEXT_KINGZC006_05065_SEQ_00", "hash": "F7891D9F7DEFBC82", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Radoll Ja szuka kogoś, kogo miejscowi darzą sympatią." },
-    { "gameKey": "quest/050/KinGzc006_05065#TEXT_KINGZC006_05065_TODO_00", "hash": "720BC0C2E17E8622", "target": "Wypytać mieszkańców Ok'hanu" },
-    { "gameKey": "quest/050/KinGzc006_05065#TEXT_KINGZC006_05065_TODO_01", "hash": "60877F9B9872225E", "target": "Porozmawiać z Radollem Ja" },
+    { "gameKey": "quest/050/KinGzc006_05065#TEXT_KINGZC006_05065_TODO_00", "hash": "720BC0C2E17E8622", "target": "Wypytaj mieszkańców Ok'hanu" },
+    { "gameKey": "quest/050/KinGzc006_05065#TEXT_KINGZC006_05065_TODO_01", "hash": "60877F9B9872225E", "target": "Porozmawiaj z Radollem Ja" },
     { "gameKey": "quest/050/KinGzc006_05065#TEXT_KINGZC006_05065_RADOLLJA_000_000", "hash": "34C64A006ECFC1F6", "target": "Towarzyszy <if(gnum4,pani,pan)> Trzeciej Pretendentce, prawda? Wiele o tym słyszałem. Zaszczyt móc się wreszcie przedstawić osobiście, <split(<string(gstr1)>, ,1)>. Wiem, że ma <if(gnum4,pani,pan)> mało czasu, ale czy mogę prosić o chwilę rozmowy?" },
     { "gameKey": "quest/050/KinGzc006_05065#TEXT_KINGZC006_05065_RADOLLJA_000_001", "hash": "9A2254B97F7E9D0D", "target": "Służę Słudze Świtu. Przybyłem tu zebrać wiedzę o tradycyjnej magii naszego kontynentu. Najbardziej ciekawi mnie to, jak Hanuhanu władają wiatrem." },
     { "gameKey": "quest/050/KinGzc006_05065#TEXT_KINGZC006_05065_RADOLLJA_000_002", "hash": "CAF10C666B0A0BE0", "target": "Hanu bardzo lubią zawody w puszczaniu piór. Wygrywa ten, czyje pióro poleci najdalej. Trzeba znakomicie władać wiatrem, żeby tego dokonać. Tylko nijak nie mogę dociec, <italic(1)>jak<italic(0)> się tego uczą." },

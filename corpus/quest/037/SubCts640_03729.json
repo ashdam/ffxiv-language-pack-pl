@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/037/SubCts640_03729#TEXT_SUBCTS640_03729_SEQ_00", "hash": "B20469868C9DC48A", "target": "Kai-Shirr aż kipi z zapału. Szuka tylko okazji, żeby wziąć się do dzieła." },
-    { "gameKey": "quest/037/SubCts640_03729#TEXT_SUBCTS640_03729_TODO_00", "hash": "B42069872F7983AE", "target": "Poczekać przed Ulem." },
-    { "gameKey": "quest/037/SubCts640_03729#TEXT_SUBCTS640_03729_TODO_01", "hash": "7AAD78093047BAA1", "target": "Porozmawiać z Kai-Shirrem" },
+    { "gameKey": "quest/037/SubCts640_03729#TEXT_SUBCTS640_03729_TODO_00", "hash": "B42069872F7983AE", "target": "Poczekaj przed Ulem." },
+    { "gameKey": "quest/037/SubCts640_03729#TEXT_SUBCTS640_03729_TODO_01", "hash": "7AAD78093047BAA1", "target": "Porozmawiaj z Kai-Shirrem" },
     { "gameKey": "quest/037/SubCts640_03729#TEXT_SUBCTS640_03729_KAISHIRR_000_000", "hash": "E5296DE7F677D079", "target": "<split(<string(gstr1)>, ,1)>, ma <if(gnum4,pani,pan)> chwilę?" },
     { "gameKey": "quest/037/SubCts640_03729#TEXT_SUBCTS640_03729_KAISHIRR_000_001", "hash": "124164A4EFDBCA75", "target": "Chciałem o coś zapytać. Podobno jest <if(gnum4,pani prawdziwą mistrzynią,pan prawdziwym mistrzem)> w swojej profesji. <sheet(ClassJob,gnum68,0)>, zgadza się?" },
     { "gameKey": "quest/037/SubCts640_03729#TEXT_SUBCTS640_03729_Q1_000_000", "hash": "06591ECDE243DA92", "target": "Co powiesz?" },

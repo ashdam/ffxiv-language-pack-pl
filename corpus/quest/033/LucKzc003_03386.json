@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_SEQ_00", "hash": "D24BC74FF8A2D3C1", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Teanna chyba bierze cię za kogoś innego." },
-    { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_TODO_00", "hash": "F5902AA52D5526CF", "target": "Zanieść Mynesowi zamówienie na zapasy do Okrągłej Wieży Radiski" },
-    { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_TODO_01", "hash": "D38259AA9056FE75", "target": "Porozmawiać ze strażnikami w Okrągłej Wieży Radiski" },
-    { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_TODO_02", "hash": "C1DEE626F8FE0518", "target": "Porozmawiać z Mynesem" },
+    { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_TODO_00", "hash": "F5902AA52D5526CF", "target": "Zanieś Mynesowi zamówienie na zapasy do Okrągłej Wieży Radiski" },
+    { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_TODO_01", "hash": "D38259AA9056FE75", "target": "Porozmawiaj ze strażnikami w Okrągłej Wieży Radiski" },
+    { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_TODO_02", "hash": "C1DEE626F8FE0518", "target": "Porozmawiaj z Mynesem" },
     { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_TEANNA_000_000", "hash": "3B07D097A0E4FEFB", "target": "Stój, <if(gnum4,rekrutko,rekrucie)>! Myślisz, że możesz sobie przejść obok starszej rangą, nawet nie pytając, czy czegoś nie potrzebuje? Grubo się mylisz." },
     { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_TEANNA_000_001", "hash": "885DE9301D874E5F", "target": "Akurat mam coś dla ciebie. To zamówienie na zapasy. Zaniesiesz je Mynesowi do Okrągłej Wieży Radiski. Tylko się pospiesz." },
     { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_TEANNA_000_010", "hash": "7C54C7AD5071E9D0", "target": "Czemu się tu jeszcze obijasz, <if(gnum4,rekrutko,rekrucie)>? Pędź z tym zamówieniem do Okrągłej Wieży Radiski albo każę ci szorować wychodek!" },

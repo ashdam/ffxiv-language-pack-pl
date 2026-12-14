@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/043/AktKzi002_04317#TEXT_AKTKZI002_04317_SEQ_00", "hash": "78A20E64A4248017", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Tajemnicza panna przygląda ci się uważnie." },
-    { "gameKey": "quest/043/AktKzi002_04317#TEXT_AKTKZI002_04317_TODO_00", "hash": "13CF725893AC883A", "target": "Przeczytać niepodpisany list" },
-    { "gameKey": "quest/043/AktKzi002_04317#TEXT_AKTKZI002_04317_TODO_01", "hash": "410FBED557637798", "target": "Rozwiązać zagadki z listu i zdobyć złote klucze" },
-    { "gameKey": "quest/043/AktKzi002_04317#TEXT_AKTKZI002_04317_TODO_02", "hash": "6CFCD97AC97E400E", "target": "Obejrzeć zamknięte pudełko" },
+    { "gameKey": "quest/043/AktKzi002_04317#TEXT_AKTKZI002_04317_TODO_00", "hash": "13CF725893AC883A", "target": "Przeczytaj niepodpisany list" },
+    { "gameKey": "quest/043/AktKzi002_04317#TEXT_AKTKZI002_04317_TODO_01", "hash": "410FBED557637798", "target": "Rozwiąż zagadki z listu i zdobądź złote klucze" },
+    { "gameKey": "quest/043/AktKzi002_04317#TEXT_AKTKZI002_04317_TODO_02", "hash": "6CFCD97AC97E400E", "target": "Obejrzyj zamknięte pudełko" },
     { "gameKey": "quest/043/AktKzi002_04317#TEXT_AKTKZI002_04317_MYSTERYWOMAN04317_000_000", "hash": "6CEB953847D9EE9B", "target": "<string(gstr1)>, prawda? Właśnie <if(gnum4,pani,pana)> szukałam." },
     { "gameKey": "quest/043/AktKzi002_04317#TEXT_AKTKZI002_04317_MYSTERYWOMAN04317_000_001", "hash": "A648646D3038FC4B", "target": "Też jestem poszukiwaczką przygód. Ktoś powierzył mi ten list i pudełko, żebym je <if(gnum4,pani,panu)> przekazała. Nazwiska podać nie mogę, ale proszę mi wierzyć, że nie ma złych zamiarów." },
     { "gameKey": "quest/043/AktKzi002_04317#TEXT_AKTKZI002_04317_MYSTERYWOMAN04317_000_002", "hash": "F079BA608B1CBA27", "target": "Mój udział na tym się kończy. Radzę zacząć od przeczytania listu." },

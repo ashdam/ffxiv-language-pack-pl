@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/029/StmBda509_02946#TEXT_STMBDA509_02946_SEQ_00", "hash": "AA460594223D7036", "target": "Tataru przywykła już do życia w Kugane." },
-    { "gameKey": "quest/029/StmBda509_02946#TEXT_STMBDA509_02946_TODO_00", "hash": "98B2AC831029AA89", "target": "Odszukać zabieganego posłańca w Kugane" },
-    { "gameKey": "quest/029/StmBda509_02946#TEXT_STMBDA509_02946_TODO_01", "hash": "7BDBEA2DB5423097", "target": "Dostarczyć Tataru przesyłkę od Cida" },
-    { "gameKey": "quest/029/StmBda509_02946#TEXT_STMBDA509_02946_TODO_02", "hash": "6EA80020A44DE636", "target": "Dostarczyć Alphinaudowi w Yanxia instrukcję generatora pola magitek" },
+    { "gameKey": "quest/029/StmBda509_02946#TEXT_STMBDA509_02946_TODO_00", "hash": "98B2AC831029AA89", "target": "Odszukaj zabieganego posłańca w Kugane" },
+    { "gameKey": "quest/029/StmBda509_02946#TEXT_STMBDA509_02946_TODO_01", "hash": "7BDBEA2DB5423097", "target": "Dostarcz Tataru przesyłkę od Cida" },
+    { "gameKey": "quest/029/StmBda509_02946#TEXT_STMBDA509_02946_TODO_02", "hash": "6EA80020A44DE636", "target": "Dostarcz Alphinaudowi w Yanxia instrukcję generatora pola magitek" },
     { "gameKey": "quest/029/StmBda509_02946#TEXT_STMBDA509_02946_ALISAIE_000_000", "hash": "3FF7F6CED7257FCA", "target": "Chyba pójdę sprawdzić, ile mamy zapasów. Przyda nam się sporo broni..." },
     { "gameKey": "quest/029/StmBda509_02946#TEXT_STMBDA509_02946_TATARU_000_010", "hash": "288A1A0881C81288", "target": "<if(gnum4,Przyszła pani,Przyszedł pan)> po przesyłkę od Cida, prawda? Chwileczkę, zaraz będzie!" },
     { "gameKey": "quest/029/StmBda509_02946#TEXT_STMBDA509_02946_TATARU_000_011", "hash": "0D8DAFEB1CA45094", "target": "Jest u nas od niedawna. Posłaniec przyniósł ją do biura razem z różnymi drobiazgami z Eorzei." },

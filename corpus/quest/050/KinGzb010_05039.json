@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/050/KinGzb010_05039#TEXT_KINGZB010_05039_SEQ_00", "hash": "E29687A20A67F225", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Roztrzęsiona handlarka rozgląda się w poszukiwaniu pomocy." },
-    { "gameKey": "quest/050/KinGzb010_05039#TEXT_KINGZB010_05039_TODO_00", "hash": "6F56AB69155EA5CC", "target": "Poszukać młodego najemnika" },
-    { "gameKey": "quest/050/KinGzb010_05039#TEXT_KINGZB010_05039_TODO_01", "hash": "0FE7618CA241CC2C", "target": "Uratować młodego najemnika" },
-    { "gameKey": "quest/050/KinGzb010_05039#TEXT_KINGZB010_05039_TODO_02", "hash": "A5FC4E9FECCC36EF", "target": "Porozmawiać ze speszoną handlarką" },
+    { "gameKey": "quest/050/KinGzb010_05039#TEXT_KINGZB010_05039_TODO_00", "hash": "6F56AB69155EA5CC", "target": "Poszukaj młodego najemnika" },
+    { "gameKey": "quest/050/KinGzb010_05039#TEXT_KINGZB010_05039_TODO_01", "hash": "0FE7618CA241CC2C", "target": "Uratuj młodego najemnika" },
+    { "gameKey": "quest/050/KinGzb010_05039#TEXT_KINGZB010_05039_TODO_02", "hash": "A5FC4E9FECCC36EF", "target": "Porozmawiaj ze speszoną handlarką" },
     { "gameKey": "quest/050/KinGzb010_05039#TEXT_KINGZB010_05039_PANICEDPELUPELU05039_000_000", "hash": "E5C14ED83770D7E9", "target": "Och, dzięki niebiosom! Wreszcie <if(gnum4,podróżniczka wyglądająca,podróżnik wyglądający)> na kogoś, kto da sobie radę. Pomocy, błagam!" },
     { "gameKey": "quest/050/KinGzb010_05039#TEXT_KINGZB010_05039_PANICEDPELUPELU05039_000_001", "hash": "CF91C3E0329B4BCD", "target": "Bestie rzuciły się na moją karawanę! Chronił mnie młody najemnik Mamool Ja, ale ledwie sam się przed nimi bronił, a co dopiero miał bronić mnie!" },
     { "gameKey": "quest/050/KinGzb010_05039#TEXT_KINGZB010_05039_PANICEDPELUPELU05039_000_002", "hash": "449763DA306E6DC7", "target": "Jakimś cudem zarzucił mnie sobie na ramię i przytaszczył tutaj. Ale ledwie postawił mnie na ziemi, pognał z powrotem, prosto pod kły bestii. Za nic nie rozumiem, po co." },

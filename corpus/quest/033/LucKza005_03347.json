@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/033/LucKza005_03347#TEXT_LUCKZA005_03347_SEQ_00", "hash": "8F2F3C1C5B8F9785", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Anthibert potrzebuje kogoś, kto widział tyle świata co ty." },
-    { "gameKey": "quest/033/LucKza005_03347#TEXT_LUCKZA005_03347_TODO_00", "hash": "65F4EF30F0A8869F", "target": "Porozmawiać z ciekawskim chłopcem" },
-    { "gameKey": "quest/033/LucKza005_03347#TEXT_LUCKZA005_03347_TODO_01", "hash": "48A038BC0D8A539F", "target": "Porozmawiać z Anthibertem" },
+    { "gameKey": "quest/033/LucKza005_03347#TEXT_LUCKZA005_03347_TODO_00", "hash": "65F4EF30F0A8869F", "target": "Porozmawiaj z ciekawskim chłopcem" },
+    { "gameKey": "quest/033/LucKza005_03347#TEXT_LUCKZA005_03347_TODO_01", "hash": "48A038BC0D8A539F", "target": "Porozmawiaj z Anthibertem" },
     { "gameKey": "quest/033/LucKza005_03347#TEXT_LUCKZA005_03347_ANTHIBERT_000_000", "hash": "00024C527BF7D33F", "target": "Przepraszam, czy mam przed sobą <if(gnum4,gościnię,gościa)> Kryształowego Egzarchy? Jeśli ma <if(gnum4,pani,pan)> chwilę, chciałbym poprosić o radę kogoś, kto zna świat." },
     { "gameKey": "quest/033/LucKza005_03347#TEXT_LUCKZA005_03347_ANTHIBERT_000_001", "hash": "C032718302271238", "target": "Zagląda do nas pewien chłopiec. Jak większość dzieci w jego wieku nie widział świata poza Crystarium. Przychodzi tu, żeby choć trochę go poznać ze starych książek…" },
     { "gameKey": "quest/033/LucKza005_03347#TEXT_LUCKZA005_03347_ANTHIBERT_000_002", "hash": "506DF61AB86DE17D", "target": "Ale myślę, że tak naprawdę chciałby się dowiedzieć, jak świat wygląda dzisiaj. I to od kogoś, kto widział go na własne oczy." },

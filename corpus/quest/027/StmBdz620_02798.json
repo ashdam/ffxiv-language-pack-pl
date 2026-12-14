@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz620_02798#TEXT_STMBDZ620_02798_SEQ_00", "hash": "4B4FBA1659F2B325", "target": "Ibakha szykuje ucztę, na jaką może sobie pozwolić plemię, które wyrzekło się chciwości." },
-    { "gameKey": "quest/027/StmBdz620_02798#TEXT_STMBDZ620_02798_TODO_00", "hash": "7659A96493A86D6F", "target": "Porozmawiać z Kishilighem" },
-    { "gameKey": "quest/027/StmBdz620_02798#TEXT_STMBDZ620_02798_TODO_01", "hash": "C3F9DC84D9A040AF", "target": "Zdobyć worek mięsa" },
-    { "gameKey": "quest/027/StmBdz620_02798#TEXT_STMBDZ620_02798_TODO_02", "hash": "8D393C461586EA18", "target": "Zanieść worek mięsa do udgan Ibakhy" },
+    { "gameKey": "quest/027/StmBdz620_02798#TEXT_STMBDZ620_02798_TODO_00", "hash": "7659A96493A86D6F", "target": "Porozmawiaj z Kishilighem" },
+    { "gameKey": "quest/027/StmBdz620_02798#TEXT_STMBDZ620_02798_TODO_01", "hash": "C3F9DC84D9A040AF", "target": "Zdobądź worek mięsa" },
+    { "gameKey": "quest/027/StmBdz620_02798#TEXT_STMBDZ620_02798_TODO_02", "hash": "8D393C461586EA18", "target": "Zanieś worek mięsa do udgan Ibakhy" },
     { "gameKey": "quest/027/StmBdz620_02798#TEXT_STMBDZ620_02798_IBAKHA_000_000", "hash": "8E08FE443D71C276", "target": "Ach, <if(gnum4,wędrowniczko,wędrowcze)>. Odbierzesz coś w moim imieniu?" },
     { "gameKey": "quest/027/StmBdz620_02798#TEXT_STMBDZ620_02798_IBAKHA_000_001", "hash": "9E4B3B83151DD33B", "target": "Zamówiłam mięso u jednego z Dotharl, tylko wszyscy tu mamy pełne ręce roboty. Nie ma kto po nie pójść." },
     { "gameKey": "quest/027/StmBdz620_02798#TEXT_STMBDZ620_02798_IBAKHA_000_002", "hash": "2D6E93BE776B17AC", "target": "Kishiligh ma na imię. W ramach zapłaty dostał już minerały. Wystarczy odebrać mięso." },

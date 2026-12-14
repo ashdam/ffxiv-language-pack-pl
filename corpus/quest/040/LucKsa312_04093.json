@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/040/LucKsa312_04093#TEXT_LUCKSA312_04093_SEQ_00", "hash": "6D3E521A0E69CF0B", "target": "Ruch oporu zabezpieczył kolejną placówkę, a Dmitar chce cię do niej zaprowadzić." },
-    { "gameKey": "quest/040/LucKsa312_04093#TEXT_LUCKSA312_04093_TODO_00", "hash": "E398FD2BC7A36A2D", "target": "Porozmawiać z Dmitarem na Zachodnim Płaskowyżu" },
+    { "gameKey": "quest/040/LucKsa312_04093#TEXT_LUCKSA312_04093_TODO_00", "hash": "E398FD2BC7A36A2D", "target": "Porozmawiaj z Dmitarem na Zachodnim Płaskowyżu" },
     { "gameKey": "quest/040/LucKsa312_04093#TEXT_LUCKSA312_04093_SYSTEM_100_000", "hash": "5D086B04800040AB", "target": "Aby kontynuować zadanie, osiągnij co najmniej <num(lnum1)>. rangę Ruchu Oporu." },
     { "gameKey": "quest/040/LucKsa312_04093#TEXT_LUCKSA312_04093_DMITAR_000_000", "hash": "6EC2016D862BD3AA", "target": "Witam, Ostrze <split(<string(gstr1)>, ,2)>. Widzę, że od ostatniego spotkania nie próżnuje <if(gnum4,pani,pan)>." },
     { "gameKey": "quest/040/LucKsa312_04093#TEXT_LUCKSA312_04093_DMITAR_000_001", "hash": "F57ED53BD6A5D5C3", "target": "Zdobyliśmy nową placówkę. Niedawno udało się też osłonić ją barierą." },

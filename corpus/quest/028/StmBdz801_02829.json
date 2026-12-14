@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz801_02829#TEXT_STMBDZ801_02829_SEQ_00", "hash": "8CBC0F40FB201668", "target": "Gerbod pragnie wrócić do swego rzemiosła." },
-    { "gameKey": "quest/028/StmBdz801_02829#TEXT_STMBDZ801_02829_TODO_00", "hash": "3AE56C858F3F6B1F", "target": "Odszukać zużyte narzędzia rzemieślnicze w skrzyniach i beczkach" },
-    { "gameKey": "quest/028/StmBdz801_02829#TEXT_STMBDZ801_02829_TODO_01", "hash": "5FF379D75B7D133C", "target": "Zanieść zużyte narzędzia rzemieślnicze Gerbodowi" },
+    { "gameKey": "quest/028/StmBdz801_02829#TEXT_STMBDZ801_02829_TODO_00", "hash": "3AE56C858F3F6B1F", "target": "Odszukaj zużyte narzędzia rzemieślnicze w skrzyniach i beczkach" },
+    { "gameKey": "quest/028/StmBdz801_02829#TEXT_STMBDZ801_02829_TODO_01", "hash": "5FF379D75B7D133C", "target": "Zanieś zużyte narzędzia rzemieślnicze Gerbodowi" },
     { "gameKey": "quest/028/StmBdz801_02829#TEXT_STMBDZ801_02829_GERBOD_000_000", "hash": "DA8206276CC37EA1", "target": "Wygląda na to, że <if(gnum4,pani,pan)> przed niebezpieczeństwem nie ucieka. Może zechce <if(gnum4,pani,pan)> pomóc komuś, komu się ostatnio nie wiedzie?" },
     { "gameKey": "quest/028/StmBdz801_02829#TEXT_STMBDZ801_02829_GERBOD_000_001", "hash": "30E427BE68623E62", "target": "Z fachu jestem stolarzem. Naprawiałem wozy karawanom, które przejeżdżały przez Ala Ghiri, i z tego żyłem. Ale jak tylko Garleańczycy się tu rozgościli, kupcy uciekli, a ja straciłem zarobek." },
     { "gameKey": "quest/028/StmBdz801_02829#TEXT_STMBDZ801_02829_GERBOD_000_002", "hash": "080E9B004588C6B1", "target": "Imałem się różnych zajęć, żeby jakoś związać koniec z końcem. A teraz, skoro pozbyliśmy się tych imperialnych psów, chciałbym odkurzyć narzędzia i pomóc ruchowi oporu, jak umiem." },

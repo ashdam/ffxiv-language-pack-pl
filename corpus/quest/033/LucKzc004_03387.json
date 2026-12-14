@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/033/LucKzc004_03387#TEXT_LUCKZC004_03387_SEQ_00", "hash": "C6D96631199F0952", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Mynes potrzebuje kogoś, kto zawiezie zapasy do twierdzy." },
-    { "gameKey": "quest/033/LucKzc004_03387#TEXT_LUCKZC004_03387_TODO_00", "hash": "6AEEC5ED0DA67987", "target": "Porozmawiać z Roi-Tatchem" },
-    { "gameKey": "quest/033/LucKzc004_03387#TEXT_LUCKZC004_03387_TODO_01", "hash": "913AE835646533ED", "target": "Zanieść Teannie skrzynię z zapasami do twierdzy The Ostall Imperative" },
+    { "gameKey": "quest/033/LucKzc004_03387#TEXT_LUCKZC004_03387_TODO_00", "hash": "6AEEC5ED0DA67987", "target": "Porozmawiaj z Roi-Tatchem" },
+    { "gameKey": "quest/033/LucKzc004_03387#TEXT_LUCKZC004_03387_TODO_01", "hash": "913AE835646533ED", "target": "Zanieś Teannie skrzynię z zapasami do twierdzy The Ostall Imperative" },
     { "gameKey": "quest/033/LucKzc004_03387#TEXT_LUCKZC004_03387_MYNES_000_000", "hash": "1201B8B39FF97608", "target": "Można już ruszać, prawda? Roi-Tatch przygotował zapasy do twierdzy. Porozmawiaj z nim przed wyjściem. Jeszcze raz dziękuję." },
     { "gameKey": "quest/033/LucKzc004_03387#TEXT_LUCKZC004_03387_MYNES_000_010", "hash": "6F2C4368A253F83F", "target": "Chcesz tu chwilę zostać? Moi ludzie na pewno cieszą się z towarzystwa. Jak zechcesz wrócić do twierdzy, odbierz zapasy od Roi-Tatcha." },
     { "gameKey": "quest/033/LucKzc004_03387#TEXT_LUCKZC004_03387_ROITATCH_000_020", "hash": "05EB7104D60FB5BA", "target": "O, witaj. To ty jesteś <if(gnum4,tą dobroduszną naiwniaczką,tym dobrodusznym naiwniakiem)>… eee, tą <italic(1)>dobrą duszą<italic(0)>, która zgodziła się taszczyć tę ciężką pakę aż do cholernej twierdzy Ostall Imperative? No to proszę, oto zapasy!" },

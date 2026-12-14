@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/041/AktKza011_04190#TEXT_AKTKZA011_04190_SEQ_00", "hash": "8D43799828AA488A", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Boragchin mierzy cię wzrokiem, jakby coś kalkulowała." },
-    { "gameKey": "quest/041/AktKza011_04190#TEXT_AKTKZA011_04190_TODO_00", "hash": "BFA5D61BB6294BAF", "target": "Rozłożyć płaty surowego mięsa na żerowiskach" },
-    { "gameKey": "quest/041/AktKza011_04190#TEXT_AKTKZA011_04190_TODO_01", "hash": "32B86D16DB5FB92C", "target": "Opowiedzieć Boragchin, jak poszło" },
+    { "gameKey": "quest/041/AktKza011_04190#TEXT_AKTKZA011_04190_TODO_00", "hash": "BFA5D61BB6294BAF", "target": "Rozłóż płaty surowego mięsa na żerowiskach" },
+    { "gameKey": "quest/041/AktKza011_04190#TEXT_AKTKZA011_04190_TODO_01", "hash": "32B86D16DB5FB92C", "target": "Opowiedz Boragchin, jak poszło" },
     { "gameKey": "quest/041/AktKza011_04190#TEXT_AKTKZA011_04190_BORAGCHIN_000_000", "hash": "73E808F76346741D", "target": "Widać, że zna się <if(gnum4,pani,pan)> na walce. I najwyraźniej <italic(1)>nie<italic(0)> jest <if(gnum4,pani,pan)> stąd. Tak... w sam raz!" },
     { "gameKey": "quest/041/AktKza011_04190#TEXT_AKTKZA011_04190_BORAGCHIN_000_001", "hash": "6191D24645CC7A8F", "target": "W sam raz do czego? Już mówię. Opiekuję się dzikimi zwierzętami w tym sektorze i często szukam ochotników do karmienia." },
     { "gameKey": "quest/041/AktKza011_04190#TEXT_AKTKZA011_04190_BORAGCHIN_000_002", "hash": "92F3DBB98BA684F6", "target": "Mogłabym robić to sama, ale byłoby, ekhm, <italic(1)>nierozsądnie<italic(0)> za bardzo przyzwyczaić drapieżniki do mojego zapachu. Albo do zapachu moich kolegów." },

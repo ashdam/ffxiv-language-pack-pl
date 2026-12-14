@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/026/StmBdz001_02635#TEXT_STMBDZ001_02635_SEQ_00", "hash": "FA8C6BA9332C2272", "target": "Beves jest przekonany, że już gdzieś cię widział." },
-    { "gameKey": "quest/026/StmBdz001_02635#TEXT_STMBDZ001_02635_TODO_00", "hash": "00FD163C531E6CC7", "target": "Wypytować bojowników z Rhalgr's Reach" },
-    { "gameKey": "quest/026/StmBdz001_02635#TEXT_STMBDZ001_02635_TODO_01", "hash": "92F88103F3A15681", "target": "Oddać Bevesowi sfatygowany dziennik" },
+    { "gameKey": "quest/026/StmBdz001_02635#TEXT_STMBDZ001_02635_TODO_00", "hash": "00FD163C531E6CC7", "target": "Wypytuj bojowników z Rhalgr's Reach" },
+    { "gameKey": "quest/026/StmBdz001_02635#TEXT_STMBDZ001_02635_TODO_01", "hash": "92F88103F3A15681", "target": "Oddaj Bevesowi sfatygowany dziennik" },
     { "gameKey": "quest/026/StmBdz001_02635#TEXT_STMBDZ001_02635_BEVES_000_000", "hash": "29047D2B9BE5F700", "target": "P-p-proszę? To <if(gnum4,pani,pan)> <if(gnum4,pokonała,pokonał)> Gaiusa van Baelsara i teraz chce mi pomóc?! Naprawdę?" },
     { "gameKey": "quest/026/StmBdz001_02635#TEXT_STMBDZ001_02635_BEVES_000_001", "hash": "E32C75F4B6019D74", "target": "Tego się nie spodziewałem... Chociaż słyszałem, że lubi <if(gnum4,pani,pan)> pomagać zwykłym ludziom. W takim razie..." },
     { "gameKey": "quest/026/StmBdz001_02635#TEXT_STMBDZ001_02635_BEVES_000_002", "hash": "9A70AD700DF3DF34", "target": "Przed okupacją byłem zwykłym historykiem. Teraz przez obowiązki nie mam wiele czasu, ale zależy mi, żeby dla potomnych spisać te doniosłe wydarzenia." },

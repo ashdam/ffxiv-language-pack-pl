@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz304_02700#TEXT_STMBDZ304_02700_SEQ_00", "hash": "904F5BED152593FC", "target": "Kagero chętnie zamieni kilka słów z kimś spoza Sui<-->no<-->Sato." },
-    { "gameKey": "quest/027/StmBdz304_02700#TEXT_STMBDZ304_02700_TODO_00", "hash": "BF1AA3FD1AEC496E", "target": "Usunąć awahaki" },
-    { "gameKey": "quest/027/StmBdz304_02700#TEXT_STMBDZ304_02700_TODO_01", "hash": "293C02382D47EED0", "target": "Złożyć raport Kagero" },
+    { "gameKey": "quest/027/StmBdz304_02700#TEXT_STMBDZ304_02700_TODO_00", "hash": "BF1AA3FD1AEC496E", "target": "Usuń awahaki" },
+    { "gameKey": "quest/027/StmBdz304_02700#TEXT_STMBDZ304_02700_TODO_01", "hash": "293C02382D47EED0", "target": "Złóż raport Kagero" },
     { "gameKey": "quest/027/StmBdz304_02700#TEXT_STMBDZ304_02700_KAGERO_000_000", "hash": "4133F0DA5A1409FE", "target": "Witaj, <if(gnum4,podróżniczko,podróżniku)>! Jesteś z powierzchni, prawda? Poza Kojin mało kto nas odwiedza. W sumie trudno się dziwić. Mieszkamy na samym dnie morza!" },
     { "gameKey": "quest/027/StmBdz304_02700#TEXT_STMBDZ304_02700_KAGERO_000_001", "hash": "C9088E1D320C7BA0", "target": "Dawno temu przodkowie dali Kojin skarby, a ci w zamian nauczyli ich żyć pod wodą." },
     { "gameKey": "quest/027/StmBdz304_02700#TEXT_STMBDZ304_02700_KAGERO_000_002", "hash": "3E5E8DE8C70EB5A8", "target": "Od tamtej pory jesteśmy sąsiadami. Kojin są życzliwi i bystrzy, a za rzadkimi przedmiotami wprost przepadają. Warto się z nimi zaprzyjaźnić." },

@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/029/BanKjn406_02990#TEXT_BANKJN406_02990_SEQ_00", "hash": "B43741D1FA07DD28", "target": "Zukin chce ci pokazać, jak jeszcze można szukać skarbów.<br><br>※Poziom trudności zadania został dostosowany do twojego obecnego poziomu. Do kontynuowania zadania wymagana jest ta sama klasa lub ten sam job co w chwili jego przyjęcia." },
-    { "gameKey": "quest/029/BanKjn406_02990#TEXT_BANKJN406_02990_TODO_00", "hash": "580971D5CE54512A", "target": "Porozmawiać z Makurą" },
-    { "gameKey": "quest/029/BanKjn406_02990#TEXT_BANKJN406_02990_TODO_01", "hash": "EB5657FC241C3BC3", "target": "Dosiąść płaszczki i użyć zdolności Inhale, by pozbierać skarby" },
-    { "gameKey": "quest/029/BanKjn406_02990#TEXT_BANKJN406_02990_TODO_02", "hash": "D2F17C0C64C43BE3", "target": "Zdać raport Zukinowi" },
+    { "gameKey": "quest/029/BanKjn406_02990#TEXT_BANKJN406_02990_TODO_00", "hash": "580971D5CE54512A", "target": "Porozmawiaj z Makurą" },
+    { "gameKey": "quest/029/BanKjn406_02990#TEXT_BANKJN406_02990_TODO_01", "hash": "EB5657FC241C3BC3", "target": "Dosiądź płaszczki i użyj zdolności Inhale, by pozbierać skarby" },
+    { "gameKey": "quest/029/BanKjn406_02990#TEXT_BANKJN406_02990_TODO_02", "hash": "D2F17C0C64C43BE3", "target": "Zdaj raport Zukinowi" },
     { "gameKey": "quest/029/BanKjn406_02990#TEXT_BANKJN406_02990_ZUKIN_000_000", "hash": "F7DD9AC1026FC652", "target": "Chcesz spróbować nowego sposobu na szukanie skarbów? Makura wszystko ci wyjaśni." },
     { "gameKey": "quest/029/BanKjn406_02990#TEXT_BANKJN406_02990_MAKURA_000_010", "hash": "0F9574BD5915395C", "target": "Miło, że <if(gnum4,pani,pan)> jest! Moja mała spryciara nauczyła się nowej sztuczki." },
     { "gameKey": "quest/029/BanKjn406_02990#TEXT_BANKJN406_02990_MAKURA_000_011", "hash": "A3816A72EE715D51", "target": "Może zdarzyło się <if(gnum4,pani,panu)> widzieć, jak płaszczki pręgowane wtykają pyski w piasek, szukając jedzenia. Woda z krylem im zwykle wystarcza, ale najlepsze kąski kryją się pod piaskiem." },

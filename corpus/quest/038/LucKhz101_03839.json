@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_SEQ_00", "hash": "1B72CDC13EA99EDD", "target": "Mieszkanka wygląda na bardzo zaniepokojoną." },
-    { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_TODO_00", "hash": "B27B11729428BCB1", "target": "Odszukać podejrzanych mężczyzn na osiedlu The New Nest." },
-    { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_TODO_01", "hash": "9350A4D228163775", "target": "Porozmawiać z groźnie wyglądającym mężczyzną." },
-    { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_TODO_02", "hash": "417AC5E5994EA28D", "target": "Zdać sprawę zaniepokojonej mieszkance." },
+    { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_TODO_00", "hash": "B27B11729428BCB1", "target": "Odszukaj podejrzanych mężczyzn na osiedlu The New Nest." },
+    { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_TODO_01", "hash": "9350A4D228163775", "target": "Porozmawiaj z groźnie wyglądającym mężczyzną." },
+    { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_TODO_02", "hash": "417AC5E5994EA28D", "target": "Zdaj sprawę zaniepokojonej mieszkance." },
     { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_HWDCITIZEN03839_000_000", "hash": "4CACEB68096F6CDB", "target": "Czy to <string(gstr1)>? <if(gnum4,Wybawicielka,Wybawiciel)> Ishgardu? Proszę mi pomóc!" },
     { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_HWDCITIZEN03839_000_001", "hash": "5F2A476C15BE7526", "target": "Może <if(gnum4,pani,pan)> już wie, że u nas, na osiedlu The New Nest, jest sierociniec. Nazywa się Pole Rolanberry." },
     { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_HWDCITIZEN03839_000_002", "hash": "ABDD9F66A43D3A2F", "target": "Ostatnio widuję pod sierocińcem i po całej dzielnicy jakichś podejrzanych mężczyzn!" },

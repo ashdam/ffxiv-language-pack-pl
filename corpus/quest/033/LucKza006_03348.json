@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/033/LucKza006_03348#TEXT_LUCKZA006_03348_SEQ_00", "hash": "FA23B5B19A1C1B53", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Przenikliwa rzemieślniczka nie spuszcza z ciebie wzroku." },
-    { "gameKey": "quest/033/LucKza006_03348#TEXT_LUCKZA006_03348_TODO_00", "hash": "DB058B6402145AD8", "target": "Wykonać gest /battlestance przed przenikliwą rzemieślniczką" },
-    { "gameKey": "quest/033/LucKza006_03348#TEXT_LUCKZA006_03348_TODO_01", "hash": "06721C57EB48ABB7", "target": "Wykonać gest /box przed przenikliwą rzemieślniczką" },
+    { "gameKey": "quest/033/LucKza006_03348#TEXT_LUCKZA006_03348_TODO_00", "hash": "DB058B6402145AD8", "target": "Wykonaj gest /battlestance przed przenikliwą rzemieślniczką" },
+    { "gameKey": "quest/033/LucKza006_03348#TEXT_LUCKZA006_03348_TODO_01", "hash": "06721C57EB48ABB7", "target": "Wykonaj gest /box przed przenikliwą rzemieślniczką" },
     { "gameKey": "quest/033/LucKza006_03348#TEXT_LUCKZA006_03348_CRAFTSMAN03348_000_000", "hash": "4A79C0142F219BCE", "target": "Proszę wybaczyć, że się tak przyglądam. Po postawie widać, że <if(gnum4,pani umie,pan umie)> walczyć. Czy mogę prosić o drobną przysługę?" },
     { "gameKey": "quest/033/LucKza006_03348#TEXT_LUCKZA006_03348_CRAFTSMAN03348_000_001", "hash": "B222FD76E04512AB", "target": "Moja przyjaciółka niedawno wstąpiła do straży. Chcę jej zrobić pancerz, który wytrzyma więcej niż ten wydawany wszystkim strażnikom. Tyle że już ją oddelegowali do Lakeland." },
     { "gameKey": "quest/033/LucKza006_03348#TEXT_LUCKZA006_03348_CRAFTSMAN03348_000_002", "hash": "6CDBEF0997585E89", "target": "Wymiary mam, oczywiście. Tylko nie wiem, gdzie pancerz trzeba wzmocnić, a gdzie zostawić więcej miejsca, żeby nie krępował ruchów. Czy może mi <if(gnum4,pani,pan)> pokazać kilka postaw?" },

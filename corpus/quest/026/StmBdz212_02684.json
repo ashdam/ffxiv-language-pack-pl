@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/026/StmBdz212_02684#TEXT_STMBDZ212_02684_SEQ_00", "hash": "83BD447CC42B35D2", "target": "Hirase zastanawia się, co ugotować Konfederacji na <if([gnum11<12],<if([gnum11<4],kolację,śniadanie)>,<if([gnum11<17],obiad,kolację)>)>." },
-    { "gameKey": "quest/026/StmBdz212_02684#TEXT_STMBDZ212_02684_TODO_00", "hash": "45ADB1102927B1A9", "target": "Upolować gyuki i zdobyć płaty pożywnego mięsa" },
-    { "gameKey": "quest/026/StmBdz212_02684#TEXT_STMBDZ212_02684_TODO_01", "hash": "4448CAA307718B0C", "target": "Zanieść płaty pożywnego mięsa gyuki Hirase" },
+    { "gameKey": "quest/026/StmBdz212_02684#TEXT_STMBDZ212_02684_TODO_00", "hash": "45ADB1102927B1A9", "target": "Upoluj gyuki i zdobądź płaty pożywnego mięsa" },
+    { "gameKey": "quest/026/StmBdz212_02684#TEXT_STMBDZ212_02684_TODO_01", "hash": "4448CAA307718B0C", "target": "Zanieś płaty pożywnego mięsa gyuki Hirase" },
     { "gameKey": "quest/026/StmBdz212_02684#TEXT_STMBDZ212_02684_HIRASE_000_000", "hash": "71BD660F7BF814E9", "target": "O rany, ale mnie straszysz! Właśnie się zastanawiałem, co podać mojej głodnej bandzie z Onokoro na <if([gnum11<12],<if([gnum11<4],kolację,śniadanie)>,<if([gnum11<17],obiad,kolację)>)>. To moja robota, żeby się najedli, i to porządnie." },
     { "gameKey": "quest/026/StmBdz212_02684#TEXT_STMBDZ212_02684_HIRASE_000_001", "hash": "E7887BCD36EA6B02", "target": "Myślę, że dziś ugotuję piracką potrawkę. Już ci ślinka cieknie, co?" },
     { "gameKey": "quest/026/StmBdz212_02684#TEXT_STMBDZ212_02684_HIRASE_000_002", "hash": "F97542B7863259C3", "target": "Tylko nie mam najważniejszego składnika. \\<wzdycha> Z Rubinowej Dziesięciny wpływa coraz mniej gili, więc skarbnik przyciął mi wydatki. Już mnie nie stać na soczyste mięso. Co to za piracka potrawka bez mięsa?" },

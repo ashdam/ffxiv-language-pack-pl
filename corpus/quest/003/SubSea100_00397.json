@@ -5,7 +5,7 @@
     { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_SEQ_00", "hash": "535B9834381D0F28", "target": "Baderon, gospodarz tawerny Drowning Wench, ma dla ciebie pomysł na kolejną wyprawę." },
     { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_SEQ_01", "hash": "FCBA9DC87150311C", "target": "Cały ładunek przewożony przez Uskok trafia do Podniebnej Windy. Robotnicy mają tyle pracy przy przewozie, że na nic innego nie starcza im czasu. Porozmawiaj z Wyrkrhitem, który nadzoruje windę." },
     { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_SEQ_02", "hash": "50F106A73E2471F2", "target": "Podniebną Windą bez przerwy jadą towary potrzebne do odbudowy. Pomóż robotnikom, żeby ładunki nie zalegały przy windzie." },
-    { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_TODO_00", "hash": "572902E61C44D7C6", "target": "Porozmawiać z Wyrkrhitem przy Podniebnej Windzie" },
+    { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_TODO_00", "hash": "572902E61C44D7C6", "target": "Porozmawiaj z Wyrkrhitem przy Podniebnej Windzie" },
     { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_BADERON_000_1", "hash": "E821333B6071D7B2", "target": "Jak leci, <split(<string(gstr1)>, ,1)>? Już po odpoczynku? Masz ochotę ruszyć gdzieś dalej?" },
     { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_BADERON_000_2", "hash": "32F1C2AF8B7E6D6A", "target": "To wiem nawet dokąd. Znasz Podniebną Windę w Middle La Noscea?" },
     { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_BADERON_000_3", "hash": "515F4314132105BF", "target": "Jeśli <if(gnum4,zaglądałaś,zaglądałeś)> do Kanionu Urzetowego Szeptu, pewnie masz już jeden kurs za sobą. To takie wielkie cholerne rusztowanie przy Uskoku." },

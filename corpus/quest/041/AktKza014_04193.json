@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/041/AktKza014_04193#TEXT_AKTKZA014_04193_SEQ_00", "hash": "EAD232254960D3FB", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Rubh'a Epocan szuka kogoś, kto szybko dostarczy owoce." },
-    { "gameKey": "quest/041/AktKza014_04193#TEXT_AKTKZA014_04193_TODO_00", "hash": "1D410908527F8D97", "target": "Zanieść worek owoców Sibylane w Mitato" },
-    { "gameKey": "quest/041/AktKza014_04193#TEXT_AKTKZA014_04193_TODO_01", "hash": "D25F03FBBDEFCE91", "target": "Zanieść złoty ser do Rubh'a Epocan" },
+    { "gameKey": "quest/041/AktKza014_04193#TEXT_AKTKZA014_04193_TODO_00", "hash": "1D410908527F8D97", "target": "Zanieś worek owoców Sibylane w Mitato" },
+    { "gameKey": "quest/041/AktKza014_04193#TEXT_AKTKZA014_04193_TODO_01", "hash": "D25F03FBBDEFCE91", "target": "Zanieś złoty ser do Rubh'a Epocan" },
     { "gameKey": "quest/041/AktKza014_04193#TEXT_AKTKZA014_04193_RUBHAEPOCAN_000_000", "hash": "2278596359DACB30", "target": "Witam. Może ma <if(gnum4,pani,pan)> chwilę, żeby pomóc nauce? Chodzi o prostą dostawę. Oczywiście za uczciwą zapłatą." },
     { "gameKey": "quest/041/AktKza014_04193#TEXT_AKTKZA014_04193_RUBHAEPOCAN_000_001", "hash": "9C4F28802A02AF39", "target": "Miał przyjść ktoś z mleczarni po owoce, ale wciąż nikogo nie ma. Zaniósłbym je sam, tylko nie mogę się od tych skrzyń ruszyć nawet na ilm." },
     { "gameKey": "quest/041/AktKza014_04193#TEXT_AKTKZA014_04193_RUBHAEPOCAN_000_002", "hash": "8BDCC6B0D905DC2C", "target": "Owoce się zepsują, jeśli nie trafią szybko do przechowalni. Proszę je zanieść mojej koleżance w Mitato." },

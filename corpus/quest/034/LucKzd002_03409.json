@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/034/LucKzd002_03409#TEXT_LUCKZD002_03409_SEQ_00", "hash": "FA1D3ECA036A9D32", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Gyuf Daen ma dość psot pixie." },
-    { "gameKey": "quest/034/LucKzd002_03409#TEXT_LUCKZD002_03409_TODO_00", "hash": "978FCCD2FD44A034", "target": "Zanieść worek zarodników grzyba odrętwiającego Jul Feo w Lydha Lran" },
-    { "gameKey": "quest/034/LucKzd002_03409#TEXT_LUCKZD002_03409_TODO_01", "hash": "041B87E0BC019A4B", "target": "Zebrać sześć worków nasion kwiatów" },
-    { "gameKey": "quest/034/LucKzd002_03409#TEXT_LUCKZD002_03409_TODO_02", "hash": "D20C90106123950D", "target": "Zanieść worki nasion kwiatów Gyuf Daenowi w Pla Enni" },
+    { "gameKey": "quest/034/LucKzd002_03409#TEXT_LUCKZD002_03409_TODO_00", "hash": "978FCCD2FD44A034", "target": "Zanieś worek zarodników grzyba odrętwiającego Jul Feo w Lydha Lran" },
+    { "gameKey": "quest/034/LucKzd002_03409#TEXT_LUCKZD002_03409_TODO_01", "hash": "041B87E0BC019A4B", "target": "Zbierz sześć worków nasion kwiatów" },
+    { "gameKey": "quest/034/LucKzd002_03409#TEXT_LUCKZD002_03409_TODO_02", "hash": "D20C90106123950D", "target": "Zanieś worki nasion kwiatów Gyuf Daenowi w Pla Enni" },
     { "gameKey": "quest/034/LucKzd002_03409#TEXT_LUCKZD002_03409_GYUFDAEN_000_000", "hash": "7952164DA4C8B121", "target": "Ach, co za kłopot… Aż mnie ciarki przechodzą na samą myśl, że mam tam iść…" },
     { "gameKey": "quest/034/LucKzd002_03409#TEXT_LUCKZD002_03409_GYUFDAEN_000_001", "hash": "B4FBF967B680590E", "target": "Co mnie trapi? Mam coś kupić w Lydha Lran. Tyle że nie cierpię wybryków pixie. Głupio mi prosić tak z marszu, ale może <if(gnum4,poszłaby pani,poszedłby pan)> za mnie?" },
     { "gameKey": "quest/034/LucKzd002_03409#TEXT_LUCKZD002_03409_GYUFDAEN_000_002", "hash": "441D40E94487910D", "target": "Jeśli to nie kłopot, proszę zanieść ten worek zarodników grzyba odrętwiającego pixie imieniem Jul Feo. W zamian ma <if(gnum4,pani dostać,pan dostać)> nasiona kwiatów." },

@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/052/BanPel111_05209#TEXT_BANPEL111_05209_SEQ_00", "hash": "413D680F7E67E9F2", "target": "Yubli prosi cię o pielęgnację trzciny.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
-    { "gameKey": "quest/052/BanPel111_05209#TEXT_BANPEL111_05209_TODO_00", "hash": "1228E87B7EB46326", "target": "Porozmawiać z przewodnikiem na Złotych Polach" },
-    { "gameKey": "quest/052/BanPel111_05209#TEXT_BANPEL111_05209_TODO_01", "hash": "6CDA2C9CE4841FA7", "target": "Przerzedzić trzcinę tam, gdzie rośnie zbyt gęsto" },
-    { "gameKey": "quest/052/BanPel111_05209#TEXT_BANPEL111_05209_TODO_02", "hash": "9F2945695828A94D", "target": "Porozmawiać z Yubli" },
+    { "gameKey": "quest/052/BanPel111_05209#TEXT_BANPEL111_05209_TODO_00", "hash": "1228E87B7EB46326", "target": "Porozmawiaj z przewodnikiem na Złotych Polach" },
+    { "gameKey": "quest/052/BanPel111_05209#TEXT_BANPEL111_05209_TODO_01", "hash": "6CDA2C9CE4841FA7", "target": "Przerzedź trzcinę tam, gdzie rośnie zbyt gęsto" },
+    { "gameKey": "quest/052/BanPel111_05209#TEXT_BANPEL111_05209_TODO_02", "hash": "9F2945695828A94D", "target": "Porozmawiaj z Yubli" },
     { "gameKey": "quest/052/BanPel111_05209#TEXT_BANPEL111_05209_YUBLI_000_001", "hash": "9A93F00CCB1699D8", "target": "Niedawno podczas wycieczki po Złotych Polach kilkoro gości spytało, czy mogą popracować w polu. Pomyślałem, że moglibyśmy zorganizować osobną wycieczkę dla chętnych!" },
     { "gameKey": "quest/052/BanPel111_05209#TEXT_BANPEL111_05209_YUBLI_000_002", "hash": "8C7F6FBA00662355", "target": "Chciałbym, żeby <if(gnum4,nasza specjalna doradczyni była,nasz specjalny doradca był)> wśród pierwszych uczestników. Chętnie się dowiem, co <if(gnum4,pani,pan)> o tym myśli!" },
     { "gameKey": "quest/052/BanPel111_05209#TEXT_BANPEL111_05209_YUBLI_000_003", "hash": "3E0A9D7E1C1DCC25", "target": "„Rolnicza przygoda na Złotych Polach” cieszy się ogromnym powodzeniem. Goście mówią, że dzięki pracy na polu lepiej poznają przyrodę i rozumieją, jak żyją Hanu. O lepszym początku nawet nie śniłem." },

@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKzc006_04215#TEXT_AKTKZC006_04215_SEQ_00", "hash": "00262A54D11CC49F", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Isilswys ślęczy nad książką, ale myślami zdaje się być gdzie indziej." },
-    { "gameKey": "quest/042/AktKzc006_04215#TEXT_AKTKZC006_04215_TODO_00", "hash": "D6018E1F204E2C12", "target": "Użyć proszku nasennego na zajadłych tomach" },
-    { "gameKey": "quest/042/AktKzc006_04215#TEXT_AKTKZC006_04215_TODO_01", "hash": "9C49AA6169097634", "target": "Zwrócić spokojne księgi Isilswys" },
+    { "gameKey": "quest/042/AktKzc006_04215#TEXT_AKTKZC006_04215_TODO_00", "hash": "D6018E1F204E2C12", "target": "Użyj proszku nasennego na zajadłych tomach" },
+    { "gameKey": "quest/042/AktKzc006_04215#TEXT_AKTKZC006_04215_TODO_01", "hash": "9C49AA6169097634", "target": "Zwróć spokojne księgi Isilswys" },
     { "gameKey": "quest/042/AktKzc006_04215#TEXT_AKTKZC006_04215_ISILSWYS_000_000", "hash": "C7BFE898BCC51FDA", "target": "Ach, ostatnio widuję <if(gnum4,panią,pana)> w Noumenon. Jest <if(gnum4,pani poszukiwaczką,pan poszukiwaczem)> przygód, prawda? Właśnie miałam <if(gnum4,panią,pana)> odszukać. Mam zadanie w sam raz dla kogoś o takich umiejętnościach." },
     { "gameKey": "quest/042/AktKzc006_04215#TEXT_AKTKZC006_04215_ISILSWYS_000_001", "hash": "55806A42B28B50ED", "target": "Sprowadziliśmy niedawno kilka tomów z Great Gubal Library. Ledwie stanęły na półkach, jakiś student chwycił je bez należytych środków ostrożności." },
     { "gameKey": "quest/042/AktKzc006_04215#TEXT_AKTKZC006_04215_ISILSWYS_000_002", "hash": "A1EEC614C288251C", "target": "Uruchomił zaklęcie, które miało chyba odstraszać złodziei. Wszystkie pięć tomów czmychnęło. Tak, czmychnęło, i bogowie wiedzą, gdzie teraz są." },

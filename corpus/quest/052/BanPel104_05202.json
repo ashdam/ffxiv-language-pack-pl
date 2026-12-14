@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/052/BanPel104_05202#TEXT_BANPEL104_05202_SEQ_00", "hash": "5074765F9B40502A", "target": "Yubli chce się dowiedzieć, co Hanu naprawdę myślą o nowym przedsięwzięciu turystycznym.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
-    { "gameKey": "quest/052/BanPel104_05202#TEXT_BANPEL104_05202_TODO_00", "hash": "0A2E16D9C0AA3152", "target": "Porozmawiać z kapłanem Hanu w Kozanuakiy" },
-    { "gameKey": "quest/052/BanPel104_05202#TEXT_BANPEL104_05202_TODO_01", "hash": "0F47858250CC81CC", "target": "Porozmawiać z Yubli" },
+    { "gameKey": "quest/052/BanPel104_05202#TEXT_BANPEL104_05202_TODO_00", "hash": "0A2E16D9C0AA3152", "target": "Porozmawiaj z kapłanem Hanu w Kozanuakiy" },
+    { "gameKey": "quest/052/BanPel104_05202#TEXT_BANPEL104_05202_TODO_01", "hash": "0F47858250CC81CC", "target": "Porozmawiaj z Yubli" },
     { "gameKey": "quest/052/BanPel104_05202#TEXT_BANPEL104_05202_YUBLI_000_000", "hash": "4EC991B27E459B82", "target": "Miło patrzeć, jak dobrze nasi pracownicy sobie radzą. Zastanawiam się tylko, jak te zmiany przyjmują miejscowi." },
     { "gameKey": "quest/052/BanPel104_05202#TEXT_BANPEL104_05202_YUBLI_000_001", "hash": "BC505D03DB5C275E", "target": "W końcu przed Turalijskim Biurem Podróży nikt tu nie zajmował się turystyką. Mieszkańcy wydają się otwarci, ale pewnie niektórzy wciąż mają wątpliwości." },
     { "gameKey": "quest/052/BanPel104_05202#TEXT_BANPEL104_05202_YUBLI_000_002", "hash": "073C695D8A3B9318", "target": "Czy zechce <if(gnum4,pani,pan)> popytać w moim imieniu? W Kozanuakiy jest kapłan Hanu. Proszę z nim porozmawiać i dowiedzieć się, co myśli o naszym przedsięwzięciu." },

@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_SEQ_00", "hash": "8CCFD34D83CC4D85", "target": "Yubli chce wysłać cię po przyprawy.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
-    { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_TODO_00", "hash": "DCE3329E5B8B2880", "target": "Zebrać gałązki krzewu achiote Ihuyka w pobliżu Mostu Puyhu" },
-    { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_TODO_01", "hash": "15E96E847F63B437", "target": "Dostarczyć gałązki krzewu achiote Ihuyka Wawkesie" },
-    { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_TODO_02", "hash": "8FEEA75078CD7834", "target": "Porozmawiać z Yubli" },
+    { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_TODO_00", "hash": "DCE3329E5B8B2880", "target": "Zbierz gałązki krzewu achiote Ihuyka w pobliżu Mostu Puyhu" },
+    { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_TODO_01", "hash": "15E96E847F63B437", "target": "Dostarcz gałązki krzewu achiote Ihuyka Wawkesie" },
+    { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_TODO_02", "hash": "8FEEA75078CD7834", "target": "Porozmawiaj z Yubli" },
     { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_YUBLI_000_000", "hash": "4CF3299EC2B5472A", "target": "W jadłodajni Wawkesy zawsze pełno gości. Chwalą go, bo gotuje im tak, jak lubią. Tylko kiedy zaczyna brakować składników, nie da się dogodzić wszystkim." },
     { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_YUBLI_000_001", "hash": "A169F9375CBE1689", "target": "Właśnie zużył resztę ważnej przyprawy... Rośnie tu, w Kozama'uka, tyle że kawał stąd i mało kto ma czas po nią chodzić." },
     { "gameKey": "quest/052/BanPel127_05225#TEXT_BANPEL127_05225_YUBLI_000_002", "hash": "382EBC71321168D6", "target": "Głupio mi prosić, ale czy może <if(gnum4,pani,pan)> zebrać dla niego trochę achiote Ihuyka? W trzech gałązkach powinno być dość nasion. Proszę je potem zanieść Wawkesie!" },

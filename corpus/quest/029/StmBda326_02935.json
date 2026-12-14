@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_SEQ_00", "hash": "DBC78F0BF50F4ADD", "target": "Gosetsu dobrze wie, że każdy wojownik sam wybiera swoją drogę." },
-    { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_TODO_00", "hash": "38E070A1C2B8FA7B", "target": "Poszukać Yugiri w Paśmie Gensui" },
-    { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_TODO_01", "hash": "7BD43F44D4D0BCAD", "target": "Spotkać się z Yugiri przy Dworze Yuzuka" },
+    { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_TODO_00", "hash": "38E070A1C2B8FA7B", "target": "Poszukaj Yugiri w Paśmie Gensui" },
+    { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_TODO_01", "hash": "7BD43F44D4D0BCAD", "target": "Spotkaj się z Yugiri przy Dworze Yuzuka" },
     { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_GOSETSU_000_000", "hash": "3CEBEC53F234C8F0", "target": "Nie pójdę za nią. Sama musi rozważyć słowa naszego pana i zrozumieć, że tym sposobem niczego nie osiągnie." },
     { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_GOSETSU_000_001", "hash": "39C5E4C16656C4A9", "target": "Takie jest moje zdanie. Można mieć inne. Jeśli zechce <if(gnum4,pani,pan)> pójść za Yugiri, nie stanę na drodze." },
     { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_GOSETSU_000_002", "hash": "53FFEB431E747167", "target": "...Każdy ma tylko jedno życie. Nie warto go lekkomyślnie rzucać na szalę. Oby w porę to pojęła..." },

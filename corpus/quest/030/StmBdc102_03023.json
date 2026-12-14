@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/030/StmBdc102_03023#TEXT_STMBDC102_03023_SEQ_00", "hash": "021D794338B2601C", "target": "Alphinaud jest gotów ruszyć na poszukiwania lombardnika." },
-    { "gameKey": "quest/030/StmBdc102_03023#TEXT_STMBDC102_03023_TODO_00", "hash": "77F69B50122DE0E3", "target": "Odnaleźć właściciela Shofuku Shichiten przy Kogane Dori" },
-    { "gameKey": "quest/030/StmBdc102_03023#TEXT_STMBDC102_03023_TODO_01", "hash": "7184E2CD2F896250", "target": "Porozmawiać z Ume w Herbaciarni Umineko" },
+    { "gameKey": "quest/030/StmBdc102_03023#TEXT_STMBDC102_03023_TODO_00", "hash": "77F69B50122DE0E3", "target": "Odnajdź właściciela Shofuku Shichiten przy Kogane Dori" },
+    { "gameKey": "quest/030/StmBdc102_03023#TEXT_STMBDC102_03023_TODO_01", "hash": "7184E2CD2F896250", "target": "Porozmawiaj z Ume w Herbaciarni Umineko" },
     { "gameKey": "quest/030/StmBdc102_03023#TEXT_STMBDC102_03023_YUGIRI_100_000", "hash": "BF15F1BD9937C45F", "target": "Czy to nie dziwne prosić o pomoc kogoś, kto wydał <if(gnum4,panią,pana)> i Gosetsu Imperium? Powiedziałabym, że los z nas drwi... gdybym nie znała Hancocka." },
     { "gameKey": "quest/030/StmBdc102_03023#TEXT_STMBDC102_03023_ALPHINAUD_000_000", "hash": "0710E4B8DCA0BF84", "target": "Wszystko gotowe? Ruszajmy więc na Kogane Dori i znajdźmy właściciela Shofuku Shichiten." },
     { "gameKey": "quest/030/StmBdc102_03023#TEXT_STMBDC102_03023_ALPHINAUD_000_010", "hash": "8779FF50F37D9F4A", "target": "Wystarczy powiedzieć, że szuka się lombardu, i już otacza człowieka cały tłum lombardników. Znaleźć tego jednego może być trudniej, niż sądziłem." },

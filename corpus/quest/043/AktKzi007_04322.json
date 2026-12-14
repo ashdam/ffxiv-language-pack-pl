@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/043/AktKzi007_04322#TEXT_AKTKZI007_04322_SEQ_00", "hash": "DD4DC48575E987B7", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Cweilsaem ma prośbę." },
-    { "gameKey": "quest/043/AktKzi007_04322#TEXT_AKTKZI007_04322_TODO_00", "hash": "28FF8BAD6DEED9C9", "target": "Zanieść mały pakunek W'sondidi" },
-    { "gameKey": "quest/043/AktKzi007_04322#TEXT_AKTKZI007_04322_TODO_01", "hash": "C5323FACCCCAC7C4", "target": "Wypić złocisty syrop w pobliżu W'sondidi" },
-    { "gameKey": "quest/043/AktKzi007_04322#TEXT_AKTKZI007_04322_TODO_02", "hash": "FAAB4404F2E7A729", "target": "Porozmawiać z Cweilsaemem" },
+    { "gameKey": "quest/043/AktKzi007_04322#TEXT_AKTKZI007_04322_TODO_00", "hash": "28FF8BAD6DEED9C9", "target": "Zanieś mały pakunek W'sondidi" },
+    { "gameKey": "quest/043/AktKzi007_04322#TEXT_AKTKZI007_04322_TODO_01", "hash": "C5323FACCCCAC7C4", "target": "Wypij złocisty syrop w pobliżu W'sondidi" },
+    { "gameKey": "quest/043/AktKzi007_04322#TEXT_AKTKZI007_04322_TODO_02", "hash": "FAAB4404F2E7A729", "target": "Porozmawiaj z Cweilsaemem" },
     { "gameKey": "quest/043/AktKzi007_04322#TEXT_AKTKZI007_04322_CWEILSAEM_000_000", "hash": "A32B7FFF1F7E25C0", "target": "To <split(<string(gstr1)>, ,1)>? Właśnie miałem zanieść coś do Kuźni Kokkola, ale tam chyba chętniej zobaczą <if(gnum4,panią,pana)> niż mnie." },
     { "gameKey": "quest/043/AktKzi007_04322#TEXT_AKTKZI007_04322_CWEILSAEM_000_001", "hash": "EF7E43BB5A75C2F7", "target": "Widzę, że <if(gnum4,ma pani wielbicielkę,ma pan wielbicielkę)>. Na pewno się ucieszy, jeśli dostanie paczkę prosto z <if(gnum4,pani,pana)> rąk." },
     { "gameKey": "quest/043/AktKzi007_04322#TEXT_AKTKZI007_04322_CWEILSAEM_000_002", "hash": "FCBA240C534617B9", "target": "Dziękuję! Oto pakunek dla W'sondidi." },

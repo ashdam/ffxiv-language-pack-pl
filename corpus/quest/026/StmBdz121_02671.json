@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/026/StmBdz121_02671#TEXT_STMBDZ121_02671_SEQ_00", "hash": "844E9B3C99CD1F3D", "target": "Yamabiko z Kugane ma w sam raz taką robotę, z jaką poradzi sobie <if(gnum4,każda poszukiwaczka,każdy poszukiwacz)> przygód." },
-    { "gameKey": "quest/026/StmBdz121_02671#TEXT_STMBDZ121_02671_TODO_00", "hash": "163D89D290274CC0", "target": "Przekazać wiadomość od Yamabiko" },
-    { "gameKey": "quest/026/StmBdz121_02671#TEXT_STMBDZ121_02671_TODO_01", "hash": "34C29FCAD366E590", "target": "Porozmawiać z Yamabiko" },
+    { "gameKey": "quest/026/StmBdz121_02671#TEXT_STMBDZ121_02671_TODO_00", "hash": "163D89D290274CC0", "target": "Przekaż wiadomość od Yamabiko" },
+    { "gameKey": "quest/026/StmBdz121_02671#TEXT_STMBDZ121_02671_TODO_01", "hash": "34C29FCAD366E590", "target": "Porozmawiaj z Yamabiko" },
     { "gameKey": "quest/026/StmBdz121_02671#TEXT_STMBDZ121_02671_YAMABIKO_000_000", "hash": "FD02D991A56C692F", "target": "Witaj, <if(gnum4,siostro,bracie)>! Mam prostą robotę. Znajdziesz chwilę?" },
     { "gameKey": "quest/026/StmBdz121_02671#TEXT_STMBDZ121_02671_YAMABIKO_000_001", "hash": "FD57F408CDD63F41", "target": "Mój tragarz akurat teraz zachorował, i to nieuleczalnie. Statek zawinął do portu, ładunku po brzegi, a nosić nie ma komu. Sam bym się tym zajął, ale nie mogę stąd odejść." },
     { "gameKey": "quest/026/StmBdz121_02671#TEXT_STMBDZ121_02671_YAMABIKO_000_002", "hash": "3CF976DE6A06FA63", "target": "Klienci przywykli, że dostają towar pod drzwi. Tym razem muszę ich poprosić, żeby sami po niego przyszli. Chodzi o cztery osoby." },

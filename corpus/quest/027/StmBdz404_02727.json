@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz404_02727#TEXT_STMBDZ404_02727_SEQ_00", "hash": "E758B21478D256F6", "target": "Sentei ma dla ciebie jeszcze jedno zadanie." },
-    { "gameKey": "quest/027/StmBdz404_02727#TEXT_STMBDZ404_02727_TODO_00", "hash": "B42E5B9DE9AFC5D0", "target": "Zebrać drewno opałowe" },
-    { "gameKey": "quest/027/StmBdz404_02727#TEXT_STMBDZ404_02727_TODO_01", "hash": "AA5A5FF9A1F45C3D", "target": "Wyjąć smakowitego pstrąga z pułapki Sentei" },
-    { "gameKey": "quest/027/StmBdz404_02727#TEXT_STMBDZ404_02727_TODO_02", "hash": "74E21FF130C70FF0", "target": "Zanieść Kohagi drewno opałowe i smakowitego pstrąga" },
+    { "gameKey": "quest/027/StmBdz404_02727#TEXT_STMBDZ404_02727_TODO_00", "hash": "B42E5B9DE9AFC5D0", "target": "Zbierz drewno opałowe" },
+    { "gameKey": "quest/027/StmBdz404_02727#TEXT_STMBDZ404_02727_TODO_01", "hash": "AA5A5FF9A1F45C3D", "target": "Wyjmij smakowitego pstrąga z pułapki Sentei" },
+    { "gameKey": "quest/027/StmBdz404_02727#TEXT_STMBDZ404_02727_TODO_02", "hash": "74E21FF130C70FF0", "target": "Zanieś Kohagi drewno opałowe i smakowitego pstrąga" },
     { "gameKey": "quest/027/StmBdz404_02727#TEXT_STMBDZ404_02727_SENTEI_000_000", "hash": "5337CE1C9F702A00", "target": "Dobrze cię znów widzieć, <if(gnum4,podróżniczko,podróżniku)>. Jeśli masz ochotę, poproszę cię o jeszcze jedną przysługę." },
     { "gameKey": "quest/027/StmBdz404_02727#TEXT_STMBDZ404_02727_SENTEI_000_001", "hash": "0D31C8E0F3A140C9", "target": "Widzisz drewno za mną? Zanieś je, proszę, mojej żonie Kohagi w Namai." },
     { "gameKey": "quest/027/StmBdz404_02727#TEXT_STMBDZ404_02727_SENTEI_000_002", "hash": "33E6B27B956CA00F", "target": "Zajrzyj też do pułapki na ryby, którą zastawiłem w pobliskim strumieniu. Jeśli coś w nią wpadło, to też zanieś Kohagi." },

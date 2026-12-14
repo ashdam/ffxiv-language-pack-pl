@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/031/SubCts630_03177#TEXT_SUBCTS630_03177_SEQ_00", "hash": "0807B3CDE2478E22", "target": "Geimlona ma kolejną prośbę do <if(gnum4,niezawodnej poszukiwaczki,niezawodnego poszukiwacza)> przygód." },
-    { "gameKey": "quest/031/SubCts630_03177#TEXT_SUBCTS630_03177_TODO_00", "hash": "8362D396CF5E6816", "target": "Porozmawiać z Adkiraghiem w gospodzie Pod Ścianą" },
+    { "gameKey": "quest/031/SubCts630_03177#TEXT_SUBCTS630_03177_TODO_00", "hash": "8362D396CF5E6816", "target": "Porozmawiaj z Adkiraghiem w gospodzie Pod Ścianą" },
     { "gameKey": "quest/031/SubCts630_03177#TEXT_SUBCTS630_03177_GEIMLONA_000_000", "hash": "A3F3CEE380BD0968", "target": "O, nasza <if(gnum4,niezawodna poszukiwaczka,niezawodny poszukiwacz)> przygód!" },
     { "gameKey": "quest/031/SubCts630_03177#TEXT_SUBCTS630_03177_GEIMLONA_000_001", "hash": "491DBB7CF90F0522", "target": "Słyszałam o pomocy dla Zhloe. Chciałam za nią podziękować. Ostatnio nie mogła się <if(gnum4,pani,pana)> nachwalić. Z takim dobrym sercem może zechce mi <if(gnum4,pani,pan)> wyświadczyć jeszcze jedną przysługę…" },
     { "gameKey": "quest/031/SubCts630_03177#TEXT_SUBCTS630_03177_GEIMLONA_000_002", "hash": "B01112A2ABF05CA6", "target": "Zna <if(gnum4,pani,pan)> Adkiragha? To właściciel gospody Pod Ścianą. Nawet jeśli nie było okazji z nim rozmawiać, trudno go przeoczyć w tym jego… jedynym w swoim rodzaju stroju." },

@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/038/BanQiq127_03832#TEXT_BANQIQ127_03832_SEQ_00", "hash": "E6618CFB373E5185", "target": "Qhoterl Pasol aż się pali, żeby przekazać ci wiadomość.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
-    { "gameKey": "quest/038/BanQiq127_03832#TEXT_BANQIQ127_03832_TODO_00", "hash": "9C6DD0282AA02AD5", "target": "Porozmawiać z Uterl Matl." },
-    { "gameKey": "quest/038/BanQiq127_03832#TEXT_BANQIQ127_03832_TODO_01", "hash": "5AA4B26AAA2C543D", "target": "Udać się na Wielkim Naczyniu Ronki do Owocu Opiekuna i użyć umiejętności „Peculiar Light” we wskazanym miejscu." },
-    { "gameKey": "quest/038/BanQiq127_03832#TEXT_BANQIQ127_03832_TODO_02", "hash": "FCD8E675D632664E", "target": "Wrócić do Qhoterl Pasol z wieściami." },
+    { "gameKey": "quest/038/BanQiq127_03832#TEXT_BANQIQ127_03832_TODO_00", "hash": "9C6DD0282AA02AD5", "target": "Porozmawiaj z Uterl Matl." },
+    { "gameKey": "quest/038/BanQiq127_03832#TEXT_BANQIQ127_03832_TODO_01", "hash": "5AA4B26AAA2C543D", "target": "Udaj się na Wielkim Naczyniu Ronki do Owocu Opiekuna i użyj umiejętności „Peculiar Light” we wskazanym miejscu." },
+    { "gameKey": "quest/038/BanQiq127_03832#TEXT_BANQIQ127_03832_TODO_02", "hash": "FCD8E675D632664E", "target": "Wróć do Qhoterl Pasol z wieściami." },
     { "gameKey": "quest/038/BanQiq127_03832#TEXT_BANQIQ127_03832_QHOTERLPASOL_000_000", "hash": "E666C388EBF3DECF", "target": "Ach, w samą porę! Mało kto umie skłonić wielkiego węża do posłuszeństwa samym gwizdkiem. Uterl Matl dopiero co pytał o <if(gnum4,panią,pana)>. Prosił, by nie zwlekać z wizytą. Spieszyło mu się tak, że wybiegł, nim zdążyłam spytać, o co chodzi!" },
     { "gameKey": "quest/038/BanQiq127_03832#TEXT_BANQIQ127_03832_UTERLMATL_000_010", "hash": "6E07957A77A30DA6", "target": "Ach, <if(gnum4,szanowna pani,szanowny panie)>, dziękuję za tak szybkie przybycie. Tyle czasu spędziłem z wielkim wężem, że chyba zaczynam rozumieć, czego mu trzeba. Ostatnio zauważyłem u niego coś osobliwego." },
     { "gameKey": "quest/038/BanQiq127_03832#TEXT_BANQIQ127_03832_UTERLMATL_000_011", "hash": "523787C5DB5BAA2F", "target": "Wierci się w naczyniu, ale chyba nie tęskni za wolnością. Raczej chce wypuścić z <italic(1)>siebie<italic(0)> to tajemnicze światło, którym czasem strzela z oczu." },

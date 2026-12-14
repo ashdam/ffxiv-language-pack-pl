@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz525_02776#TEXT_STMBDZ525_02776_SEQ_00", "hash": "7B28D93F56E3A66C", "target": "Charakha patrzy na ciebie z podziwem." },
-    { "gameKey": "quest/027/StmBdz525_02776#TEXT_STMBDZ525_02776_TODO_00", "hash": "651606E613E916E6", "target": "Użyć słoja kumysu plemienia Oronir we wskazanych miejscach" },
-    { "gameKey": "quest/027/StmBdz525_02776#TEXT_STMBDZ525_02776_TODO_01", "hash": "FA00F2AE0F8026A1", "target": "Wrócić do Charakhy" },
+    { "gameKey": "quest/027/StmBdz525_02776#TEXT_STMBDZ525_02776_TODO_00", "hash": "651606E613E916E6", "target": "Użyj słoja kumysu plemienia Oronir we wskazanych miejscach" },
+    { "gameKey": "quest/027/StmBdz525_02776#TEXT_STMBDZ525_02776_TODO_01", "hash": "FA00F2AE0F8026A1", "target": "Wróć do Charakhy" },
     { "gameKey": "quest/027/StmBdz525_02776#TEXT_STMBDZ525_02776_CHARAKHA_000_000", "hash": "CE873C53DD82644D", "target": "O, poznaję cię! To ty <if(gnum4,przeszłaś,przeszedłeś)> próbę Bardam's Mettle. Trzeba mieć nie lada siłę, żeby tego dokonać." },
     { "gameKey": "quest/027/StmBdz525_02776#TEXT_STMBDZ525_02776_CHARAKHA_000_001", "hash": "9A832E74E527147B", "target": "Mało kto spoza plemienia zdobywa szacunek synów i córek Azima." },
     { "gameKey": "quest/027/StmBdz525_02776#TEXT_STMBDZ525_02776_CHARAKHA_000_002", "hash": "A5B17FA2281F3595", "target": "Uczcimy twoje zwycięstwo zgodnie ze zwyczajem Oronir. Odprawisz święty obrzęd." },

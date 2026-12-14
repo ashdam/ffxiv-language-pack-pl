@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/035/LucKzj009_03572#TEXT_LUCKZJ009_03572_SEQ_00", "hash": "7DEA52C9F56477D9", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Yalric i jego przyjaciele chyba pokłócili się na dobre." },
-    { "gameKey": "quest/035/LucKzj009_03572#TEXT_LUCKZJ009_03572_TODO_00", "hash": "B247BDA12477FBC2", "target": "Poszukać ukrytego skarbu w Lesie Zagubionego Pasterza" },
-    { "gameKey": "quest/035/LucKzj009_03572#TEXT_LUCKZJ009_03572_TODO_01", "hash": "C9749FE68E66C9B3", "target": "Zanieść skrzynię skarbów Yalricowi" },
+    { "gameKey": "quest/035/LucKzj009_03572#TEXT_LUCKZJ009_03572_TODO_00", "hash": "B247BDA12477FBC2", "target": "Poszukaj ukrytego skarbu w Lesie Zagubionego Pasterza" },
+    { "gameKey": "quest/035/LucKzj009_03572#TEXT_LUCKZJ009_03572_TODO_01", "hash": "C9749FE68E66C9B3", "target": "Zanieś skrzynię skarbów Yalricowi" },
     { "gameKey": "quest/035/LucKzj009_03572#TEXT_LUCKZJ009_03572_YALRIC_000_000", "hash": "C20842600F0D7EEA", "target": "Przecież mówię, że nic nam nie będzie! Chodźmy po skarb!" },
     { "gameKey": "quest/035/LucKzj009_03572#TEXT_LUCKZJ009_03572_VONNDEN_000_001", "hash": "0F3DD761852A136A", "target": "Zwariowałeś, Yalric? Jak mama się dowie, że poszliśmy do lasu, to nawet nie chcę myśleć, co… Hm?" },
     { "gameKey": "quest/035/LucKzj009_03572#TEXT_LUCKZJ009_03572_VAYNE_000_002", "hash": "CE4AFEE7BF0829DE", "target": "O, dzień dobry! Czegoś od nas trzeba? Chwila… Czy <if(gnum4,słyszała pani,słyszał pan)>, jak mówiliśmy o skarbie?!" },

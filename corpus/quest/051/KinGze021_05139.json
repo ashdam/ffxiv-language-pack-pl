@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/051/KinGze021_05139#TEXT_KINGZE021_05139_SEQ_00", "hash": "A9650901B05D0CF8", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Surowa kobieta z ludu Hhetsarro ma dla ciebie przesyłkę, która może kłuć w serce na więcej niż jeden sposób." },
-    { "gameKey": "quest/051/KinGze021_05139#TEXT_KINGZE021_05139_TODO_00", "hash": "CEB4769757E1A599", "target": "Zanieść wypolerowany róg pogodnej kobiecie z ludu Hhetsarro" },
-    { "gameKey": "quest/051/KinGze021_05139#TEXT_KINGZE021_05139_TODO_01", "hash": "F340E9CB9706037E", "target": "Zdobyć świeże warzywa" },
-    { "gameKey": "quest/051/KinGze021_05139#TEXT_KINGZE021_05139_TODO_02", "hash": "FF011252DB0AE42F", "target": "Zanieść świeże warzywa surowej kobiecie z ludu Hhetsarro" },
+    { "gameKey": "quest/051/KinGze021_05139#TEXT_KINGZE021_05139_TODO_00", "hash": "CEB4769757E1A599", "target": "Zanieś wypolerowany róg pogodnej kobiecie z ludu Hhetsarro" },
+    { "gameKey": "quest/051/KinGze021_05139#TEXT_KINGZE021_05139_TODO_01", "hash": "F340E9CB9706037E", "target": "Zdobądź świeże warzywa" },
+    { "gameKey": "quest/051/KinGze021_05139#TEXT_KINGZE021_05139_TODO_02", "hash": "FF011252DB0AE42F", "target": "Zanieś świeże warzywa surowej kobiecie z ludu Hhetsarro" },
     { "gameKey": "quest/051/KinGze021_05139#TEXT_KINGZE021_05139_STRICT05139_000_000", "hash": "4738369AAC1D6DC1", "target": "Witaj, <if(gnum4,podróżniczko,podróżniku)>. Jeśli wybierasz się do Hhusatahwi, mam do ciebie prośbę." },
     { "gameKey": "quest/051/KinGze021_05139#TEXT_KINGZE021_05139_STRICT05139_000_001", "hash": "39E1C296DA386C03", "target": "Zaniesiesz mojej siostrze ten wypolerowany róg?" },
     { "gameKey": "quest/051/KinGze021_05139#TEXT_KINGZE021_05139_STRICT05139_000_002", "hash": "B60E9E91B5A2C158", "target": "Pewnie zastaniesz ją przy pracy na polu za osadą. Nietrudno ją poznać─ma włosy w tym samym kolorze co ja." },

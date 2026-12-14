@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/029/BanKjn306_02984#TEXT_BANKJN306_02984_SEQ_00", "hash": "E5E1DFE010D63A85", "target": "Zukin wie, że do serc piratów Konfederacji trafia się przez żołądek.<br><br>※Poziom trudności zadania został dostosowany do twojego obecnego poziomu. Do kontynuowania zadania wymagana jest ta sama klasa lub ten sam job co w chwili jego przyjęcia." },
-    { "gameKey": "quest/029/BanKjn306_02984#TEXT_BANKJN306_02984_TODO_00", "hash": "42A6057A85E06D23", "target": "Dostarczyć marynowane wodorosty Kojin piratom Konfederacji w Koralowej Uczcie" },
-    { "gameKey": "quest/029/BanKjn306_02984#TEXT_BANKJN306_02984_TODO_01", "hash": "1D4FCF33F9248428", "target": "Zdać raport Zukinowi" },
+    { "gameKey": "quest/029/BanKjn306_02984#TEXT_BANKJN306_02984_TODO_00", "hash": "42A6057A85E06D23", "target": "Dostarcz marynowane wodorosty Kojin piratom Konfederacji w Koralowej Uczcie" },
+    { "gameKey": "quest/029/BanKjn306_02984#TEXT_BANKJN306_02984_TODO_01", "hash": "1D4FCF33F9248428", "target": "Zdaj raport Zukinowi" },
     { "gameKey": "quest/029/BanKjn306_02984#TEXT_BANKJN306_02984_ZUKIN_000_000", "hash": "0B99A3C6534752A0", "target": "Przez żołądek do serca, <split(<string(gstr1)>, ,1)>. A skoro już o tym mowa, pomożesz mi podtrzymać pewną ważną znajomość?" },
     { "gameKey": "quest/029/BanKjn306_02984#TEXT_BANKJN306_02984_ZUKIN_000_001", "hash": "8AE73C733D4DF954", "target": "Mam dwa garnki naszych najlepszych marynowanych wodorostów dla wartowników z Koralowej Uczty. Zaniesiesz im?" },
     { "gameKey": "quest/029/BanKjn306_02984#TEXT_BANKJN306_02984_RIKUFU_000_010", "hash": "710004D9EAB98787", "target": "Daleko cię poniosło, <if(gnum4,poszukiwaczko,poszukiwaczu)> przygód. Co cię tu sprowadza?" },

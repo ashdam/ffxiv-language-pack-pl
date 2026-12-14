@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_SEQ_00", "hash": "850E7B6B2663A58C", "target": "Ogodei ma do ciebie prośbę." },
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_TODO_00", "hash": "91E98DEF89C3441E", "target": "Upolować mamuty i zebrać ich skóry" },
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_TODO_01", "hash": "84693B2419106B10", "target": "Zebrać suszone liście" },
-    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_TODO_02", "hash": "1639883CEBADD64D", "target": "Zanieść skóry mamutów i suszone liście Ogodeiowi" },
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_TODO_00", "hash": "91E98DEF89C3441E", "target": "Upoluj mamuty i zbierz ich skóry" },
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_TODO_01", "hash": "84693B2419106B10", "target": "Zbierz suszone liście" },
+    { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_TODO_02", "hash": "1639883CEBADD64D", "target": "Zanieś skóry mamutów i suszone liście Ogodeiowi" },
     { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_000", "hash": "DA1EDBECDD9D8AEA", "target": "<if(gnum4,Podróżniczko,Podróżniku)>, masz chwilę? Potrzebuję pomocy." },
     { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_001", "hash": "53242BE5350A02EA", "target": "Niedługo nasza rodzina się powiększy. Chciałbym zrobić maleństwu koc, żeby nie zmarzło. Ale muszę być przy jego matce, więc za daleko stąd się nie ruszę." },
     { "gameKey": "quest/027/StmBdz524_02775#TEXT_STMBDZ524_02775_OGODEI_000_002", "hash": "2F274648F4D47A43", "target": "Pomożesz mi zebrać materiały? Na północnym wschodzie pasą się mamuty. Upoluj dla mnie trzy i przynieś ich skóry." },

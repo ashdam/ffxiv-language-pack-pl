@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKze016_04255#TEXT_AKTKZE016_04255_SEQ_00", "hash": "A7D3E20BCD4FD858", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Dziwne dźwięki w Najwspanialszej Dolinie Kresu nie dają spokoju Mopingwayowi." },
-    { "gameKey": "quest/042/AktKze016_04255#TEXT_AKTKZE016_04255_TODO_00", "hash": "1C6EE17BBDEC9F24", "target": "Sprawdzić regulatory wody" },
-    { "gameKey": "quest/042/AktKze016_04255#TEXT_AKTKZE016_04255_TODO_01", "hash": "F916191D901426B3", "target": "Zdać sprawę Mopingwayowi" },
+    { "gameKey": "quest/042/AktKze016_04255#TEXT_AKTKZE016_04255_TODO_00", "hash": "1C6EE17BBDEC9F24", "target": "Sprawdź regulatory wody" },
+    { "gameKey": "quest/042/AktKze016_04255#TEXT_AKTKZE016_04255_TODO_01", "hash": "F916191D901426B3", "target": "Zdaj sprawę Mopingwayowi" },
     { "gameKey": "quest/042/AktKze016_04255#TEXT_AKTKZE016_04255_MOPINGWAY_000_000", "hash": "9A272DFE254EE0E4", "target": "Ojej... Ojejku! To straszne, po prostu straszne!" },
     { "gameKey": "quest/042/AktKze016_04255#TEXT_AKTKZE016_04255_MOPINGWAY_000_001", "hash": "5319E09A0A9D4430", "target": "Dobrze, że <if(gnum4,pani tu jest,pan tu jest)>! Z kanału dobiega dziwny dźwięk. Coś chyba nie gra z regulatorami wody." },
     { "gameKey": "quest/042/AktKze016_04255#TEXT_AKTKZE016_04255_MOPINGWAY_000_002", "hash": "152E652E99F60119", "target": "A jeśli woda zacznie płynąć do tyłu? Albo stanie się coś gorszego! Trzeba prędko wszystko przejrzeć od góry do dołu. Bez pomocy nie zdążę... Proszę powiedzieć, że mi <if(gnum4,pani pomoże,pan pomoże)>!" },

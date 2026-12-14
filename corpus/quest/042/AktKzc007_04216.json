@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKzc007_04216#TEXT_AKTKZC007_04216_SEQ_00", "hash": "38969D935D5E752F", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Oficerka zaopatrzenia ma pełne ręce roboty. Przyda jej się pomoc." },
-    { "gameKey": "quest/042/AktKzc007_04216#TEXT_AKTKZC007_04216_TODO_00", "hash": "0E0A7CB2E1552610", "target": "Porozmawiać z oficerką zaopatrzenia i zabrać ją ze sobą" },
-    { "gameKey": "quest/042/AktKzc007_04216#TEXT_AKTKZC007_04216_TODO_01", "hash": "190A96FEF7C82BF9", "target": "Porozmawiać z oficerką zaopatrzenia we wskazanych miejscach" },
-    { "gameKey": "quest/042/AktKzc007_04216#TEXT_AKTKZC007_04216_TODO_02", "hash": "CC6CB03D99781B96", "target": "Porozmawiać z oficerką zaopatrzenia w Kryjówce Wydobywcy" },
+    { "gameKey": "quest/042/AktKzc007_04216#TEXT_AKTKZC007_04216_TODO_00", "hash": "0E0A7CB2E1552610", "target": "Porozmawiaj z oficerką zaopatrzenia i zabierz ją ze sobą" },
+    { "gameKey": "quest/042/AktKzc007_04216#TEXT_AKTKZC007_04216_TODO_01", "hash": "190A96FEF7C82BF9", "target": "Porozmawiaj z oficerką zaopatrzenia we wskazanych miejscach" },
+    { "gameKey": "quest/042/AktKzc007_04216#TEXT_AKTKZC007_04216_TODO_02", "hash": "CC6CB03D99781B96", "target": "Porozmawiaj z oficerką zaopatrzenia w Kryjówce Wydobywcy" },
     { "gameKey": "quest/042/AktKzc007_04216#TEXT_AKTKZC007_04216_BLONDESUPPLYMEMBER04216_000_000", "hash": "825A9C1E8867BD6A", "target": "Cóż za miła niespodzianka! Nie sądziłam, że będzie mi dane poznać tak <if(gnum4,sławną bohaterkę,sławnego bohatera)>, a co dopiero prosić o pomoc." },
     { "gameKey": "quest/042/AktKzc007_04216#TEXT_AKTKZC007_04216_BLONDESUPPLYMEMBER04216_000_001", "hash": "BE377BB7A8224A29", "target": "Muszę dowieźć zapasy do Kryjówki Wydobywcy. Z kimś, kto zna okolicę, miałabym większą szansę dotrzeć tam bez przeszkód." },
     { "gameKey": "quest/042/AktKzc007_04216#TEXT_AKTKZC007_04216_BLONDESUPPLYMEMBER04216_000_002", "hash": "F3FD6F05D300DEC3", "target": "Sama bym broniła zapasów, ale przeklęty ładunek zajmuje mi obie ręce! Jeśli zechce mnie <if(gnum4,pani,pan)> eskortować, dopilnuję, żeby trud się opłacił." },

@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz915_02871#TEXT_STMBDZ915_02871_SEQ_00", "hash": "BC5ED98845CA6A8D", "target": "Kakalai potrzebuje twojej pomocy w sprawie sercowej." },
-    { "gameKey": "quest/028/StmBdz915_02871#TEXT_STMBDZ915_02871_TODO_00", "hash": "F0441C2017494303", "target": "Zanieść liścik miłosny Kakalai Athali" },
-    { "gameKey": "quest/028/StmBdz915_02871#TEXT_STMBDZ915_02871_TODO_01", "hash": "05773F328739CBD3", "target": "Zanieść dowód miłości Athali Kakalai" },
+    { "gameKey": "quest/028/StmBdz915_02871#TEXT_STMBDZ915_02871_TODO_00", "hash": "F0441C2017494303", "target": "Zanieś liścik miłosny Kakalai Athali" },
+    { "gameKey": "quest/028/StmBdz915_02871#TEXT_STMBDZ915_02871_TODO_01", "hash": "05773F328739CBD3", "target": "Zanieś dowód miłości Athali Kakalai" },
     { "gameKey": "quest/028/StmBdz915_02871#TEXT_STMBDZ915_02871_KAKALAI_000_000", "hash": "E948FEE349EA375A", "target": "<if(gnum4,Poszukiwaczka,Poszukiwacz)> przygód! Dzięki bogom. Mam małą prośbę. Gdyby koledzy o niej usłyszeli, do końca życia by mi tego nie darowali." },
     { "gameKey": "quest/028/StmBdz915_02871#TEXT_STMBDZ915_02871_KAKALAI_000_001", "hash": "FAE7FF8CD3BCE8E8", "target": "Poznałem kogoś. Proszę sobie wyobrazić, że na polu bitwy! Skąd, żadna imperialna żołnierka. To cudowna bojowniczka ruchu oporu. Popytałem i zdaje się, że stacjonuje przy Ziewnięciu, na drodze do The Peaks." },
     { "gameKey": "quest/028/StmBdz915_02871#TEXT_STMBDZ915_02871_KAKALAI_000_002", "hash": "294CA623EB18CC18", "target": "W naszym fachu nie wiadomo, czy dożyje się jutra. Nie zniósłbym, gdybym ją stracił, zanim zdążę jej wyznać, co czuję." },

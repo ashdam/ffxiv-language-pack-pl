@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz826_02854#TEXT_STMBDZ826_02854_SEQ_00", "hash": "0096F359E487517D", "target": "Godafre znów chce cię prosić o przysługę." },
-    { "gameKey": "quest/028/StmBdz826_02854#TEXT_STMBDZ826_02854_TODO_00", "hash": "9DE941E8C3A0F197", "target": "Zdobyć trzy skóry jhammela" },
-    { "gameKey": "quest/028/StmBdz826_02854#TEXT_STMBDZ826_02854_TODO_01", "hash": "94DF0783A45AD419", "target": "Zanieść skóry jhammela do Godafre" },
+    { "gameKey": "quest/028/StmBdz826_02854#TEXT_STMBDZ826_02854_TODO_00", "hash": "9DE941E8C3A0F197", "target": "Zdobądź trzy skóry jhammela" },
+    { "gameKey": "quest/028/StmBdz826_02854#TEXT_STMBDZ826_02854_TODO_01", "hash": "94DF0783A45AD419", "target": "Zanieś skóry jhammela do Godafre" },
     { "gameKey": "quest/028/StmBdz826_02854#TEXT_STMBDZ826_02854_GODAFRE_000_000", "hash": "B26259FA4B4BEA99", "target": "O, ty! Wielką mi <if(gnum4,zrobiłaś,zrobiłeś)> przysługę z tym tytoniem. Mam jeszcze jedną prośbę, jeśli masz ochotę..." },
     { "gameKey": "quest/028/StmBdz826_02854#TEXT_STMBDZ826_02854_GODAFRE_000_001", "hash": "4930E6EACAF8C87E", "target": "Wiesz, co to jhammel, nie? Wielki, długoszyi. Żre liście z drzew. Rozejrzysz się, to pewnie któregoś zobaczysz." },
     { "gameKey": "quest/028/StmBdz826_02854#TEXT_STMBDZ826_02854_GODAFRE_000_002", "hash": "0E05E1B20E34CD85", "target": "Niby spokojne, ale jak taki cię kopnie, to ślesz pozdrowienia z tamtego świata. Ja w każdym razie bym tego nie przeżył." },

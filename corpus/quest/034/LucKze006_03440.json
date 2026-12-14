@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/034/LucKze006_03440#TEXT_LUCKZE006_03440_SEQ_00", "hash": "2CE512FD8B5C71F3", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Harvene nie w smak kolejna wyprawa do lasu." },
-    { "gameKey": "quest/034/LucKze006_03440#TEXT_LUCKZE006_03440_TODO_00", "hash": "65EF7678356A1D04", "target": "Zebrać łuszczącą się korę" },
-    { "gameKey": "quest/034/LucKze006_03440#TEXT_LUCKZE006_03440_TODO_01", "hash": "FB0F06F277C76F91", "target": "Zanieść łuszczącą się korę do Harvene" },
+    { "gameKey": "quest/034/LucKze006_03440#TEXT_LUCKZE006_03440_TODO_00", "hash": "65EF7678356A1D04", "target": "Zbierz łuszczącą się korę" },
+    { "gameKey": "quest/034/LucKze006_03440#TEXT_LUCKZE006_03440_TODO_01", "hash": "FB0F06F277C76F91", "target": "Zanieś łuszczącą się korę do Harvene" },
     { "gameKey": "quest/034/LucKze006_03440#TEXT_LUCKZE006_03440_HARVENE_000_001", "hash": "01FA756DA9AD82F1", "target": "Ach, to <if(gnum4,pani gości,pan gości)> u mistrzyni Matoi, prawda? Może w czymś mi <if(gnum4,pani pomoże,pan pomoże)>?" },
     { "gameKey": "quest/034/LucKze006_03440#TEXT_LUCKZE006_03440_HARVENE_000_002", "hash": "339014FA32332CB4", "target": "Na zachód stąd, pośrodku Jeziora Tusi Mek'ta, rośnie drzewo, którego konary oplatają olbrzymi kryształ. Nazywamy go Owocem Opiekuna. Ponoć był tam, zanim jeszcze powstało imperium Ronki." },
     { "gameKey": "quest/034/LucKze006_03440#TEXT_LUCKZE006_03440_HARVENE_000_003", "hash": "7650D50DA7656996", "target": "Przydałaby mi się kora z tego drzewa. Czy mogę prosić, żeby mi jej trochę przynieść?" },

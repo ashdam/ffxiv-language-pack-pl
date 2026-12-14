@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/041/AktKyr104_04173#TEXT_AKTKYR104_04173_SEQ_00", "hash": "FE5DB4F1C6C94A54", "target": "Krzepko wyglądający żołnierz Promienistego Zastępu chce ci opowiedzieć o nowym poligonie." },
-    { "gameKey": "quest/041/AktKyr104_04173#TEXT_AKTKYR104_04173_TODO_00", "hash": "45C3EB45A346D718", "target": "Porozmawiać z bystrookim żołnierzem Promienistego Zastępu w Palaka's Stand" },
+    { "gameKey": "quest/041/AktKyr104_04173#TEXT_AKTKYR104_04173_TODO_00", "hash": "45C3EB45A346D718", "target": "Porozmawiaj z bystrookim żołnierzem Promienistego Zastępu w Palaka's Stand" },
     { "gameKey": "quest/041/AktKyr104_04173#TEXT_AKTKYR104_04173_STARWARRIORA04171_000_000", "hash": "084A93000271B9E0", "target": "Witaj, <if(gnum4,poszukiwaczko,poszukiwaczu)> przygód! Miałem szczerą nadzieję, że jeszcze zawitasz do naszego pięknego miasta." },
     { "gameKey": "quest/041/AktKyr104_04173#TEXT_AKTKYR104_04173_STARWARRIORA04171_000_001", "hash": "8FA9EA08A7BCDBCB", "target": "W końcu gdyby nie ty i Dziedzice, nie stałbym tu dzisiaj! Chciałbym się odwdzięczyć i pokazać ci coś przydatnego." },
     { "gameKey": "quest/041/AktKyr104_04173#TEXT_AKTKYR104_04173_STARWARRIORA04171_000_002", "hash": "0FB695E5B5135670", "target": "Po szczegóły odeślę cię do mojego bystrookiego towarzysza w Palaka's Stand. Niech cię bogowie prowadzą!" },

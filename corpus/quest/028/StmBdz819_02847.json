@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz819_02847#TEXT_STMBDZ819_02847_SEQ_00", "hash": "9C1E72C40731D8C6", "target": "Guntmarowi przydałoby się coś na pobudzenie." },
-    { "gameKey": "quest/028/StmBdz819_02847#TEXT_STMBDZ819_02847_TODO_00", "hash": "CDEC9FEE58526B16", "target": "Zdobyć róg muud suud, pokonując bestię Muud Suud" },
-    { "gameKey": "quest/028/StmBdz819_02847#TEXT_STMBDZ819_02847_TODO_01", "hash": "8CA07A16C3040303", "target": "Zanieść róg muud suud Guntmarowi" },
+    { "gameKey": "quest/028/StmBdz819_02847#TEXT_STMBDZ819_02847_TODO_00", "hash": "CDEC9FEE58526B16", "target": "Zdobądź róg muud suud, pokonując bestię Muud Suud" },
+    { "gameKey": "quest/028/StmBdz819_02847#TEXT_STMBDZ819_02847_TODO_01", "hash": "8CA07A16C3040303", "target": "Zanieś róg muud suud Guntmarowi" },
     { "gameKey": "quest/028/StmBdz819_02847#TEXT_STMBDZ819_02847_GUNTMAR_000_000", "hash": "035A997D1128F488", "target": "O, to ty! Pamiętam, jak <if(gnum4,przyniosłaś,przyniosłeś)> mi zapasy. Znów przydałaby mi się twoja pomoc." },
     { "gameKey": "quest/028/StmBdz819_02847#TEXT_STMBDZ819_02847_GUNTMAR_000_001", "hash": "48AD002D00D56B80", "target": "Samotna warta to cięższa robota, niż się zdaje. Ostatnio nie mogę się skupić i przysypiam, kiedy najmniej się tego spodziewam." },
     { "gameKey": "quest/028/StmBdz819_02847#TEXT_STMBDZ819_02847_GUNTMAR_000_002", "hash": "96F92BF5EFB5C238", "target": "Przyniesiesz mi róg muud suud? Znajdziesz te bestie na zachód od Goodblade. Jeden róg wystarczy." },

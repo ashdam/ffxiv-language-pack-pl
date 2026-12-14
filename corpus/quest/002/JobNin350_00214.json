@@ -5,7 +5,7 @@
     { "gameKey": "quest/002/JobNin350_00214#TEXT_JOBNIN350_00214_SEQ_00", "hash": "309F45F943710D36", "target": "Tsubame wydaje się bardzo zadowolona z twoich postępów." },
     { "gameKey": "quest/002/JobNin350_00214#TEXT_JOBNIN350_00214_SEQ_01", "hash": "7C71C822D54C6033", "target": "Tsubame zachwyca się, jak łatwo przychodzi ci nauka ninjutsu. Kto wie, może któregoś dnia jej dorównasz? Pora na kolejną lekcję. Wejdź do magazynu i porozmawiaj z Oborem." },
     { "gameKey": "quest/002/JobNin350_00214#TEXT_JOBNIN350_00214_SEQ_02", "hash": "8F8266D56F9ADCA4", "target": "Oboro z dumą pokazuje ci, że sam też opanował trudną technikę: zwyczajny eorzejski ukłon. Wreszcie uczy cię drugiej mudry, zwanej po domańsku <italic(1)>Chi<italic(0)>. Gest pozwala czerpać moc z ziemi. Porozmawiaj z Oborem, by się dowiedzieć, jak używać go w walce." },
-    { "gameKey": "quest/002/JobNin350_00214#TEXT_JOBNIN350_00214_TODO_00", "hash": "D707429195CF2B18", "target": "Porozmawiać z Oborem" },
+    { "gameKey": "quest/002/JobNin350_00214#TEXT_JOBNIN350_00214_TODO_00", "hash": "D707429195CF2B18", "target": "Porozmawiaj z Oborem" },
     { "gameKey": "quest/002/JobNin350_00214#TEXT_JOBNIN350_00214_TSUBAME_000_000", "hash": "F45B03EB8AA26F25", "target": "<split(<string(gstr1)>, ,1)>! Nawet nie usłyszałam kroków. Coraz ciszej <if(gnum4,pani się skrada,pan się skrada)>, jak przystało na shinobi." },
     { "gameKey": "quest/002/JobNin350_00214#TEXT_JOBNIN350_00214_TSUBAME_000_001", "hash": "9A751355264B6F0E", "target": "Mistrz Oboro już czeka. Proszę wejść." },
     { "gameKey": "quest/002/JobNin350_00214#TEXT_JOBNIN350_00214_OBORO_000_005", "hash": "7D63ACAF30EDFD97", "target": "Dłoń przed siebie, skłon w pasie... Tylko zachowaj spokój..." },

@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/051/KinGze011_05129#TEXT_KINGZE011_05129_SEQ_00", "hash": "D8434F054F037171", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Młody mężczyzna rozgląda się ukradkiem. Chyba zbiera się na odwagę, żeby o coś poprosić." },
-    { "gameKey": "quest/051/KinGze011_05129#TEXT_KINGZE011_05129_TODO_00", "hash": "A62CB1CC31CBFDA4", "target": "Porozmawiać z Wawkepe" },
-    { "gameKey": "quest/051/KinGze011_05129#TEXT_KINGZE011_05129_TODO_01", "hash": "E4E54DCEFACA3D79", "target": "Zanieść porcję pemmikanu Tezenye" },
+    { "gameKey": "quest/051/KinGze011_05129#TEXT_KINGZE011_05129_TODO_00", "hash": "A62CB1CC31CBFDA4", "target": "Porozmawiaj z Wawkepe" },
+    { "gameKey": "quest/051/KinGze011_05129#TEXT_KINGZE011_05129_TODO_01", "hash": "E4E54DCEFACA3D79", "target": "Zanieś porcję pemmikanu Tezenye" },
     { "gameKey": "quest/051/KinGze011_05129#TEXT_KINGZE011_05129_TEZENYE_000_000", "hash": "94F5A5307659257A", "target": "Przepraszam, że zaczepiam. Czy będzie <if(gnum4,pani,pan)> niedługo przejeżdżać przez Luwateninyawawsa?" },
     { "gameKey": "quest/051/KinGze011_05129#TEXT_KINGZE011_05129_TEZENYE_000_001", "hash": "4D7BEEF33A47D0CF", "target": "Mieszka tam mój tata. Od dawna chcę go odwiedzić, tylko tej pracy mam tyle─może trochę <italic(1)>za bardzo<italic(0)> się w nią wciągnąłem... Czy może mu <if(gnum4,pani,pan)> przekazać ode mnie, że mam się dobrze i pilnie pracuję? I że ma dać znać, jeśli czegoś mu trzeba." },
     { "gameKey": "quest/051/KinGze011_05129#TEXT_KINGZE011_05129_TEZENYE_000_002", "hash": "9CC237286BB76E2E", "target": "Nazywa się Wawkepe. Pracuje tam, gdzie są piece do wypalania. Głupio mi prosić, ale będę naprawdę wdzięczny!" },
