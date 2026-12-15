@@ -8,8 +8,8 @@
     { "gameKey": "quest/015/BanIxa602_01521#TEXT_BANIXA602_01521_SEQ_03", "hash": "D85A12509257B078", "target": "Otrzymujesz materiały na części zbiornika zapasowego. Pokaż je Norbettaux w Camp Dragonhead i poproś o dostęp do warsztatu." },
     { "gameKey": "quest/015/BanIxa602_01521#TEXT_BANIXA602_01521_SEQ_04", "hash": "9447AFB6E171660E", "target": "Norbettaux przygotowuje warsztat. Z otrzymanych materiałów wykonaj dwie części zbiornika zapasowego na ceruleum wysokiej jakości i zanieś gotowe części Jezulowi Ahuatanowi do Ehcatl.<br><br>※Jeśli efekt <colortype(500)><edgecolortype(501)>Dostęp do warsztatu: specjalizacja II<edgecolortype(0)><colortype(0)> wygaśnie lub synteza się nie powiedzie, porozmawiaj ponownie z Norbettaux, aby spróbować jeszcze raz." },
     { "gameKey": "quest/015/BanIxa602_01521#TEXT_BANIXA602_01521_SEQ_05", "hash": "CEE50CBE979855A9", "target": "Jezul jest wręcz przesadnie zachwycony. A przecież zbieranie drewna i obróbka materiałów wymagały głównie cierpliwości. Widocznie umiejętność doprowadzania do końca nawet najbardziej żmudnych zadań to pewien talent. Warto go cenić." },
-    { "gameKey": "quest/015/BanIxa602_01521#TEXT_BANIXA602_01521_TODO_00", "hash": "7935953A745C3F69", "target": "Jako Botanist zbierz gałęzie rubinowego świerku w pobliżu Camp Dragonhead" },
-    { "gameKey": "quest/015/BanIxa602_01521#TEXT_BANIXA602_01521_TODO_01", "hash": "363EF7DEB8C0F7CA", "target": "Jako Botanist zbierz kłody rubinowego świerku w pobliżu Camp Dragonhead" },
+    { "gameKey": "quest/015/BanIxa602_01521#TEXT_BANIXA602_01521_TODO_00", "hash": "7935953A745C3F69", "target": "Jako botanik zbierz gałęzie rubinowego świerku w pobliżu Camp Dragonhead" },
+    { "gameKey": "quest/015/BanIxa602_01521#TEXT_BANIXA602_01521_TODO_01", "hash": "363EF7DEB8C0F7CA", "target": "Jako botanik zbierz kłody rubinowego świerku w pobliżu Camp Dragonhead" },
     { "gameKey": "quest/015/BanIxa602_01521#TEXT_BANIXA602_01521_TODO_02", "hash": "AA7EB007049949ED", "target": "Dostarcz drewno rubinowego świerku ponuremu markietanowi w Camp Dragonhead" },
     { "gameKey": "quest/015/BanIxa602_01521#TEXT_BANIXA602_01521_TODO_03", "hash": "6AFA05E52D83A014", "target": "Pokaż Norbettaux w Camp Dragonhead materiały na części zbiornika zapasowego" },
     { "gameKey": "quest/015/BanIxa602_01521#TEXT_BANIXA602_01521_TODO_04", "hash": "0CC487539E5D96E3", "target": "<if([lnum1<lnum2],Wykonaj części zbiornika zapasowego <sheet(Addon,9,0)>,Dostarcz Jezulowi Ahuatanowi części zbiornika zapasowego <sheet(Addon,9,0)>)>" },
@@ -31,6 +31,6 @@
     { "gameKey": "quest/015/BanIxa602_01521#TEXT_BANIXA602_01521_JEZULAHUATAN_000_131", "hash": "FB281AE154E60E92", "target": "Pii, pii, szybko i porządnie! Wódz Totoloc nazwałby cię <italic(1)>chwytnym szponem<italic(0)>. Nie trzeba cię poganiać ani sprawdzać. Kra! Mam szczęście, że dla nas pracujesz." },
     { "gameKey": "quest/015/BanIxa602_01521#TEXT_BANIXA602_01521_POPMESSAGE_000_200", "hash": "108E557B32FA9898", "target": "Możesz teraz korzystać z warsztatu rzemieślniczego." },
     { "gameKey": "quest/015/BanIxa602_01521#TEXT_BANIXA602_01521_SYSTEM_200_200", "hash": "9A8F39612396E181", "target": "Przedmioty zwykłej jakości wykonane w ramach tego zadania nie mają zastosowania i nie można ich sprzedać. Zaleca się je wyrzucić." },
-    { "gameKey": "quest/015/BanIxa602_01521#TEXT_BANIXA602_01521_SYSTEM_000_900", "hash": "1CE12B443FE38BED", "target": "Aby ukończyć to zadanie, musisz zmienić klasę na Botanist, wyposażając się w siekierkę w głównej ręce." }
+    { "gameKey": "quest/015/BanIxa602_01521#TEXT_BANIXA602_01521_SYSTEM_000_900", "hash": "1CE12B443FE38BED", "target": "Aby ukończyć to zadanie, musisz zmienić klasę na botanik, wyposażając się w siekierkę w głównej ręce." }
   ]
 }

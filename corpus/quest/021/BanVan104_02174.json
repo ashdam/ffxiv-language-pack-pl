@@ -14,7 +14,7 @@
     { "gameKey": "quest/021/BanVan104_02174#TEXT_BANVAN104_02174_GUARDVANU02174_000_010", "hash": "67DE42378A94E1EC", "target": "(-Wojownik Vundu-)Stój! Istota z dołu kradnie nasze zapasy!" },
     { "gameKey": "quest/021/BanVan104_02174#TEXT_BANVAN104_02174_GUARDVANU02174_000_011", "hash": "94A4F539CD1A2208", "target": "(-Wojownik Vundu-)Kradną żywność Vundu! Łapać <if(gnum4,złodziejkę,złodzieja)>!" },
     { "gameKey": "quest/021/BanVan104_02174#TEXT_BANVAN104_02174_MUNAVANU_000_020", "hash": "0CAE05B09BE033BF", "target": "I jak? Masz garnki Vundu?" },
-    { "gameKey": "quest/021/BanVan104_02174#TEXT_BANVAN104_02174_MUNAVANU_000_021", "hash": "3E518C5B3AF6CD2D", "target": "Dziękuję, <split(<string(gstr1)>, ,1)>! <if(gnum4,Przemknęłaś,Przemknąłeś)> przez obóz cicho jak wieczorny wiatr. Zobaczmy, czym opycha się wódz Vundu…" },
+    { "gameKey": "quest/021/BanVan104_02174#TEXT_BANVAN104_02174_MUNAVANU_000_021", "hash": "3E518C5B3AF6CD2D", "target": "Dziękuję, <split(<string(gstr1)>, ,1)>! <if(gnum4,Przemknęłaś,Przemknąłeś)> przez obóz cicho jak wieczorny wiatr. Zobaczmy, czym opycha się wódz Vundu..." },
     { "gameKey": "quest/021/BanVan104_02174#TEXT_BANVAN104_02174_MUNAVANU_000_022", "hash": "A2757084905F04A9", "target": "Ho, ho! Suszone pijawki! Wyglądają tak apetycznie jak robaki wyciągnięte z mokrej ziemi zaraz po ulewie." },
     { "gameKey": "quest/021/BanVan104_02174#TEXT_BANVAN104_02174_MUNAVANU_000_023", "hash": "969AD171259C44DE", "target": "Dziś Vundu twierdzą, że te ziemie należą do nich. A przecież ukradli je Gundu! Skoro nie mamy gdzie polować, odbierzemy to, co nam się należy. Choćby siłą. Muna Vanu się obawia, że jeszcze poprosimy cię o pomoc, <split(<string(gstr1)>, ,1)>." }
   ]

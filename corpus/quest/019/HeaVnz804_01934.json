@@ -3,16 +3,16 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_SEQ_00", "hash": "E6DD06648EDA49AB", "target": "Feltsmox wpatruje się w rzekę z wyraźną złością." },
-    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_SEQ_01", "hash": "36BC5B39BFDA4E9D", "target": "Feltsmox wciąż nie może nic złowić. Oczy gnu, które ci się udało zdobyć, powinny wabić ryby z odległości wielu malmów. Wygląda jednak na to, że znad brzegu płoszą je ważki. Zabij pięć, żeby ryby poczuły się na tyle bezpiecznie, by wrócić." },
-    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_SEQ_02", "hash": "300429FEF5B8C82C", "target": "Zabijasz kilka ważek. Wreszcie nie słychać ciągłego brzęczenia skrzydeł. Może ryby wrócą, żeby odpocząć od hałasu w innych częściach rzeki. Wróć do Feltsmox i daj jej znać, że na łowisku znowu powinny brać." },
-    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_SEQ_03", "hash": "E259CC35E39EAB0C", "target": "Feltsmox docenia pomoc, ale choć ważek już nie ma, nadal nie bierze ani jedna ryba. Nie poddaje się jednak. Postanawia spróbować zupełnie innego sposobu." },
-    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_TODO_00", "hash": "3BE045DFEA138BDF", "target": "Zabij pięć ważek (Damselfly)." },
+    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_SEQ_01", "hash": "36BC5B39BFDA4E9D", "target": "Feltsmox wciąż nie może nic złowić. Oczy gnu, które ci się udało zdobyć, powinny wabić ryby z odległości wielu malmów. Wygląda jednak na to, że znad brzegu płoszą je łątki. Zabij pięć, żeby ryby poczuły się na tyle bezpiecznie, by wrócić." },
+    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_SEQ_02", "hash": "300429FEF5B8C82C", "target": "Zabijasz kilka łątek. Wreszcie nie słychać ciągłego brzęczenia skrzydeł. Może ryby wrócą, żeby odpocząć od hałasu w innych częściach rzeki. Wróć do Feltsmox i daj jej znać, że na łowisku znowu powinny brać." },
+    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_SEQ_03", "hash": "E259CC35E39EAB0C", "target": "Feltsmox docenia pomoc, ale choć łątek już nie ma, nadal nie bierze ani jedna ryba. Nie poddaje się jednak. Postanawia spróbować zupełnie innego sposobu." },
+    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_TODO_00", "hash": "3BE045DFEA138BDF", "target": "Zabij pięć łątek." },
     { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_TODO_01", "hash": "DEC43F22DE11A256", "target": "Zdaj sprawę Feltsmox." },
     { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_FELTSMOX_000_000", "hash": "9B93A9693236D74B", "target": "Pszsz... Szkoo...<br>Feltsmox dalej nic nie łowi! Przynęta dobra. Coś chyba płoszy ryby." },
-    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_FELTSMOX_000_001", "hash": "6DB9B45ACBFC5012", "target": "Ważki! To ich skrzydłobrzęczenie płoszy ryby!" },
-    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_FELTSMOX_000_002", "hash": "C5E8B29B5CBBA69E", "target": "<if(gnum4,Wierzchniaczko,Wierzchniaku)>, pozbądź się tych hałaśliwych bestii! Zabij pięć ważek, żeby Feltsmox mogła spokojnie łowić!" },
-    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_FELTSMOX_000_010", "hash": "B6E13B9203D14B71", "target": "Feltsmox wciąż nic nie łowi! Ważki płoszą ryby. Zabij pięć, proszę." },
-    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_FELTSMOX_000_020", "hash": "29B7F826F9B657A0", "target": "Pszsz... Szkoo...<br>Już po ważkach? Dzięki. Ale Feltsmox dalej nic nie łowi!" },
+    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_FELTSMOX_000_001", "hash": "6DB9B45ACBFC5012", "target": "Łątki! To ich skrzydłobrzęczenie płoszy ryby!" },
+    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_FELTSMOX_000_002", "hash": "C5E8B29B5CBBA69E", "target": "<if(gnum4,Wierzchniaczko,Wierzchniaku)>, pozbądź się tych hałaśliwych bestii! Zabij pięć łątek, żeby Feltsmox mogła spokojnie łowić!" },
+    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_FELTSMOX_000_010", "hash": "B6E13B9203D14B71", "target": "Feltsmox wciąż nic nie łowi! Łątki płoszą ryby. Zabij pięć, proszę." },
+    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_FELTSMOX_000_020", "hash": "29B7F826F9B657A0", "target": "Pszsz... Szkoo...<br>Już po łątkach? Dzięki. Ale Feltsmox dalej nic nie łowi!" },
     { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_FELTSMOX_000_021", "hash": "C5B14EEE89C5DA55", "target": "Może przynęta zła? A może rybomiejscem trzeba się zająć? Feltsmox musi przemyśleć ryboplan..." }
   ]
 }

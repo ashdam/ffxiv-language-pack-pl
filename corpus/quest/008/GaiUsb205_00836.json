@@ -4,9 +4,9 @@
   "entries": [
     { "gameKey": "quest/008/GaiUsb205_00836#TEXT_GAIUSB205_00836_SEQ_00", "hash": "2890E94E45194672", "target": "P'ebaloh dba o swoją godność, choć tym razem przypadło jej zajęcie mało zaszczytne." },
     { "gameKey": "quest/008/GaiUsb205_00836#TEXT_GAIUSB205_00836_SEQ_01", "hash": "73CC26059C3F3296", "target": "Pan Gegeruju ubzdurał sobie, że pobliskie bawoły wywołały ostatnie wstrząsy. P'ebaloh próbowała wybić mu to z głowy, ale on uparł się, że trzeba pozbyć się bestii. Żeby dał jej już spokój, prosi cię o zabicie sześciu z nich." },
-    { "gameKey": "quest/008/GaiUsb205_00836#TEXT_GAIUSB205_00836_SEQ_02", "hash": "5414A6A7A04027FF", "target": "Zabijasz sześć wielkich bawołów pod byle pretekstem. Wróć do P'ebaloh i opowiedz jej o tej rzezi." },
+    { "gameKey": "quest/008/GaiUsb205_00836#TEXT_GAIUSB205_00836_SEQ_02", "hash": "5414A6A7A04027FF", "target": "Zabijasz sześć dużych bawołów pod byle pretekstem. Wróć do P'ebaloh i opowiedz jej o tej rzezi." },
     { "gameKey": "quest/008/GaiUsb205_00836#TEXT_GAIUSB205_00836_SEQ_03", "hash": "BA24B6CD1DA83135", "target": "P'ebaloh dziękuje, że <if(gnum4,spełniłaś,spełniłeś)> zachciankę jej pana. Podejrzewa, że Gegeruju dobrze wie, kto naprawdę wywołuje wstrząsy: bożek Tytan." },
-    { "gameKey": "quest/008/GaiUsb205_00836#TEXT_GAIUSB205_00836_TODO_00", "hash": "653B6FDE5FA02952", "target": "Zabij wielkie bawoły (large buffalo)" },
+    { "gameKey": "quest/008/GaiUsb205_00836#TEXT_GAIUSB205_00836_TODO_00", "hash": "653B6FDE5FA02952", "target": "Zabij duże bawoły" },
     { "gameKey": "quest/008/GaiUsb205_00836#TEXT_GAIUSB205_00836_TODO_01", "hash": "64A8B36B790200FB", "target": "Zdaj relację P'ebaloh" },
     { "gameKey": "quest/008/GaiUsb205_00836#TEXT_GAIUSB205_00836_PEBALOH_000_000", "hash": "CE63712ABDC29DF3", "target": "Pan Gegeruju oczywiście nie ma sobie równych w interesach i doskonale zna się na tym, co wykwintne. W innych sprawach bywa jednak nieco naiwny." },
     { "gameKey": "quest/008/GaiUsb205_00836#TEXT_GAIUSB205_00836_PEBALOH_000_001", "hash": "D3641314E5D42005", "target": "Weźmy choćby ostatnie trzęsienia ziemi. Uparł się, że to wina bawołów, które kręcą się w okolicy. <italic(1)>Poniekąd<italic(0)> rozumiem jego wzburzenie. Po wstrząsach bestie poturbowały miejscowe dzieci. Ale naprawdę, bez przesady." },

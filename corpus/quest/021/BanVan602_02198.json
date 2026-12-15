@@ -17,7 +17,7 @@
     { "gameKey": "quest/021/BanVan602_02198#TEXT_BANVAN602_02198_02198_LINUVANU_000_022", "hash": "7B1B5813BBF2AA47", "target": "Znajdź tancerzy Vundu i pokaż im, jak Gundu wykonują <colortype(500)><edgecolortype(501)>Taniec słońca<edgecolortype(0)><colortype(0)>. Niech zrozumieją, że głupotą byłoby nam grozić." },
     { "gameKey": "quest/021/BanVan602_02198#TEXT_BANVAN602_02198_02198_LINUVANU_000_030", "hash": "D5F1566627ABD858", "target": "Idź do wioski Vundu! Pokaż im <colortype(500)><edgecolortype(501)>Taniec słońca<edgecolortype(0)><colortype(0)> z całą mocą. Niech kulą się jak świeżo wyklute pisklęta na zimnie!" },
     { "gameKey": "quest/021/BanVan602_02198#TEXT_BANVAN602_02198_02198_VUNDU02198_000_040", "hash": "4A6A6652E9BEDD7C", "target": "Ziemia Vundu! Precz! Taka istota z dołu nie jest godna stanąć przed mistrzem tańca słońca!" },
-    { "gameKey": "quest/021/BanVan602_02198#TEXT_BANVAN602_02198_02198_VUNDU02198_000_041", "hash": "B6F37BA8A20028E7", "target": "C-co?! <if(gnum4,Opanowałaś,Opanowałeś)> taniec słońca?! Wzrok masz ostrzejszy niż szpony anzu, a samą postawą przytłaczasz jak wichura…" },
+    { "gameKey": "quest/021/BanVan602_02198#TEXT_BANVAN602_02198_02198_VUNDU02198_000_041", "hash": "B6F37BA8A20028E7", "target": "C-co?! <if(gnum4,Opanowałaś,Opanowałeś)> taniec słońca?! Wzrok masz ostrzejszy niż szpony anzu, a samą postawą przytłaczasz jak wichura..." },
     { "gameKey": "quest/021/BanVan602_02198#TEXT_BANVAN602_02198_02198_VUNDU02198_000_042", "hash": "A4E9169E7E6C81A4", "target": "Dłużej tego nie zniosę!" },
     { "gameKey": "quest/021/BanVan602_02198#TEXT_BANVAN602_02198_02198_VUNDU02198_000_043", "hash": "4F12D172F4206172", "target": "Hm! Czego szukasz w Ok' Vundu, istoto z dołu? Nawet tańca słońca nie znasz. Lepiej zmykaj, póki możesz." },
     { "gameKey": "quest/021/BanVan602_02198#TEXT_BANVAN602_02198_02198_VUNDU02198_000_044", "hash": "10F83EF70C41A535", "target": "A-ale istota z dołu nie może tak doskonale tańczyć! To niemożliwe!" },
@@ -27,6 +27,6 @@
     { "gameKey": "quest/021/BanVan602_02198#TEXT_BANVAN602_02198_02198_VUNDU02198_000_051", "hash": "7AF820EA745F8281", "target": "Nie zniosę tego! Aż się we mnie gotuje! Czekaj, istoto z dołu! Wrócę z najgroźniejszą bronią, jaką mam, i cię zniszczę!" },
     { "gameKey": "quest/021/BanVan602_02198#TEXT_BANVAN602_02198_02198_LINUVANU_000_060", "hash": "B32DE20C24ADADA3", "target": "Wieści niosą się szybciej niż stado spłoszonych dhalmeli, <split(<string(gstr1)>, ,1)>! Linu Vanu już słyszał, jak <if(gnum4,przegoniłaś,przegoniłeś)> Vundu na cztery wiatry!" },
     { "gameKey": "quest/021/BanVan602_02198#TEXT_BANVAN602_02198_02198_LINUVANU_000_061", "hash": "680983C1A1D44C2D", "target": "Istota z dołu ma taką siłę, że Vundu nie zdążyli nam porządnie zagrozić." },
-    { "gameKey": "quest/021/BanVan602_02198#TEXT_BANVAN602_02198_02198_LINUVANU_000_062", "hash": "5FBD343FD2D2DC1A", "target": "Dziękuję w imieniu swoim i wszystkich Gundu, <split(<string(gstr1)>, ,1)>. Linu Vanu nie wie, czy sam oparłby się twojemu tańcowi słońca…" }
+    { "gameKey": "quest/021/BanVan602_02198#TEXT_BANVAN602_02198_02198_LINUVANU_000_062", "hash": "5FBD343FD2D2DC1A", "target": "Dziękuję w imieniu swoim i wszystkich Gundu, <split(<string(gstr1)>, ,1)>. Linu Vanu nie wie, czy sam oparłby się twojemu tańcowi słońca..." }
   ]
 }

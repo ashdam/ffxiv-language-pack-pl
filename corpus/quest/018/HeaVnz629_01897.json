@@ -9,7 +9,7 @@
     { "gameKey": "quest/018/HeaVnz629_01897#TEXT_HEAVNZ629_01897_TODO_00", "hash": "2797043B785D7DA3", "target": "Zabij lodowe zoblyny (Ice Zoblyn) i zabierz ich pancerze." },
     { "gameKey": "quest/018/HeaVnz629_01897#TEXT_HEAVNZ629_01897_TODO_01", "hash": "7F6D297880ABEDC3", "target": "Zanieś pancerze Pierriquetowi." },
     { "gameKey": "quest/018/HeaVnz629_01897#TEXT_HEAVNZ629_01897_PIERRIQUET_000_000", "hash": "A20DC8E7A1E6380A", "target": "<if([gnum11<12],<if([gnum11<4],Dobry wieczór,Dzień dobry)>,<if([gnum11<17],Dzień dobry,Dobry wieczór)>)>, <if(gnum4,łaskawa pani,łaskawy panie)>. Mogę prosić o małą przysługę?" },
-    { "gameKey": "quest/018/HeaVnz629_01897#TEXT_HEAVNZ629_01897_PIERRIQUET_000_001", "hash": "7333D71E9586311E", "target": "Przydałoby mi się parę pancerzy zoblynów. Kręcą się tu takie lodowe. Trzeba mi przynajmniej trzech pancerzy. Byłbym za nie wdzięczny." },
+    { "gameKey": "quest/018/HeaVnz629_01897#TEXT_HEAVNZ629_01897_PIERRIQUET_000_001", "hash": "7333D71E9586311E", "target": "Przydałoby mi się parę pancerzy lodowych zoblynów. Kręcą się tu w pobliżu. Trzeba mi przynajmniej trzech pancerzy. Byłbym za nie wdzięczny." },
     { "gameKey": "quest/018/HeaVnz629_01897#TEXT_HEAVNZ629_01897_PIERRIQUET_000_010", "hash": "6FB5E38E169E2E40", "target": "Wystarczą trzy pancerze, <if(gnum4,łaskawa pani,łaskawy panie)>. Oczywiście jeśli czas pozwoli." },
     { "gameKey": "quest/018/HeaVnz629_01897#TEXT_HEAVNZ629_01897_PIERRIQUET_000_020", "hash": "A0B74E950D732EEC", "target": "Udało się <if(gnum4,pani,panu)> zdobyć pancerze zoblynów?" },
     { "gameKey": "quest/018/HeaVnz629_01897#TEXT_HEAVNZ629_01897_PIERRIQUET_000_021", "hash": "3268A8862FFD3166", "target": "O, pancerze pierwsza klasa! Pięknie dziękuję." },

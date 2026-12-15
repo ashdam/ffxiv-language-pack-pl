@@ -3,10 +3,10 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/007/GaiUsa807_00791#TEXT_GAIUSA807_00791_SEQ_00", "hash": "6E63603F1DE9A95A", "target": "Oriane prosi o pomoc w zdobyciu czegoś, co trudno dostać." },
-    { "gameKey": "quest/007/GaiUsa807_00791#TEXT_GAIUSA807_00791_SEQ_01", "hash": "DB923874A0A964AB", "target": "Ze spękanej ziemi wyłoniły się golemy z pumeksu i opanowały okolicę. Oriane chce wiedzieć, skąd się wzięły. Osłab jednego z nich i użyj naczynia pieczętującego, żeby zdobyć jego żywy kamień duszy." },
+    { "gameKey": "quest/007/GaiUsa807_00791#TEXT_GAIUSA807_00791_SEQ_01", "hash": "DB923874A0A964AB", "target": "Ze spękanej ziemi wyłoniły się pumeksowe golemy i opanowały okolicę. Oriane chce wiedzieć, skąd się wzięły. Osłab jednego z nich i użyj naczynia pieczętującego, żeby zdobyć jego żywy kamień duszy." },
     { "gameKey": "quest/007/GaiUsa807_00791#TEXT_GAIUSA807_00791_SEQ_02", "hash": "9BE4035FC6F85441", "target": "Masz żywy kamień duszy golema z pumeksu. Zanieś go badaczce Yhom Epocan. Znajdziesz ją w gospodzie The Bobbing Cork w osadzie Fallgourd Float. Może ustali, skąd się biorą golemy." },
     { "gameKey": "quest/007/GaiUsa807_00791#TEXT_GAIUSA807_00791_SEQ_03", "hash": "FE0845277257E315", "target": "Yhom Epocan cieszy się, że kamień duszy jest w doskonałym stanie. Od razu zabiera się do badań." },
-    { "gameKey": "quest/007/GaiUsa807_00791#TEXT_GAIUSA807_00791_TODO_00", "hash": "A63CAB61C876A220", "target": "Użyj naczynia pieczętującego na osłabionym golemie z pumeksu (pumice golem)" },
+    { "gameKey": "quest/007/GaiUsa807_00791#TEXT_GAIUSA807_00791_TODO_00", "hash": "A63CAB61C876A220", "target": "Użyj naczynia pieczętującego na osłabionym pumeksowym golemie" },
     { "gameKey": "quest/007/GaiUsa807_00791#TEXT_GAIUSA807_00791_TODO_01", "hash": "0A65E301D42C3A52", "target": "Dostarcz żywy kamień duszy Yhom Epocan" },
     { "gameKey": "quest/007/GaiUsa807_00791#TEXT_GAIUSA807_00791_ORIANE_000_000", "hash": "D7424F04EA8A45A2", "target": "Wiem już, że mogę na <if(gnum4,pani,panu)> polegać. Mam zadanie trochę trudniejsze od rozprawy ze ślimakami." },
     { "gameKey": "quest/007/GaiUsa807_00791#TEXT_GAIUSA807_00791_ORIANE_000_001", "hash": "460EF4151DAA4A28", "target": "Może <if(gnum4,spotkała już pani,spotkał już pan)> w okolicy dziwne istoty z żywego kamienia. Zaczęły wychodzić ze spękanej ziemi po Katastrofie i od tamtej pory jest ich coraz więcej." },
@@ -14,7 +14,7 @@
     { "gameKey": "quest/007/GaiUsa807_00791#TEXT_GAIUSA807_00791_ORIANE_000_003", "hash": "C48AA4587E775D8A", "target": "W gospodzie The Bobbing Cork w osadzie Fallgourd Float często bywa pewna badaczka, Yhom Epocan. Może ona nam wyjaśni, co się tu dzieje." },
     { "gameKey": "quest/007/GaiUsa807_00791#TEXT_GAIUSA807_00791_ORIANE_000_004", "hash": "F45901F549EA594D", "target": "Proszę wziąć naczynie pieczętujące i zdobyć żywy kamień duszy jednego z golemów. Najpierw trzeba go osłabić. Proszę zanieść kamień Yhom Epocan i zapytać, czy potrafi ustalić pochodzenie golemów." },
     { "gameKey": "quest/007/GaiUsa807_00791#TEXT_GAIUSA807_00791_YHOMEPOCAN_000_020", "hash": "BF52EA2B2FD830F6", "target": "Yhom Epocan? To ja! Tak mi się przynajmniej wydaje! Ach, eee... w czym mogę pomóc?" },
-    { "gameKey": "quest/007/GaiUsa807_00791#TEXT_GAIUSA807_00791_YHOMEPOCAN_000_025", "hash": "E619F6B30710DFEF", "target": "Polemy z gumeksu? Obawiam się, że nie znam. Ale <italic(1)>golemy z pumeksu<italic(0)>... O nich Oriane opowiedziała mi wszystko. Zobaczmy, co tu mamy..." },
+    { "gameKey": "quest/007/GaiUsa807_00791#TEXT_GAIUSA807_00791_YHOMEPOCAN_000_025", "hash": "E619F6B30710DFEF", "target": "Polemy z gumeksu? Obawiam się, że nie znam. Ale <italic(1)>pumeksowe golemy<italic(0)>... O nich Oriane opowiedziała mi wszystko. Zobaczmy, co tu mamy..." },
     { "gameKey": "quest/007/GaiUsa807_00791#TEXT_GAIUSA807_00791_YHOMEPOCAN_000_026", "hash": "28C4784B1B40438A", "target": "Och, aż pulsuje energią! To naprawdę żywy okaz! Muszę się od razu zabrać do badania. Gdzie ja położyłam okulary?" }
   ]
 }

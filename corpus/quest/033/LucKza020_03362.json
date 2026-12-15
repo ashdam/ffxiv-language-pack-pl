@@ -3,18 +3,18 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_SEQ_00", "hash": "339B02A0B09ECB0D", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Bhil Bil wypatruje kogoś, kto nie zwęszy podstępu i pomoże mu szybko zarobić parę gil." },
-    { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_TODO_00", "hash": "623707EEDFF10CA8", "target": "Rozejrzyj się we wskazanym miejscu i pokonaj potwory o nazwie fruiting gigantender, by zdobyć ich miąższ" },
+    { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_TODO_00", "hash": "623707EEDFF10CA8", "target": "Rozejrzyj się we wskazanym miejscu i pokonaj owocujące gigantendery, by zdobyć ich miąższ" },
     { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_TODO_01", "hash": "6445DBB44B2F1A32", "target": "Zanieś Bhil Bilowi kawałek miąższu stworzenia fruiting gigantender" },
     { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_BHILBIL_000_001", "hash": "104A1E0195C20BAA", "target": "<if(gnum4,Grzesznico,Grzeszniku)>! Tutaj! Widzisz czasem w okolicy te potwory, fruiting gigantender, tak?" },
-    { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_BHILBIL_000_002", "hash": "A29B6BBE110F6161", "target": "Wściekłe z nich bestie, oj tak. My, Mordowie, trzymamy się z daleka, ale ktoś taki jak ty… O, mam pomysł." },
+    { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_BHILBIL_000_002", "hash": "A29B6BBE110F6161", "target": "Wściekłe z nich bestie, oj tak. My, Mordowie, trzymamy się z daleka, ale ktoś taki jak ty... O, mam pomysł." },
     { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_BHILBIL_000_003", "hash": "A20BEA57AEC7E40B", "target": "Silne z ciebie stworzenie, tak! Mam prośbę. Przynieś mi kawałki ich miąższu. Duże kawałki!" },
     { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_BHILBIL_000_004", "hash": "75608185B1876A5D", "target": "Pójdziesz na wschód i je znajdziesz. Albo one znajdą ciebie! Przynieś mi miąższ, będzie nagroda. No, szybko!" },
     { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_BHILBIL_000_010", "hash": "510298DDDA42531C", "target": "Jeszcze tu jesteś? A czemu? Już ci się odechciało, tak?" },
     { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_BHILBIL_000_020", "hash": "06D00F699CED7EF9", "target": "Masz? Pokaż, pokaż!" },
-    { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_BHILBIL_000_021", "hash": "523EB45D2AA4901A", "target": "Ładnie ci poszło. Bardzo ładnie…" },
-    { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_BHILBIL_000_022", "hash": "2B7E89DDF0BBCAD2", "target": "He, he… Mordowie tego nie jedzą, nie. Ale można za to dostać ładną sumkę, tak." },
+    { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_BHILBIL_000_021", "hash": "523EB45D2AA4901A", "target": "Ładnie ci poszło. Bardzo ładnie..." },
+    { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_BHILBIL_000_022", "hash": "2B7E89DDF0BBCAD2", "target": "He, he... Mordowie tego nie jedzą, nie. Ale można za to dostać ładną sumkę, tak." },
     { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_BHILBIL_000_023", "hash": "0500DE02948BC94E", "target": "Grzesznicy tacy jak ty lubią miąższ z małych. Z dużych już nie tak bardzo." },
-    { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_BHILBIL_000_024", "hash": "7FD08D393F812C4F", "target": "Małe dobrze się sprzedają, to prawda, ale trudno je złapać, trudno zabić. Chociaż dla ciebie to chyba żadna sztuka…" },
+    { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_BHILBIL_000_024", "hash": "7FD08D393F812C4F", "target": "Małe dobrze się sprzedają, to prawda, ale trudno je złapać, trudno zabić. Chociaż dla ciebie to chyba żadna sztuka..." },
     { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_BHILBIL_000_025", "hash": "FBDB587BC1F00C89", "target": "Masz, tobie się te błyskotki przydadzą." }
   ]
 }

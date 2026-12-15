@@ -7,11 +7,11 @@
     { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_TODO_01", "hash": "B48B2F54D6CBE064", "target": "Dostarcz woreczek z tajemniczym suszem gościowi z miasta Limsa Lominsa" },
     { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_TODO_02", "hash": "CC253ED226052DAF", "target": "Zanieś Maru znajomo wyglądającą drewnianą skrzynię" },
     { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_MARU_000_001", "hash": "70E36EF0630EDD06", "target": "Zaraz, <split(<string(gstr1)>, ,1)>, ty jesteś z Eorzei, prawda?" },
-    { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_MARU_000_002", "hash": "5469A2A3987ACBED", "target": "Umówiliśmy się na wymianę z eorzejskim handlarzem, tylko wiesz… Nie chcę, żeby wynikły z tego jakieś kłopoty. Możesz załatwić to w moim imieniu?" },
+    { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_MARU_000_002", "hash": "5469A2A3987ACBED", "target": "Umówiliśmy się na wymianę z eorzejskim handlarzem, tylko wiesz... Nie chcę, żeby wynikły z tego jakieś kłopoty. Możesz załatwić to w moim imieniu?" },
     { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_MARU_000_003", "hash": "4F6B9B25E0FCA271", "target": "Najpierw odbierz towar od rybaka Khangi z Akyaali. Daj mu tę sakiewkę, będzie wiedział, o co chodzi." },
     { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_MARU_000_004", "hash": "44DDD5CDCD35DD28", "target": "To, co dostaniesz w zamian, zanieś handlarzowi przy nabrzeżu w Yedlihmad. Potem wróć do mnie z tym, co u niego zamówiłem. Proste, nie?" },
     { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_KHANGA_000_010", "hash": "AD3B2C43A4227ECC", "target": "Hm? Co cię tu sprowadza?" },
-    { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_KHANGA_000_011", "hash": "4068F22CFDC20B9F", "target": "A, w sprawie tej „przysługi” dla Maru… Widzę, że zapłata się zgadza." },
+    { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_KHANGA_000_011", "hash": "4068F22CFDC20B9F", "target": "A, w sprawie tej „przysługi” dla Maru... Widzę, że zapłata się zgadza." },
     { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_KHANGA_000_012", "hash": "77CA7ED518EC3113", "target": "Maru chciał, żeby ten woreczek trafił do przybysza z Limsy Lominsy. Mogę na ciebie liczyć?" },
     { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_KHANGA_000_013", "hash": "C024E2771585A6FA", "target": "A ta dostawa? Jeszcze ktoś na nią czeka." },
     { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_LIMSAMARINER04552_000_020", "hash": "13BF6A6B98D357E8", "target": "Witaj! Przysyła <if(gnum4,panią,pana)> mistrz Maru?" },
@@ -19,8 +19,8 @@
     { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_LIMSAMARINER04552_000_022", "hash": "C25B936940AA0692", "target": "To? Najlepszy susz po tej stronie morza Bounty! Wychodzi z niego wyśmienity wywar. I cenę można dostać wyśmienitą! Limsa Lominsa słynie przecież z kuchni. Tamtejsi kucharze biorą tylko to, co najlepsze." },
     { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_LIMSAMARINER04552_000_023", "hash": "1FE642794C29F0DA", "target": "<if(gnum4,Interesy z panią,Interesy z panem)> to czysta przyjemność! W skrzyni jest towar dla mistrza Maru. Proszę go ode mnie pozdrowić, dobrze?" },
     { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_MARU_000_030", "hash": "E6CCF44924BB8B83", "target": "Wymiana poszła dobrze?" },
-    { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_MARU_000_031", "hash": "448FB51332935833", "target": "Świetnie! Wiedziałem, że <if(gnum4,jesteś do tego stworzona,jesteś do tego stworzony)>. Gdyby któryś z nas do niego podreptał, kapitan pewnie wziąłby nogi za pas, z rybami czy bez…" },
+    { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_MARU_000_031", "hash": "448FB51332935833", "target": "Świetnie! Wiedziałem, że <if(gnum4,jesteś do tego stworzona,jesteś do tego stworzony)>. Gdyby któryś z nas do niego podreptał, kapitan pewnie wziąłby nogi za pas, z rybami czy bez..." },
     { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_MARU_000_032", "hash": "049CC19732AF11D7", "target": "A to? Prototyp nowego koła. Pewna ceniona firma z Limsy projektuje dla nas ulepszenia do wozów." },
-    { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_MARU_000_033", "hash": "2FCA100A4CB1AEC9", "target": "Skoro jeździmy już po całej wyspie, wozy muszą sobie radzić na każdej drodze. Nie mogę się doczekać, aż wypróbuję to koło…" }
+    { "gameKey": "quest/045/BanArk102_04552#TEXT_BANARK102_04552_MARU_000_033", "hash": "2FCA100A4CB1AEC9", "target": "Skoro jeździmy już po całej wyspie, wozy muszą sobie radzić na każdej drodze. Nie mogę się doczekać, aż wypróbuję to koło..." }
   ]
 }

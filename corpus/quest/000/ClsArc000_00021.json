@@ -6,7 +6,7 @@
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SEQ_01", "hash": "347DB6C8839B1CC2", "target": "Athelyna odsyła cię do Luciane, mistrzyni Gildii Łuczników. Znajdziesz ją w sali na tyłach budynku." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SEQ_02", "hash": "0F9B786D86326655", "target": "Żeby dostać się do Gildii Łuczników, trzeba wykazać się w terenie. Wyjdź za miasto i zabij po trzy wiewiórki, biedronki i funguary." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SEQ_03", "hash": "35BB78E4DD8A04AF", "target": "Wszystkie wyznaczone stworzenia padły. Wróć do Luciane w Gildii Łuczników i zdaj jej relację." },
-    { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SEQ_04", "hash": "BEF8A43FD0A67E65", "target": "Po udanej próbie Luciane przyjmuje cię do Gildii Łuczników. Na początek radzi skupić się na technice i wypuszczać strzałę za strzałą, aż ten ruch wejdzie ci w krew.<br><br>※ Kolejna misja klasy Archer będzie dostępna u Luciane po osiągnięciu poz. 5." },
+    { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SEQ_04", "hash": "BEF8A43FD0A67E65", "target": "Po udanej próbie Luciane przyjmuje cię do Gildii Łuczników. Na początek radzi skupić się na technice i wypuszczać strzałę za strzałą, aż ten ruch wejdzie ci w krew.<br><br>※ Kolejna misja klasy łucznika będzie dostępna u Luciane po osiągnięciu poz. 5." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_TODO_00", "hash": "05F590FE1E273780", "target": "Porozmawiaj z Luciane, mistrzynią Gildii Łuczników" },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_TODO_01", "hash": "44C62AEF84D5463D", "target": "Zabij susły" },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_TODO_02", "hash": "79DD75FBCB0485F0", "target": "Zabij małe biedronki" },
@@ -45,6 +45,6 @@
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_44", "hash": "BD0D6CE014BE4D21", "target": "Dlatego daję <if(gnum4,pani,panu)> dziennik łowiecki. Są w nim nazwy stworzeń w sam raz do ćwiczeń. Warto do niego zajrzeć, gdy zabraknie pomysłów na dalszą naukę." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_45", "hash": "D17E772E3AB83CA9", "target": "Na początek proszę ćwiczyć technikę. Wypuszczać strzałę za strzałą, pilnować postawy, aż ten ruch wejdzie w krew." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_46", "hash": "34D930E3650C44B2", "target": "Proszę wrócić, kiedy naciąganie cięciwy stanie się równie naturalne jak oddech, a świat, na który patrzy się wzdłuż strzały, nabierze ostrości. Powodzenia w nauce." },
-    { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SYSTEM_000_50", "hash": "AC0E177636B34927", "target": "Kolejna misja klasy Archer będzie dostępna u Luciane po osiągnięciu poz. 5." }
+    { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SYSTEM_000_50", "hash": "AC0E177636B34927", "target": "Kolejna misja klasy łucznika będzie dostępna u Luciane po osiągnięciu poz. 5." }
   ]
 }

@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_SEQ_00", "hash": "6E2A3DA5777FF94B", "target": "Samotna dziewczyna potrzebuje kogoś odważnego do pomocy." },
-    { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_TODO_00", "hash": "78D0F62C12AFEBBA", "target": "Rozejrzyj się we wskazanym miejscu i zdobądź róg gazeli, pokonując Stray Gazelle" },
+    { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_TODO_00", "hash": "78D0F62C12AFEBBA", "target": "Rozejrzyj się we wskazanym miejscu i zdobądź róg gazeli, pokonując zabłąkaną gazelę" },
     { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_TODO_01", "hash": "22FEF698719B45FA", "target": "Zanieś róg gazeli samotnej dziewczynie" },
     { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_FLOWERVENDOR02832_000_000", "hash": "B88146CA686353B2", "target": "Po stroju widzę, że chyba szuka <if(gnum4,pani,pan)> przygód. Jeśli ma <if(gnum4,pani,pan)> chwilę, przydałaby mi się pomoc." },
     { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_FLOWERVENDOR02832_000_001", "hash": "52D35A10E7D81272", "target": "Chcę zrobić przyjaciółce talizman. Potrzebuję do tego rogu gazeli, a w Ala Ghiri trudno taki dostać. Sama jej przecież nie upoluję. Ale dla <if(gnum4,pani,pana)> to pewnie drobiazg." },

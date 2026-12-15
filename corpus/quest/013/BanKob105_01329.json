@@ -3,10 +3,10 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/013/BanKob105_01329#TEXT_BANKOB105_01329_SEQ_00", "hash": "C03091C4724ADBCD", "target": "789th Order Dustman Bo Zu szuka kogoś, kto rozbroi problem narastający w wybuchowym tempie." },
-    { "gameKey": "quest/013/BanKob105_01329#TEXT_BANKOB105_01329_SEQ_01", "hash": "0728E817C80BD91E", "target": "Ba Go poświęca tyle uwagi swoim młodszym, śliczniejszym stworzeniom, że trzy starsze bomby uciekły z warsztatu i sieją spustoszenie nad Żelaznym Jeziorem. Pokonaj zazdrosne stworzenia breeding bomb i zanieś ich rdzenie Bo Zu." },
+    { "gameKey": "quest/013/BanKob105_01329#TEXT_BANKOB105_01329_SEQ_01", "hash": "0728E817C80BD91E", "target": "Ba Go poświęca tyle uwagi swoim młodszym, śliczniejszym stworzeniom, że trzy zazdrosne bomby rozpłodowe uciekły z warsztatu i sieją spustoszenie nad Żelaznym Jeziorem. Pokonaj je i zanieś ich rdzenie Bo Zu." },
     { "gameKey": "quest/013/BanKob105_01329#TEXT_BANKOB105_01329_SEQ_02", "hash": "7A9EFA2213B98AFD", "target": "Udało ci się zażegnać niebezpieczeństwo i zdobyć trzy rdzenie bomb. Wróć do Wyrobiska 789. Brygady i przekaż je Bo Zu." },
     { "gameKey": "quest/013/BanKob105_01329#TEXT_BANKOB105_01329_SEQ_03", "hash": "A00C4639BCBE9969", "target": "Bo Zu dziękuje ci za pomoc. Chciał oddać rdzenie Ba Go, ale się rozmyślił. Jeszcze bardziej rozbudziłby zazdrość jego wybuchowych ślicznotek..." },
-    { "gameKey": "quest/013/BanKob105_01329#TEXT_BANKOB105_01329_TODO_00", "hash": "791CE77850F7BB7B", "target": "Pokonaj stworzenia breeding bomb i zdobądź rdzenie bomb" },
+    { "gameKey": "quest/013/BanKob105_01329#TEXT_BANKOB105_01329_TODO_00", "hash": "791CE77850F7BB7B", "target": "Pokonaj bomby rozpłodowe i zdobądź rdzenie bomb" },
     { "gameKey": "quest/013/BanKob105_01329#TEXT_BANKOB105_01329_TODO_01", "hash": "CF90AC4718EF6934", "target": "Dostarcz rdzenie bomb do 789th Order Dustman Bo Zu" },
     { "gameKey": "quest/013/BanKob105_01329#TEXT_BANKOB105_01329_BOZU_000_000", "hash": "B05D9C6320944857", "target": "Zaraz hukną! Pękną, wybuchną, hukną! Kto? Trzy ślicznotki Ba Go! Tak, tak, właśnie one!" },
     { "gameKey": "quest/013/BanKob105_01329#TEXT_BANKOB105_01329_BOZU_000_001", "hash": "78771E6BA6B4DDAF", "target": "I to nie byle jakie ślicznotki. Nie, nie. Matki wszystkich ślicznotek, pierwsze bomby Ba Go. Teraz całymi dniami zajmuje się nowymi, a mamusiom się to nie podoba. Nie, nie, ani trochę." },
@@ -15,7 +15,7 @@
     { "gameKey": "quest/013/BanKob105_01329#TEXT_BANKOB105_01329_BOZU_100_020", "hash": "9BD10F53567D16F5", "target": "Masz rdzenie? Tak, tak, masz je?" },
     { "gameKey": "quest/013/BanKob105_01329#TEXT_BANKOB105_01329_BOZU_000_020", "hash": "7858257B0E26C0D9", "target": "Dziękuję, wielkie dzięki, dziękuję. Ostatnio, jak ślicznotki Ba Go uciekły, biedny Bo Zu o mało nie stracił nosa. Tak, tak, prawie mu go spaliły!" },
     { "gameKey": "quest/013/BanKob105_01329#TEXT_BANKOB105_01329_BOZU_000_021", "hash": "E3C50CEE8D9C09C9", "target": "Zdaniem Bo Zu Ba Go ma więcej ślicznotek, niż jest w stanie upilnować. Może lepiej, żeby rdzenie zostały tutaj. Tak, tak, u Bo Zu będzie im cicho i bezpiecznie..." },
-    { "gameKey": "quest/013/BanKob105_01329#TEXT_BANKOB105_01329_POPMESSAGE_000_000", "hash": "ECD4DCC4276454E0", "target": "Stworzenie breeding bomb aż dymi z zazdrości!" },
+    { "gameKey": "quest/013/BanKob105_01329#TEXT_BANKOB105_01329_POPMESSAGE_000_000", "hash": "ECD4DCC4276454E0", "target": "Bomba rozpłodowa aż dymi z zazdrości!" },
     { "gameKey": "quest/013/BanKob105_01329#TEXT_BANKOB105_01329_BALLOON_000_030", "hash": "81D8A4AE05EC030F", "target": "\\<sapie> \\<dyszy>" },
     { "gameKey": "quest/013/BanKob105_01329#TEXT_BANKOB105_01329_BALLOON_000_031", "hash": "8D9C731177F6689D", "target": "Hurrrgh!" }
   ]

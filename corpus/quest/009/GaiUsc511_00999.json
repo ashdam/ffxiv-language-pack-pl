@@ -12,6 +12,6 @@
     { "gameKey": "quest/009/GaiUsc511_00999#TEXT_GAIUSC511_00999_AGANBOLD_000_001", "hash": "FEE74B37BABE33C3", "target": "Ty też nie masz? Tu każdy poszukiwacz przygód powinien mieć je pod ręką. Okład z korzenia końskiego ogona zapobiega ropieniu ran. A ty wyglądasz, <if(gnum4,jakbyś nieraz wracała z ranami,jakbyś nieraz wracał z ranami)>." },
     { "gameKey": "quest/009/GaiUsc511_00999#TEXT_GAIUSC511_00999_AGANBOLD_000_002", "hash": "431B5D040FA2F032", "target": "Skoro żadnego nie mamy, może skoczysz po trochę? Osiem korzeni powinno wystarczyć." },
     { "gameKey": "quest/009/GaiUsc511_00999#TEXT_GAIUSC511_00999_AGANBOLD_000_020", "hash": "8737D15BB650280E", "target": "O, jesteś, <if(gnum4,siostro,bracie)>! Masz korzenie?" },
-    { "gameKey": "quest/009/GaiUsc511_00999#TEXT_GAIUSC511_00999_AGANBOLD_000_030", "hash": "824F6F1BFC148C54", "target": "Jeden, dwa... siedem, osiem. Teraz trzeba je przyrządzić, a skoro <if(gnum4,oboje,obaj)> ich potrzebujemy… Co, na pewno nie chcesz? Jak ci rana zacznie ropieć, wspomnisz moje słowa. No, jak wolisz. Zatrzymam wszystkie. Dzięki!" }
+    { "gameKey": "quest/009/GaiUsc511_00999#TEXT_GAIUSC511_00999_AGANBOLD_000_030", "hash": "824F6F1BFC148C54", "target": "Jeden, dwa... siedem, osiem. Teraz trzeba je przyrządzić, a skoro <if(gnum4,oboje,obaj)> ich potrzebujemy... Co, na pewno nie chcesz? Jak ci rana zacznie ropieć, wspomnisz moje słowa. No, jak wolisz. Zatrzymam wszystkie. Dzięki!" }
   ]
 }

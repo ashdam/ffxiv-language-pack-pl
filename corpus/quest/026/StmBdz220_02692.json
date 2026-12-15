@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/026/StmBdz220_02692#TEXT_STMBDZ220_02692_SEQ_00", "hash": "2CED4BB4D626E2F0", "target": "Kaioke wygląda na bardzo zajętego." },
-    { "gameKey": "quest/026/StmBdz220_02692#TEXT_STMBDZ220_02692_TODO_00", "hash": "9D0A5CF8251F6B14", "target": "Rozłóż gnijącą rybę we wskazanych miejscach i zdobądź odnóża zwabionych olbrzymich koralowych skorupiaków („giant coralshell”)" },
+    { "gameKey": "quest/026/StmBdz220_02692#TEXT_STMBDZ220_02692_TODO_00", "hash": "9D0A5CF8251F6B14", "target": "Rozłóż gnijącą rybę we wskazanych miejscach i zdobądź odnóża zwabionych olbrzymich koralowych skorupiaków" },
     { "gameKey": "quest/026/StmBdz220_02692#TEXT_STMBDZ220_02692_TODO_01", "hash": "ECE00FB4C723A3D5", "target": "Zanieś Kaioke odnóża olbrzymich koralowych skorupiaków" },
     { "gameKey": "quest/026/StmBdz220_02692#TEXT_STMBDZ220_02692_KAIOKE_000_000", "hash": "65FF0AC37959ECF0", "target": "<if(gnum4,Proszę pani,Proszę pana)>! Z powierzchni <if(gnum4,pani przybyła,pan przybył)>, prawda? Nie wypada prosić gościa o przysługę, ale nie mam już do kogo się zwróóócić." },
     { "gameKey": "quest/026/StmBdz220_02692#TEXT_STMBDZ220_02692_KAIOKE_000_001", "hash": "12DE6BABDBE37735", "target": "Parę razy w roku urządzamy ucztę dla całej wioski. Każdy przynosi coś, co mu najlepiej wychodzi. Tym razem to ja urządzam ucztę. Tyle przy niej roboty, że nie mam kiedy zdobyć składników na własną potrawę!" },

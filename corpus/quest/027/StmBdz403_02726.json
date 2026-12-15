@@ -3,10 +3,10 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz403_02726#TEXT_STMBDZ403_02726_SEQ_00", "hash": "0233F117C6028195", "target": "Sentei potrzebuje pomocy przy polowaniu na drapieżnika." },
-    { "gameKey": "quest/027/StmBdz403_02726#TEXT_STMBDZ403_02726_TODO_00", "hash": "84BCB4EA7B2F698C", "target": "Rozstaw żelazne sidła we wskazanych miejscach" },
+    { "gameKey": "quest/027/StmBdz403_02726#TEXT_STMBDZ403_02726_TODO_00", "hash": "84BCB4EA7B2F698C", "target": "Rozstaw żelazne potrzaski we wskazanych miejscach" },
     { "gameKey": "quest/027/StmBdz403_02726#TEXT_STMBDZ403_02726_TODO_01", "hash": "8EC965858BC005B8", "target": "Złóż raport Sentei" },
     { "gameKey": "quest/027/StmBdz403_02726#TEXT_STMBDZ403_02726_SENTEI_000_000", "hash": "DC21CB44757C1A1B", "target": "Hej, <if(gnum4,podróżniczko,podróżniku)>! Masz chwilę? Przyda mi się pomoc." },
-    { "gameKey": "quest/027/StmBdz403_02726#TEXT_STMBDZ403_02726_SENTEI_000_001", "hash": "F4478136A2C37644", "target": "Ostatnio grzebałem w swoich rzeczach i znalazłem te żelazne sidła." },
+    { "gameKey": "quest/027/StmBdz403_02726#TEXT_STMBDZ403_02726_SENTEI_000_001", "hash": "F4478136A2C37644", "target": "Ostatnio grzebałem w swoich rzeczach i znalazłem te żelazne potrzaski." },
     { "gameKey": "quest/027/StmBdz403_02726#TEXT_STMBDZ403_02726_SENTEI_000_002", "hash": "53A016537A8A663D", "target": "Chętnie poszedłbym z nimi na polowanie, ale jeszcze mi się stara rana odezwie. Rozstawisz je za mnie?" },
     { "gameKey": "quest/027/StmBdz403_02726#TEXT_STMBDZ403_02726_SENTEI_000_003", "hash": "2E65A26860FA5F64", "target": "Zaznaczyłem na mapie, gdzie je rozstawić. Tylko uważaj, żeby cię w nogę nie capnęły!" },
     { "gameKey": "quest/027/StmBdz403_02726#TEXT_STMBDZ403_02726_SENTEI_000_004", "hash": "7B3BCDF759EED996", "target": "Na mapie masz zaznaczone, gdzie ustawić sidła. Tylko uważaj na nogi!" },

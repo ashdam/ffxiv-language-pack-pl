@@ -3,13 +3,13 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/013/BanKob206_01340#TEXT_BANKOB206_01340_SEQ_00", "hash": "6F8C4725A7211BB0", "target": "Bo Gu nie może usiedzieć z irytacji. Znasz ten widok aż za dobrze. Jeszcze chwila i poprosi cię o wyjątkowo małostkową przysługę." },
-    { "gameKey": "quest/013/BanKob206_01340#TEXT_BANKOB206_01340_SEQ_01", "hash": "9FE4C82F0A69FA70", "target": "Stworzenia cobalt golem stoją między Bo Gu a zapasami, które, jego zdaniem, należą się właśnie jemu. Zostawmy na boku tę osobliwą logikę. Porozmawiaj z alchemikiem Ga Zi, który nieraz pomagał w większych i mniejszych przekrętach przeciwko własnej brygadzie." },
+    { "gameKey": "quest/013/BanKob206_01340#TEXT_BANKOB206_01340_SEQ_01", "hash": "9FE4C82F0A69FA70", "target": "Kobaltowe golemy stoją między Bo Gu a zapasami, które, jego zdaniem, należą się właśnie jemu. Zostawmy na boku tę osobliwą logikę. Porozmawiaj z alchemikiem Ga Zi, który nieraz pomagał w większych i mniejszych przekrętach przeciwko własnej brygadzie." },
     { "gameKey": "quest/013/BanKob206_01340#TEXT_BANKOB206_01340_SEQ_02", "hash": "443FDF4245EBCC5E", "target": "Ga Zi bez ogródek wskazuje słaby punkt w planie Bo Gu. Żeby zniszczyć kamień kontroli, najpierw trzeba go osłabić. Pokonaj cztery golemy w pobliżu kamienia w warsztacie." },
     { "gameKey": "quest/013/BanKob206_01340#TEXT_BANKOB206_01340_SEQ_03", "hash": "92E9851AF6987BF8", "target": "Ga Zi trafił z porównaniem do zaciśniętej pięści. Za każdym razem, gdy pada jeden z golemów, siła spajająca kamień słabnie. Kiedy uścisk puści, użyj bomby kruszącej, by rozbić kamień." },
     { "gameKey": "quest/013/BanKob206_01340#TEXT_BANKOB206_01340_SEQ_04", "hash": "247F11B220CCC32B", "target": "Kamień kontroli przestaje istnieć, a jego golemy wreszcie przestaną wciąż wracać do życia. Może i im wyświadczasz przysługę. Ale nikt się nie ucieszy tak jak Bo Gu. Wypada mu o wszystkim powiedzieć." },
     { "gameKey": "quest/013/BanKob206_01340#TEXT_BANKOB206_01340_SEQ_05", "hash": "DD4D26058F99683B", "target": "Bo Gu aż ślinka cieknie na myśl o nadchodzącej grabieży. Pewien doświadczony poszukiwacz przygód powiedział ci kiedyś, że częściej przyjdzie ci służyć miernotom niż ludziom wielkim. Przy odrobinie szczęścia trafią się miernoty, przy których będzie przynajmniej wesoło. Jakie to szczęście, że trafiasz na Bo Gu i 789. brygadę." },
     { "gameKey": "quest/013/BanKob206_01340#TEXT_BANKOB206_01340_TODO_00", "hash": "E9267296A4C46E1D", "target": "Porozmawiaj z 13th Order Alchemist Ga Zi" },
-    { "gameKey": "quest/013/BanKob206_01340#TEXT_BANKOB206_01340_TODO_01", "hash": "1FDCE9C738908750", "target": "Pokonaj golemy cobalt golem przy kamieniu kontroli w warsztacie 13. brygady" },
+    { "gameKey": "quest/013/BanKob206_01340#TEXT_BANKOB206_01340_TODO_01", "hash": "1FDCE9C738908750", "target": "Pokonaj kobaltowe golemy przy kamieniu kontroli w warsztacie 13. brygady" },
     { "gameKey": "quest/013/BanKob206_01340#TEXT_BANKOB206_01340_TODO_02", "hash": "3CC20FAE43B948ED", "target": "Użyj bomby kruszącej na kamieniu kontroli" },
     { "gameKey": "quest/013/BanKob206_01340#TEXT_BANKOB206_01340_TODO_03", "hash": "0565B0B8312ADCAE", "target": "Zdaj raport 789th Order Craftsman Bo Gu" },
     { "gameKey": "quest/013/BanKob206_01340#TEXT_BANKOB206_01340_BOGU_000_000", "hash": "540C9F0CABF2D944", "target": "<if(gnum4,Poszukiwaczko,Poszukiwaczu)> przygód! Och, <if(gnum4,poszukiwaczko,poszukiwaczu)>! Jak nas podle potraktowali! Po prostu odzyskiwałem zapasy z warsztatu 13. brygady. Odbierałem, ratowałem, odzyskiwałem! I na Bo Gu rzuciły się golemy!" },
@@ -30,6 +30,6 @@
     { "gameKey": "quest/013/BanKob206_01340#TEXT_BANKOB206_01340_SCENE00023_EVENTAREA_WARP_YESNO_NO", "hash": "3CE8E00EAFDB749E", "target": "Nie" },
     { "gameKey": "quest/013/BanKob206_01340#TEXT_BANKOB206_01340_POPMESSAGE_000_000", "hash": "BEBFD57FBE6BF6B1", "target": "Czujesz na sobie kamienne spojrzenie!" },
     { "gameKey": "quest/013/BanKob206_01340#TEXT_BANKOB206_01340_POPMESSAGE_000_001", "hash": "0B2DFD068298813F", "target": "Wróg wciąż tu jest!" },
-    { "gameKey": "quest/013/BanKob206_01340#TEXT_BANKOB206_01340_SYSTEM_000_900", "hash": "16DF68A208A081EE", "target": "Kamień kontroli jest jeszcze zbyt mocny. Pokonaj więcej golemów cobalt golem, żeby osłabić go przed użyciem bomby kruszącej." }
+    { "gameKey": "quest/013/BanKob206_01340#TEXT_BANKOB206_01340_SYSTEM_000_900", "hash": "16DF68A208A081EE", "target": "Kamień kontroli jest jeszcze zbyt mocny. Pokonaj więcej kobaltowych golemów, żeby osłabić go przed użyciem bomby kruszącej." }
   ]
 }

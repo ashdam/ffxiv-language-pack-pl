@@ -8,8 +8,8 @@
     { "gameKey": "quest/014/BanIxa401_01498#TEXT_BANIXA401_01498_SEQ_03", "hash": "54F25ECC77331057", "target": "Masz już materiały na elementy prawego skrzydła. Pokaż je Hildeyerd przy gospodzie The Bobbing Cork, żeby móc skorzystać z jej warsztatu." },
     { "gameKey": "quest/014/BanIxa401_01498#TEXT_BANIXA401_01498_SEQ_04", "hash": "883F1B4C7C9F1410", "target": "Hildeyerd przygotowuje dla ciebie warsztat. Wykonaj z otrzymanych materiałów cztery elementy prawego skrzydła wysokiej jakości i zanieś je Tazelowi Meyeanowi do Ehcatl.<br><br>※Jeśli efekt <colortype(500)><edgecolortype(501)>Dostęp do warsztatu: detale<edgecolortype(0)><colortype(0)> wygaśnie lub synteza się nie powiedzie, porozmawiaj ponownie z Hildeyerd, aby spróbować jeszcze raz." },
     { "gameKey": "quest/014/BanIxa401_01498#TEXT_BANIXA401_01498_SEQ_05", "hash": "1F6E1F4352A52919", "target": "Tazel przyjmuje elementy prawego skrzydła i aż skrzeczy z radości. Twój kunszt robi na nim takie wrażenie, że pewnie jeszcze poprosi cię o pomoc w urzeczywistnianiu swoich genialnych pomysłów." },
-    { "gameKey": "quest/014/BanIxa401_01498#TEXT_BANIXA401_01498_TODO_00", "hash": "D872B4F0C9FF7A32", "target": "Jako Botanist zbierz nieskazitelne dębowe gałęzie z dojrzałych drzew nad Dumnym Potokiem" },
-    { "gameKey": "quest/014/BanIxa401_01498#TEXT_BANIXA401_01498_TODO_01", "hash": "4C323B55A29C9352", "target": "Jako Botanist zbierz nieskazitelne kłody dębowe z dojrzałych drzew nad Dumnym Potokiem" },
+    { "gameKey": "quest/014/BanIxa401_01498#TEXT_BANIXA401_01498_TODO_00", "hash": "D872B4F0C9FF7A32", "target": "Jako botanik zbierz nieskazitelne dębowe gałęzie z dojrzałych drzew nad Dumnym Potokiem" },
+    { "gameKey": "quest/014/BanIxa401_01498#TEXT_BANIXA401_01498_TODO_01", "hash": "4C323B55A29C9352", "target": "Jako botanik zbierz nieskazitelne kłody dębowe z dojrzałych drzew nad Dumnym Potokiem" },
     { "gameKey": "quest/014/BanIxa401_01498#TEXT_BANIXA401_01498_TODO_02", "hash": "D1665B44EE18C3C2", "target": "Dostarcz gałęzie i kłody do Black Rabbit trader w Fallgourd Float" },
     { "gameKey": "quest/014/BanIxa401_01498#TEXT_BANIXA401_01498_TODO_03", "hash": "DEF57532F9CC232F", "target": "Pokaż materiały na elementy prawego skrzydła Hildeyerd w Fallgourd Float" },
     { "gameKey": "quest/014/BanIxa401_01498#TEXT_BANIXA401_01498_TODO_04", "hash": "C8FA3CEA8BFA218B", "target": "<if([lnum1<lnum2],Wykonaj elementy prawego skrzydła <sheet(Addon,9,0)>,Dostarcz Tazelowi Meyeanowi elementy prawego skrzydła <sheet(Addon,9,0)>)>" },
@@ -31,6 +31,6 @@
     { "gameKey": "quest/014/BanIxa401_01498#TEXT_BANIXA401_01498_TAZELMEYEAN_000_131", "hash": "181AA13FE7061A78", "target": "Kra! Co do joty według projektu! Aż mi dziób z wrażenia opadł! Z moim geniuszem i twoim fachem w rękach polecimy ku nieskończoności i jeszcze dalej!" },
     { "gameKey": "quest/014/BanIxa401_01498#TEXT_BANIXA401_01498_POPMESSAGE_000_200", "hash": "587A25CA71010184", "target": "Możesz teraz korzystać z warsztatu rzemieślniczego." },
     { "gameKey": "quest/014/BanIxa401_01498#TEXT_BANIXA401_01498_SYSTEM_200_200", "hash": "C0CD10976D56E659", "target": "Przedmioty zwykłej jakości wykonane w ramach tego zadania nie mają zastosowania i nie można ich sprzedać. Zaleca się je wyrzucić." },
-    { "gameKey": "quest/014/BanIxa401_01498#TEXT_BANIXA401_01498_SYSTEM_000_900", "hash": "62C747B9A13FE869", "target": "Aby ukończyć to zadanie, musisz zmienić klasę na Botanist, wyposażając się w siekierkę w głównej ręce." }
+    { "gameKey": "quest/014/BanIxa401_01498#TEXT_BANIXA401_01498_SYSTEM_000_900", "hash": "62C747B9A13FE869", "target": "Aby ukończyć to zadanie, musisz zmienić klasę na botanik, wyposażając się w siekierkę w głównej ręce." }
   ]
 }

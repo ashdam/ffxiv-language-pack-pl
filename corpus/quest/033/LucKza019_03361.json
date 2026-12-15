@@ -17,17 +17,17 @@
     { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_HIREDMAN03361_000_010", "hash": "99F2C499155561A8", "target": "Pewnie się zastanawiasz, jak wywabić te paskudy spod ziemi. Ładunkami, rzecz jasna! Jak ziemia się trzęsie, podobno wypełzają całymi chmarami. Sami sprawimy, że się zatrzęsie." },
     { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_HIREDMAN03361_000_011", "hash": "C90B9723B05E7A6A", "target": "Ja idę na wschód, ty idź na południe. Jak zbierzemy trochę oślizgłych paskud, spotkamy się tutaj." },
     { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_HIREDMAN03361_000_030", "hash": "DB68C78B8C8858EA", "target": "I co, robaki dały się złapać?" },
-    { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_HIREDMAN03361_000_040", "hash": "F752C76DB87FA4D9", "target": "Gdzie ich tyle udało ci się znaleźć? Niektórzy to mają szczęście…" },
+    { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_HIREDMAN03361_000_040", "hash": "F752C76DB87FA4D9", "target": "Gdzie ich tyle udało ci się znaleźć? Niektórzy to mają szczęście..." },
     { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_HIREDMAN03361_000_041", "hash": "C749D8DDC0212F2E", "target": "Chodźmy sprawdzić, czy to wystarczy, żeby udobruchać starego zrzędę." },
     { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_HIREDMAN03361_000_042", "hash": "7F87059ABB6D8BC2", "target": "Jeśli wszystko pójdzie dobrze, może i tobie coś z tego skapnie!" },
     { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_THILTIL_100_040", "hash": "8FBC0D5AA52D28AF", "target": "Co tam? Wyrobił normę, tak?" },
-    { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_HIREDMAN03361_000_050", "hash": "EBF5E2EECF9688B7", "target": "Miałem mały zastój i…" },
+    { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_HIREDMAN03361_000_050", "hash": "EBF5E2EECF9688B7", "target": "Miałem mały zastój i..." },
     { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_THILTIL_000_051", "hash": "F0CF464095794AFB", "target": "Żenada, żenada! Daruj sobie wymówki. Ostatni raz mnie zawiodłeś!" },
     { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_HIREDMAN03361_000_052", "hash": "B53CC0F6340A0C12", "target": "Chwila, szefie! To dla ciebie!" },
-    { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_THILTIL_000_053", "hash": "F6FD9A5728F6DFD9", "target": "Dla mnie? Och, to miłe! He, he, he… Jakie soczyste, jak się wiją! Tak, tak, piękne robaki." },
-    { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_THILTIL_000_054", "hash": "88E96E903A8D36C4", "target": "Nie wiedziałem, że masz do tego talent… Dobrze, tym razem przymknę oko na normę." },
-    { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_HIREDMAN03361_000_055", "hash": "8D804D8B0246BC3F", "target": "Dziękuję, szefie. Jeśli to wszystko, to ja już…" },
-    { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_THILTIL_000_056", "hash": "F75A78D8F487DF44", "target": "Stój! Te piaskowe robaki są o wiele… lepsze od gratów, które zwykle znosisz. Od dziś jesteś moim głównym zbieraczem robaków! Taki awans, tak, tak. Stawka oczywiście ta sama." },
-    { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_HIREDMAN03361_000_057", "hash": "822F6B53DF6ADD80", "target": "Nie całkiem o to mi chodziło… Ale lepsze to niż zostać bez grosza. Nie wiem, jak sobie sam poradzę, ale dziękuję ci za pomoc <if([gnum11<12],<if([gnum11<4],tej nocy,dzisiaj)>,<if([gnum11<17],dzisiaj,tej nocy)>)>." }
+    { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_THILTIL_000_053", "hash": "F6FD9A5728F6DFD9", "target": "Dla mnie? Och, to miłe! He, he, he... Jakie soczyste, jak się wiją! Tak, tak, piękne robaki." },
+    { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_THILTIL_000_054", "hash": "88E96E903A8D36C4", "target": "Nie wiedziałem, że masz do tego talent... Dobrze, tym razem przymknę oko na normę." },
+    { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_HIREDMAN03361_000_055", "hash": "8D804D8B0246BC3F", "target": "Dziękuję, szefie. Jeśli to wszystko, to ja już..." },
+    { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_THILTIL_000_056", "hash": "F75A78D8F487DF44", "target": "Stój! Te piaskowe robaki są o wiele... lepsze od gratów, które zwykle znosisz. Od dziś jesteś moim głównym zbieraczem robaków! Taki awans, tak, tak. Stawka oczywiście ta sama." },
+    { "gameKey": "quest/033/LucKza019_03361#TEXT_LUCKZA019_03361_HIREDMAN03361_000_057", "hash": "822F6B53DF6ADD80", "target": "Nie całkiem o to mi chodziło... Ale lepsze to niż zostać bez grosza. Nie wiem, jak sobie sam poradzę, ale dziękuję ci za pomoc <if([gnum11<12],<if([gnum11<4],tej nocy,dzisiaj)>,<if([gnum11<17],dzisiaj,tej nocy)>)>." }
   ]
 }

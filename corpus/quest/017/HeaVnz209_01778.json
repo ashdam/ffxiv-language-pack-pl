@@ -17,11 +17,11 @@
     { "gameKey": "quest/017/HeaVnz209_01778#TEXT_HEAVNZ209_01778_VIRGEAUME_000_001", "hash": "25545F6EA9BEFF06", "target": "Zna <if(gnum4,pani,pan)> jaskinie na południe stąd? Rosną tam abażury, rzadkie świecące grzyby. Bez nich pułapka się nie obejdzie. Czy <if(gnum4,mogłaby pani,mógłby pan)> przynieść mi jeden, póki kończę przygotowania?" },
     { "gameKey": "quest/017/HeaVnz209_01778#TEXT_HEAVNZ209_01778_VIRGEAUME_000_010", "hash": "BF2F11AB6037DB9C", "target": "Abażury rosną w jaskiniach na południu. Proszę zerwać dla mnie jeden. Ja w tym czasie dopracuję pułapkę." },
     { "gameKey": "quest/017/HeaVnz209_01778#TEXT_HEAVNZ209_01778_VIRGEAUME_000_030", "hash": "18E06C86590E5C40", "target": "O, już <if(gnum4,pani,pan)> jest. Udało się znaleźć grzyb?" },
-    { "gameKey": "quest/017/HeaVnz209_01778#TEXT_HEAVNZ209_01778_VIRGEAUME_000_031", "hash": "03D222CE4DC9EE06", "target": "Tak, tego światła z niczym nie pomylisz! Teraz tylko go posiekam i wymieszam z warzywami z Gysahl…" },
+    { "gameKey": "quest/017/HeaVnz209_01778#TEXT_HEAVNZ209_01778_VIRGEAUME_000_031", "hash": "03D222CE4DC9EE06", "target": "Tak, tego światła z niczym nie pomylisz! Teraz tylko go posiekam i wymieszam z warzywami z Gysahl..." },
     { "gameKey": "quest/017/HeaVnz209_01778#TEXT_HEAVNZ209_01778_VIRGEAUME_000_032", "hash": "E8EE40DA1BC64C2A", "target": "I przynęta gotowa! Skoro już <if(gnum4,pani,pan)> tu jest, mogę prosić o jeszcze jedną przysługę? Kawałek w górę rzeki leży rozłożona słoma. Proszę na niej położyć te <italic(1)>specjalne<italic(0)> warzywa z Gysahl." },
     { "gameKey": "quest/017/HeaVnz209_01778#TEXT_HEAVNZ209_01778_VIRGEAUME_000_040", "hash": "2D4A751E3FCF076F", "target": "Kawałek w górę rzeki leży rozłożona słoma. Proszę na niej położyć te <italic(1)>specjalne<italic(0)> warzywa z Gysahl." },
     { "gameKey": "quest/017/HeaVnz209_01778#TEXT_HEAVNZ209_01778_SYSTEM_000_051", "hash": "3D41AB5F57D348AE", "target": "Warzywa z Gysahl są już na miejscu." },
-    { "gameKey": "quest/017/HeaVnz209_01778#TEXT_HEAVNZ209_01778_VIRGEAUME_000_060", "hash": "E4693168DE5591E9", "target": "…Przynęta na miejscu? Dobrze! Pewnie ciekawi <if(gnum4,panią,pana)>, jak działa pułapka. To proste. Po takim grzybie chocobo chce się spać." },
+    { "gameKey": "quest/017/HeaVnz209_01778#TEXT_HEAVNZ209_01778_VIRGEAUME_000_060", "hash": "E4693168DE5591E9", "target": "...Przynęta na miejscu? Dobrze! Pewnie ciekawi <if(gnum4,panią,pana)>, jak działa pułapka. To proste. Po takim grzybie chocobo chce się spać." },
     { "gameKey": "quest/017/HeaVnz209_01778#TEXT_HEAVNZ209_01778_VIRGEAUME_000_061", "hash": "242276BC30A745AF", "target": "Dzięki temu schwytamy ptaki całe i zdrowe. Dużo łagodniejszy sposób niż wilcze doły, nie sądzi <if(gnum4,pani,pan)>?" }
   ]
 }

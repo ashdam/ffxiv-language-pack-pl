@@ -5,10 +5,10 @@
     { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_SEQ_00", "hash": "53C8D0272A236C15", "target": "Luciane chce się przekonać, jak radzisz sobie z łukiem." },
     { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_SEQ_01", "hash": "AE4ABF7C04C0D2BF", "target": "Żeby dostać się do Gildii Łuczników, trzeba wykazać się w terenie. Wyjdź za miasto i zabij po trzy wiewiórki, biedronki i funguary." },
     { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_SEQ_02", "hash": "B37A6BB31B12D999", "target": "Wszystkie wyznaczone stworzenia padły. Wróć do Luciane w Gildii Łuczników i zdaj jej relację." },
-    { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_SEQ_03", "hash": "565F1852F079FC46", "target": "Po udanej próbie Luciane przyjmuje cię do Gildii Łuczników. Na początek radzi skupić się na technice i wypuszczać strzałę za strzałą, aż ten ruch wejdzie ci w krew.<br><br>※ Kolejna misja klasy Archer będzie dostępna u Luciane po osiągnięciu poz. 5." },
-    { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_TODO_00", "hash": "133E95DEA6A10479", "target": "Zabij susły jako Archer" },
-    { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_TODO_01", "hash": "3A9065AE25817029", "target": "Zabij małe biedronki jako Archer" },
-    { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_TODO_02", "hash": "85D05261C7A80A2C", "target": "Zabij funguary leśne jako Archer" },
+    { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_SEQ_03", "hash": "565F1852F079FC46", "target": "Po udanej próbie Luciane przyjmuje cię do Gildii Łuczników. Na początek radzi skupić się na technice i wypuszczać strzałę za strzałą, aż ten ruch wejdzie ci w krew.<br><br>※ Kolejna misja klasy łucznika będzie dostępna u Luciane po osiągnięciu poz. 5." },
+    { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_TODO_00", "hash": "133E95DEA6A10479", "target": "Zabij susły jako łucznik" },
+    { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_TODO_01", "hash": "3A9065AE25817029", "target": "Zabij małe biedronki jako łucznik" },
+    { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_TODO_02", "hash": "85D05261C7A80A2C", "target": "Zabij funguary leśne jako łucznik" },
     { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_TODO_03", "hash": "2931955DB34702ED", "target": "Zdaj Luciane relację w Gildii Łuczników" },
     { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_LUCIANE_000_1", "hash": "D133CE06835E375C", "target": "O tak. Do twarzy <if(gnum4,pani,panu)> z łukiem, <split(<string(gstr1)>, ,1)>." },
     { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_LUCIANE_000_2", "hash": "702ADCF4CA66A834", "target": "Dobrze. Najpierw muszę zobaczyć, jak radzi sobie <if(gnum4,pani,pan)> z łukiem. Mam na to prostą próbę..." },
@@ -22,6 +22,6 @@
     { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_LUCIANE_000_13", "hash": "A8CE7ACDF37B447D", "target": "W Gildii Łuczników nikt nie będzie prowadził <if(gnum4,pani,pana)> za rękę. To <if(gnum4,pani sama musi,pan sam musi)> szukać okazji do ćwiczeń w terenie." },
     { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_LUCIANE_000_14", "hash": "5BB78BA970CE93B1", "target": "Na początek proszę ćwiczyć technikę. Wypuszczać strzałę za strzałą, pilnować postawy, aż ten ruch wejdzie w krew." },
     { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_LUCIANE_000_15", "hash": "519AD687187DDDDB", "target": "Proszę wrócić, kiedy naciąganie cięciwy stanie się równie naturalne jak oddech, a świat, na który patrzy się wzdłuż strzały, nabierze ostrości. Powodzenia w nauce." },
-    { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_SYSTEM_000_20", "hash": "D9FB0A13E97D02F9", "target": "Kolejna misja klasy Archer będzie dostępna u Luciane po osiągnięciu poz. 5." }
+    { "gameKey": "quest/002/ClsArc100_00219#TEXT_CLSARC100_00219_SYSTEM_000_20", "hash": "D9FB0A13E97D02F9", "target": "Kolejna misja klasy łucznika będzie dostępna u Luciane po osiągnięciu poz. 5." }
   ]
 }

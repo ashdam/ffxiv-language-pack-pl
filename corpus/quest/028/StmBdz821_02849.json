@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz821_02849#TEXT_STMBDZ821_02849_SEQ_00", "hash": "BA430AA34721B4FD", "target": "Garrulous Gall szykuje się do otwarcia własnego interesu." },
-    { "gameKey": "quest/028/StmBdz821_02849#TEXT_STMBDZ821_02849_TODO_00", "hash": "150B4E4BF5D717CE", "target": "Rozlej syrop miodowy we wskazanym miejscu i zdobądź kupkę opalizujących łusek od motyla Purple Morpho" },
+    { "gameKey": "quest/028/StmBdz821_02849#TEXT_STMBDZ821_02849_TODO_00", "hash": "150B4E4BF5D717CE", "target": "Rozlej syrop miodowy we wskazanym miejscu i zdobądź kupkę opalizujących łusek z purpurowego morpho" },
     { "gameKey": "quest/028/StmBdz821_02849#TEXT_STMBDZ821_02849_TODO_01", "hash": "422DA56ED89EB7EA", "target": "Zanieś kupkę opalizujących łusek Garrulous Gallowi" },
     { "gameKey": "quest/028/StmBdz821_02849#TEXT_STMBDZ821_02849_GARRULOUSGALL_000_000", "hash": "EA40F36F1CDED43D", "target": "Jest <if(gnum4,pani,pan)> z Sojuszu Eorzejskiego? Dziękuję za wszystko, co <if(gnum4,pani zrobiła,pan zrobił)>, by uwolnić Radiatę od Imperium." },
     { "gameKey": "quest/028/StmBdz821_02849#TEXT_STMBDZ821_02849_GARRULOUSGALL_000_001", "hash": "CE250338AA7D3E52", "target": "Żeby przeżyć, musieliśmy chylić głowy przed Imperium i odwalać ciężką robotę dla wojska. Teraz się wynieśli i trzeba znaleźć inny sposób na życie." },

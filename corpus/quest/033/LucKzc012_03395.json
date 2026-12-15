@@ -6,12 +6,12 @@
     { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_TODO_00", "hash": "8E7D3858E12A2F8F", "target": "Odszukaj Kenn Gyuf i porozmawiaj" },
     { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_TODO_01", "hash": "036823EA549E7F9F", "target": "We wskazanym miejscu zawołaj Kenn Gyuf. W trybie czatu <colortype(500)><edgecolortype(501)>Say<edgecolortype(0)><colortype(0)> wpisz dowolną wiadomość z imieniem „Kenn Gyuf”" },
     { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_TODO_02", "hash": "E65BF2FDFD8C9688", "target": "Wróć do Lad Kenn w Lydha Lran" },
-    { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_LADKENN_000_000", "hash": "EAD488AC5EFB41F4", "target": "Pomocy! Błagam, pomóż! Kenn Gyuf wybiera się do Phisor Lran. Mówią nam, że pod żadnym pozorem nie wolno tam latać…" },
-    { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_LADKENN_000_001", "hash": "27A8704B03559634", "target": "Chcę lecieć za Kenn Gyuf, ale boję się, że wpadnę na… na to <italic(1)>coś<italic(0)>." },
+    { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_LADKENN_000_000", "hash": "EAD488AC5EFB41F4", "target": "Pomocy! Błagam, pomóż! Kenn Gyuf wybiera się do Phisor Lran. Mówią nam, że pod żadnym pozorem nie wolno tam latać..." },
+    { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_LADKENN_000_001", "hash": "27A8704B03559634", "target": "Chcę lecieć za Kenn Gyuf, ale boję się, że wpadnę na... na to <italic(1)>coś<italic(0)>." },
     { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_LADKENN_000_002", "hash": "2AC395D33B958A47", "target": "A ty? <if(gnum4,Taka duża i odważna,Taki duży i odważny)>! Chyba się nie boisz takich rzeczy, co? Błagam, zawróć Kenn Gyuf! Jeśli się pospieszysz, może zdążysz, zanim dotrze do Phisor Lran!" },
     { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_LADKENN_000_003", "hash": "4B4324A7A5046E42", "target": "Błagam, znajdź Kenn Gyuf i sprowadź z powrotem! Pospiesz się, a może zdążysz, zanim dotrze do Phisor Lran!" },
     { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_KENNGYUF_000_010", "hash": "3B975C6C74B51CD4", "target": "Hm? Przyjaźnisz się z Uriangerem, prawda? Masz do mnie jakąś sprawę?" },
-    { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_KENNGYUF_000_011", "hash": "9B238D827A0C7828", "target": "…Lad Kenn się martwi? No dobrze, ale jak mi ktoś mówi, żeby czegoś <italic(1)>nie<italic(0)> robić, mam na to <italic(1)>tym większą<italic(0)> ochotę!" },
+    { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_KENNGYUF_000_011", "hash": "9B238D827A0C7828", "target": "...Lad Kenn się martwi? No dobrze, ale jak mi ktoś mówi, żeby czegoś <italic(1)>nie<italic(0)> robić, mam na to <italic(1)>tym większą<italic(0)> ochotę!" },
     { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_KENNGYUF_100_011", "hash": "CEA19A973464C593", "target": "Hi, hi, hi! Nikt mnie nie powstrzyma!" },
     { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_SYSTEM_000_012", "hash": "EB2B8233CB7C938F", "target": "Kenn Gyuf puszcza twoje ostrzeżenie mimo uszu i odlatuje w stronę Phisor Lran. Jeśli zdołasz dogonić pixie, może jeszcze zawróci." },
     { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_SYSTEM_000_013", "hash": "A7F08D2A80F10109", "target": "Kenn Gyuf" },
@@ -25,6 +25,6 @@
     { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_LADKENN_000_030", "hash": "DDC61B71DAFA506D", "target": "Już jesteś! A gdzie Kenn Gyuf? Powiedz, że nic się nie stało!" },
     { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_LADKENN_000_031", "hash": "3FC38D42E0A3D176", "target": "C-co? Kenn Gyuf mimo ostrzeżenia poleciało do Phisor Lran, ale na miejscu było tylko jakieś dziwne zwierzę?" },
     { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_LADKENN_000_032", "hash": "8547A1C28936AF50", "target": "T-to jednak prawda, co opowiadają! Och, Kenn Gyuf, dlaczego?! Trzeba było mnie posłuchać! \\<szlocha>" },
-    { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_LADKENN_000_033", "hash": "EFA01DE15802B7C5", "target": "…Och, przepraszam. Za wcześnie, żeby myśleć o najgorszym. Może jeszcze jest nadzieja. Muszę tylko… muszę się uspokoić i pomyśleć." }
+    { "gameKey": "quest/033/LucKzc012_03395#TEXT_LUCKZC012_03395_LADKENN_000_033", "hash": "EFA01DE15802B7C5", "target": "...Och, przepraszam. Za wcześnie, żeby myśleć o najgorszym. Może jeszcze jest nadzieja. Muszę tylko... muszę się uspokoić i pomyśleć." }
   ]
 }

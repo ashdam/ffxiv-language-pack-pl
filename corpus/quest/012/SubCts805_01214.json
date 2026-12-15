@@ -13,9 +13,9 @@
     { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_TODO_02", "hash": "B8D9C0D2E5FEBA5A", "target": "Porozmawiaj z rekrutką Maelstromu" },
     { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_TODO_03", "hash": "602E0E91F7E30D51", "target": "Zdaj Ahctkoenowi relację" },
     { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_AHCTKOEN_000_000", "hash": "E78BC8ADC197196E", "target": "Możesz coś dla mnie sprawdzić, <if(gnum4,poszukiwaczko,poszukiwaczu)> przygód? Może i ciebie to zaciekawi." },
-    { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_AHCTKOEN_000_001", "hash": "08141ACB6D151C55", "target": "Podobno w Mist mają licytować działki. Ty, ja… do diabła, nawet jakiś przeklęty przez Dwunastu wędrowny minstrel mógłby kupić sobie kawałek La Noscei!" },
+    { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_AHCTKOEN_000_001", "hash": "08141ACB6D151C55", "target": "Podobno w Mist mają licytować działki. Ty, ja... do diabła, nawet jakiś przeklęty przez Dwunastu wędrowny minstrel mógłby kupić sobie kawałek La Noscei!" },
     { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_AHCTKOEN_000_002", "hash": "B1FDA052B3AE7FEF", "target": "A potem postawić na nim dom dla siebie i swoich bliskich. No powiedz, nie kusi cię choć trochę?" },
-    { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_AHCTKOEN_000_003", "hash": "CBAB9BB69AD11AC3", "target": "Dziwne, że talasokracja znalazła czas i pieniądze na takie osiedle, kiedy tyle kłopotu mamy z ludem Kobold i bożkami…" },
+    { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_AHCTKOEN_000_003", "hash": "CBAB9BB69AD11AC3", "target": "Dziwne, że talasokracja znalazła czas i pieniądze na takie osiedle, kiedy tyle kłopotu mamy z ludem Kobold i bożkami..." },
     { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_AHCTKOEN_000_004", "hash": "AA60C892880A138C", "target": "Ale co mi do tego, jak rządzą politycy, a już zwłaszcza piraci, co? Zresztą niczego tak nie pragnę jak własnego domu." },
     { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_AHCTKOEN_000_005", "hash": "7C0940B37A9EFC07", "target": "Sam jeszcze nie wiem, czy to prawda. Jeśli możesz trochę zboczyć z drogi, zajrzyj pod bramę Mist. Ktoś z Maelstromu powinien wiedzieć, czy naprawdę będą licytować działki." },
     { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_ROEGANLONA_000_010", "hash": "0AA8A72A28CF61AC", "target": "Hm? O co chodzi, <if(gnum4,poszukiwaczko,poszukiwaczu)> przygód? A, o licytacje." },
@@ -29,12 +29,12 @@
     { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_ROEGANLONA_000_021", "hash": "5F75544C38011CFF", "target": "Kiedy zobaczysz Mist na własne oczy, przestaniesz się wahać." },
     { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_SHGUIDE_000_025", "hash": "501CF4D966E1E2CB", "target": "Witam w Mist, <if(gnum4,poszukiwaczko,poszukiwaczu)> przygód." },
     { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_SHGUIDE_000_026", "hash": "502219164281C975", "target": "Słucham? To ktoś z Limsy <if(gnum4,panią przysłał,pana przysłał)>?" },
-    { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_SHGUIDE_000_027", "hash": "3A98DD3F6E7A014B", "target": "Ach… Przykro mi. Mieszkańcom Limsy nie wolno licytować, bo są… cóż, <italic(1)>mieszkańcami Limsy<italic(0)>. Taki rozkaz pani admirał." },
+    { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_SHGUIDE_000_027", "hash": "3A98DD3F6E7A014B", "target": "Ach... Przykro mi. Mieszkańcom Limsy nie wolno licytować, bo są... cóż, <italic(1)>mieszkańcami Limsy<italic(0)>. Taki rozkaz pani admirał." },
     { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_SHGUIDE_000_028", "hash": "D153383EEE7F4965", "target": "Jeśli za to <italic(1)><if(gnum4,pani,panu)><italic(0)> podoba się okolica, proszę porozmawiać z miejscową opiekunką. Wyjaśni, jak kupić działkę." },
     { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_SHGUIDE_000_029", "hash": "1BB8648199BD46B4", "target": "Przykro mi. Nie ustalam zasad i nic nie mogę na to poradzić." },
     { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_AHCTKOEN_000_020", "hash": "2E00A1449FC9596C", "target": "O, już jesteś! I co, czego się udało dowiedzieć?" },
     { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_AHCTKOEN_000_021", "hash": "F370191CD75E8A83", "target": "Chodzi o to, żeby ściągnąć więcej poszukiwaczy przygód do Limsy Lominsy? Szkoda, ale teraz przynajmniej rozumiem." },
-    { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_AHCTKOEN_000_022", "hash": "2682D4CF1988FD78", "target": "\\<wzdycha> Czyli na własny dom jeszcze sobie poczekam… Ale nie martw się o mnie! Na mnie też przyjdzie pora!" },
+    { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_AHCTKOEN_000_022", "hash": "2682D4CF1988FD78", "target": "\\<wzdycha> Czyli na własny dom jeszcze sobie poczekam... Ale nie martw się o mnie! Na mnie też przyjdzie pora!" },
     { "gameKey": "quest/012/SubCts805_01214#TEXT_SUBCTS805_01214_SYSTEM_000_050", "hash": "0F6A0026F7C4E7BE", "target": "Możesz już dostać się do Mist przez sieć eteryczną przy eterycie w Limsie Lominsie." }
   ]
 }

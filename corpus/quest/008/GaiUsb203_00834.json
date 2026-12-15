@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/008/GaiUsb203_00834#TEXT_GAIUSB203_00834_SEQ_00", "hash": "E1422735B9CB3B84", "target": "Kuzai Tazai potrzebuje twojej pomocy. Dały mu się we znaki pewne skorupiaki." },
     { "gameKey": "quest/008/GaiUsb203_00834#TEXT_GAIUSB203_00834_SEQ_01", "hash": "308071DA03379415", "target": "Od niedawnych wstrząsów u wybrzeży Costa del Sol na brzeg wyłazi coraz więcej szczypaczy. Kuzai Tazai ostrzega, że przewodzi im jeszcze groźniejszy krab. Daje ci miksturę alchemiczną, która może go osłabić. Zabij pięć mniejszych stworzeń, by go wywabić." },
-    { "gameKey": "quest/008/GaiUsb203_00834#TEXT_GAIUSB203_00834_SEQ_02", "hash": "AC6DB263848235DB", "target": "Pięć stworzeń jest już martwych. To powinno wywabić kraba zwanego gripper. Przyczaj się we wskazanym miejscu i oblej go miksturą alchemiczną, gdy się pojawi." },
+    { "gameKey": "quest/008/GaiUsb203_00834#TEXT_GAIUSB203_00834_SEQ_02", "hash": "AC6DB263848235DB", "target": "Pięć stworzeń jest już martwych. To powinno wywabić chwytaka. Przyczaj się we wskazanym miejscu i oblej go miksturą alchemiczną, gdy się pojawi." },
     { "gameKey": "quest/008/GaiUsb203_00834#TEXT_GAIUSB203_00834_SEQ_03", "hash": "06F14D0DF39FA1C4", "target": "Potężny krab padł. Wybrzeże jest na razie bezpieczniejsze. Wróć do Kuzai Tazai i powiedz mu, co się stało." },
     { "gameKey": "quest/008/GaiUsb203_00834#TEXT_GAIUSB203_00834_SEQ_04", "hash": "E7E6E586C83C7C3F", "target": "Kuzai Tazai znów się cieszy, że ci się udało, ale nadal coś go niepokoi. Chodzą słuchy, że to jakiś nieznany potwór wywołuje wstrząsy przy wybrzeżu." },
     { "gameKey": "quest/008/GaiUsb203_00834#TEXT_GAIUSB203_00834_TODO_00", "hash": "A33413F2BF718B24", "target": "Zabij szczypacze" },
@@ -15,7 +15,7 @@
     { "gameKey": "quest/008/GaiUsb203_00834#TEXT_GAIUSB203_00834_KUZAITAZAI_000_002", "hash": "710DA1AB7A5C0B56", "target": "I tu przyda nam się <if(gnum4,pani,pana)> pomoc. Pan Gegeruju kazał sporządzić miksturę alchemiczną. Powinna zmiękczyć skorupę starego kraba." },
     { "gameKey": "quest/008/GaiUsb203_00834#TEXT_GAIUSB203_00834_KUZAITAZAI_000_003", "hash": "4F6EF613CE1424AC", "target": "Proszę wziąć miksturę. Trzeba unikać jego szczypiec na tyle długo, żeby porządnie go oblać, i to kilka razy. Z plemieniem Kobold już sobie <if(gnum4,pani poradziła,pan poradził)>. Na pewno <italic(1)>te<italic(0)> paskudy nie będą trudniejsze!" },
     { "gameKey": "quest/008/GaiUsb203_00834#TEXT_GAIUSB203_00834_KUZAITAZAI_000_030", "hash": "41DCEFFE5212BFAF", "target": "Już po wszystkim? Błyskawiczna robota! Inni poszukiwacze przygód mogliby brać z <if(gnum4,pani,pana)> przykład, <split(<string(gstr1)>, ,1)>!" },
-    { "gameKey": "quest/008/GaiUsb203_00834#TEXT_GAIUSB203_00834_KUZAITAZAI_000_031", "hash": "30E10E380DEBC94A", "target": "Wie <if(gnum4,pani,pan)>, ludzie ostatnio gadają o tych wstrząsach. Są pewni, że to sprawka jakiegoś potwora. Wiem, ile takie gadanie jest warte, ale trudno mi przestać o tym myśleć…" },
+    { "gameKey": "quest/008/GaiUsb203_00834#TEXT_GAIUSB203_00834_KUZAITAZAI_000_031", "hash": "30E10E380DEBC94A", "target": "Wie <if(gnum4,pani,pan)>, ludzie ostatnio gadają o tych wstrząsach. Są pewni, że to sprawka jakiegoś potwora. Wiem, ile takie gadanie jest warte, ale trudno mi przestać o tym myśleć..." },
     { "gameKey": "quest/008/GaiUsb203_00834#TEXT_GAIUSB203_00834_POP_MESSAGE_000", "hash": "5BFBD5F4BAACF67F", "target": "Gripper wychyla paskudny łeb!" }
   ]
 }

@@ -21,8 +21,8 @@
     { "gameKey": "quest/021/FesEst202_02129#TEXT_FESEST202_02129_POPMESSAGE_000_011", "hash": "4357AF25EDA263F6", "target": "Tracisz ozdobne jajo." },
     { "gameKey": "quest/021/FesEst202_02129#TEXT_FESEST202_02129_SPRIGAN_000_012", "hash": "14AB86DB75B87B95", "target": "Jaaajo! Jaaajo! Daj jaaaajo!" },
     { "gameKey": "quest/021/FesEst202_02129#TEXT_FESEST202_02129_EGGHUNTINGSTAFFB02129_100_013", "hash": "3B07EDCA124EE983", "target": "Dziękuję, że udało się tu dotrzeć, ale gdzie jajo? Proszę wrócić do mojej mentorki po świąteczne jajo." },
-    { "gameKey": "quest/021/FesEst202_02129#TEXT_FESEST202_02129_EGGHUNTINGSTAFFB02129_000_013", "hash": "3DF4B2F458BE44C7", "target": "Udało się mnie znaleźć! Spriggany chyba nie sprawiły zbyt wiele kłopotu? Proszę teraz wrócić do tej jaj… eee… jajecznie podekscytowanej pani w amfiteatrze." },
-    { "gameKey": "quest/021/FesEst202_02129#TEXT_FESEST202_02129_EGGHUNTINGSTAFFB02129_000_014", "hash": "42F902C5C1C0F3EB", "target": "Eee… Jajcelentna robota, <if(gnum4,proszę pani,proszę pana)>! …Uff, te dowcipy nie przychodzą mi tak łatwo jak jej." },
+    { "gameKey": "quest/021/FesEst202_02129#TEXT_FESEST202_02129_EGGHUNTINGSTAFFB02129_000_013", "hash": "3DF4B2F458BE44C7", "target": "Udało się mnie znaleźć! Spriggany chyba nie sprawiły zbyt wiele kłopotu? Proszę teraz wrócić do tej jaj... eee... jajecznie podekscytowanej pani w amfiteatrze." },
+    { "gameKey": "quest/021/FesEst202_02129#TEXT_FESEST202_02129_EGGHUNTINGSTAFFB02129_000_014", "hash": "42F902C5C1C0F3EB", "target": "Eee... Jajcelentna robota, <if(gnum4,proszę pani,proszę pana)>! ...Uff, te dowcipy nie przychodzą mi tak łatwo jak jej." },
     { "gameKey": "quest/021/FesEst202_02129#TEXT_FESEST202_02129_EGGHUNTINGSTAFFA02129_000_020", "hash": "4EDD142A4DD71942", "target": "Pomocnik dał mi znać przez linkpearl, że udało się <if(gnum4,pani,panu)> dostarczyć jajo. Świetnie! Proszę, oto nagroda!" },
     { "gameKey": "quest/021/FesEst202_02129#TEXT_FESEST202_02129_EGGHUNTINGSTAFFA02129_000_021", "hash": "6F38C2CDB60073D1", "target": "Jeśli zechce <if(gnum4,pani,pan)> znów wyruszyć na jajkspedycję, proszę dać znać!" }
   ]

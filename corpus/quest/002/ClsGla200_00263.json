@@ -23,7 +23,7 @@
     { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_MYLLA_000_2", "hash": "4007AB868C2E662D", "target": "Podejrzewam łowców nagród. Może chcą nas w ten sposób wywabić z gildii. Ale przecież nie zostawimy swojego w potrzebie." },
     { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_MYLLA_000_3", "hash": "35FEBC951CB39DC2", "target": "Ostatni raz odezwał się przez linkpearl. Mówił, że spróbuje schronić się w gospodzie Coffer & Coffin. Weź tę miksturę i poszukaj go tam." },
     { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_GUILDMEMBER_000_20", "hash": "02D0864CB24C4D53", "target": "Pomóż... pomóż mi... Nie czuję..." },
-    { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_GUILDMEMBER_000_21", "hash": "CA218B46972D9D4E", "target": "Dziękuję, <if(gnum4,siostro,bracie)>. To było przy torach, na północ stąd… Wszystko stało się tak szybko. Nie wiem, kto mnie napadł ani czemu mnie nie dobił. Ale tam może jeszcze został jakiś ślad. Ktoś musiał coś widzieć." },
+    { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_GUILDMEMBER_000_21", "hash": "CA218B46972D9D4E", "target": "Dziękuję, <if(gnum4,siostro,bracie)>. To było przy torach, na północ stąd... Wszystko stało się tak szybko. Nie wiem, kto mnie napadł ani czemu mnie nie dobił. Ale tam może jeszcze został jakiś ślad. Ktoś musiał coś widzieć." },
     { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_GUILDMEMBER_000_28", "hash": "4667E2D17305FC82", "target": "Sam niczego nie pamiętam, ale ktoś w okolicy na pewno coś widział. Możesz wypytać mieszkańców? Warto też obejrzeć miejsce, w którym mnie napadli." },
     { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_NPC_000_40", "hash": "29E08BEBB234FA36", "target": "Podejrzane osoby? Teraz gdy o tym mówisz, był tu dziwny facet w krzykliwej fioletowej szacie. Najpierw wyglądało, jakby mówił do siebie, ale miał linkpearl. Wspominał coś o „niewłaściwym człowieku” i „Silver Bazaar”. Czy to ci pomoże?" },
     { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_NPC_000_60", "hash": "1181FE1055E26B4C", "target": "Ten facet na dworze? A tak, przywlókł się akurat, jak szedłem się odlać. Chyba był sam. Mówisz, że ranny? Myślałem, że się upił!" },
@@ -78,7 +78,7 @@
     { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_MYLLA_000_305", "hash": "4D140C8F707D6449", "target": "Wiedziałeś, Aldis? Że... że Leavold..." },
     { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_ALDIS_000_308", "hash": "4FD65C45A8EDCEF8", "target": "Kiedyś walczyliśmy z Leavoldem ramię w ramię w Koloseum. Nazywano nas Bliźniaczymi Mieczami Nald'thala. Ani razu nie przegraliśmy. Sam Byk z Ala Mhigo oddał nam honory. Ale to już przeszłość." },
     { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_ALDIS_000_313", "hash": "CCC092F64F26B68E", "target": "Kiedy dowiedziałem się, że Leavold sam zmienił Alacran z bandy zwykłych złodziei w najgroźniejszą organizację przestępczą Thanalanu, wiedziałem, że muszę wrócić." },
-    { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_ALDIS_000_314", "hash": "AE0D97AA24DC0ED0", "target": "Mam wrażenie, że minęło całe życie, odkąd ćwiczyliśmy tu we troje…" },
+    { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_ALDIS_000_314", "hash": "AE0D97AA24DC0ED0", "target": "Mam wrażenie, że minęło całe życie, odkąd ćwiczyliśmy tu we troje..." },
     { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_MYLLA_000_316", "hash": "AFD19ACCBF9E64A8", "target": "Leavold, którego znałam, nigdy nie upadłby tak nisko. Był dobrym człowiekiem, silnym i prawym! Co mogło go do tego popchnąć?" },
     { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_ALDIS_000_321", "hash": "193EA465BB15EBA1", "target": "Jak go znajdę, to spytam. O ile mnie nie zabije, zanim zdążę otworzyć usta." },
     { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_MYLLA_000_323", "hash": "4C857C80ECDFF7D4", "target": "Czego mi nie mówisz, Aldis?" },
@@ -98,7 +98,7 @@
     { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_QIB_BATTLETALK_GUILDMEMBER_A_HP0", "hash": "D878EFEB61FFC3C5", "target": "Przeklinam cię, ja cię... uch!" },
     { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_QIB_BATTLETALK_GUILDMEMBER_B_HP0", "hash": "481A3DFB347C0969", "target": "Pierwsze Ostrze... wybacz..." },
     { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_QIB_BATTLETALK_GUILDMEMBER_C_HP0", "hash": "87FFC2145E8FF24D", "target": "Uch... Musimy... ch-chronić..." },
-    { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_QIB_BATTLETALK_GUILDMEMBER_D_HP0", "hash": "EA6E044D2CE00144", "target": "<italic(1)>Nikt<italic(0)> mnie tak nie urządzi i nie ujdzie mu to… uch!" },
+    { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_QIB_BATTLETALK_GUILDMEMBER_D_HP0", "hash": "EA6E044D2CE00144", "target": "<italic(1)>Nikt<italic(0)> mnie tak nie urządzi i nie ujdzie mu to... uch!" },
     { "gameKey": "quest/002/ClsGla200_00263#TEXT_CLSGLA200_00263_MYLLA_BATTLETALK_MYLLA_HP0", "hash": "E44F474FC382A233", "target": "Ja... ja..." }
   ]
 }

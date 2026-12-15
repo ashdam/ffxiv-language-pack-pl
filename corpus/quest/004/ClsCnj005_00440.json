@@ -30,7 +30,7 @@
     { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_JOACIN_000_27", "hash": "356DD3372E156B53", "target": "Wulfiue słyszy wolę powietrza, Nolanel najlepiej zna ziemię, a ja co nieco wiem o wodzie. Bez fałszywej skromności, skoro przysłali tu nas troje, sprawa musi być poważna." },
     { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_WULFIUE_000_30", "hash": "EFC1880CB2DF9125", "target": "Wkrótce wyruszamy z misją. Cieszę się jednak, że <if(gnum4,pani,pan)> tu jest, by porozmawiać z Sylphie i zadbać o jej bezpieczeństwo." },
     { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_SYLPHIE_000_040", "hash": "EBAD4C37F765DA8E", "target": "<split(<string(gstr1)>, ,1)>!? Ach, mogłam się domyślić, że Wulfiue na mnie naskarży! A brat E-Sumi wysłał cię, żeby mnie zabrać z powrotem, prawda?" },
-    { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_SYLPHIE_000_041", "hash": "0C3A9076930F5DA3", "target": "Tu mieszkała moja mama, wiesz? Ludzie byli jej wdzięczni za pomoc aż do dnia, gdy… odeszła." },
+    { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_SYLPHIE_000_041", "hash": "0C3A9076930F5DA3", "target": "Tu mieszkała moja mama, wiesz? Ludzie byli jej wdzięczni za pomoc aż do dnia, gdy... odeszła." },
     { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_SYLPHIE_000_042", "hash": "B10406C6A288C76D", "target": "A to jej dziennik. Pisze tu, że kiedy zaklinacze używają swoich czarów, natura się gniewa. I że w bitwach jest więcej rannych, gdy „śmiertelnicy nadużywają mocy, po którą nie mają prawa sięgać”." },
     { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_SYLPHIE_000_043", "hash": "9CE69AEF83888228", "target": "Mama nie chciała czerpać z natury, bo bała się ją rozgniewać." },
     { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_SYLPHIE_000_044", "hash": "D5F0AACB28A8AE4D", "target": "Mama by mnie nie okłamała. Chcę zrobić to, czego by dla mnie chciała. W ogóle przestanę zaklinać!" },
@@ -42,7 +42,7 @@
     { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_JOACIN_000_052", "hash": "5EC8912C60D01A90", "target": "Ma <if(gnum4,pani,pan)> wyjątkową więź z żywiołami... To było naprawdę imponujące." },
     { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_SYLPHIE_000_60", "hash": "F732B46FD3ABDEFF", "target": "Ja... Nie wierzę, że natura naprawdę nam pomogła." },
     { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_SYLPHIE_000_61", "hash": "6A18437EEA73C5DC", "target": "Nie było w tym nic strasznego." },
-    { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_SYLPHIE_000_62", "hash": "FEBC6B59F18EF3A0", "target": "Gdybym nie zobaczyła, jak to robisz, pewnie dalej bym się bała, że zaklinacze nie powinni pożyczać tej mocy. A przecież wyglądało tak… naturalnie. Chyba czas wrócić do gildii." },
+    { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_SYLPHIE_000_62", "hash": "FEBC6B59F18EF3A0", "target": "Gdybym nie zobaczyła, jak to robisz, pewnie dalej bym się bała, że zaklinacze nie powinni pożyczać tej mocy. A przecież wyglądało tak... naturalnie. Chyba czas wrócić do gildii." },
     { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_SYLPHIE_000_63", "hash": "08EAF6D3A26ECE99", "target": "Muszę tylko najpierw zabrać kilka rzeczy. Idź więc przodem, proszę." },
     { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_ESUMIYAN_000_81", "hash": "B7B03C661B3E9A8C", "target": "Witam z powrotem, <split(<string(gstr1)>, ,1)>. I panią również, Sylphie." },
     { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_SYLPHIE_000_82", "hash": "0508D8C736406116", "target": "Bracie E-Sumi, przepraszam, że tak uciekłam..." },
@@ -76,7 +76,7 @@
     { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_QIB_001_SYLPHIE_BATTLETALK_05", "hash": "0336E9B9D2E178E8", "target": "Żywiołaki!? Też są złe!?<br>Teraz naprawdę mamy kłopoty!" },
     { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_QIB_001_SYLPHIE_BATTLETALK_06", "hash": "D68BA17B4F8F11EA", "target": "Żywiołaki... One nam pomagają!?" },
     { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_QIB_001_NOLANEL_BATTLETALK_01", "hash": "BCBA579F99B4008E", "target": "Jeszcze nigdy ziemia nie zaskoczyła mnie w ten sposób..." },
-    { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_QIB_001_WULFIUE_BATTLETALK_01", "hash": "440337BD63379861", "target": "Nie… Już nie mogę zebrać sił…" },
-    { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_QIB_001_JOACIN_BATTLETALK_01", "hash": "CB009B9E9DE57048", "target": "Nie mam już z czego czerpać…" }
+    { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_QIB_001_WULFIUE_BATTLETALK_01", "hash": "440337BD63379861", "target": "Nie... Już nie mogę zebrać sił..." },
+    { "gameKey": "quest/004/ClsCnj005_00440#TEXT_CLSCNJ005_00440_QIB_001_JOACIN_BATTLETALK_01", "hash": "CB009B9E9DE57048", "target": "Nie mam już z czego czerpać..." }
   ]
 }

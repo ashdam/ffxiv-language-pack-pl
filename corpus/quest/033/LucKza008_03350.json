@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/033/LucKza008_03350#TEXT_LUCKZA008_03350_SEQ_00", "hash": "31737993B15BEE7D", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Catty z niepokojem przegląda zapasy żywności." },
-    { "gameKey": "quest/033/LucKza008_03350#TEXT_LUCKZA008_03350_TODO_00", "hash": "F2C1589D300B1E64", "target": "Pokonaj dwa potwory o nazwie whiptail, a potem rozwścieczonego Jaculusa" },
+    { "gameKey": "quest/033/LucKza008_03350#TEXT_LUCKZA008_03350_TODO_00", "hash": "F2C1589D300B1E64", "target": "Pokonaj dwa biczoogony, a potem rozwścieczonego Jaculusa" },
     { "gameKey": "quest/033/LucKza008_03350#TEXT_LUCKZA008_03350_TODO_01", "hash": "45864A2B680AB4B5", "target": "Porozmawiaj z Catty" },
-    { "gameKey": "quest/033/LucKza008_03350#TEXT_LUCKZA008_03350_CATTY_000_000", "hash": "F25E4A495E0BB10A", "target": "Powinno wystarczyć. Choćby do chwili, gdy ktoś się wreszcie rozprawi z tymi łuskowatymi draniami…" },
+    { "gameKey": "quest/033/LucKza008_03350#TEXT_LUCKZA008_03350_CATTY_000_000", "hash": "F25E4A495E0BB10A", "target": "Powinno wystarczyć. Choćby do chwili, gdy ktoś się wreszcie rozprawi z tymi łuskowatymi draniami..." },
     { "gameKey": "quest/033/LucKza008_03350#TEXT_LUCKZA008_03350_CATTY_000_001", "hash": "0A54F5E5E08CD0D0", "target": "Wszyscy lecą do Eulmore z nadzieją na lepsze życie. Jeszcze trochę i w Stilltide zostanie więcej szkodników niż ludzi." },
     { "gameKey": "quest/033/LucKza008_03350#TEXT_LUCKZA008_03350_CATTY_000_002", "hash": "104B1225FC8A33D8", "target": "Ale najgorsze są te latające jaszczury. Człowiek ledwie wyjdzie do pracy, a te skrzydlate diabły już lecą za nim całą chmarą i kąsają go po piętach aż do Pola Gubernatora." },
     { "gameKey": "quest/033/LucKza008_03350#TEXT_LUCKZA008_03350_CATTY_000_003", "hash": "A9D59A1E17171571", "target": "A ich przywódca? Szkoda gadać! Wołamy na niego „Jaculus”. Ten drań rzuca się na ludzi, jakby cała okolica była jego!" },
@@ -13,9 +13,9 @@
     { "gameKey": "quest/033/LucKza008_03350#TEXT_LUCKZA008_03350_CATTY_000_005", "hash": "AFA457F1DDAD6628", "target": "Jak chcesz go wywabić, sprzątnij dwa z jego stada. Zaraz się tobą zainteresuje." },
     { "gameKey": "quest/033/LucKza008_03350#TEXT_LUCKZA008_03350_CATTY_000_010", "hash": "D19DAFAF14AFCC73", "target": "To jak, zajmiesz się tym wodzem jaszczurów? Jak mówiłam, zabij dwa z jego stada, a sam Jaculus zaraz się zjawi." },
     { "gameKey": "quest/033/LucKza008_03350#TEXT_LUCKZA008_03350_CATTY_000_020", "hash": "525EC0C34E382DA8", "target": "A więc <if(gnum4,dorwałaś,dorwałeś)> tego małego drania?! Chwała cieniom! Może teraz uda nam się spokojnie pracować w polu." },
-    { "gameKey": "quest/033/LucKza008_03350#TEXT_LUCKZA008_03350_CATTY_000_021", "hash": "FFE1815F9F36C8B7", "target": "Już się bałam, że przez te jaszczury zabraknie nam jedzenia. Nie chcę patrzeć, jak ktoś umiera z głodu…" },
+    { "gameKey": "quest/033/LucKza008_03350#TEXT_LUCKZA008_03350_CATTY_000_021", "hash": "FFE1815F9F36C8B7", "target": "Już się bałam, że przez te jaszczury zabraknie nam jedzenia. Nie chcę patrzeć, jak ktoś umiera z głodu..." },
     { "gameKey": "quest/033/LucKza008_03350#TEXT_LUCKZA008_03350_CATTY_000_022", "hash": "D40F41E33C0F93A6", "target": "Wiem, moglibyśmy się przenieść do Gatetown i jak inni żyć z racji meolu. Ale mamy swoją dumę." },
     { "gameKey": "quest/033/LucKza008_03350#TEXT_LUCKZA008_03350_CATTY_000_023", "hash": "A6B4865780200E5F", "target": "Zresztą na meol i tak już nie ma co liczyć. Wiesz, że robili go z mięsa pożeraczy grzechów? \\<wzdryga się> Nie, dziękuję." },
-    { "gameKey": "quest/033/LucKza008_03350#TEXT_LUCKZA008_03350_CATTY_000_024", "hash": "C9DEBAEAE0A5E830", "target": "Póki możemy, wolimy sami sobie radzić… Oczywiście z małą pomocą takich podróżnych jak ty, co się nie boją stanąć do walki!" }
+    { "gameKey": "quest/033/LucKza008_03350#TEXT_LUCKZA008_03350_CATTY_000_024", "hash": "C9DEBAEAE0A5E830", "target": "Póki możemy, wolimy sami sobie radzić... Oczywiście z małą pomocą takich podróżnych jak ty, co się nie boją stanąć do walki!" }
   ]
 }

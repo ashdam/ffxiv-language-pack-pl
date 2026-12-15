@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/051/KinGze017_05135#TEXT_KINGZE017_05135_SEQ_00", "hash": "24D65E1D57DE6ED8", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Kiedy już się zdaje, że życie na pustyni nie może być bardziej nieznośne, zjawiają się węże." },
-    { "gameKey": "quest/051/KinGze017_05135#TEXT_KINGZE017_05135_TODO_00", "hash": "6C4A0F421D550D58", "target": "Pokonaj dwa węże aspis, a gdy zjawi się starszy osobnik (elder aspis), zabij go" },
+    { "gameKey": "quest/051/KinGze017_05135#TEXT_KINGZE017_05135_TODO_00", "hash": "6C4A0F421D550D58", "target": "Pokonaj dwa węże aspis, a gdy zjawi się pradawny aspis, zabij go" },
     { "gameKey": "quest/051/KinGze017_05135#TEXT_KINGZE017_05135_TODO_01", "hash": "FE76781528F3F953", "target": "Dostarcz szczątki węża aspis inspektorowi kolejowemu" },
     { "gameKey": "quest/051/KinGze017_05135#TEXT_KINGZE017_05135_WORRYWORKER05135_000_000", "hash": "DC7FF77C251E4ECF", "target": "Jak leci, <if(gnum4,przyjaciółko,przyjacielu)>? Masz chwilę? Potrzebuję małej przysługi." },
     { "gameKey": "quest/051/KinGze017_05135#TEXT_KINGZE017_05135_WORRYWORKER05135_000_001", "hash": "5EC83E85C171EFD5", "target": "Kawałek na północny zachód stąd kilka węży rzuciło się na naszych kolejarzy. To były węże aspis." },

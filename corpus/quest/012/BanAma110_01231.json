@@ -3,17 +3,17 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/012/BanAma110_01231#TEXT_BANAMA110_01231_SEQ_00", "hash": "D5262D2A6D445E3E", "target": "Fibubb Gah chce powierzyć ci nowe zadanie." },
-    { "gameKey": "quest/012/BanAma110_01231#TEXT_BANAMA110_01231_SEQ_01", "hash": "CF52432277C03CBC", "target": "Fibubb Gah poleca ci uderzyć w nieczyste ołtarze wrogów Bractwa. Znajdź i zniszcz dwa paleniska Ifryta na zachodzie Zahar'ak." },
-    { "gameKey": "quest/012/BanAma110_01231#TEXT_BANAMA110_01231_SEQ_02", "hash": "B5EDA1BF29FB4A42", "target": "Paleniska Ifryta zniszczone. Wróć do Kręgu Popiołu i zdaj raport Fibubb Gah." },
+    { "gameKey": "quest/012/BanAma110_01231#TEXT_BANAMA110_01231_SEQ_01", "hash": "CF52432277C03CBC", "target": "Fibubb Gah poleca ci uderzyć w nieczyste ołtarze wrogów Bractwa. Znajdź i zniszcz dwa płonące znicze na zachodzie Zahar'ak." },
+    { "gameKey": "quest/012/BanAma110_01231#TEXT_BANAMA110_01231_SEQ_02", "hash": "B5EDA1BF29FB4A42", "target": "Płonące znicze zniszczone. Wróć do Kręgu Popiołu i zdaj raport Fibubb Gah." },
     { "gameKey": "quest/012/BanAma110_01231#TEXT_BANAMA110_01231_SEQ_03", "hash": "0D2D9422507D1D0F", "target": "Fibubb Gah chwali twoją odwagę. Cieszy się z ciosu zadanego w imieniu Bractwa, ale ostrzega, że upadli Amalj'aa tak łatwo nie porzucą pogoni za potęgą." },
-    { "gameKey": "quest/012/BanAma110_01231#TEXT_BANAMA110_01231_TODO_00", "hash": "4868A5E7346571A0", "target": "Zniszcz paleniska Ifryta (flaming beacons) w okolicach Zanr'ak" },
+    { "gameKey": "quest/012/BanAma110_01231#TEXT_BANAMA110_01231_TODO_00", "hash": "4868A5E7346571A0", "target": "Zniszcz płonące znicze w okolicach Zanr'ak" },
     { "gameKey": "quest/012/BanAma110_01231#TEXT_BANAMA110_01231_TODO_01", "hash": "61A7A95447F9D136", "target": "Zdaj raport wojownikowi Fibubb Gah" },
     { "gameKey": "quest/012/BanAma110_01231#TEXT_BANAMA110_01231_FIBUBBGAH_000_001", "hash": "6EA4B27329DDC1BD", "target": "Choćby tych skomlących szczeniąt z Zahar'ak było dziesięć tysięcy, nie dałyby nam rady bez ognia, którym ich bóg dodaje im sił." },
     { "gameKey": "quest/012/BanAma110_01231#TEXT_BANAMA110_01231_FIBUBBGAH_000_002", "hash": "CD58BEBD767870E5", "target": "Zachowują ogień, którym zionie Władca Piekielnych Ogni, i odprawiają z nim swoje nieczyste obrzędy." },
     { "gameKey": "quest/012/BanAma110_01231#TEXT_BANAMA110_01231_FIBUBBGAH_000_003", "hash": "453BB79D1D92D87E", "target": "Ten boski płomień płonie w wysokich paleniskach. Każdy, kto znajdzie się w ich zasięgu, otrzymuje błogosławieństwo Ifryta." },
-    { "gameKey": "quest/012/BanAma110_01231#TEXT_BANAMA110_01231_FIBUBBGAH_000_004", "hash": "51FCE229B1CCA243", "target": "Trzeba zniszczyć te paleniska! Bractwo Popiołu odbierze nikczemnym pobratymcom każdy ślad niezasłużonej mocy!" },
+    { "gameKey": "quest/012/BanAma110_01231#TEXT_BANAMA110_01231_FIBUBBGAH_000_004", "hash": "51FCE229B1CCA243", "target": "Trzeba zniszczyć te płonące znicze! Bractwo Popiołu odbierze nikczemnym pobratymcom każdy ślad niezasłużonej mocy!" },
     { "gameKey": "quest/012/BanAma110_01231#TEXT_BANAMA110_01231_FIBUBBGAH_000_006", "hash": "A42FF2715DAF9663", "target": "Powierzam ci to zadanie, <if(gnum4,szanowna sojuszniczko,szanowny sojuszniku)>. Miej się na baczności: straże stoją najbliżej źródła mocy i będą walczyć zaciekle." },
-    { "gameKey": "quest/012/BanAma110_01231#TEXT_BANAMA110_01231_FIBUBBGAH_000_011", "hash": "B32DF3394F59495B", "target": "Zniszcz paleniska Ifryta, <if(gnum4,szanowna sojuszniczko,szanowny sojuszniku)>! Niech znikną dowody szaleństwa naszych podłych pobratymców!" },
+    { "gameKey": "quest/012/BanAma110_01231#TEXT_BANAMA110_01231_FIBUBBGAH_000_011", "hash": "B32DF3394F59495B", "target": "Zniszcz płonące znicze, <if(gnum4,szanowna sojuszniczko,szanowny sojuszniku)>! Niech znikną dowody szaleństwa naszych podłych pobratymców!" },
     { "gameKey": "quest/012/BanAma110_01231#TEXT_BANAMA110_01231_FIBUBBGAH_000_012", "hash": "56D4DB8C9335CE40", "target": "Piękny dowód odwagi, <if(gnum4,szanowna sojuszniczko,szanowny sojuszniku)>. Niech wrogowie wiedzą, że nasz gniew sięgnie nawet ich cennych palenisk!" },
     { "gameKey": "quest/012/BanAma110_01231#TEXT_BANAMA110_01231_FIBUBBGAH_000_013", "hash": "A3B67B21848B91F4", "target": "...Lecz żądza władzy nie gaśnie tak łatwo. Obawiam się, że póki nie wygramy wojny, przyjdzie nam wciąż burzyć te piekielne ołtarze." }
   ]

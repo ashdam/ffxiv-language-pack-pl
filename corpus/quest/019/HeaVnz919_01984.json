@@ -3,15 +3,15 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/019/HeaVnz919_01984#TEXT_HEAVNZ919_01984_SEQ_00", "hash": "41C48C8143CD6936", "target": "Na allagańskim węźle podtrzymywania życia złowieszczo miga czerwona kontrolka." },
-    { "gameKey": "quest/019/HeaVnz919_01984#TEXT_HEAVNZ919_01984_SEQ_01", "hash": "3D5AE6BA00E7ACEB", "target": "Węzeł podtrzymywania życia ostrzega, że stężenie zarodników przekroczyło poziom krytyczny i wciąż rośnie. Zniszcz cztery rośliny corpse flower w Kwadrancie Beta, żeby ograniczyć emisję." },
-    { "gameKey": "quest/019/HeaVnz919_01984#TEXT_HEAVNZ919_01984_SEQ_02", "hash": "75947ACA06F91EA0", "target": "Rośliny zniszczone. Wróć do węzła podtrzymywania życia i sprawdź, czy wykrył inne źródła zanieczyszczenia." },
-    { "gameKey": "quest/019/HeaVnz919_01984#TEXT_HEAVNZ919_01984_SEQ_03", "hash": "57AD31BEDF80F1BD", "target": "Zarodników przybywa już wolniej, niż system podtrzymywania życia usuwa je z powietrza. Wygląda na to, że rośliny rozpleniły się, gdy z ośrodka badawczego do atmosfery wydostał się środek stymulujący wzrost." },
-    { "gameKey": "quest/019/HeaVnz919_01984#TEXT_HEAVNZ919_01984_TODO_00", "hash": "79A34AD3B9F46DBD", "target": "Zniszcz rośliny corpse flower." },
+    { "gameKey": "quest/019/HeaVnz919_01984#TEXT_HEAVNZ919_01984_SEQ_01", "hash": "3D5AE6BA00E7ACEB", "target": "Węzeł podtrzymywania życia ostrzega, że stężenie zarodników przekroczyło poziom krytyczny i wciąż rośnie. Zniszcz cztery dziwidła w Kwadrancie Beta, żeby ograniczyć emisję." },
+    { "gameKey": "quest/019/HeaVnz919_01984#TEXT_HEAVNZ919_01984_SEQ_02", "hash": "75947ACA06F91EA0", "target": "Dziwidła zniszczone. Wróć do węzła podtrzymywania życia i sprawdź, czy wykrył inne źródła zanieczyszczenia." },
+    { "gameKey": "quest/019/HeaVnz919_01984#TEXT_HEAVNZ919_01984_SEQ_03", "hash": "57AD31BEDF80F1BD", "target": "Zarodników przybywa już wolniej, niż system podtrzymywania życia usuwa je z powietrza. Wygląda na to, że dziwidła rozpleniły się, gdy z ośrodka badawczego do atmosfery wydostał się środek stymulujący wzrost." },
+    { "gameKey": "quest/019/HeaVnz919_01984#TEXT_HEAVNZ919_01984_TODO_00", "hash": "79A34AD3B9F46DBD", "target": "Zniszcz dziwidła." },
     { "gameKey": "quest/019/HeaVnz919_01984#TEXT_HEAVNZ919_01984_TODO_01", "hash": "52D37C17D22F2594", "target": "Zdaj sprawę węzłowi podtrzymywania życia." },
     { "gameKey": "quest/019/HeaVnz919_01984#TEXT_HEAVNZ919_01984_CONSERVATIONSYSTEM_000_000", "hash": "4BEF7268BD458C75", "target": "Poziom zanieczyszczenia powietrza: krytyczny. Stężenie zarodników dziwideł wynosi tysiąc trzysta dwanaście procent dopuszczalnego poziomu i nadal rośnie." },
-    { "gameKey": "quest/019/HeaVnz919_01984#TEXT_HEAVNZ919_01984_CONSERVATIONSYSTEM_000_001", "hash": "E17FB512A854688A", "target": "Dla bezpieczeństwa obywateli zdecydowanie zaleca się natychmiast zniszczyć rośliny corpse flower." },
-    { "gameKey": "quest/019/HeaVnz919_01984#TEXT_HEAVNZ919_01984_CONSERVATIONSYSTEM_000_010", "hash": "C49041537E7BED05", "target": "Dla bezpieczeństwa obywateli zdecydowanie zaleca się natychmiast zniszczyć rośliny corpse flower." },
-    { "gameKey": "quest/019/HeaVnz919_01984#TEXT_HEAVNZ919_01984_CONSERVATIONSYSTEM_000_020", "hash": "DDB48951BD813877", "target": "Stężenie zarodników roślin corpse flower wynosi tysiąc trzysta jedenaście procent dopuszczalnego poziomu. Tendencja spadkowa." },
+    { "gameKey": "quest/019/HeaVnz919_01984#TEXT_HEAVNZ919_01984_CONSERVATIONSYSTEM_000_001", "hash": "E17FB512A854688A", "target": "Dla bezpieczeństwa obywateli zdecydowanie zaleca się natychmiast zniszczyć dziwidła." },
+    { "gameKey": "quest/019/HeaVnz919_01984#TEXT_HEAVNZ919_01984_CONSERVATIONSYSTEM_000_010", "hash": "C49041537E7BED05", "target": "Dla bezpieczeństwa obywateli zdecydowanie zaleca się natychmiast zniszczyć dziwidła." },
+    { "gameKey": "quest/019/HeaVnz919_01984#TEXT_HEAVNZ919_01984_CONSERVATIONSYSTEM_000_020", "hash": "DDB48951BD813877", "target": "Stężenie zarodników dziwideł wynosi tysiąc trzysta jedenaście procent dopuszczalnego poziomu. Tendencja spadkowa." },
     { "gameKey": "quest/019/HeaVnz919_01984#TEXT_HEAVNZ919_01984_CONSERVATIONSYSTEM_000_021", "hash": "E1611672586B4189", "target": "Ustalono przyczynę rozrostu populacji corpse flower: niezamierzony wyciek środka stymulującego wzrost z ośrodka badań nad syntezą ekologiczną. Przesyłam raport do ośrodka... \\<pik> \\<pik> Transmisja zakończona." }
   ]
 }

@@ -3,10 +3,10 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/019/HeaVnz922_01987#TEXT_HEAVNZ922_01987_SEQ_00", "hash": "D827A9FEB5A76C1C", "target": "Allagański węzeł logistyczny kręci się jak oszalały." },
-    { "gameKey": "quest/019/HeaVnz922_01987#TEXT_HEAVNZ922_01987_SEQ_01", "hash": "4FFCAB5937271833", "target": "Węzeł logistyczny zgłasza, że część jednostek przeładunkowych pracuje bez przerwy od ponad pięciu tysięcy lat. Nie może wyłączyć ich zdalnie, więc upoważnia cię do działania. Odszukaj cztery jednostki adamantite claw w Kwadrancie Gamma i wyłącz je." },
-    { "gameKey": "quest/019/HeaVnz922_01987#TEXT_HEAVNZ922_01987_SEQ_02", "hash": "1865DFCD07133C81", "target": "Jednostki przeładunkowe zniszczone. Zdaj sprawę węzłowi logistycznemu." },
+    { "gameKey": "quest/019/HeaVnz922_01987#TEXT_HEAVNZ922_01987_SEQ_01", "hash": "4FFCAB5937271833", "target": "Węzeł logistyczny zgłasza, że część jednostek przeładunkowych pracuje bez przerwy od ponad pięciu tysięcy lat. Nie może wyłączyć ich zdalnie, więc upoważnia cię do działania. Odszukaj cztery adamantytowe szpony w Kwadrancie Gamma i wyłącz je." },
+    { "gameKey": "quest/019/HeaVnz922_01987#TEXT_HEAVNZ922_01987_SEQ_02", "hash": "1865DFCD07133C81", "target": "Adamantytowe szpony zniszczone. Zdaj sprawę węzłowi logistycznemu." },
     { "gameKey": "quest/019/HeaVnz922_01987#TEXT_HEAVNZ922_01987_SEQ_03", "hash": "6673DEF8980A538F", "target": "Węzeł logistyczny przypomina, że jednostki należało <italic(1)>wyłączyć<italic(0)>. Ich zniszczenie uznaje za przestępstwo i natychmiast cofa upoważnienie." },
-    { "gameKey": "quest/019/HeaVnz922_01987#TEXT_HEAVNZ922_01987_TODO_00", "hash": "D3CAFB9263708F7C", "target": "Zniszcz jednostki adamantite claw." },
+    { "gameKey": "quest/019/HeaVnz922_01987#TEXT_HEAVNZ922_01987_TODO_00", "hash": "D3CAFB9263708F7C", "target": "Zniszcz adamantytowe szpony." },
     { "gameKey": "quest/019/HeaVnz922_01987#TEXT_HEAVNZ922_01987_TODO_01", "hash": "199CB8059A82EDBD", "target": "Zdaj sprawę węzłowi logistycznemu." },
     { "gameKey": "quest/019/HeaVnz922_01987#TEXT_HEAVNZ922_01987_TRANSPORTATIONSYSTEM_000_000", "hash": "B192CD2F17B89131", "target": "Osobo rasy <switch(gnum71,Hyur,Elezen,Lalafell,Miqo'te,Roegadyn,Au Ra,Hrothgar,Viera)>, potrzebuję pomocy! System przeładunkowy nie otrzymał polecenia wyłączenia. Czas nieprzerwanej pracy: pięć tysięcy dwanaście lat, osiem miesięcy i dwa dni." },
     { "gameKey": "quest/019/HeaVnz922_01987#TEXT_HEAVNZ922_01987_TRANSPORTATIONSYSTEM_000_001", "hash": "B0EE06EFAAD71A76", "target": "Brak bezpośredniego dostępu do systemu. Zdalne wyłączenie niemożliwe. Ze względu na powagę sytuacji upoważniam cię do wyłączenia co najmniej czterech jednostek adamantite claw." },

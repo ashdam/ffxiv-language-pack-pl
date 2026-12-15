@@ -18,6 +18,6 @@
     { "gameKey": "quest/018/HeaVnz618_01886#TEXT_HEAVNZ618_01886_MONITORINGSOLDIER01886_000_032", "hash": "348B1622F03A24F4", "target": "W ruinach powinno być czterech heretyków. Proszę ich odszukać i pokonać. Zostanę tutaj, żeby żaden się nie wymknął." },
     { "gameKey": "quest/018/HeaVnz618_01886#TEXT_HEAVNZ618_01886_REDWALD_000_040", "hash": "E0C8041289947E64", "target": "Dziękuję, <if(gnum4,pani,panie)> <split(<string(gstr1)>, ,2)>. Jak widzę, wszystko poszło zgodnie z planem. Niestety heretycy co dzień znajdują kolejnych nieszczęśników, których wciągają w swoją podłą sprawę." },
     { "gameKey": "quest/018/HeaVnz618_01886#TEXT_HEAVNZ618_01886_REDWALD_000_041", "hash": "89E61B932A5C4B94", "target": "Różni ludzie zostają heretykami. Jedni z przekonania oddają się sprawie Drawańskiej Hordy. Drudzy to zwykli przestępcy, którzy zebrali się w bandę, bo uznali, że w Ishgardzie nie ma już dla nich miejsca." },
-    { "gameKey": "quest/018/HeaVnz618_01886#TEXT_HEAVNZ618_01886_REDWALD_000_042", "hash": "8714683C34173B5E", "target": "Niezależnie od powodów nie mogę tego pochwalić… Chociaż trzeba przyznać, że w Ishgardzie nie żyje się łatwo." }
+    { "gameKey": "quest/018/HeaVnz618_01886#TEXT_HEAVNZ618_01886_REDWALD_000_042", "hash": "8714683C34173B5E", "target": "Niezależnie od powodów nie mogę tego pochwalić... Chociaż trzeba przyznać, że w Ishgardzie nie żyje się łatwo." }
   ]
 }

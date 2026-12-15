@@ -4,11 +4,11 @@
   "entries": [
     { "gameKey": "quest/010/GaiUsc808_01032#TEXT_GAIUSC808_01032_SEQ_00", "hash": "7264227DAAEF0C0B", "target": "Eilis znów potrzebuje cię na murach." },
     { "gameKey": "quest/010/GaiUsc808_01032#TEXT_GAIUSC808_01032_SEQ_01", "hash": "4C14174A5195AFB9", "target": "Eilis mówi, że trzeba odciągnąć oddziały Sahagin od Południowej Śluzy. Porozmawiaj z Nortmoenem. Zna szczegóły planu." },
-    { "gameKey": "quest/010/GaiUsc808_01032#TEXT_GAIUSC808_01032_SEQ_02", "hash": "C0928280A6B1653D", "target": "Nortmoen ma prosty plan. Zabij dwóch wojowników plemienia Sahagin oznaczonych jako „trenchtooth Sahagin”." },
+    { "gameKey": "quest/010/GaiUsc808_01032#TEXT_GAIUSC808_01032_SEQ_02", "hash": "C0928280A6B1653D", "target": "Nortmoen ma prosty plan. Zabij dwóch rowozębnych Sahagin." },
     { "gameKey": "quest/010/GaiUsc808_01032#TEXT_GAIUSC808_01032_SEQ_03", "hash": "8CEC1290B1583016", "target": "Daj Eilis znać, jak poszło na północy." },
     { "gameKey": "quest/010/GaiUsc808_01032#TEXT_GAIUSC808_01032_SEQ_04", "hash": "316F74405537FE95", "target": "Eilis mówi, że dywersja się udała. Oddział bez przeszkód wrócił przez Południową Śluzę." },
     { "gameKey": "quest/010/GaiUsc808_01032#TEXT_GAIUSC808_01032_TODO_00", "hash": "68CB618AC567F051", "target": "Porozmawiaj z Nortmoenem" },
-    { "gameKey": "quest/010/GaiUsc808_01032#TEXT_GAIUSC808_01032_TODO_01", "hash": "BFEB944F41FCA2C9", "target": "Zabij trenchtooth Sahagin" },
+    { "gameKey": "quest/010/GaiUsc808_01032#TEXT_GAIUSC808_01032_TODO_01", "hash": "BFEB944F41FCA2C9", "target": "Zabij rowozębnych Sahagin" },
     { "gameKey": "quest/010/GaiUsc808_01032#TEXT_GAIUSC808_01032_TODO_02", "hash": "19CBB883AE919AEC", "target": "Złóż meldunek Eilis" },
     { "gameKey": "quest/010/GaiUsc808_01032#TEXT_GAIUSC808_01032_EILIS_000_000", "hash": "3C654DD7A1C20EBA", "target": "Maelstrom potrzebuje twojej pomocy." },
     { "gameKey": "quest/010/GaiUsc808_01032#TEXT_GAIUSC808_01032_EILIS_000_001", "hash": "2676D13796117C84", "target": "Musimy otworzyć Południową Śluzę, żeby wpuścić wracający oddział. Plemię Sahagin może łatwo wykorzystać ten moment." },

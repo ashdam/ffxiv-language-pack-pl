@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/043/AktKzi011_04326#TEXT_AKTKZI011_04326_SEQ_00", "hash": "DDBB02798E8D4739", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Fjola szuka kogoś, kto zna się na roślinach i w razie potrzeby da im popalić." },
-    { "gameKey": "quest/043/AktKzi011_04326#TEXT_AKTKZI011_04326_TODO_00", "hash": "8F63AD3DD5BBF1EB", "target": "Osłab stworzenie stray tomato i schwytaj je do grubego jutowego worka" },
+    { "gameKey": "quest/043/AktKzi011_04326#TEXT_AKTKZI011_04326_TODO_00", "hash": "8F63AD3DD5BBF1EB", "target": "Osłab zabłąkanego pomidora i schwytaj go do grubego jutowego worka" },
     { "gameKey": "quest/043/AktKzi011_04326#TEXT_AKTKZI011_04326_TODO_01", "hash": "AE4F2E2E3D627C66", "target": "Zanieś jutowy worek pełen pomidorów Fjoli" },
     { "gameKey": "quest/043/AktKzi011_04326#TEXT_AKTKZI011_04326_FJOLA_000_000", "hash": "D59BEBD74F82EB69", "target": "O, niezbadane są drogi Thaliaka! Zjawia się <if(gnum4,pani,pan)> w samą porę. Jeśli to nie boska interwencja, to sama nie wiem, co nią jest!" },
     { "gameKey": "quest/043/AktKzi011_04326#TEXT_AKTKZI011_04326_FJOLA_000_001", "hash": "AE0DD56284F94764", "target": "Mam schwytać wroga, któremu za nic nie podołam. Chodzi o... \\<odruch wymiotny> pomidory. Widzi <if(gnum4,pani,pan)>? Nawet wymówić tego słowa nie mogę, bo od razu mnie mdli!" },
