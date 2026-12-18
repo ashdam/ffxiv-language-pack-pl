@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_SEQ_00", "hash": "BB99FCC030CE381E", "target": "Ser Pierremons wie coś o dwóch zbiegach i chce ci o tym powiedzieć." },
-    { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_SEQ_01", "hash": "493BB3537A433B13", "target": "Przy wejściu do Aurum Vale ser Pierremons potwierdza, że z awaryjnie lądującego statku uciekło dwóch więźniów. Wiele wskazuje na to, że obaj ruszyli w tę stronę. Rozejrzyj się za śladami stóp." },
+    { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_SEQ_01", "hash": "493BB3537A433B13", "target": "Przy wejściu do Złotej Doliny ser Pierremons potwierdza, że z awaryjnie lądującego statku uciekło dwóch więźniów. Wiele wskazuje na to, że obaj ruszyli w tę stronę. Rozejrzyj się za śladami stóp." },
     { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_SEQ_02", "hash": "66993A91F7EBCA9C", "target": "Trafiasz na pierwsze ślady. Rozejrzyj się za następnymi." },
     { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_SEQ_03", "hash": "F69F41BCEDC0DBE1", "target": "Tu są następne odciski stóp. Sprawdź, dokąd prowadzą." },
     { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_SEQ_04", "hash": "E39A7EA96D5A2D5D", "target": "Znajdujesz trzeci odcinek tropu. Wygląda na to, że zbiegowie szli na północ. Rusz ich śladem." },
@@ -30,7 +30,7 @@
     { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_CID_000_025", "hash": "21367E63A42DB24E", "target": "To ja, Cid. Masz jakieś wieści?" },
     { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_CID_000_026", "hash": "9988B19E92358C09", "target": "...Wedge się znalazł?! Wspaniale! A Biggs?" },
     { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_CID_000_027", "hash": "ACF07EC6FD3EB1CA", "target": "...Rozumiem. Cały on. Choć nieraz na Wedge'a nakrzyczy, zawsze się o niego troszczy." },
-    { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_CID_000_028", "hash": "CCF7B324F70C1D52", "target": "Przeszukałem okolice Dzemael Darkhold, ale niczego nie znalazłem. Wiemy przynajmniej, że Biggs ruszył na zachód. Yda i Y'shtola też go szukają, więc pewnie zaraz się znajdzie." },
+    { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_CID_000_028", "hash": "CCF7B324F70C1D52", "target": "Przeszukałem okolice Twierdzy Dzemael, ale niczego nie znalazłem. Wiemy przynajmniej, że Biggs ruszył na zachód. Yda i Y'shtola też go szukają, więc pewnie zaraz się znajdzie." },
     { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_CID_000_029", "hash": "49D0E3F3956E14CB", "target": "Ruszam w twoją stronę. Po drodze będę się jeszcze rozglądał za Biggsem." },
     { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_CID_000_030", "hash": "F298A4CE40967A90", "target": "Jeśli mnie pamięć nie myli, zaraz na zachód od ciebie jest ishgardzka strażnica. Wieża Monument, tak się chyba nazywa. Tam się spotkamy." },
     { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_WEDGE_000_031", "hash": "C1168A10C2A859A4", "target": "Czy to... Czy to z mistrzem Garlondem <if(gnum4,rozmawiałaś,rozmawiałeś)>?!" },

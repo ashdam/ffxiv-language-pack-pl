@@ -88,7 +88,7 @@
     { "gameKey": "quest/022/ChrHdb622_02227#TEXT_CHRHDB622_02227_CYR_000_160", "hash": "B3BBEFEB93FBD03A", "target": "Na Furię, ten człowiek... Ach, <split(<string(gstr1)>, ,1)>." },
     { "gameKey": "quest/022/ChrHdb622_02227#TEXT_CHRHDB622_02227_CYR_000_161", "hash": "603EF81D71D3AD76", "target": "Przypuszczam, że wie już <if(gnum4,pani,pan)>, iż inspektor Hildibrand został oczyszczony ze wszystkich podejrzeń i uznany jedynie za „ekscentryczne kuriozum”?" },
     { "gameKey": "quest/022/ChrHdb622_02227#TEXT_CHRHDB622_02227_CYR_000_162", "hash": "E2E8933E1449FF26", "target": "Jeśli go <if(gnum4,pani,pan)> szuka, życzę powodzenia. Chciałem podziękować mu za współpracę, ale kiedy Rycerze Świątynni go zwolnili, on i asystentka zabrali mammeta i pognali bogowie wiedzą dokąd." },
-    { "gameKey": "quest/022/ChrHdb622_02227#TEXT_CHRHDB622_02227_CYR_000_163", "hash": "9C3F46A8CEAF369D", "target": "Co do mojego śledztwa... Mimo wszelkich zawirowań udało mi się je jakoś zamknąć. Zdaniem inkwizycji ten podejrzany włóczęga to zombie, który przybłąkał się z Dusk Vigil. Chorobę już wypleniono." },
+    { "gameKey": "quest/022/ChrHdb622_02227#TEXT_CHRHDB622_02227_CYR_000_163", "hash": "9C3F46A8CEAF369D", "target": "Co do mojego śledztwa... Mimo wszelkich zawirowań udało mi się je jakoś zamknąć. Zdaniem inkwizycji ten podejrzany włóczęga to zombie, który przybłąkał się ze Strażnicy Zmierzchu. Chorobę już wypleniono." },
     { "gameKey": "quest/022/ChrHdb622_02227#TEXT_CHRHDB622_02227_CYR_000_164", "hash": "F842895E1FD8C5FA", "target": "Wygląda na to, że świat znów wrócił do normy. Na razie. Nie wątpię, że inspektor wróci do mnie jak fałszywy gil w obiegu, a wraz z nim kłopoty." }
   ]
 }

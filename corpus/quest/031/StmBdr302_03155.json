@@ -26,7 +26,7 @@
     { "gameKey": "quest/031/StmBdr302_03155#TEXT_STMBDR302_03155_CID_000_022", "hash": "94CDD31C5E55AD7B", "target": "Wygląda na to, że przyjdzie ci walczyć z Midgardsormrem w kwiecie sił, takim, jakiego Omega spotkała tysiące lat temu. Trudno o groźniejszego przeciwnika..." },
     { "gameKey": "quest/031/StmBdr302_03155#TEXT_STMBDR302_03155_Q1_000_023", "hash": "DAABBFA94465DDC1", "target": "Co powiesz?" },
     { "gameKey": "quest/031/StmBdr302_03155#TEXT_STMBDR302_03155_A1_000_024", "hash": "E9748A0CB134F139", "target": "Mimo to muszę znaleźć sposób, by go pokonać..." },
-    { "gameKey": "quest/031/StmBdr302_03155#TEXT_STMBDR302_03155_A2_000_025", "hash": "E3FC6C04C243BF9B", "target": "W The Keeper of the Lake już z nim <if(gnum4,walczyłam,walczyłem)>, ale..." },
+    { "gameKey": "quest/031/StmBdr302_03155#TEXT_STMBDR302_03155_A2_000_025", "hash": "E3FC6C04C243BF9B", "target": "W Strażniku Jeziora już z nim <if(gnum4,walczyłam,walczyłem)>, ale..." },
     { "gameKey": "quest/031/StmBdr302_03155#TEXT_STMBDR302_03155_CID_000_026", "hash": "CAD90D4FE7385359", "target": "Tak. Oby w tych „niedoskonałych” danych Omegi kryła się słabość, którą zdołamy wykorzystać..." },
     { "gameKey": "quest/031/StmBdr302_03155#TEXT_STMBDR302_03155_CID_000_027", "hash": "C655DD9BCD76E1FE", "target": "Zaraz, to już <if(gnum4,walczyłaś,walczyłeś)> z Midgardsormrem!? ...Chyba rozumiem twoje obawy. Lepiej nie zakładać, że to ten sam przeciwnik, skoro tak bardzo może się różnić od tamtego." },
     { "gameKey": "quest/031/StmBdr302_03155#TEXT_STMBDR302_03155_CID_000_028", "hash": "8C86F77AF6F67777", "target": "Na domiar złego Omega nie wpisała tej swojej niespodzianki na listę obiektów badań. Na terminalach nie mogę znaleźć nawet podstawowych informacji." },
