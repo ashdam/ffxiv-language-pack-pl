@@ -6,7 +6,7 @@
     { "gameKey": "quest/000/ClsCnj000_00022#TEXT_CLSCNJ000_00022_SEQ_01", "hash": "DD0391F3A87FDA81", "target": "Madelle kieruje cię do brata E<-->Sumi<-->Yana, mistrza Gildii Zaklinaczy. Znajdziesz go w Świątyni Cichej Polany." },
     { "gameKey": "quest/000/ClsCnj000_00022#TEXT_CLSCNJ000_00022_SEQ_02", "hash": "70F3BE0E7FEB81E2", "target": "Brat E<-->Sumi<-->Yan przyjmuje cię do Gildii Zaklinaczy. Zaraz potem poleca ci pomóc Lasowi Dwunastu odzyskać siły. Zabij trzy wiewiórki, trzy biedronki i trzy funguary." },
     { "gameKey": "quest/000/ClsCnj000_00022#TEXT_CLSCNJ000_00022_SEQ_03", "hash": "9B79581029105BA2", "target": "Stworzenia padły. Zdaj relację bratu E<-->Sumi<-->Yanowi w Gildii Zaklinaczy." },
-    { "gameKey": "quest/000/ClsCnj000_00022#TEXT_CLSCNJ000_00022_SEQ_04", "hash": "349CB891B340CE00", "target": "Brat E<-->Sumi<-->Yan wyjaśnia, że zaklinacze czerpią z sił natury, by zmieniać otoczenie. Wyruszasz w teren, żeby poznać te siły i nauczyć się z nimi współdziałać.<br><br>※ Następne zadanie klasy Conjurer będzie dostępne u E<-->Sumi<-->Yana po osiągnięciu poz. 5." },
+    { "gameKey": "quest/000/ClsCnj000_00022#TEXT_CLSCNJ000_00022_SEQ_04", "hash": "349CB891B340CE00", "target": "Brat E<-->Sumi<-->Yan wyjaśnia, że zaklinacze czerpią z sił natury, by zmieniać otoczenie. Wyruszasz w teren, żeby poznać te siły i nauczyć się z nimi współdziałać.<br><br>※ Następne zadanie klasy zaklinacza będzie dostępne u E<-->Sumi<-->Yana po osiągnięciu poz. 5." },
     { "gameKey": "quest/000/ClsCnj000_00022#TEXT_CLSCNJ000_00022_TODO_00", "hash": "AB9F5FEB007C1171", "target": "Porozmawiaj z bratem E<-->Sumi<-->Yanem" },
     { "gameKey": "quest/000/ClsCnj000_00022#TEXT_CLSCNJ000_00022_TODO_01", "hash": "B59ED2FDB7D7EFBB", "target": "Zabij susły" },
     { "gameKey": "quest/000/ClsCnj000_00022#TEXT_CLSCNJ000_00022_TODO_02", "hash": "CC00EB1A6CBB4385", "target": "Zabij małe biedronki" },
@@ -52,6 +52,6 @@
     { "gameKey": "quest/000/ClsCnj000_00022#TEXT_CLSCNJ000_00022_ESUMIYAN_000_47", "hash": "71624CB9FCB7B0E1", "target": "Nie ma jednej drogi do opanowania zaklinania. Gdyby jednak nie było wiadomo, co dalej ćwiczyć, proszę zajrzeć do dziennika." },
     { "gameKey": "quest/000/ClsCnj000_00022#TEXT_CLSCNJ000_00022_ESUMIYAN_000_48", "hash": "0FCBDB93F77325B9", "target": "Proszę odetchnąć głęboko i otworzyć oczy na to, czego nie widać. Proszę poczuć, ile życia tętni wokół, i zaczerpnąć z tego niewyczerpanego źródła. A potem ująć laskę i nadać tej energii kształt." },
     { "gameKey": "quest/000/ClsCnj000_00022#TEXT_CLSCNJ000_00022_ESUMIYAN_000_49", "hash": "BAF0B83E59A88E57", "target": "Proszę ruszać i zjednoczyć się ze światem. Wrócimy do nauki, gdy czerpanie z sił wokół będzie dla <if(gnum4,pani,pana)> równie łatwe jak sięganie do tych wewnątrz." },
-    { "gameKey": "quest/000/ClsCnj000_00022#TEXT_CLSCNJ000_00022_SYSTEM_000_60", "hash": "C2ACC50C61C1BC1A", "target": "Następne zadanie klasy Conjurer będzie dostępne u E<-->Sumi<-->Yana po osiągnięciu poz. 5." }
+    { "gameKey": "quest/000/ClsCnj000_00022#TEXT_CLSCNJ000_00022_SYSTEM_000_60", "hash": "C2ACC50C61C1BC1A", "target": "Następne zadanie klasy zaklinacza będzie dostępne u E<-->Sumi<-->Yana po osiągnięciu poz. 5." }
   ]
 }

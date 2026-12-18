@@ -128,7 +128,7 @@
     { "gameKey": "quest/041/AktKla305_04150#TEXT_AKTKLA305_04150_JALVAAZ_100_178", "hash": "F307266658A2A465", "target": "Ach, cóż to był za obiad! Jeśli przyjemność z jedzenia rzeczywiście służy zdrowiu, to chyba właśnie zyskałem dziesięć lat życia." },
     { "gameKey": "quest/041/AktKla305_04150#TEXT_AKTKLA305_04150_DEBROYE_000_180", "hash": "692E34AEFA45B6FB", "target": "Dziękuję, <split(<string(gstr1)>, ,1)>, że <if(gnum4,towarzyszyła mi pani,towarzyszył mi pan)> w tak dalekiej podróży, niemal z dnia na dzień! Ciekawe, czy bez <if(gnum4,pani pomocy,pańskiej pomocy)> kiedykolwiek poznałabym metodę pana Jalvaaza." },
     { "gameKey": "quest/041/AktKla305_04150#TEXT_AKTKLA305_04150_DEBROYE_000_181", "hash": "2BD0D4A57E3BF146", "target": "A teraz, kiedy już ją znamy, następny wypiek chleba Mervyna wyjdzie idealnie! Tym razem... z całą pewnością!" },
-    { "gameKey": "quest/041/AktKla305_04150#TEXT_AKTKLA305_04150_SYSTEM_000_182", "hash": "1BC9570E9B8ABD31", "target": "Debroye zaproponuje ci kolejne zadanie po osiągnięciu poziomu 88 w klasie Alchemist lub Culinarian." },
+    { "gameKey": "quest/041/AktKla305_04150#TEXT_AKTKLA305_04150_SYSTEM_000_182", "hash": "1BC9570E9B8ABD31", "target": "Debroye zaproponuje ci kolejne zadanie po osiągnięciu poziomu 88 w klasie alchemika lub kucharza." },
     { "gameKey": "quest/041/AktKla305_04150#TEXT_AKTKLA305_04150_SYSTEM_000_190", "hash": "95505F905E8E3E4E", "target": "Przedmiotów zwykłej jakości wytworzonych na potrzeby tego zadania nie można użyć ani sprzedać. Najlepiej je wyrzucić." }
   ]
 }

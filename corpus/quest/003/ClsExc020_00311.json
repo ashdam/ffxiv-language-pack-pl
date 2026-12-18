@@ -6,7 +6,7 @@
     { "gameKey": "quest/003/ClsExc020_00311#TEXT_CLSEXC020_00311_SEQ_01", "hash": "17C3AB5818AFE790", "target": "Blauthota odsyła cię do mistrza topora Wyrnzoena. To on decyduje, kogo przyjąć do gildii." },
     { "gameKey": "quest/003/ClsExc020_00311#TEXT_CLSEXC020_00311_SEQ_02", "hash": "2B32B15821BB4570", "target": "Mistrz topora Wyrnzoen przyjmuje cię do Gildii Grabieżców, choć po jego surowej minie i tonie trudno byłoby się tego spodziewać. Od razu wysyła cię na próbę. Na obrzeżach Limsy Lominsy pokonaj po trzy stworzenia każdego rodzaju: zabłąkane owieczki, szczury portowe i małe biedronki." },
     { "gameKey": "quest/003/ClsExc020_00311#TEXT_CLSEXC020_00311_SEQ_03", "hash": "AD54A62F9E6E16E9", "target": "Po pokonaniu wszystkich wyznaczonych stworzeń wróć do Gildii Grabieżców i zamelduj się u mistrza topora Wyrnzoena." },
-    { "gameKey": "quest/003/ClsExc020_00311#TEXT_CLSEXC020_00311_SEQ_04", "hash": "67D31504A2AFAD3E", "target": "Wracasz do gildii i wiesz już, ile szkód może wyrządzić twój topór. Wyrnzoen zachęca cię do wytrwałych ćwiczeń. Dopiero z czasem nabierzesz siły i wprawy, by w pełni wykorzystać tę broń.<br><br>※ Kolejna misja klasy Marauder będzie dostępna u Wyrnzoena po osiągnięciu poz. 5." },
+    { "gameKey": "quest/003/ClsExc020_00311#TEXT_CLSEXC020_00311_SEQ_04", "hash": "67D31504A2AFAD3E", "target": "Wracasz do gildii i wiesz już, ile szkód może wyrządzić twój topór. Wyrnzoen zachęca cię do wytrwałych ćwiczeń. Dopiero z czasem nabierzesz siły i wprawy, by w pełni wykorzystać tę broń.<br><br>※ Kolejna misja klasy marudera będzie dostępna u Wyrnzoena po osiągnięciu poz. 5." },
     { "gameKey": "quest/003/ClsExc020_00311#TEXT_CLSEXC020_00311_TODO_00", "hash": "EF139FF054D633B5", "target": "Porozmawiaj z mistrzem topora Wyrnzoenem" },
     { "gameKey": "quest/003/ClsExc020_00311#TEXT_CLSEXC020_00311_TODO_01", "hash": "5C058BE685A2B4A8", "target": "Zabij szczury portowe" },
     { "gameKey": "quest/003/ClsExc020_00311#TEXT_CLSEXC020_00311_TODO_02", "hash": "160433952BE8C30B", "target": "Zabij zabłąkane owieczki" },
@@ -33,6 +33,6 @@
     { "gameKey": "quest/003/ClsExc020_00311#TEXT_CLSEXC020_00311_WYRNZOEN_000_51", "hash": "E9C717DB381BA0E6", "target": "Weź ten Dziennik łowiecki. Znajdziesz w nim przeciwników, z którymi warto się zmierzyć, żeby nabrać wprawy." },
     { "gameKey": "quest/003/ClsExc020_00311#TEXT_CLSEXC020_00311_WYRNZOEN_000_52", "hash": "66F43C330D7D5958", "target": "Technikę można szlifować na różne sposoby. Jeśli jednak zabraknie ci pomysłu, w dzienniku znajdziesz odpowiednie dla siebie wyzwanie." },
     { "gameKey": "quest/003/ClsExc020_00311#TEXT_CLSEXC020_00311_WYRNZOEN_000_44", "hash": "6657A0CB73501649", "target": "Każdy cios to krok ku mistrzostwu w sztuce grabieżców. Czy ćwiczysz na placu, czy walczysz na polu bitwy, masz przeć do przodu, bez wytchnienia." },
-    { "gameKey": "quest/003/ClsExc020_00311#TEXT_CLSEXC020_00311_SYSTEM_000_50", "hash": "7252ED76B9823434", "target": "Kolejna misja klasy Marauder będzie dostępna u Wyrnzoena po osiągnięciu poz. 5." }
+    { "gameKey": "quest/003/ClsExc020_00311#TEXT_CLSEXC020_00311_SYSTEM_000_50", "hash": "7252ED76B9823434", "target": "Kolejna misja klasy marudera będzie dostępna u Wyrnzoena po osiągnięciu poz. 5." }
   ]
 }

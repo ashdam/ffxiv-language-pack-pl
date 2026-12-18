@@ -14,7 +14,7 @@
     { "gameKey": "quest/041/AktKla405_04157#TEXT_AKTKLA405_04157_TODO_01", "hash": "3C9B687C0741363A", "target": "Porozmawiaj z Tankinem." },
     { "gameKey": "quest/041/AktKla405_04157#TEXT_AKTKLA405_04157_TODO_02", "hash": "BB7BDAAC2D3B932A", "target": "Zapytaj mieszkańców, czy widzieli Hinageshi." },
     { "gameKey": "quest/041/AktKla405_04157#TEXT_AKTKLA405_04157_TODO_03", "hash": "D744C92547D88824", "target": "Poszukaj Hinageshi we wskazanym miejscu." },
-    { "gameKey": "quest/041/AktKla405_04157#TEXT_AKTKLA405_04157_TODO_04", "hash": "40361A7DA6879E4C", "target": "<if([gnum68==16],<if([lnum1<lnum2],Wydobądź <ennoun(Item,3,35847,1,1)> w Hells' Lid.,Dostarcz Tankinowi <ennoun(Item,3,35847,1,1)> z Hells' Lid.)>,<if([gnum68==17],<if([lnum1<lnum2],Zbierz <ennoun(Item,3,35847,1,1)> na Onokoro.,Dostarcz Tankinowi <ennoun(Item,3,35847,1,1)> z Onokoro.)>,Jako botanik lub Miner dostarcz Tankinowi <ennoun(Item,3,35847,1,1)>.)>)>" },
+    { "gameKey": "quest/041/AktKla405_04157#TEXT_AKTKLA405_04157_TODO_04", "hash": "40361A7DA6879E4C", "target": "<if([gnum68==16],<if([lnum1<lnum2],Wydobądź <ennoun(Item,3,35847,1,1)> w Hells' Lid.,Dostarcz Tankinowi <ennoun(Item,3,35847,1,1)> z Hells' Lid.)>,<if([gnum68==17],<if([lnum1<lnum2],Zbierz <ennoun(Item,3,35847,1,1)> na Onokoro.,Dostarcz Tankinowi <ennoun(Item,3,35847,1,1)> z Onokoro.)>,Jako botanik lub górnik dostarcz Tankinowi <ennoun(Item,3,35847,1,1)>.)>)>" },
     { "gameKey": "quest/041/AktKla405_04157#TEXT_AKTKLA405_04157_TODO_05", "hash": "2830172A31D01A24", "target": "Porozmawiaj z Tankinem." },
     { "gameKey": "quest/041/AktKla405_04157#TEXT_AKTKLA405_04157_TODO_06", "hash": "40C35B65156F5A71", "target": "Porozmawiaj z Hinageshi." },
     { "gameKey": "quest/041/AktKla405_04157#TEXT_AKTKLA405_04157_HINAGESHI_000_010", "hash": "7980BD154F73A5B0", "target": "Ciekawe, którą kulturą zajmiemy się teraz. Skoro można mieszkać nawet na Księżycu, to kto wie, gdzie nas poniesie." },
@@ -107,7 +107,7 @@
     { "gameKey": "quest/041/AktKla405_04157#TEXT_AKTKLA405_04157_HINAGESHI_000_180", "hash": "CCF5E0FD35375BE7", "target": "Ach, dobrze być w domu. Podróże są cudowne, ale jak ze wszystkim, co dobre, nie ma co przesadzać." },
     { "gameKey": "quest/041/AktKla405_04157#TEXT_AKTKLA405_04157_HINAGESHI_000_181", "hash": "F419B412A8DE0BA0", "target": "A czy <if(gnum4,ma pani,ma pan)> też takie miejsce, do którego zawsze wraca się z radością?" },
     { "gameKey": "quest/041/AktKla405_04157#TEXT_AKTKLA405_04157_HINAGESHI_000_182", "hash": "04D515A3D3B88EE9", "target": "W takim razie proszę tam wrócić i porządnie odpocząć. Odezwę się, kiedy będziemy gotowi zabrać się do dalszej pracy." },
-    { "gameKey": "quest/041/AktKla405_04157#TEXT_AKTKLA405_04157_SYSTEM_000_190", "hash": "1E3D37CEE9BC182E", "target": "Hinageshi zaproponuje ci kolejne zadanie po osiągnięciu poziomu 88 jako Miner lub botanik." },
+    { "gameKey": "quest/041/AktKla405_04157#TEXT_AKTKLA405_04157_SYSTEM_000_190", "hash": "1E3D37CEE9BC182E", "target": "Hinageshi zaproponuje ci kolejne zadanie po osiągnięciu poziomu 88 jako górnik lub botanik." },
     { "gameKey": "quest/041/AktKla405_04157#TEXT_AKTKLA405_04157_SYSTEM_000_200", "hash": "CE83DE706960B1D6", "target": "Aby podjąć się kolejnego zadania, musisz najpierw ukończyć zadanie głównego wątku „Głód w ogrodzie”." }
   ]
 }

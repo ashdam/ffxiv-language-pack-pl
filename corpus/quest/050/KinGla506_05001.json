@@ -46,7 +46,7 @@
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_DONUHANU_000_064", "hash": "56A5DCCFC82EAAE5", "target": "Pewnie że tak! Nie ma to jak zjeść coś świeżo złowionego... choćby nawet było trochę do ciebie podobne." },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_DONUHANU_000_065", "hash": "BE2E66B3581E5D61", "target": "Dzięki za taki przysmak, <split(<string(gstr1)>, ,1)>. Pashenine odzyskał rumieńce, to możemy pomyśleć o rybie na ostatnią próbę. Stary Donuhanu trochę pogłówkuje i coś wymyśli..." },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_SYSTEM_000_070", "hash": "55DB6626C6EA3B5F", "target": "Donuhanu jest zachwycony twoją pracą. Uważa cię teraz za <colortype(500)><edgecolortype(501)><if(gnum4,Fenomenalną tropicielkę ryb,Fenomenalnego tropiciela ryb)><edgecolortype(0)><colortype(0)>!" },
-    { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_SYSTEM_000_080", "hash": "B6E8450F8C1783DB", "target": "Kolejne zlecenie u Donuhanu odblokujesz po osiągnięciu poz. 100 jako Fisher." },
+    { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_SYSTEM_000_080", "hash": "B6E8450F8C1783DB", "target": "Kolejne zlecenie u Donuhanu odblokujesz po osiągnięciu poz. 100 jako rybak." },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_SYSTEM_000_081", "hash": "3869E7B52873DA85", "target": "Ukończenie kolejnego zlecenia wymaga ukończenia zadania głównego scenariusza „Zatopione pozostałości”." }
   ]
 }

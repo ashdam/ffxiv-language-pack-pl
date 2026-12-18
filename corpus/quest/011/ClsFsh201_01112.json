@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_SEQ_00", "hash": "02D366031F1AE3FE", "target": "Sisipu chce ci pokazać, jak łowić bez żywej przynęty." },
     { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_SEQ_01", "hash": "31E39BFC1A2B2658", "target": "Chuchuroon umie łowić, ale brakuje mu cierpliwości. Zjada przynętę, zanim cokolwiek weźmie. Sisipu chce mu pokazać, że można łowić i na sztuczną przynętę. Złów pięć pstrągów ciepłowodnych na muszkę z wroniego pióra przy brzegu Dąbrowy w Upper La Noscea i pokaż mu połów." },
-    { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_SEQ_02", "hash": "F2F7325C0F11B9D5", "target": "Chuchuroon widzi po twoim połowie, że dobry rybak musi umieć rybę przechytrzyć.<br><br>※ Kolejna misja klasy Fisher będzie dostępna u Sisipu po osiągnięciu poz. 25." },
+    { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_SEQ_02", "hash": "F2F7325C0F11B9D5", "target": "Chuchuroon widzi po twoim połowie, że dobry rybak musi umieć rybę przechytrzyć.<br><br>※ Kolejna misja klasy rybaka będzie dostępna u Sisipu po osiągnięciu poz. 25." },
     { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_TODO_00", "hash": "DB373C4A0B7A0314", "target": "Zanieś Chuchuroonowi pstrągi ciepłowodne" },
     { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_SISIPU_000_000", "hash": "A19868004977602C", "target": "Pamięta <if(gnum4,pani,pan)> Chuchuroona? Tego smakosza ryb, co tak papla? On na pewno <if(gnum4,panią,pana)> pamięta." },
     { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_SISIPU_000_001", "hash": "3DDA31880C9D5C87", "target": "Jak widać, mało mu ryb w morzu. Teraz chce słodkowodnych. Sam próbował łowić, ale kiepsko mu idzie." },

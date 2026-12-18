@@ -38,6 +38,6 @@
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_035", "hash": "DA8BFE1A5DB6B5F2", "target": "I to <if(gnum4,pani,panu)> zawdzięczam, że wyszło tak pysznie!" },
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_036", "hash": "F3E0C812E60DFC98", "target": "Myślę, że takim chlebem Mervyna mamy szansę przekonać Forum. <italic(1)>Będzie<italic(0)> <if(gnum4,pani,pan)> przy ocenie, prawda? Muszę nalegać!" },
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_SYSTEM_000_037", "hash": "90256E6CCD5A00B0", "target": "Debroye jest zachwycona twoimi staraniami. Uważa cię teraz za <colortype(500)><edgecolortype(501)><if(gnum4,Wybitną piekarkę,Wybitnego piekarza)><edgecolortype(0)><colortype(0)>!" },
-    { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_SYSTEM_000_040", "hash": "D41F427ECFEF7EB0", "target": "Debroye zaproponuje ci kolejne zadanie po osiągnięciu poziomu 90 w klasie Alchemist lub Culinarian." }
+    { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_SYSTEM_000_040", "hash": "D41F427ECFEF7EB0", "target": "Debroye zaproponuje ci kolejne zadanie po osiągnięciu poziomu 90 w klasie alchemika lub kucharza." }
   ]
 }

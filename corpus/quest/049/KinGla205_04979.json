@@ -121,7 +121,7 @@
     { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_PAMEKA_000_702", "hash": "7C1CB5B54702F13D", "target": "A <if(gnum4,pani,panu)> ogromnie dziękuję, <split(<string(gstr1)>, ,1)>. Nie dość, że <if(gnum4,zechciała mi pani,zechciał mi pan)> towarzyszyć do osady Worlar's Echo, to jeszcze dostałam chyba najpiękniejszą z naszych opraw." },
     { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_PAMEKA_000_703", "hash": "3CE8C4A4CAFE16F4", "target": "A teraz pora wracać do pracy. Póki pan Zemoweni znów do nas nie zajrzy, życzę <if(gnum4,pani,panu)> samych udanych wyrobów!" },
     { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_SYSTEM_000_704", "hash": "62D41E4530014104", "target": "Aby przyjąć następne zadanie, ukończ zadanie głównego scenariusza „Coraz wspanialej, coraz jaśniej”." },
-    { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_SYSTEM_000_705", "hash": "A6824349ECFCDFC9", "target": "Kolejne zlecenie u Pameki odblokujesz po osiągnięciu poz. 98 jako Carpenter, Leatherworker lub Weaver." },
+    { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_SYSTEM_000_705", "hash": "A6824349ECFCDFC9", "target": "Kolejne zlecenie u Pameki odblokujesz po osiągnięciu poz. 98 jako stolarz, kaletnik lub tkacz." },
     { "gameKey": "quest/049/KinGla205_04979#TEXT_KINGLA205_04979_SYSTEM_000_710", "hash": "BE648B19E90B564C", "target": "Wytworzonych w tym zadaniu przedmiotów zwykłej jakości nie można użyć ani sprzedać. Możesz je wyrzucić." }
   ]
 }

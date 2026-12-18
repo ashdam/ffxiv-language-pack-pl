@@ -12,7 +12,7 @@
     { "gameKey": "quest/032/LucKla301_03233#TEXT_LUCKLA301_03233_TODO_01", "hash": "98CE6B3D268E80F9", "target": "Pogłaszcz ranną samicę amaro za pomocą emotki /pet." },
     { "gameKey": "quest/032/LucKla301_03233#TEXT_LUCKLA301_03233_TODO_02", "hash": "201793010EF3706F", "target": "Porozmawiaj z Bethrikiem w Temenos Rookery." },
     { "gameKey": "quest/032/LucKla301_03233#TEXT_LUCKLA301_03233_TODO_03", "hash": "34DDC49479FFCA83", "target": "Porozmawiaj z Bethrikiem w Crystalline Mean." },
-    { "gameKey": "quest/032/LucKla301_03233#TEXT_LUCKLA301_03233_SYSTEM_100_000", "hash": "8FEF1437FBFBE5C0", "target": "Po ukończeniu tego zadania odblokujesz Dostawy Crystarium dla sekcji „Facet of Nourishing”. Do wykonania zadania potrzebujesz klasy Culinarian lub Alchemist na poz. 70 lub wyższym." },
+    { "gameKey": "quest/032/LucKla301_03233#TEXT_LUCKLA301_03233_SYSTEM_100_000", "hash": "8FEF1437FBFBE5C0", "target": "Po ukończeniu tego zadania odblokujesz Dostawy Crystarium dla sekcji „Facet of Nourishing”. Do wykonania zadania potrzebujesz klasy kucharza lub alchemika na poz. 70 lub wyższym." },
     { "gameKey": "quest/032/LucKla301_03233#TEXT_LUCKLA301_03233_BETHRIC_000_000", "hash": "113403288FFB1502", "target": "Hm? \\<węszy> \\<węszy> Co tak ładnie pachnie?" },
     { "gameKey": "quest/032/LucKla301_03233#TEXT_LUCKLA301_03233_BETHRIC_000_001", "hash": "C250B13274FBD614", "target": "Ach, proszę wybaczyć. Czuję zapach ziół leczniczych. Czy <if(gnum4,jest pani alchemiczką,jest pan alchemikiem)>?" },
     { "gameKey": "quest/032/LucKla301_03233#TEXT_LUCKLA301_03233_BETHRIC_000_002", "hash": "43411CE85DEE273D", "target": "Ach, proszę wybaczyć. Czuję zapach ziół i przypraw. Czy <if(gnum4,jest pani kucharką,jest pan kucharzem)>?" },

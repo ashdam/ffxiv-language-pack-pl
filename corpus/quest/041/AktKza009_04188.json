@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/041/AktKza009_04188#TEXT_AKTKZA009_04188_SEQ_00", "hash": "2DAD6C499E693A8B", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>N'nagali przygląda ci się z matczyną troską." },
-    { "gameKey": "quest/041/AktKza009_04188#TEXT_AKTKZA009_04188_TODO_00", "hash": "475E9B66E489271B", "target": "Zbierz gnijące kłody" },
+    { "gameKey": "quest/041/AktKza009_04188#TEXT_AKTKZA009_04188_TODO_00", "hash": "475E9B66E489271B", "target": "Zbierz butwiejące kłody" },
     { "gameKey": "quest/041/AktKza009_04188#TEXT_AKTKZA009_04188_TODO_01", "hash": "6CBC4CA98CF806A9", "target": "Zanieś butwiejące kłody N'nagali" },
     { "gameKey": "quest/041/AktKza009_04188#TEXT_AKTKZA009_04188_NNAGALI_000_000", "hash": "FDC8557C5A414527", "target": "<if(gnum4,Proszę pani,Proszę pana)>, proszę wyciągnąć rękę. Mam tu coś, czego koniecznie trzeba spróbować. Proszę, nalegam!" },
     { "gameKey": "quest/041/AktKza009_04188#TEXT_AKTKZA009_04188_NNAGALI_000_001", "hash": "A8CB057AE30D9C79", "target": "Ale soczyste i słodkie, prawda? Od razu człowiek nabiera sił! Właśnie upiekłam całą porcję. Pomyślałam, że poczęstunek dobrze <if(gnum4,pani,panu)> zrobi, bo ma <if(gnum4,pani,pan)> trochę bladą cerę." },
