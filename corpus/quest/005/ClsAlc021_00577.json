@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/005/ClsAlc021_00577#TEXT_CLSALC021_00577_SEQ_00", "hash": "F31C341658FABE5D", "target": "Severian chce, żeby twój pierwszy cud alchemiczny powstał przy użyciu narzędzia „Sfatygowany alembik”." },
     { "gameKey": "quest/005/ClsAlc021_00577#TEXT_CLSALC021_00577_SEQ_01", "hash": "0998813097F0F99A", "target": "Severian każe ci za pomocą alembiku przygotować butelkę wody destylowanej. Wiadro mętnej wody potrzebne do wykonania zadania kupisz przy wejściu do gildii. Gotową butelkę zanieś mistrzowi. Czeka przy swoim stole." },
-    { "gameKey": "quest/005/ClsAlc021_00577#TEXT_CLSALC021_00577_SEQ_02", "hash": "477F03D00167805F", "target": "Przynosisz Severianowi wodę destylowaną i kończysz swoje pierwsze zadanie w nauce alchemii. Mistrz z zapałem zachęca cię, by dalej ćwiczyć i cieszyć się każdym drobnym cudem alchemii.<br><br>※ Kolejne zadanie klasy Alchemist będzie dostępne u Severiana po osiągnięciu poz. 5." },
+    { "gameKey": "quest/005/ClsAlc021_00577#TEXT_CLSALC021_00577_SEQ_02", "hash": "477F03D00167805F", "target": "Przynosisz Severianowi wodę destylowaną i kończysz swoje pierwsze zadanie w nauce alchemii. Mistrz z zapałem zachęca cię, by dalej ćwiczyć i cieszyć się każdym drobnym cudem alchemii.<br><br>※ Kolejne zadanie klasy alchemika będzie dostępne u Severiana po osiągnięciu poz. 5." },
     { "gameKey": "quest/005/ClsAlc021_00577#TEXT_CLSALC021_00577_TODO_00", "hash": "5161F7EDBA6BF8B4", "target": "Zanieś Severianowi butelkę wody destylowanej." },
     { "gameKey": "quest/005/ClsAlc021_00577#TEXT_CLSALC021_00577_SEVERIAN_000", "hash": "1E38EF31A154F5C1", "target": "O, widzę, że <if(gnum4,zdołałaś,zdołałeś)> sięgnąć po alembik bez zrobienia sobie krzywdy. Cóż za pomyślny początek!" },
     { "gameKey": "quest/005/ClsAlc021_00577#TEXT_CLSALC021_00577_SEVERIAN_001", "hash": "731F86D4250D0798", "target": "Zobaczymy, czy dalej będziesz mnie tak miło zaskakiwać. Na pierwszą lekcję weź swój sfatygowany alembik i przygotuj mi butelkę wody destylowanej." },
@@ -21,6 +21,6 @@
     { "gameKey": "quest/005/ClsAlc021_00577#TEXT_CLSALC021_00577_SEVERIAN_025", "hash": "DBDCA943F2838BB9", "target": "Czysta kropla z obrzydliwej brei! Ot, cud dokonany siłą ludzkiego rozumu. Nic nie dorówna chwili, gdy prawa przyrody uginają się pod twoją wolą! Nic!" },
     { "gameKey": "quest/005/ClsAlc021_00577#TEXT_CLSALC021_00577_SEVERIAN_026", "hash": "984B4FC528246632", "target": "Im lepiej opanujesz alchemię, tym większą poczujesz radość. Idź, zastaw cały pokój butelkami wody destylowanej i ciesz się każdą udaną próbą!" },
     { "gameKey": "quest/005/ClsAlc021_00577#TEXT_CLSALC021_00577_SEVERIAN_027", "hash": "2259FA816BDF53E5", "target": "Wracam do doświadczeń. Kiedy znów mi przerwiesz, oczekuję umiejętności godnych <if(gnum4,asystentki,asystenta)> mistrza gildii." },
-    { "gameKey": "quest/005/ClsAlc021_00577#TEXT_CLSALC021_00577_SYS_001", "hash": "9227EC04F3935753", "target": "Kolejne zadanie klasy Alchemist będzie dostępne u Severiana po osiągnięciu poz. 5." }
+    { "gameKey": "quest/005/ClsAlc021_00577#TEXT_CLSALC021_00577_SYS_001", "hash": "9227EC04F3935753", "target": "Kolejne zadanie klasy alchemika będzie dostępne u Severiana po osiągnięciu poz. 5." }
   ]
 }

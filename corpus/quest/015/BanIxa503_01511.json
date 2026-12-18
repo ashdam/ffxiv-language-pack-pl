@@ -9,8 +9,8 @@
     { "gameKey": "quest/015/BanIxa503_01511#TEXT_BANIXA503_01511_SEQ_04", "hash": "DFD65151448305D2", "target": "Fyrbryda sprawdza materiały od Duzala i udostępnia ci Diamentową Kuźnię. Wykonaj część układu wydechowego wysokiej jakości i wróć z gotową częścią do Ehcatl.<br><br>※Jeśli efekt <colortype(500)><edgecolortype(501)>Dostęp do warsztatu: specjalizacja<edgecolortype(0)><colortype(0)> wygaśnie lub synteza się nie powiedzie, porozmawiaj ponownie z Fyrbrydą, aby spróbować jeszcze raz." },
     { "gameKey": "quest/015/BanIxa503_01511#TEXT_BANIXA503_01511_SEQ_05", "hash": "7D6AA2CC7E78A657", "target": "Duzal przyjmuje część układu wydechowego. Z ulgą widzi, że tak samo jak on dbasz o szczegóły. Chwali cię za to, że ciągle doskonalisz swój fach." },
     { "gameKey": "quest/015/BanIxa503_01511#TEXT_BANIXA503_01511_TODO_00", "hash": "A07D6A95375EDB36", "target": "Porozmawiaj z Fyrbrydą w Mycie Upiora" },
-    { "gameKey": "quest/015/BanIxa503_01511#TEXT_BANIXA503_01511_TODO_01", "hash": "A8A24971D2D25D80", "target": "Jako Miner wydobądź czyste odłamki wody w Plątaninie" },
-    { "gameKey": "quest/015/BanIxa503_01511#TEXT_BANIXA503_01511_TODO_02", "hash": "8842D085D376E721", "target": "Jako Miner wydobądź czyste skupiska kryształów wody w Plątaninie" },
+    { "gameKey": "quest/015/BanIxa503_01511#TEXT_BANIXA503_01511_TODO_01", "hash": "A8A24971D2D25D80", "target": "Jako górnik wydobądź czyste odłamki wody w Plątaninie" },
+    { "gameKey": "quest/015/BanIxa503_01511#TEXT_BANIXA503_01511_TODO_02", "hash": "8842D085D376E721", "target": "Jako górnik wydobądź czyste skupiska kryształów wody w Plątaninie" },
     { "gameKey": "quest/015/BanIxa503_01511#TEXT_BANIXA503_01511_TODO_03", "hash": "CB74A7710B32A9AF", "target": "Pokaż Fyrbrydzie materiały na części wylotu spalin i kryształy" },
     { "gameKey": "quest/015/BanIxa503_01511#TEXT_BANIXA503_01511_TODO_04", "hash": "8567AFD8595D3F94", "target": "<if([lnum1<lnum2],Wykonaj część układu wydechowego <sheet(Addon,9,0)>,Dostarcz Duzalowi Meyeanowi część układu wydechowego <sheet(Addon,9,0)>)>" },
     { "gameKey": "quest/015/BanIxa503_01511#TEXT_BANIXA503_01511_DUZALMEYEAN_000_000", "hash": "4B7128B511818384", "target": "Kra! Sprawnych dłoni szukam. Czy są na nich pióra, obojętne. Sam szkoliłem pobratymców, ale szponami tyle co nic zrobią. Finezji im brak. Doskonałości im brak." },
@@ -32,6 +32,6 @@
     { "gameKey": "quest/015/BanIxa503_01511#TEXT_BANIXA503_01511_DUZALMEYEAN_000_131", "hash": "820EC148AB6D2D16", "target": "Kra! Bez skazy. Z nawiązką wystarczy. Tak, tak. Podobni jesteśmy, żadne z nas nie godzi się na fuszerkę. Moi rzemieślnicy mogliby się od ciebie niejednego nauczyć, gdyby ptasich móżdżków nie mieli. Kra!" },
     { "gameKey": "quest/015/BanIxa503_01511#TEXT_BANIXA503_01511_POPMESSAGE_000_200", "hash": "1486C5DCD92BF19D", "target": "Możesz teraz korzystać z warsztatu rzemieślniczego." },
     { "gameKey": "quest/015/BanIxa503_01511#TEXT_BANIXA503_01511_SYSTEM_200_200", "hash": "E5DD16550C4F7B3B", "target": "Przedmioty zwykłej jakości wykonane w ramach tego zadania nie mają zastosowania i nie można ich sprzedać. Zaleca się je wyrzucić." },
-    { "gameKey": "quest/015/BanIxa503_01511#TEXT_BANIXA503_01511_SYSTEM_000_900", "hash": "E2A21F2C8A516F99", "target": "Aby ukończyć to zadanie, musisz zmienić klasę na Miner, wyposażając się w kilof w głównej ręce." }
+    { "gameKey": "quest/015/BanIxa503_01511#TEXT_BANIXA503_01511_SYSTEM_000_900", "hash": "E2A21F2C8A516F99", "target": "Aby ukończyć to zadanie, musisz zmienić klasę na górnika, wyposażając się w kilof w głównej ręce." }
   ]
 }

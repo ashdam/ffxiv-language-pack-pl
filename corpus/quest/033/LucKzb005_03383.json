@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/033/LucKzb005_03383#TEXT_LUCKZB005_03383_SEQ_00", "hash": "809B5A786546A447", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Bjorn prosi o pomoc w wyszkoleniu nowych rekrutów straży Crystarium." },
-    { "gameKey": "quest/033/LucKzb005_03383#TEXT_LUCKZB005_03383_TODO_00", "hash": "3F8A7B938C4C4DFE", "target": "Pokonaj fioletowego tryfida i zdobądź fragment obfitujący w sok." },
+    { "gameKey": "quest/033/LucKzb005_03383#TEXT_LUCKZB005_03383_TODO_00", "hash": "3F8A7B938C4C4DFE", "target": "Pokonaj fioletowego tryfida i zdobądź fragment rośliny obfitujący w sok." },
     { "gameKey": "quest/033/LucKzb005_03383#TEXT_LUCKZB005_03383_TODO_01", "hash": "496484FE3A27436E", "target": "Zanieś fragment rośliny obfitujący w sok Dawkesowi w Crystarium." },
     { "gameKey": "quest/033/LucKzb005_03383#TEXT_LUCKZB005_03383_BJORN_000_000", "hash": "DE643807F5EB8F0B", "target": "To zaszczyt móc porozmawiać z <if(gnum4,panią,panem)>! Wciąż wspominamy <if(gnum4,pani,pana)> wyczyny w Holminster Switch. Wielu rekrutów chce iść w <if(gnum4,pani,pana)> ślady." },
     { "gameKey": "quest/033/LucKzb005_03383#TEXT_LUCKZB005_03383_BJORN_000_001", "hash": "2E757844CCBD6FE9", "target": "Tyle że mało który ma już dość siły i wprawy. Oczywiście nie chcą o tym słyszeć. Najchętniej poszliby bić się z zabłąkanymi pożeraczami, żeby się wykazać, zamiast porządnie ćwiczyć." },

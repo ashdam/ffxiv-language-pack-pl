@@ -94,7 +94,7 @@
     { "gameKey": "quest/041/AktKla205_04143#TEXT_AKTKLA205_04143_A4_000_002", "hash": "0E058706BB3B4977", "target": "Przecież nie zostawię cię z tym samego." },
     { "gameKey": "quest/041/AktKla205_04143#TEXT_AKTKLA205_04143_JUDE_000_256", "hash": "932DD5BE1737336C", "target": "Wiedziałem, że mogę na <if(gnum4,panią,pana)> liczyć! Dziękuję, <split(<string(gstr1)>, ,1)>! Przygotuję wszystko i zaraz wrócimy do pracy!" },
     { "gameKey": "quest/041/AktKla205_04143#TEXT_AKTKLA205_04143_JUDE_000_257", "hash": "DC7015C68751D9EF", "target": "Dzięki <if(gnum4,jej,jego)> wsparciu mam w sercu prawdziwy ogień. Czuję się jak rozjuszona bomba!" },
-    { "gameKey": "quest/041/AktKla205_04143#TEXT_AKTKLA205_04143_SYSTEM_000_258", "hash": "73B52A6E6B2B9326", "target": "Jude zaproponuje ci kolejne zadanie po osiągnięciu poziomu 88 w klasie Carpenter, Leatherworker lub Weaver." },
+    { "gameKey": "quest/041/AktKla205_04143#TEXT_AKTKLA205_04143_SYSTEM_000_258", "hash": "73B52A6E6B2B9326", "target": "Jude zaproponuje ci kolejne zadanie po osiągnięciu poziomu 88 w klasie stolarza, kaletnika lub tkacza." },
     { "gameKey": "quest/041/AktKla205_04143#TEXT_AKTKLA205_04143_SYSTEM_000_260", "hash": "4357023CC0A47072", "target": "Przedmioty zwykłej jakości wytworzone w tym zadaniu do niczego się nie przydadzą i nie da się ich sprzedać. Możesz je wyrzucić." }
   ]
 }

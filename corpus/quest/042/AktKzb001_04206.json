@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_SEQ_00", "hash": "353FF434CA029443", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Reensarudh jest w rozpaczy." },
-    { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_TODO_00", "hash": "389DDD3D961B9F91", "target": "Odszukaj zaginionego ptaka hamsa i pokonaj napotkane drapieżniki" },
-    { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_TODO_01", "hash": "CC472F0C1D829ADE", "target": "Uratuj zaginionego ptaka hamsa" },
+    { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_TODO_00", "hash": "389DDD3D961B9F91", "target": "Odszukaj zabłąkanego ptaka hamsa i pokonaj napotkane drapieżniki" },
+    { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_TODO_01", "hash": "CC472F0C1D829ADE", "target": "Uratuj zabłąkanego ptaka hamsa" },
     { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_TODO_02", "hash": "4EAE9578C45C891E", "target": "Porozmawiaj z Reensarudhem" },
     { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_REENSARUDH_000_001", "hash": "F7B45DC9CCCAF713", "target": "Och, Ham-Ham! Gdzieś ty się podziała?!" },
     { "gameKey": "quest/042/AktKzb001_04206#TEXT_AKTKZB001_04206_REENSARUDH_000_002", "hash": "CB8038FB799E91EF", "target": "Musi mi <if(gnum4,pani,pan)> pomóc! Zniknęła! Moja kochana Ham-Ham gdzieś uciekła!" },

@@ -5,10 +5,10 @@
     { "gameKey": "quest/005/ClsPgl021_00553#TEXT_CLSPGL021_00553_SEQ_00", "hash": "E5A73CA1AC196D5E", "target": "Hamon chce zacząć twoją pierwszą lekcję." },
     { "gameKey": "quest/005/ClsPgl021_00553#TEXT_CLSPGL021_00553_SEQ_01", "hash": "5E9C0512F1462EA4", "target": "Hamon z uznaniem patrzy na hora u twojego pasa. Poleca ci ruszyć na polowanie i zabić trzy ryjówki, trzy szerszenie i trzy świstaki." },
     { "gameKey": "quest/005/ClsPgl021_00553#TEXT_CLSPGL021_00553_SEQ_02", "hash": "AEFDACE8E447C662", "target": "Wszystkie wskazane stworzenia pokonane. Wróć do Hamona w Gildii Pięściarzy." },
-    { "gameKey": "quest/005/ClsPgl021_00553#TEXT_CLSPGL021_00553_SEQ_03", "hash": "9D6FA0BDB72F6C37", "target": "Hamon jest zadowolony z tego, jak radzisz sobie ze szkodnikami Thanalanu. Poleca dalej pilnie ćwiczyć.<br><br>※ Kolejna misja klasy Pugilist będzie dostępna u Hamona po osiągnięciu poziomu 5." },
-    { "gameKey": "quest/005/ClsPgl021_00553#TEXT_CLSPGL021_00553_TODO_00", "hash": "566472019ABB36F5", "target": "Zabij świstaki gwiezdne jako Pugilist" },
-    { "gameKey": "quest/005/ClsPgl021_00553#TEXT_CLSPGL021_00553_TODO_01", "hash": "A71C5CE510404B0B", "target": "Zabij ogromne szerszenie jako Pugilist" },
-    { "gameKey": "quest/005/ClsPgl021_00553#TEXT_CLSPGL021_00553_TODO_02", "hash": "3501666B7EF28BAF", "target": "Zabij kłapiące ryjówki jako Pugilist" },
+    { "gameKey": "quest/005/ClsPgl021_00553#TEXT_CLSPGL021_00553_SEQ_03", "hash": "9D6FA0BDB72F6C37", "target": "Hamon jest zadowolony z tego, jak radzisz sobie ze szkodnikami Thanalanu. Poleca dalej pilnie ćwiczyć.<br><br>※ Kolejna misja klasy pięściarza będzie dostępna u Hamona po osiągnięciu poziomu 5." },
+    { "gameKey": "quest/005/ClsPgl021_00553#TEXT_CLSPGL021_00553_TODO_00", "hash": "566472019ABB36F5", "target": "Zabij świstaki gwiezdne jako pięściarz" },
+    { "gameKey": "quest/005/ClsPgl021_00553#TEXT_CLSPGL021_00553_TODO_01", "hash": "A71C5CE510404B0B", "target": "Zabij ogromne szerszenie jako pięściarz" },
+    { "gameKey": "quest/005/ClsPgl021_00553#TEXT_CLSPGL021_00553_TODO_02", "hash": "3501666B7EF28BAF", "target": "Zabij kłapiące ryjówki jako pięściarz" },
     { "gameKey": "quest/005/ClsPgl021_00553#TEXT_CLSPGL021_00553_TODO_03", "hash": "067EB89E6F3AAD13", "target": "Wróć do Hamona w Gildii Pięściarzy" },
     { "gameKey": "quest/005/ClsPgl021_00553#TEXT_CLSPGL021_00553_HAMON_000_1", "hash": "199FACABDAE6989E", "target": "No, teraz wyglądasz jak <if(gnum4,prawdziwa pięściarka,prawdziwy pięściarz)>, <if(gnum4,dziewczyno,chłopcze)>! Możemy zaczynać lekcję!" },
     { "gameKey": "quest/005/ClsPgl021_00553#TEXT_CLSPGL021_00553_HAMON_000_2", "hash": "F966660460826215", "target": "Na początek sprawdzisz się w walce ze szkodnikami Thanalanu. Ruszaj i ubij trzy świstaki, trzy szerszenie i trzy ryjówki. Jak skończysz, wróć do mnie." },
@@ -17,6 +17,6 @@
     { "gameKey": "quest/005/ClsPgl021_00553#TEXT_CLSPGL021_00553_HAMON_000_11", "hash": "67E92CFF62B6C010", "target": "Chcesz nabrać siły? To nie zaniedbuj ćwiczeń! Pięściarz jest tyle wart, ile ciosów zadał na treningu." },
     { "gameKey": "quest/005/ClsPgl021_00553#TEXT_CLSPGL021_00553_HAMON_000_12", "hash": "46A168BE76CF793D", "target": "Ruszaj, <split(<string(gstr1)>, ,1)>, i daj pięściom popracować. Jak przyjdzie pora, nauczę cię czegoś nowego." },
     { "gameKey": "quest/005/ClsPgl021_00553#TEXT_CLSPGL021_00553_HAMON_000_13", "hash": "EE8822AF3773A232", "target": "Młodość nie zna granic! Już się nie mogę doczekać, aż pokażesz, na co cię stać! Ha, ha, ha!" },
-    { "gameKey": "quest/005/ClsPgl021_00553#TEXT_CLSPGL021_00553_SYSTEM_000_50", "hash": "B1460985E3EADA0D", "target": "Kolejna misja klasy Pugilist będzie dostępna u Hamona po osiągnięciu poziomu 5." }
+    { "gameKey": "quest/005/ClsPgl021_00553#TEXT_CLSPGL021_00553_SYSTEM_000_50", "hash": "B1460985E3EADA0D", "target": "Kolejna misja klasy pięściarza będzie dostępna u Hamona po osiągnięciu poziomu 5." }
   ]
 }

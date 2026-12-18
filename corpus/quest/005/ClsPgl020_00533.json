@@ -6,7 +6,7 @@
     { "gameKey": "quest/005/ClsPgl020_00533#TEXT_CLSPGL020_00533_SEQ_01", "hash": "4804F2FD7FD6FAD4", "target": "Gagaruna kieruje cię do Hamona, mistrza Gildii Pięściarzy. Odszukaj go przy placu treningowym." },
     { "gameKey": "quest/005/ClsPgl020_00533#TEXT_CLSPGL020_00533_SEQ_02", "hash": "8024AAE3D3184FB9", "target": "Hamon przyjmuje cię do Gildii Pięściarzy. Na początek poleca ci zabić trzy ryjówki, trzy szerszenie i trzy świstaki." },
     { "gameKey": "quest/005/ClsPgl020_00533#TEXT_CLSPGL020_00533_SEQ_03", "hash": "13494375BF98C8C6", "target": "Wszystkie wskazane stworzenia pokonane. Wróć do Hamona w Gildii Pięściarzy." },
-    { "gameKey": "quest/005/ClsPgl020_00533#TEXT_CLSPGL020_00533_SEQ_04", "hash": "C1565F6071D576F3", "target": "Hamon jest zadowolony z tego, jak radzisz sobie ze szkodnikami Thanalanu. Poleca dalej pilnie ćwiczyć.<br><br>※ Kolejna misja klasy Pugilist będzie dostępna u Hamona po osiągnięciu poziomu 5." },
+    { "gameKey": "quest/005/ClsPgl020_00533#TEXT_CLSPGL020_00533_SEQ_04", "hash": "C1565F6071D576F3", "target": "Hamon jest zadowolony z tego, jak radzisz sobie ze szkodnikami Thanalanu. Poleca dalej pilnie ćwiczyć.<br><br>※ Kolejna misja klasy pięściarza będzie dostępna u Hamona po osiągnięciu poziomu 5." },
     { "gameKey": "quest/005/ClsPgl020_00533#TEXT_CLSPGL020_00533_TODO_00", "hash": "25F3DB57F182D78C", "target": "Porozmawiaj z Hamonem, mistrzem Gildii Pięściarzy" },
     { "gameKey": "quest/005/ClsPgl020_00533#TEXT_CLSPGL020_00533_TODO_01", "hash": "DF2F102A5EC201DC", "target": "Zabij świstaki gwiezdne" },
     { "gameKey": "quest/005/ClsPgl020_00533#TEXT_CLSPGL020_00533_TODO_02", "hash": "272D6A48EB78B677", "target": "Zabij ogromne szerszenie" },
@@ -35,6 +35,6 @@
     { "gameKey": "quest/005/ClsPgl020_00533#TEXT_CLSPGL020_00533_HAMON_000_63", "hash": "EF27BC7B0EF67638", "target": "Chcesz nabrać siły? To nie zaniedbuj ćwiczeń! Pięściarz jest tyle wart, ile ciosów zadał na treningu." },
     { "gameKey": "quest/005/ClsPgl020_00533#TEXT_CLSPGL020_00533_HAMON_000_64", "hash": "BEFB3AE82F0A4014", "target": "Ruszaj, <split(<string(gstr1)>, ,1)>, i daj pięściom popracować. Jak przyjdzie pora, nauczę cię czegoś nowego." },
     { "gameKey": "quest/005/ClsPgl020_00533#TEXT_CLSPGL020_00533_HAMON_000_65", "hash": "F50B13C358C833B0", "target": "Młodość nie zna granic! Już się nie mogę doczekać, aż pokażesz, na co cię stać! Ha, ha, ha!" },
-    { "gameKey": "quest/005/ClsPgl020_00533#TEXT_CLSPGL020_00533_SYSTEM_000_50", "hash": "0FC14A245DF29A5A", "target": "Kolejna misja klasy Pugilist będzie dostępna u Hamona po osiągnięciu poziomu 5." }
+    { "gameKey": "quest/005/ClsPgl020_00533#TEXT_CLSPGL020_00533_SYSTEM_000_50", "hash": "0FC14A245DF29A5A", "target": "Kolejna misja klasy pięściarza będzie dostępna u Hamona po osiągnięciu poziomu 5." }
   ]
 }

@@ -6,7 +6,7 @@
     { "gameKey": "quest/003/ClsThm020_00345#TEXT_CLSTHM020_00345_SEQ_01", "hash": "0B44B5DA2C6B7256", "target": "Yayake prosi, by odszukać najstarszego z pięciu braci. Wszyscy są taumaturgami i każdy nosi tytuł mistrza gildii. Porozmawiaj z Cocobygiem w głębi Gildii Taumaturgów." },
     { "gameKey": "quest/003/ClsThm020_00345#TEXT_CLSTHM020_00345_SEQ_02", "hash": "2B643913BB6DEDE1", "target": "Cocobuki chce sprawdzić, czy masz dość wrodzonej mocy, by władać taumaturgią. Użyj zaklęć i pokonaj po trzy stworzenia każdego rodzaju: ogromne szerszenie, świstaki gwiezdne i kłapiące ryjówki." },
     { "gameKey": "quest/003/ClsThm020_00345#TEXT_CLSTHM020_00345_SEQ_03", "hash": "568F75FB597A5B97", "target": "<if(gnum4,Pokonałaś,Pokonałeś)> wskazane stworzenia. Wróć do Gildii Taumaturgów i porozmawiaj z Cocobukim." },
-    { "gameKey": "quest/003/ClsThm020_00345#TEXT_CLSTHM020_00345_SEQ_04", "hash": "9465B63E89482A34", "target": "Cocobuki przyjmuje cię do Gildii Taumaturgów. Ćwicz dalej i ucz się czerpać coraz więcej mocy, by zapuścić się głębiej w otchłań tajemnic taumaturgii.<br><br>※ Kolejne zadanie klasy Thaumaturge będzie dostępne u Cocobukiego po osiągnięciu poz. 5." },
+    { "gameKey": "quest/003/ClsThm020_00345#TEXT_CLSTHM020_00345_SEQ_04", "hash": "9465B63E89482A34", "target": "Cocobuki przyjmuje cię do Gildii Taumaturgów. Ćwicz dalej i ucz się czerpać coraz więcej mocy, by zapuścić się głębiej w otchłań tajemnic taumaturgii.<br><br>※ Kolejne zadanie klasy taumaturga będzie dostępne u Cocobukiego po osiągnięciu poz. 5." },
     { "gameKey": "quest/003/ClsThm020_00345#TEXT_CLSTHM020_00345_TODO_00", "hash": "271ECCFC6E8719B8", "target": "Porozmawiaj z Cocobygiem" },
     { "gameKey": "quest/003/ClsThm020_00345#TEXT_CLSTHM020_00345_TODO_01", "hash": "82B9ACAEF6542F97", "target": "Zabij świstaki gwiezdne" },
     { "gameKey": "quest/003/ClsThm020_00345#TEXT_CLSTHM020_00345_TODO_02", "hash": "C9167B90544068E1", "target": "Zabij ogromne szerszenie" },
@@ -42,6 +42,6 @@
     { "gameKey": "quest/003/ClsThm020_00345#TEXT_CLSTHM020_00345_COCOBUKI_000_65", "hash": "0F39BAE6BD8EC60F", "target": "Zapisuj w niej, jakich przeciwników <if(gnum4,pokonałaś,pokonałeś)>. Są tu też nazwy tych, z którymi warto się zmierzyć, żeby doskonalić się w taumaturgii." },
     { "gameKey": "quest/003/ClsThm020_00345#TEXT_CLSTHM020_00345_COCOBUKI_000_66", "hash": "11DCC97CD8D7521F", "target": "Z czasem nauczysz się dłużej czerpać z zapasów mocy. A gdy przyjdzie zmierzyć ci się z wielkim niebezpieczeństwem i strachem, przekonasz się, że masz jej w sobie jeszcze więcej." },
     { "gameKey": "quest/003/ClsThm020_00345#TEXT_CLSTHM020_00345_COCOBUKI_000_67", "hash": "7A777A3EBC54222B", "target": "Gdy zapragniesz trudniejszej próby i znów zatęsknisz za tym rozkosznym dreszczem grozy, przyjdź do mnie. Hm, hm, hm, hm, hm..." },
-    { "gameKey": "quest/003/ClsThm020_00345#TEXT_CLSTHM020_00345_SYSTEM_000_100", "hash": "2189112CD68A1BD9", "target": "Kolejne zadanie klasy Thaumaturge będzie dostępne u Cocobukiego po osiągnięciu poz. 5." }
+    { "gameKey": "quest/003/ClsThm020_00345#TEXT_CLSTHM020_00345_SYSTEM_000_100", "hash": "2189112CD68A1BD9", "target": "Kolejne zadanie klasy taumaturga będzie dostępne u Cocobukiego po osiągnięciu poz. 5." }
   ]
 }

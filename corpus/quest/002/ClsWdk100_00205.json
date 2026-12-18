@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/002/ClsWdk100_00205#TEXT_CLSWDK100_00205_SEQ_00", "hash": "B1BF80810A62FDE2", "target": "Mistrz stolarski Beatin sprawdza, co potrafią nowi uczniowie. Zleca im przygotowanie belki klonowej." },
     { "gameKey": "quest/002/ClsWdk100_00205#TEXT_CLSWDK100_00205_SEQ_01", "hash": "57C4F0E6179617F1", "target": "Na pierwszy sprawdzian mistrz Beatin chce się przekonać, jak dobrze znasz drewno. Przygotuj jedną belkę klonową i zanieś mu ją do oceny." },
-    { "gameKey": "quest/002/ClsWdk100_00205#TEXT_CLSWDK100_00205_SEQ_02", "hash": "60AEF960E1AF16C6", "target": "Mistrz Beatin ogląda twoją tarcicę i uznaje, że pierwsza próba została zaliczona. Ćwicz dalej obróbkę drewna i wróć, jak nabierzesz wprawy.<br><br>※ Kolejne zadanie klasy Carpenter będzie dostępne u Beatina po osiągnięciu poz. 5." },
+    { "gameKey": "quest/002/ClsWdk100_00205#TEXT_CLSWDK100_00205_SEQ_02", "hash": "60AEF960E1AF16C6", "target": "Mistrz Beatin ogląda twoją tarcicę i uznaje, że pierwsza próba została zaliczona. Ćwicz dalej obróbkę drewna i wróć, jak nabierzesz wprawy.<br><br>※ Kolejne zadanie klasy stolarza będzie dostępne u Beatina po osiągnięciu poz. 5." },
     { "gameKey": "quest/002/ClsWdk100_00205#TEXT_CLSWDK100_00205_TODO_00", "hash": "0CB69AD081FF38AD", "target": "Dostarcz Beatinowi jedną belkę klonową" },
     { "gameKey": "quest/002/ClsWdk100_00205#TEXT_CLSWDK100_00205_BEATINE_000_1", "hash": "65FA5B7ED8FFF605", "target": "Dobrze. Wie już <if(gnum4,pani,pan)>, jak chwycić piłę. Ale to nie zwykłe narzędzie. To przedłużenie ręki. A czy można odłożyć na półkę własną rękę? Nie." },
     { "gameKey": "quest/002/ClsWdk100_00205#TEXT_CLSWDK100_00205_BEATINE_000_2", "hash": "088B3AFB46303A41", "target": "Proszę więc zapamiętać. Jeśli jednak <italic(1)>odłoży<italic(0)> <if(gnum4,pani,pan)> piłę, a co gorsza ją <italic(1)>zgubi<italic(0)>, wezmę własną i pokażę, jak to jest zostać bez ręki." },
@@ -29,6 +29,6 @@
     { "gameKey": "quest/002/ClsWdk100_00205#TEXT_CLSWDK100_00205_BEATINE_000_37", "hash": "9EB2D38FAE4B6B18", "target": "Tarcica jest... do przyjęcia. Pierwsza próba zaliczona." },
     { "gameKey": "quest/002/ClsWdk100_00205#TEXT_CLSWDK100_00205_BEATINE_000_38", "hash": "1588AAAFD5636D30", "target": "Jeszcze sporo nauki przed <if(gnum4,panią,panem)>. Prawdziwy stolarz zna wszystkie drzewa w lesie i wie, które drewno do czego się nadaje. Proszę wrócić, kiedy będzie <if(gnum4,pani,pan)> znać słoje klonu lepiej niż linie na własnej dłoni." },
     { "gameKey": "quest/002/ClsWdk100_00205#TEXT_CLSWDK100_00205_BEATINE_000_39", "hash": "D0E25FBB136BC5F1", "target": "Wtedy przyjdzie pora na następną próbę. Do zobaczenia, moje dziecko." },
-    { "gameKey": "quest/002/ClsWdk100_00205#TEXT_CLSWDK100_00205_SYSTEM_000_40", "hash": "AC00B86D34B01B00", "target": "Kolejne zadanie klasy Carpenter będzie dostępne u Beatina po osiągnięciu poz. 5." }
+    { "gameKey": "quest/002/ClsWdk100_00205#TEXT_CLSWDK100_00205_SYSTEM_000_40", "hash": "AC00B86D34B01B00", "target": "Kolejne zadanie klasy stolarza będzie dostępne u Beatina po osiągnięciu poz. 5." }
   ]
 }

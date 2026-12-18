@@ -98,6 +98,6 @@
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_BETHRIC_000_102", "hash": "8D6081FB025664D8", "target": "Albo mi się przyśniło... Myśli <if(gnum4,pani,pan)>, że to kolejny złośliwy figiel pixie?" },
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_KNEMCHELEIMIN_000_103", "hash": "740730F6107EE194", "target": "Cieszę się, że Skip wrócił do Crystarium. Ale czy nie <if(gnum4,zostawiła go pani,zostawił go pan)> w Wolekdorfie?" },
     { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_SKIP_000_104", "hash": "610756DA33EA910B", "target": "..." },
-    { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_SYSTEM_000_105", "hash": "6F21DB43757ED20C", "target": "Bethric będzie miał dla ciebie kolejne zlecenie, gdy osiągniesz poz. 78 jako Alchemist lub Culinarian." }
+    { "gameKey": "quest/032/LucKla302_03234#TEXT_LUCKLA302_03234_SYSTEM_000_105", "hash": "6F21DB43757ED20C", "target": "Bethric będzie miał dla ciebie kolejne zlecenie, gdy osiągniesz poz. 78 jako alchemik lub kucharz." }
   ]
 }

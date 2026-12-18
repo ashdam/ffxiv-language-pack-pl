@@ -121,7 +121,7 @@
     { "gameKey": "quest/041/AktKla505_04164#TEXT_AKTKLA505_04164_AUBRACIE_000_118", "hash": "14EF0681698DBBDF", "target": "Nie wątpię w <if(gnum4,jej,jego)> umiejętności, ale nawet najlepsi zbieracze mieliby problem ze znalezieniem okazu gatunku, który pewnie wymarł wieki temu." },
     { "gameKey": "quest/041/AktKla505_04164#TEXT_AKTKLA505_04164_TLAQATIA_100_117", "hash": "93B4CB896792712E", "target": "Oj, nie wierzysz w <if(gnum4,naszą przyjaciółkę,naszego przyjaciela)>! Poradzisz sobie, prawda, <split(<string(gstr1)>, ,1)>?" },
     { "gameKey": "quest/041/AktKla505_04164#TEXT_AKTKLA505_04164_NELE_000_119", "hash": "B636965A01442508", "target": "Ha, ha! O to właśnie chodzi, T'laqa. Dobry uczony rozważa wszystkie możliwości, nawet te, które wydają się nierealne. Myśl dalej, a niedługo sam znajdziesz odpowiedź." },
-    { "gameKey": "quest/041/AktKla505_04164#TEXT_AKTKLA505_04164_SYSTEM_000_120", "hash": "47BECDD4C006DF08", "target": "T'laqa Tia zaproponuje ci kolejne zadanie po osiągnięciu poziomu 88 w klasie Fisher." },
+    { "gameKey": "quest/041/AktKla505_04164#TEXT_AKTKLA505_04164_SYSTEM_000_120", "hash": "47BECDD4C006DF08", "target": "T'laqa Tia zaproponuje ci kolejne zadanie po osiągnięciu poziomu 88 w klasie rybaka." },
     { "gameKey": "quest/041/AktKla505_04164#TEXT_AKTKLA505_04164_SYSTEM_000_121", "hash": "F45E1E281212159E", "target": "Aby podjąć się kolejnego zadania, musisz najpierw ukończyć zadanie głównego wątku „Musisz żyć, umrzeć i zrozumieć”." }
   ]
 }

@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/006/ClsGld021_00610#TEXT_CLSGLD021_00610_SEQ_00", "hash": "BF9452CF57265E91", "target": "Serendipity chce dać ci pierwszą lekcję złotnictwa." },
     { "gameKey": "quest/006/ClsGld021_00610#TEXT_CLSGLD021_00610_SEQ_01", "hash": "A63F42974E1D30E4", "target": "Na pierwszej lekcji mistrzyni prosi cię o wykonanie sztabki miedzi. Rudę miedzi możesz kupić u Aistana. Odłamki wiatru trzeba zdobyć gdzie indziej." },
-    { "gameKey": "quest/006/ClsGld021_00610#TEXT_CLSGLD021_00610_SEQ_02", "hash": "662F938851EF6690", "target": "Serendipity jest zadowolona z twojej sztabki miedzi, choć jej asystent Gigi twierdzi, że nie nadaje się nawet na nocnik. Mistrzyni widzi w tobie talent i prosi, żeby wrócić po nabraniu wprawy.<br><br>※ Kolejna misja klasy Goldsmith będzie dostępna u Serendipity po osiągnięciu poz. 5." },
+    { "gameKey": "quest/006/ClsGld021_00610#TEXT_CLSGLD021_00610_SEQ_02", "hash": "662F938851EF6690", "target": "Serendipity jest zadowolona z twojej sztabki miedzi, choć jej asystent Gigi twierdzi, że nie nadaje się nawet na nocnik. Mistrzyni widzi w tobie talent i prosi, żeby wrócić po nabraniu wprawy.<br><br>※ Kolejna misja klasy złotnika będzie dostępna u Serendipity po osiągnięciu poz. 5." },
     { "gameKey": "quest/006/ClsGld021_00610#TEXT_CLSGLD021_00610_TODO_00", "hash": "15AD78BA0DF95FDC", "target": "Dostarcz Serendipity sztabkę miedzi" },
     { "gameKey": "quest/006/ClsGld021_00610#TEXT_CLSGLD021_00610_SERENDIPITY_000_1", "hash": "F39C0536CFE4D8EF", "target": "Świetnie, zaczynajmy! Gdy widzę, jak swobodnie nosi <if(gnum4,pani,pan)> młotek przy pasie, dałabym głowę, że to <if(gnum4,pani,pana)> nie pierwszy raz." },
     { "gameKey": "quest/006/ClsGld021_00610#TEXT_CLSGLD021_00610_SERENDIPITY_000_2", "hash": "D813054EFB2784F1", "target": "Nawet jeśli <italic(1)>ma<italic(0)> już <if(gnum4,pani,pan)> trochę wprawy, <italic(1)>odpowiedzialna<italic(0)> mistrzyni gildii musi sprawdzić, czy jej uczniowie znają podstawy. Rozkazuję więc zrobić mi sztabkę miedzi!" },
@@ -30,6 +30,6 @@
     { "gameKey": "quest/006/ClsGld021_00610#TEXT_CLSGLD021_00610_SERENDIPITY_000_23", "hash": "E8A95340FAF62599", "target": "Ma <if(gnum4,pani,pan)> do tego smykałkę, <split(<string(gstr1)>, ,1)>. Teraz potrzeba tylko <italic(1)>praktyki<italic(0)>." },
     { "gameKey": "quest/006/ClsGld021_00610#TEXT_CLSGLD021_00610_SERENDIPITY_000_24", "hash": "31B183CC0C458524", "target": "Proszę dalej ćwiczyć i wrócić, kiedy młotek będzie pewniej leżał w dłoni." },
     { "gameKey": "quest/006/ClsGld021_00610#TEXT_CLSGLD021_00610_SERENDIPITY_000_25", "hash": "DDD065D44E0D40B7", "target": "NE※GIGIGI★※...<br>SpAdAj, <if(gnum4,NoWiCjUsZkO,NoWiCjUsZu)>." },
-    { "gameKey": "quest/006/ClsGld021_00610#TEXT_CLSGLD021_00610_SYSTEM_000_26", "hash": "C42A42AC64082F01", "target": "Kolejna misja klasy Goldsmith będzie dostępna u Serendipity po osiągnięciu poz. 5." }
+    { "gameKey": "quest/006/ClsGld021_00610#TEXT_CLSGLD021_00610_SYSTEM_000_26", "hash": "C42A42AC64082F01", "target": "Kolejna misja klasy złotnika będzie dostępna u Serendipity po osiągnięciu poz. 5." }
   ]
 }

@@ -36,7 +36,7 @@
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_DONUHANU_000_051", "hash": "9BFE48C2E9322219", "target": "Nigdy wcześniej się nad przepisami nie zastanawiałem. A tu sam przepis potrafi sprzedać rybę! Im więcej ryb wypróbuje Pashenine, tym więcej będziemy mieli sposobów, by przyciągnąć klientów." },
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_DONUHANU_000_052", "hash": "749BD9246C9AFB67", "target": "Musimy <if(gnum4,oboje,obaj)> trzymać formę, co, <if(gnum4,dziewczyno,chłopcze)>? Kto wie, czego Pashenine zechce następnym razem!" },
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_SYSTEM_000_053", "hash": "EBCCDC7A1E54D735", "target": "Donuhanu jest zachwycony twoją pracą. Uważa cię teraz za <colortype(500)><edgecolortype(501)><if(gnum4,Niezawodną tropicielkę ryb,Niezawodnego tropiciela ryb)><edgecolortype(0)><colortype(0)>!" },
-    { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_SYSTEM_000_060", "hash": "9B6DEB0AD0DBC1D7", "target": "Kolejne zlecenie u Donuhanu odblokujesz po osiągnięciu poz. 95 jako Fisher." },
+    { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_SYSTEM_000_060", "hash": "9B6DEB0AD0DBC1D7", "target": "Kolejne zlecenie u Donuhanu odblokujesz po osiągnięciu poz. 95 jako rybak." },
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_SYSTEM_000_061", "hash": "877C12DC0EEDF78E", "target": "Aby podjąć kolejne zlecenie, ukończ najpierw zadanie głównego scenariusza „Niebiańska Zagłada”." }
   ]
 }

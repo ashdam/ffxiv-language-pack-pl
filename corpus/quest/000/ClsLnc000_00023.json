@@ -6,7 +6,7 @@
     { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_SEQ_01", "hash": "5DC45607A007B314", "target": "Jillian kieruje cię do Ywaina, mistrza Gildii Kopijników. Odszukaj go w sali na tyłach budynku." },
     { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_SEQ_02", "hash": "28C80D2C32B92818", "target": "Ywain przyjmuje cię do Gildii Kopijników. Na początek każe ci pokonać po trzy wiewiórki, biedronki i leśne funguary." },
     { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_SEQ_03", "hash": "DFB6659911FF684A", "target": "Wszystkie wskazane stworzenia pokonane. Wróć do Gildii Kopijników i powiedz Ywainowi, jak ci poszło." },
-    { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_SEQ_04", "hash": "8D22F95E247B8F54", "target": "Ywain twierdzi, że dobrego kopijnika poznaje się po tym, jak skutecznie przełamuje obronę wroga. Jeśli chcesz zasłużyć na to miano, musisz pilnie ćwiczyć. Zapamiętujesz jego słowa i zabierasz się do nauki.<br><br>※ Kolejna misja klasy Lancer będzie dostępna u Ywaina po osiągnięciu poz. 5." },
+    { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_SEQ_04", "hash": "8D22F95E247B8F54", "target": "Ywain twierdzi, że dobrego kopijnika poznaje się po tym, jak skutecznie przełamuje obronę wroga. Jeśli chcesz zasłużyć na to miano, musisz pilnie ćwiczyć. Zapamiętujesz jego słowa i zabierasz się do nauki.<br><br>※ Kolejna misja klasy włócznika będzie dostępna u Ywaina po osiągnięciu poz. 5." },
     { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_TODO_00", "hash": "8888D380DD2B3672", "target": "Porozmawiaj z Ywainem, mistrzem Gildii Kopijników" },
     { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_TODO_01", "hash": "230BF5BEF773FA02", "target": "Pokonaj susły" },
     { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_TODO_02", "hash": "274E6C3FDE054AED", "target": "Pokonaj małe biedronki" },
@@ -48,6 +48,6 @@
     { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_YWAIN_000_45", "hash": "754A1FBA85D0AC9E", "target": "Oczywiście naszej sztuki można się nauczyć na wiele sposobów. Zajrzyj do dziennika, jeśli nie będziesz wiedzieć, gdzie dalej ćwiczyć." },
     { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_YWAIN_000_46", "hash": "8992A0942CD3DE77", "target": "Na dziś wystarczy. Chwyć za broń i ruszaj wytyczyć własny szlak." },
     { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_YWAIN_000_47", "hash": "92332012DCA0C5E7", "target": "Oby do następnego spotkania te wyprawy zdążyły cię zahartować." },
-    { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_SYSTEM_000_50", "hash": "0F9FEE8D9E77D939", "target": "Kolejna misja klasy Lancer będzie dostępna u Ywaina po osiągnięciu poz. 5." }
+    { "gameKey": "quest/000/ClsLnc000_00023#TEXT_CLSLNC000_00023_SYSTEM_000_50", "hash": "0F9FEE8D9E77D939", "target": "Kolejna misja klasy włócznika będzie dostępna u Ywaina po osiągnięciu poz. 5." }
   ]
 }

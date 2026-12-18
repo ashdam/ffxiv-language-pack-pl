@@ -36,6 +36,6 @@
     { "gameKey": "quest/041/AktKla103_04134#TEXT_AKTKLA103_04134_RURUSHA_000_032", "hash": "B757668F4E622D91", "target": "Kto we mnie uwierzy, jeśli sama w siebie nie uwierzę? Oczywiście i mnie zdarza się mylić." },
     { "gameKey": "quest/041/AktKla103_04134#TEXT_AKTKLA103_04134_RURUSHA_000_033", "hash": "A235D12B3815A6E6", "target": "Tak czy inaczej, zajrzę do środka i spróbuję ustalić, co jeszcze nie działa. Jak znajdziesz chwilę, <split(<string(gstr1)>, ,1)>, wpadnij, a wrócimy do naprawy." },
     { "gameKey": "quest/041/AktKla103_04134#TEXT_AKTKLA103_04134_SYSTEM_000_034", "hash": "72105318A4F830F4", "target": "Rurusha jest zachwycona twoją pracą. Uważa cię teraz za <colortype(500)><edgecolortype(501)><if(gnum4,Sprawną konserwatorkę reliktów,Sprawnego konserwatora reliktów)><edgecolortype(0)><colortype(0)>!" },
-    { "gameKey": "quest/041/AktKla103_04134#TEXT_AKTKLA103_04134_SYSTEM_000_040", "hash": "D3127E2A65A93111", "target": "Rurusha zaproponuje ci kolejne zadanie po osiągnięciu poziomu 85 w klasie Blacksmith, Armorer lub Goldsmith." }
+    { "gameKey": "quest/041/AktKla103_04134#TEXT_AKTKLA103_04134_SYSTEM_000_040", "hash": "D3127E2A65A93111", "target": "Rurusha zaproponuje ci kolejne zadanie po osiągnięciu poziomu 85 w klasie kowala, płatnerza lub złotnika." }
   ]
 }

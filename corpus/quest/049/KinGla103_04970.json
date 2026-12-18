@@ -38,6 +38,6 @@
     { "gameKey": "quest/049/KinGla103_04970#TEXT_KINGLA103_04970_RRALSOJ_000_072", "hash": "046E120CE725319A", "target": "To dobrze, że chcesz zrobić najlepszy wyrób, jaki się da. Ale czasem ktoś chce po prostu narzędzia, które będzie działać─i chce je mieć od razu. Pamiętaj o tym następnym razem." },
     { "gameKey": "quest/049/KinGla103_04970#TEXT_KINGLA103_04970_RRALSOJ_000_073", "hash": "3B073E3AC33D3286", "target": "<split(<string(gstr1)>, ,1)>, chyba jeszcze się ode mnie nie uwolnisz. Nie mogę na tobie polegać w nieskończoność, ale póki co twoja pomoc wciąż nam się przyda." },
     { "gameKey": "quest/049/KinGla103_04970#TEXT_KINGLA103_04970_SYSTEM_000_080", "hash": "80BBBF619A8B105B", "target": "Rral Soj jest zachwycona twoimi staraniami. Uważa cię teraz za <colortype(500)><edgecolortype(501)><if(gnum4,Wspaniałą rzemieślniczkę metalu,Wspaniałego rzemieślnika metalu)><edgecolortype(0)><colortype(0)>!" },
-    { "gameKey": "quest/049/KinGla103_04970#TEXT_KINGLA103_04970_SYSTEM_000_090", "hash": "EF2CA6B2DB2BF2E5", "target": "Kolejne zlecenie u Rral Soj odblokujesz po osiągnięciu poz. 95 jako Blacksmith, Armorer lub Goldsmith." }
+    { "gameKey": "quest/049/KinGla103_04970#TEXT_KINGLA103_04970_SYSTEM_000_090", "hash": "EF2CA6B2DB2BF2E5", "target": "Kolejne zlecenie u Rral Soj odblokujesz po osiągnięciu poz. 95 jako kowal, płatnerz lub złotnik." }
   ]
 }

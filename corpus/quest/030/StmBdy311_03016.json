@@ -110,7 +110,7 @@
     { "gameKey": "quest/030/StmBdy311_03016#TEXT_STMBDY311_03016_TATARU_BATTLETALK_002_002", "hash": "4F54443B38C33CF8", "target": "Na pomoc, <split(<string(gstr1)>, ,1)>!" },
     { "gameKey": "quest/030/StmBdy311_03016#TEXT_STMBDY311_03016_SOROBAN_BATTLETALK_003_001", "hash": "729442CCAD2ABB28", "target": "GRAAARRR!" },
     { "gameKey": "quest/030/StmBdy311_03016#TEXT_STMBDY311_03016_TATARU_BATTLETALK_003_001", "hash": "67F3CE099D544188", "target": "Słabnie! Proszę nie odpuszczać!" },
-    { "gameKey": "quest/030/StmBdy311_03016#TEXT_STMBDY311_03016_TATARU_000_102", "hash": "010C9831A2019E6E", "target": "Wiem, co <if(gnum4,pani myśli,pan myśli)>: „Przecież już próbowała sił jako Arcanist i zdradził ją własny Karbunkuł”. Owszem! Ale od tamtej pory sporo się zmieniło!" },
+    { "gameKey": "quest/030/StmBdy311_03016#TEXT_STMBDY311_03016_TATARU_000_102", "hash": "010C9831A2019E6E", "target": "Wiem, co <if(gnum4,pani myśli,pan myśli)>: „Przecież już próbowała sił jako arkanistka i zdradził ją własny Karbunkuł”. Owszem! Ale od tamtej pory sporo się zmieniło!" },
     { "gameKey": "quest/030/StmBdy311_03016#TEXT_STMBDY311_03016_SOROBAN_000_103", "hash": "56297EB153C2C79F", "target": "Nie wiem, czego się spodziewać, ale... nie pozwolisz, by stała mi się krzywda, prawda?" },
     { "gameKey": "quest/030/StmBdy311_03016#TEXT_STMBDY311_03016_SOROBAN_000_110", "hash": "D27A7F40B658A6BA", "target": "Hm? Co się stało? Czemu wszyscy wyglądacie na takich wyczerpanych?" },
     { "gameKey": "quest/030/StmBdy311_03016#TEXT_STMBDY311_03016_GENBU_000_111", "hash": "9E1F88FF1D096589", "target": "Och, mój drogi Sorobanie. Wiedziałem, że masz talent, ale najwyraźniej mocno nie doceniłem twojej zdolności do siania chaosu." },

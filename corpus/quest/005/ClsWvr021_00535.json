@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/005/ClsWvr021_00535#TEXT_CLSWVR021_00535_SEQ_00", "hash": "CCBA5A3D79F11A21", "target": "Redolent Rose ma dla ciebie pierwsze zadanie z tkactwa." },
     { "gameKey": "quest/005/ClsWvr021_00535#TEXT_CLSWVR021_00535_SEQ_01", "hash": "575D2A949B8E6CCC", "target": "Redolent Rose widzi, że umiesz trzymać igłę. Teraz chce sprawdzić, czy potrafisz jej użyć. Przygotuj szpulę przędzy konopnej i zanieś ją mistrzowi. Kępki trawy moko kupisz u dostawczyni gildii, a odłamki błyskawic musisz zdobyć gdzie indziej." },
-    { "gameKey": "quest/005/ClsWvr021_00535#TEXT_CLSWVR021_00535_SEQ_02", "hash": "57DCD89B0C3CF6B4", "target": "Redolent Rose ogląda przędzę i przyznaje, że umiesz wykonać polecenie. Każe ci wrócić na następną lekcję, kiedy opanujesz podstawy.<br><br>※ Kolejne zadanie klasy Weaver będzie dostępne u Redolent Rose'a po osiągnięciu poz. 5." },
+    { "gameKey": "quest/005/ClsWvr021_00535#TEXT_CLSWVR021_00535_SEQ_02", "hash": "57DCD89B0C3CF6B4", "target": "Redolent Rose ogląda przędzę i przyznaje, że umiesz wykonać polecenie. Każe ci wrócić na następną lekcję, kiedy opanujesz podstawy.<br><br>※ Kolejne zadanie klasy tkacza będzie dostępne u Redolent Rose'a po osiągnięciu poz. 5." },
     { "gameKey": "quest/005/ClsWvr021_00535#TEXT_CLSWVR021_00535_TODO_00", "hash": "ED0B82DC85F1A005", "target": "Dostarcz Redolent Rose'owi szpulę przędzy konopnej" },
     { "gameKey": "quest/005/ClsWvr021_00535#TEXT_CLSWVR021_00535_REDOLENTROSE_000", "hash": "A7664BC99A3C6E78", "target": "Proszę, proszę... Wygląda na to, że <if(gnum4,urodziła się pani,urodził się pan)> z igłą w ręku." },
     { "gameKey": "quest/005/ClsWvr021_00535#TEXT_CLSWVR021_00535_REDOLENTROSE_001", "hash": "BF547F9126C27F21", "target": "Mimo wszystko radzę dobrze jej pilnować. Zwłaszcza w pobliżu stogu siana. Drugiej <if(gnum4,pani,panu)> nie dam." },
@@ -23,6 +23,6 @@
     { "gameKey": "quest/005/ClsWvr021_00535#TEXT_CLSWVR021_00535_REDOLENTROSE_025", "hash": "E0FE9BF2EE5248E0", "target": "Proszę o tym pamiętać podczas dalszej nauki, <split(<string(gstr1)>, ,1)>." },
     { "gameKey": "quest/005/ClsWvr021_00535#TEXT_CLSWVR021_00535_REDOLENTROSE_026", "hash": "15579D6834482546", "target": "Proszę poćwiczyć robienie przędzy i innych prostych wyrobów. Kiedy opanuje <if(gnum4,pani,pan)> podstawy, proszę wrócić." },
     { "gameKey": "quest/005/ClsWvr021_00535#TEXT_CLSWVR021_00535_REDOLENTROSE_027", "hash": "5986C0A905374154", "target": "Nudne, przyznaję. Ale bez tego ani rusz. A przecież <italic(1)><if(gnum4,mówiła pani,mówił pan)><italic(0)>, że <if(gnum4,jest gotowa,jest gotów)> cierpieć." },
-    { "gameKey": "quest/005/ClsWvr021_00535#TEXT_CLSWVR021_00535_SYSTEM_001", "hash": "D5DEE1872FA002D5", "target": "Kolejne zadanie klasy Weaver będzie dostępne u Redolent Rose'a po osiągnięciu poz. 5." }
+    { "gameKey": "quest/005/ClsWvr021_00535#TEXT_CLSWVR021_00535_SYSTEM_001", "hash": "D5DEE1872FA002D5", "target": "Kolejne zadanie klasy tkacza będzie dostępne u Redolent Rose'a po osiągnięciu poz. 5." }
   ]
 }

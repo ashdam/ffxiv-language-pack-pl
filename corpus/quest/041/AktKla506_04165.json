@@ -49,7 +49,7 @@
     { "gameKey": "quest/041/AktKla506_04165#TEXT_AKTKLA506_04165_TLAQATIA_000_045", "hash": "EC23F1549B90BE4F", "target": "Wybacz, ale muszę się nad tym jeszcze zastanowić. Mogę na ciebie liczyć, kiedy się zdecyduję?" },
     { "gameKey": "quest/041/AktKla506_04165#TEXT_AKTKLA506_04165_TLAQATIA_000_046", "hash": "11AD0EDF1B9F1C19", "target": "Przysięgam, przy tobie mam wrażenie, że poradzę sobie ze wszystkim!" },
     { "gameKey": "quest/041/AktKla506_04165#TEXT_AKTKLA506_04165_SYSTEM_000_047", "hash": "3D1E77DD842F2DED", "target": "T'laqa Tia jest zachwycony twoimi staraniami. Uważa cię teraz za <colortype(500)><edgecolortype(501)><if(gnum4,Fantastyczną rybaczkę,Fantastycznego rybaka)><edgecolortype(0)><colortype(0)>!" },
-    { "gameKey": "quest/041/AktKla506_04165#TEXT_AKTKLA506_04165_SYSTEM_000_048", "hash": "1627946FBC03976B", "target": "T'laqa Tia zaproponuje ci kolejne zadanie po osiągnięciu poziomu 90 w klasie Fisher." },
+    { "gameKey": "quest/041/AktKla506_04165#TEXT_AKTKLA506_04165_SYSTEM_000_048", "hash": "1627946FBC03976B", "target": "T'laqa Tia zaproponuje ci kolejne zadanie po osiągnięciu poziomu 90 w klasie rybaka." },
     { "gameKey": "quest/041/AktKla506_04165#TEXT_AKTKLA506_04165_SYSTEM_000_049", "hash": "39B5F959F63E8878", "target": "Aby podjąć się kolejnego zadania, musisz najpierw ukończyć zadanie głównego wątku „Endwalker”." }
   ]
 }
