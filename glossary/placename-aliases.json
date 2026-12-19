@@ -677,7 +677,7 @@
     {"gameKey":"PlaceName#2320.0","aliases":[],"variants":["dworem Fortempsów","dworu Fortempsów","dworze Fortempsów","dwór Fortempsów"]},
     {"gameKey":"PlaceName#2325.0","aliases":[{"en":"Supreme Sacred Tribunal of Halonic Inquisitory Doctrine","pl":""}]},
     {"gameKey":"PlaceName#2326.0","aliases":[{"en":"Hoplon","pl":""}],"variants":["Hoplonem","Hoplonie","Hoplonu"]},
-    {"gameKey":"PlaceName#2327.0","aliases":[{"en":"Holy Vault","pl":"Święty Skarbiec"},{"en":"Vault","pl":""}],"variants":["Skarbca","Skarbcem","Skarbcu"]},
+    {"gameKey":"PlaceName#2327.0","aliases":[{"en":"Holy Vault","pl":"Święty Skarbiec","inflections":["Świętego Skarbca","Świętym Skarbcem","Świętym Skarbcu"]},{"en":"Vault","pl":""}],"variants":["Skarbca","Skarbcem","Skarbcu"]},
     {"gameKey":"PlaceName#2328.0","aliases":[],"variants":["katedra świętego Reymanauda","katedry świętego Reymanauda","katedrze świętego Reymanauda","katedrę świętego Reymanauda"]},
     {"gameKey":"PlaceName#2329.0","aliases":[],"variants":["Architektów","pomnik Architektów"]},
     {"gameKey":"PlaceName#2330.0","aliases":[{"en":"Fast Fiddle","pl":""}]},
