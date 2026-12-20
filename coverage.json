@@ -1,9 +1,9 @@
 {
   "gameVersion": "2026.11.25.0000.0000",
   "translated": 865190,
-  "total": 866602,
+  "total": 866769,
   "percent": 99.8,
-  "chars": 63119680,
+  "chars": 63124121,
   "unresolved": 5785,
   "groups": [
     {
@@ -124,7 +124,7 @@
       "expansion": null,
       "content": "Internal UI catalogs",
       "translated": 874,
-      "total": 2286
+      "total": 2453
     }
   ],
   "excludedFromLocalization": [
@@ -53712,14 +53712,14 @@
     }
   ],
   "internalUi": {
-    "total": 2286,
+    "total": 2453,
     "translated": 874,
-    "pending": 1412,
+    "pending": 1579,
     "stale": 0,
     "excluded": 48,
     "excludedTranslated": 0,
-    "chars": 57487,
-    "percent": 38.2
+    "chars": 61928,
+    "percent": 35.6
   },
   "futureLocalization": []
 }
