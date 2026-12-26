@@ -1,9 +1,9 @@
 {
   "gameVersion": "2026.11.25.0000.0000",
-  "translated": 865345,
-  "total": 866769,
-  "percent": 99.8,
-  "chars": 63124121,
+  "translated": 866679,
+  "total": 866762,
+  "percent": 100,
+  "chars": 63123926,
   "unresolved": 5785,
   "groups": [
     {
@@ -123,15 +123,15 @@
     {
       "expansion": null,
       "content": "Internal UI catalogs",
-      "translated": 1029,
-      "total": 2453
+      "translated": 2363,
+      "total": 2446
     }
   ],
   "excludedFromLocalization": [
     {
       "expansion": null,
       "content": "No English to translate",
-      "translated": 569,
+      "translated": 898,
       "total": 12872
     },
     {
@@ -155,7 +155,7 @@
         "pending": 0,
         "stale": 0,
         "excluded": 137,
-        "excludedTranslated": 19,
+        "excludedTranslated": 24,
         "chars": 36167191,
         "percent": 100
       },
@@ -177,7 +177,7 @@
             "pending": 0,
             "stale": 0,
             "excluded": 99,
-            "excludedTranslated": 6,
+            "excludedTranslated": 7,
             "chars": 33763413,
             "percent": 100
           },
@@ -196,7 +196,7 @@
                 "pending": 0,
                 "stale": 0,
                 "excluded": 98,
-                "excludedTranslated": 6,
+                "excludedTranslated": 7,
                 "chars": 33733977,
                 "percent": 100
               },
@@ -288,7 +288,7 @@
                     "pending": 0,
                     "stale": 0,
                     "excluded": 91,
-                    "excludedTranslated": 6,
+                    "excludedTranslated": 7,
                     "chars": 10797764,
                     "percent": 100
                   },
@@ -766,7 +766,7 @@
                         "pending": 0,
                         "stale": 0,
                         "excluded": 6,
-                        "excludedTranslated": 0,
+                        "excludedTranslated": 1,
                         "chars": 2020596,
                         "percent": 100
                       },
@@ -965,7 +965,7 @@
                             "pending": 0,
                             "stale": 0,
                             "excluded": 2,
-                            "excludedTranslated": 0,
+                            "excludedTranslated": 1,
                             "chars": 426558,
                             "percent": 100
                           },
@@ -1018,7 +1018,7 @@
                                 "pending": 0,
                                 "stale": 0,
                                 "excluded": 1,
-                                "excludedTranslated": 0,
+                                "excludedTranslated": 1,
                                 "chars": 69525,
                                 "percent": 100
                               },
@@ -23640,7 +23640,7 @@
             "pending": 0,
             "stale": 0,
             "excluded": 25,
-            "excludedTranslated": 0,
+            "excludedTranslated": 4,
             "chars": 2143168,
             "percent": 100
           },
@@ -24377,7 +24377,7 @@
                 "pending": 0,
                 "stale": 0,
                 "excluded": 2,
-                "excludedTranslated": 0,
+                "excludedTranslated": 1,
                 "chars": 52133,
                 "percent": 100
               },
@@ -24521,7 +24521,7 @@
                 "pending": 0,
                 "stale": 0,
                 "excluded": 3,
-                "excludedTranslated": 0,
+                "excludedTranslated": 3,
                 "chars": 0,
                 "percent": 0
               },
@@ -25425,7 +25425,7 @@
         "pending": 0,
         "stale": 0,
         "excluded": 50,
-        "excludedTranslated": 0,
+        "excludedTranslated": 35,
         "chars": 3093998,
         "percent": 100
       },
@@ -25450,7 +25450,7 @@
             "pending": 0,
             "stale": 0,
             "excluded": 46,
-            "excludedTranslated": 0,
+            "excludedTranslated": 35,
             "chars": 3037111,
             "percent": 100
           },
@@ -25503,7 +25503,7 @@
                 "pending": 0,
                 "stale": 0,
                 "excluded": 37,
-                "excludedTranslated": 0,
+                "excludedTranslated": 34,
                 "chars": 362606,
                 "percent": 100
               },
@@ -25557,7 +25557,7 @@
                 "pending": 0,
                 "stale": 0,
                 "excluded": 3,
-                "excludedTranslated": 0,
+                "excludedTranslated": 1,
                 "chars": 656692,
                 "percent": 100
               },
@@ -29970,7 +29970,7 @@
         "pending": 0,
         "stale": 0,
         "excluded": 1244,
-        "excludedTranslated": 131,
+        "excludedTranslated": 394,
         "chars": 2429929,
         "percent": 100
       },
@@ -29999,7 +29999,7 @@
             "pending": 0,
             "stale": 0,
             "excluded": 264,
-            "excludedTranslated": 0,
+            "excludedTranslated": 242,
             "chars": 930072,
             "percent": 100
           },
@@ -30016,7 +30016,7 @@
                 "pending": 0,
                 "stale": 0,
                 "excluded": 7,
-                "excludedTranslated": 0,
+                "excludedTranslated": 2,
                 "chars": 29838,
                 "percent": 100
               },
@@ -30052,7 +30052,7 @@
                 "pending": 0,
                 "stale": 0,
                 "excluded": 32,
-                "excludedTranslated": 0,
+                "excludedTranslated": 26,
                 "chars": 249199,
                 "percent": 100
               },
@@ -30088,7 +30088,7 @@
                 "pending": 0,
                 "stale": 0,
                 "excluded": 181,
-                "excludedTranslated": 0,
+                "excludedTranslated": 173,
                 "chars": 508772,
                 "percent": 100
               },
@@ -30124,7 +30124,7 @@
                 "pending": 0,
                 "stale": 0,
                 "excluded": 28,
-                "excludedTranslated": 0,
+                "excludedTranslated": 28,
                 "chars": 71734,
                 "percent": 100
               },
@@ -30142,7 +30142,7 @@
                 "pending": 0,
                 "stale": 0,
                 "excluded": 1,
-                "excludedTranslated": 0,
+                "excludedTranslated": 1,
                 "chars": 2521,
                 "percent": 100
               },
@@ -30160,7 +30160,7 @@
                 "pending": 0,
                 "stale": 0,
                 "excluded": 15,
-                "excludedTranslated": 0,
+                "excludedTranslated": 12,
                 "chars": 43064,
                 "percent": 100
               },
@@ -30749,7 +30749,7 @@
             "pending": 0,
             "stale": 0,
             "excluded": 956,
-            "excludedTranslated": 131,
+            "excludedTranslated": 152,
             "chars": 1488954,
             "percent": 100
           },
@@ -30892,7 +30892,7 @@
                 "pending": 0,
                 "stale": 0,
                 "excluded": 10,
-                "excludedTranslated": 0,
+                "excludedTranslated": 8,
                 "chars": 467363,
                 "percent": 100
               },
@@ -30910,7 +30910,7 @@
                 "pending": 0,
                 "stale": 0,
                 "excluded": 26,
-                "excludedTranslated": 13,
+                "excludedTranslated": 26,
                 "chars": 656389,
                 "percent": 100
               },
@@ -51886,7 +51886,7 @@
         "pending": 0,
         "stale": 0,
         "excluded": 243,
-        "excludedTranslated": 3,
+        "excludedTranslated": 29,
         "chars": 1179581,
         "percent": 100
       },
@@ -51932,7 +51932,7 @@
             "pending": 0,
             "stale": 0,
             "excluded": 242,
-            "excludedTranslated": 3,
+            "excludedTranslated": 29,
             "chars": 265096,
             "percent": 100
           },
@@ -52147,7 +52147,7 @@
                 "pending": 0,
                 "stale": 0,
                 "excluded": 12,
-                "excludedTranslated": 0,
+                "excludedTranslated": 11,
                 "chars": 72054,
                 "percent": 100
               },
@@ -52165,7 +52165,7 @@
                 "pending": 0,
                 "stale": 0,
                 "excluded": 15,
-                "excludedTranslated": 0,
+                "excludedTranslated": 15,
                 "chars": 2492,
                 "percent": 100
               },
@@ -53712,14 +53712,14 @@
     }
   ],
   "internalUi": {
-    "total": 2453,
-    "translated": 1029,
-    "pending": 1424,
+    "total": 2446,
+    "translated": 2363,
+    "pending": 83,
     "stale": 0,
     "excluded": 48,
     "excludedTranslated": 0,
-    "chars": 61928,
-    "percent": 41.9
+    "chars": 61733,
+    "percent": 96.6
   },
   "futureLocalization": []
 }
