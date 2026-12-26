@@ -7,7 +7,7 @@
     { "gameKey": "quest/028/StmBdz701_02804#TEXT_STMBDZ701_02804_TODO_01", "hash": "B6019BEAEAA5F1B9", "target": "Stań na czatach we wskazanym miejscu" },
     { "gameKey": "quest/028/StmBdz701_02804#TEXT_STMBDZ701_02804_TODO_02", "hash": "50761981242F1E2D", "target": "Wróć do samurajki Au Ra" },
     { "gameKey": "quest/028/StmBdz701_02804#TEXT_STMBDZ701_02804_TODO_03", "hash": "A322ACBB52652F8C", "target": "Stań na czatach we wskazanym miejscu" },
-    { "gameKey": "quest/028/StmBdz701_02804#TEXT_STMBDZ701_02804_TODO_04", "hash": "40599A0232B8AECB", "target": "Zabierz skrzynię z podkradzionymi zapasami" },
+    { "gameKey": "quest/028/StmBdz701_02804#TEXT_STMBDZ701_02804_TODO_04", "hash": "40599A0232B8AECB", "target": "Zabierz skrzynię podkradzionych zapasów" },
     { "gameKey": "quest/028/StmBdz701_02804#TEXT_STMBDZ701_02804_TODO_05", "hash": "27FA42D3F7A9A526", "target": "Zanieś skrzynię podkradzionych zapasów samurajce Au Ra" },
     { "gameKey": "quest/028/StmBdz701_02804#TEXT_STMBDZ701_02804_LADYSOLDIER02804_000_000", "hash": "6F4FFCF6636C67B9", "target": "Przepraszam, czy to <split(<string(gstr1)>, ,1)>? Dużo słyszałam o <if(gnum4,pani,pana)> bohaterskich czynach. Mam prośbę, jeśli zechce mnie <if(gnum4,pani,pan)> wysłuchać." },
     { "gameKey": "quest/028/StmBdz701_02804#TEXT_STMBDZ701_02804_LADYSOLDIER02804_000_001", "hash": "119BE4AA11E6721D", "target": "Mam się spotkać z naszymi informatorami. Zwykle chodzi ze mną mój druh, ale oberwał przy ostatnim wypadzie i jeszcze nie wstaje z łóżka. Szukam kogoś na jego miejsce." },
@@ -28,8 +28,8 @@
     { "gameKey": "quest/028/StmBdz701_02804#TEXT_STMBDZ701_02804_LADYSOLDIER02804_000_042", "hash": "41357999B994CED8", "target": "Pospieszę przodem do House of the Fierce. Przepraszam za kłopot, ale czy <if(gnum4,mogłaby pani,mógłby pan)> przynieść tam tę skrzynię?" },
     { "gameKey": "quest/028/StmBdz701_02804#TEXT_STMBDZ701_02804_LADYSOLDIER02804_000_050", "hash": "72DF72F4C57454B1", "target": "Przepraszam, że <if(gnum4,musiała się pani,musiał się pan)> z tą skrzynią tyle nadźwigać. Już odbieram zapasy." },
     { "gameKey": "quest/028/StmBdz701_02804#TEXT_STMBDZ701_02804_LADYSOLDIER02804_000_051", "hash": "1D96403957077ABA", "target": "Ogromnie nam <if(gnum4,pani pomogła,pan pomógł)>. Dzięki <if(gnum4,pani,panu)> mogliśmy od razu zareagować na wieść o dezerterach. Nasi zwiadowcy już ich obserwują." },
-    { "gameKey": "quest/028/StmBdz701_02804#TEXT_STMBDZ701_02804_LADYSOLDIER02804_000_052", "hash": "73CA1DF3086D959C", "target": "Choć to bandyci, przecież i oni padli ofiarą imperialnych rządów. Gdyby ich siłą nie zaciągnięto do wojska, może żyliby w spokoju." },
-    { "gameKey": "quest/028/StmBdz701_02804#TEXT_STMBDZ701_02804_LADYSOLDIER02804_000_053", "hash": "BAAC28842CE1F5CE", "target": "Ale pod rządami Garlei nie zaznamy pokoju. Wielu ludzi robi, co może, by pomóc wyzwolić Domę. Tak jak nasi dzisiejsi rozmówcy. Tak jak <if(gnum4,pani,pan)>." },
+    { "gameKey": "quest/028/StmBdz701_02804#TEXT_STMBDZ701_02804_LADYSOLDIER02804_000_052", "hash": "73CA1DF3086D959C", "target": "Choć to bandyci, są do nas podobni─tak samo padli ofiarą imperialnych rządów. Gdyby ich siłą nie zaciągnięto do wojska, może żyliby w spokoju." },
+    { "gameKey": "quest/028/StmBdz701_02804#TEXT_STMBDZ701_02804_LADYSOLDIER02804_000_053", "hash": "BAAC28842CE1F5CE", "target": "Ale pod rządami Garleańczyków nie zaznamy pokoju. Wielu ludzi robi, co może, by pomóc wyzwolić Domę. Tak jak nasi dzisiejsi rozmówcy. Tak jak <if(gnum4,pani,pan)>." },
     { "gameKey": "quest/028/StmBdz701_02804#TEXT_STMBDZ701_02804_LADYSOLDIER02804_000_054", "hash": "E6D1B81F8FE0C77E", "target": "Oby i dezerterzy kiedyś do nas dołączyli. Ich pomoc wiele by dla nas znaczyła." }
   ]
 }

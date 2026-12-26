@@ -13,6 +13,6 @@
     { "gameKey": "quest/050/KinGyr101_05003#TEXT_KINGYR101_05003_MALIHALI_000_008", "hash": "C00B378407BD2695", "target": "To samo dotyczy sprzymierzeńców zza morza, takich jak <if(gnum4,pani,pan)>. Będziemy zaszczyceni <if(gnum4,pani,pana)> pomocą." },
     { "gameKey": "quest/050/KinGyr101_05003#TEXT_KINGYR101_05003_SYSTEM_000_009", "hash": "282C54AF9C319B1C", "target": "Porozmawiaj z Malihali, aby podejmować zlecenia Skrzydeł." },
     { "gameKey": "quest/050/KinGyr101_05003#TEXT_KINGYR101_05003_MALIHALI_000_010", "hash": "8CCE8E25D71D9D74", "target": "Jak tu sprostać tylu prośbom? \\<wzdycha> Przydałaby się pomoc kogoś z doświadczeniem w rzemiośle." },
-    { "gameKey": "quest/050/KinGyr101_05003#TEXT_KINGYR101_05003_SYSTEM_000_011", "hash": "FA1ADB85F5E60727", "target": "Aby podjąć to zadanie, wybierz klasę Ucznia Ręki lub Ucznia Ziemi na poziomie co najmniej 90." }
+    { "gameKey": "quest/050/KinGyr101_05003#TEXT_KINGYR101_05003_SYSTEM_000_011", "hash": "FA1ADB85F5E60727", "target": "Aby podjąć to zadanie, wybierz klasę Ucznia Rzemiosła lub Ucznia Ziemi na poziomie co najmniej 90." }
   ]
 }

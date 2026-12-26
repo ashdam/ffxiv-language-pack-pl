@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/015/HeaVna114_01593#TEXT_HEAVNA114_01593_SEQ_00", "hash": "6297C28220C1E0D6", "target": "Ser Marielle wie, jak łatwo rozbić oddział, w którym brakuje dyscypliny." },
-    { "gameKey": "quest/015/HeaVna114_01593#TEXT_HEAVNA114_01593_SEQ_01", "hash": "502A66174D146EA6", "target": "Camp Cloudtop uchodzi za zapadły posterunek, który nie liczy się w wojnie z Drawanią. Według ser Marielle żołnierze zanadto się tu rozluźnili. Chce ich poderwać do działania i prosi, żeby użyć przy wartownikach gestu /psych." },
+    { "gameKey": "quest/015/HeaVna114_01593#TEXT_HEAVNA114_01593_SEQ_01", "hash": "502A66174D146EA6", "target": "Camp Cloudtop uchodzi za zapadły posterunek, który nie liczy się w wojnie z Dravanią. Według ser Marielle żołnierze zanadto się tu rozluźnili. Chce ich poderwać do działania i prosi, żeby użyć przy wartownikach gestu /psych." },
     { "gameKey": "quest/015/HeaVna114_01593#TEXT_HEAVNA114_01593_SEQ_02", "hash": "B501070CD62A1CC4", "target": "Na twój gest każdy wartownik reaguje inaczej. Wśród nich jest lord Emmanellain. To jego reakcja pewnie najbardziej zaciekawi ser Marielle." },
     { "gameKey": "quest/015/HeaVna114_01593#TEXT_HEAVNA114_01593_SEQ_03", "hash": "955D892DB2941C0E", "target": "Ser Marielle już widzi, że wartownicy zachowują się inaczej. Przypisuje to twojej pomocy. Gdy słyszy, że lord Emmanellain nagle zapragnął trudniejszego zadania, śmieje się nerwowo. Ciekawe, co z tego wyniknie." },
     { "gameKey": "quest/015/HeaVna114_01593#TEXT_HEAVNA114_01593_TODO_00", "hash": "4B96C626D4917AD9", "target": "Odszukaj wartowników i użyj przy nich gestu /psych" },
@@ -21,7 +21,7 @@
     { "gameKey": "quest/015/HeaVna114_01593#TEXT_HEAVNA114_01593_KIGHTB01593_000_020", "hash": "7170308D64201E30", "target": "Na bogów, skąd ci to przyszło do głowy?" },
     { "gameKey": "quest/015/HeaVna114_01593#TEXT_HEAVNA114_01593_KIGHTB01593_000_021", "hash": "925047A975CEF0AC", "target": "No dobra, skoro nalegasz, postaram się uważać. Tylko po co? Do frontu mamy setki malmów. I bardzo dobrze, niech tak zostanie!" },
     { "gameKey": "quest/015/HeaVna114_01593#TEXT_HEAVNA114_01593_KIGHTB01593_000_022", "hash": "BAC424D62A97941B", "target": "Skąd ta posępna mina? Vanu Vanu nie są dla nas żadnym zagrożeniem, a Drawianie mają nas gdzieś." },
-    { "gameKey": "quest/015/HeaVna114_01593#TEXT_HEAVNA114_01593_KIGHTB01593_000_023", "hash": "AF2D4C3F7236CC85", "target": "...<if(gnum4,Dziwna z ciebie dziewczyna,Dziwny z ciebie chłopak)>. Nie masz gdzie być?" },
+    { "gameKey": "quest/015/HeaVna114_01593#TEXT_HEAVNA114_01593_KIGHTB01593_000_023", "hash": "AF2D4C3F7236CC85", "target": "...<if(gnum4,Dziwna z ciebie dziewczyna,Dziwny z ciebie chłopak)>. Nie masz nic lepszego do roboty?" },
     { "gameKey": "quest/015/HeaVna114_01593#TEXT_HEAVNA114_01593_EMMANELLAIN_000_030", "hash": "C24FA333FAFD4DED", "target": "T-To atak!? Co mamy robić!? Co mamy robić!?" },
     { "gameKey": "quest/015/HeaVna114_01593#TEXT_HEAVNA114_01593_EMMANELLAIN_000_031", "hash": "36E0C66777535C0B", "target": "...Przez chwilę dałem się nabrać, <if(gnum4,moja droga,mój drogi)>! Dobry żart, chociaż trochę okrutny. Wiesz, że nie nadaję się do stania na warcie, a i tak robisz mi nadzieję na przygodę!" },
     { "gameKey": "quest/015/HeaVna114_01593#TEXT_HEAVNA114_01593_EMMANELLAIN_000_032", "hash": "1830C233E6AEE7A2", "target": "Nie, tak dalej być nie może. Lady Laniaitte <italic(1)>musi<italic(0)> dać mi wielką misję godną kogoś na mojej pozycji!" },

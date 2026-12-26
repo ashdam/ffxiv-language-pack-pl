@@ -5,7 +5,7 @@
     { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_SEQ_00", "hash": "08D112419BF91539", "target": "Quincompaix chciałby po prostu, żeby wszyscy żyli w zgodzie." },
     { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_TODO_00", "hash": "92DAD7302E2E1CB9", "target": "Porozmawiaj z żołnierzami" },
     { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_TODO_01", "hash": "CF126AC7D196E7DE", "target": "Porozmawiaj z Quincompaix" },
-    { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_TODO_02", "hash": "1AB0708A845BFCE9", "target": "Zdobądź mięso sarkozucha" },
+    { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_TODO_02", "hash": "1AB0708A845BFCE9", "target": "Upoluj sarkozuchy znad Velodyny i zdobądź ich mięso" },
     { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_TODO_03", "hash": "E627F4DCC077B2A9", "target": "Zbierz grzyby znad Velodyny" },
     { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_TODO_04", "hash": "C1698B6F34AD24FB", "target": "Porozmawiaj z Quincompaix" },
     { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_QUINCOMPAIX_000_000", "hash": "D84370A9A0E68107", "target": "Czy <if(gnum4,widziała pani,widział pan)> kiedyś równie kłótliwe towarzystwo? Co chwila któryś żołnierz wdaje się w bójkę. Nawet przy posiłku nie ma chwili spokoju." },
@@ -19,16 +19,16 @@
     { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_PIP_000_015", "hash": "39112986F1C0C9EF", "target": "Co bym dał, żeby zjeść coś jak w domu..." },
     { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_PIP_000_016", "hash": "0D199A456D7AC9A6", "target": "Zły? A skąd. Zakon Dwóch Żmij od początku przyjmuje nas bardzo gościnnie. Niełatwo wykarmić tyle gąb." },
     { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_PIP_000_017", "hash": "ACD46331B3D76398", "target": "Nie mogę narzekać na gościnność Zakonu Dwóch Żmij. Tylko czasem tęsknię za ishgardzką kuchnią." },
-    { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_QUINCOMPAIX_000_020", "hash": "21AEFEC70E7D17C1", "target": "Więc to przez jedzenie? Po tylu latach służby pewnie już przywykłem do skromnych posiłków, skoro nawet o tym nie pomyślałem." },
+    { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_QUINCOMPAIX_000_020", "hash": "21AEFEC70E7D17C1", "target": "Więc to przez jedzenie? Tyle lat na skromnych wojskowych porcjach i nawet mi do głowy nie przyszło, że może im to przeszkadzać." },
     { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_QUINCOMPAIX_000_021", "hash": "05D74D1B6266C470", "target": "Nie mamy z czego przyrządzić potraw z ich rodzinnych stron, ale da się chyba trochę urozmaicić jadłospis. Czy mogę poprosić o jeszcze jedną przysługę?" },
     { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_QUINCOMPAIX_000_022", "hash": "DE74BAFFF474A1B5", "target": "Pomyślałem, że ugotuję im coś z Gyr Abanii. Może humory im się trochę poprawią. Przepis jest prosty, ale trudniej o składniki." },
-    { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_QUINCOMPAIX_100_022", "hash": "AC28351D1E15AB8C", "target": "Najważniejsze jest mięso sarkozucha. Stworzenia te można spotkać w rzece Velodynie i nad jej brzegami." },
+    { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_QUINCOMPAIX_100_022", "hash": "AC28351D1E15AB8C", "target": "Najważniejsze jest mięso sarkozucha. Te stworzenia znajdzie <if(gnum4,pani,pan)> w rzece Velodynie i nad jej brzegami." },
     { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_QUINCOMPAIX_200_022", "hash": "927F4EE79F3F7092", "target": "Do tego grzyby znad Velodyny. Powiedzmy trzy. Jeśli <if(gnum4,pani mi je przyniesie,pan mi je przyniesie)>, ugotuję żołnierzom coś, na co od razu pocieknie im ślinka." },
     { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_QUINCOMPAIX_000_023", "hash": "3D374A5ADC90198C", "target": "Potrzebuję tylko mięsa sarkozucha i jakichś trzech grzybów znad Velodyny." },
     { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_QUINCOMPAIX_100_023", "hash": "C038D4421A362A56", "target": "Jeszcze się zdziwią, jak tego spróbują!" },
     { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_QUINCOMPAIX_100_030", "hash": "F3D3FC9DAAE5F3EF", "target": "Udało się zdobyć składniki bez kłopotu?" },
     { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_QUINCOMPAIX_000_030", "hash": "4AE58558280D54D1", "target": "Wspaniale! A kiedy <if(gnum4,pani nie było,pana nie było)>, stało się coś ciekawego. Przyszło do mnie paru żołnierzy. Sami zagadnęli o posiłki. Chyba rozmowa z <if(gnum4,panią,panem)> dodała im odwagi." },
     { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_QUINCOMPAIX_000_031", "hash": "A4D866A540A076B3", "target": "Skoro już wiemy, na co narzekają, możemy gotować tak, żeby smakowało nie tylko nam, Gridańczykom." },
-    { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_QUINCOMPAIX_000_033", "hash": "6119D6C4BAD07DB5", "target": "Tak z życiem, jak z obiadem. Odrobina odmiany dodaje smaku." }
+    { "gameKey": "quest/026/StmBdz010_02644#TEXT_STMBDZ010_02644_QUINCOMPAIX_000_033", "hash": "6119D6C4BAD07DB5", "target": "Z życiem jak z obiadem. Odrobina odmiany dodaje smaku." }
   ]
 }

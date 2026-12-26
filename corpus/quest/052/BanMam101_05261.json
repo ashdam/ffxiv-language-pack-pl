@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_SEQ_00", "hash": "A455B2F4008E5033", "target": "Kageel Ja chce się wreszcie uporać z chwastami.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
-    { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_SEQ_01", "hash": "439FC37A1197F3D3", "target": "Dostarczyć potrzebne składniki Kageelowi Ja" },
+    { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_SEQ_01", "hash": "439FC37A1197F3D3", "target": "Dostarcz potrzebne składniki Kageelowi Ja" },
     { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_TODO_00", "hash": "790FE98744D76077", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobądź w pobliżu Cenoty Neyozzote: <ennoun(Item,3,lnum5,2,1)>,Dostarcz Kageelowi Ja: <ennoun(Item,2,lnum5,2,1)>)>,<if([lnum4==17],<if([lnum1<lnum2],Zbierz w pobliżu Cenoty Neyozzote: <ennoun(Item,3,lnum5,2,1)>,Dostarcz Kageelowi Ja: <ennoun(Item,2,lnum5,2,1)>)>,<if([lnum4==18],<if([lnum1<lnum2],Złów w Cenocie Moxutural: <ennoun(Item,1,lnum5,1,1)>,Dostarcz Kageelowi Ja: <ennoun(Item,1,lnum5,1,1)>)>,)>)>)>" },
     { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_KAGEELJA_000_000", "hash": "F00D2B2C4C36B7A5", "target": "Po użyźnieniu gleby sadzonki rosną jak na drożdżach. Tyle że chwasty też." },
     { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_KAGEELJA_000_001", "hash": "D1E56689B6740026", "target": "To dobra okazja, żeby sprawdzić, czy nowy środek Anggir powstrzyma ich wzrost. Pomożesz mi zdobyć składniki?" },
@@ -11,7 +11,7 @@
     { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_KAGEELJA_000_003", "hash": "26312797EE960EF9", "target": "Kończy nam się jednak zapas. Możesz jeszcze raz pomóc mi zdobyć składniki?" },
     { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_KAGEELJA_000_005", "hash": "FBADB81BC1CC4EAC", "target": "Najbardziej brakuje nam świeżej wody źródlanej z Yak T'el. Znajdziesz ją w Cenocie Neyozzote. Uważaj, żeby się nie zgubić. Na ścieżkach jest tam bardzo ciemno." },
     { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_KAGEELJA_000_006", "hash": "0C995102964F49AE", "target": "W okolicach Cenoty Neyozzote rosną zioła hamujące wzrost innych roślin. Podobno działają tak zawarte w nich olejki. Jest tam bardzo ciemno, więc uważaj na ścieżkach." },
-    { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_KAGEELJA_000_007", "hash": "E16FA776F0AB717A", "target": "W Cenocie Moxutural żyje dziwaczna ryba o nazwie „Freakish Fish”. Z jej wnętrzności można zrobić środek na chwasty." },
+    { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_KAGEELJA_000_007", "hash": "E16FA776F0AB717A", "target": "W Cenocie Moxutural żyje pewna dziwaczna ryba. Z jej wnętrzności można zrobić środek na chwasty." },
     { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_KAGEELJA_000_008", "hash": "D6222CBDD091BBBD", "target": "Podobno świetnie bierze na złociste nimfy widelnicy, więc weź trochę ze sobą. Jak ją złowisz, od razu poznasz, że to ona." },
     { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_KAGEELJA_000_010", "hash": "49849D4ED5EA9B52", "target": "Przynieś mi z Cenoty Neyozzote fiolkę świeżej wody źródlanej z Yak T'el, a ja zajmę się resztą." },
     { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_KAGEELJA_000_011", "hash": "3AFA5E0ED5365F1A", "target": "Przynieś mi pęczek ziół hamujących wzrost z okolic Cenoty Neyozzote, a ja zajmę się resztą." },
@@ -19,7 +19,7 @@
     { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_KAGEELJA_000_015", "hash": "CB08646799C287A7", "target": "No i jak poszło?" },
     { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_KAGEELJA_000_016", "hash": "B4BD85121F0D0089", "target": "Świetnie! Teraz chyba przez dłuższy czas nie zabraknie nam środka na chwasty." },
     { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_KAGEELJA_000_017", "hash": "AFD2DF53B2C20042", "target": "Pamiętam, jak wystarczało kilka osób, żeby błyskawicznie odchwaścić grządki. Nieraz się złoszczę, że teraz tyle przy tym zachodu, ale w pewnym sensie nawet się cieszę." },
-    { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_KAGEELJA_000_018", "hash": "2FFE771A2184ADC8", "target": "To znak, że kiedy dobrze zadbamy o ziemię, może nam dać znacznie więcej niż dawniej. Jest jeszcze nadzieja dla Yak T'el." },
+    { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_KAGEELJA_000_018", "hash": "2FFE771A2184ADC8", "target": "To znak, że kiedy dobrze zadbamy o ziemię, może nam dać znacznie więcej niż dawniej. W Yak T'el zasiało się ziarno nadziei na lepsze jutro." },
     { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_KAGEELJA_000_019", "hash": "A66CC986C3F2081B", "target": "Niełatwo jednak uprawiać rośliny, kiedy chwasty są aż tak uparte." },
     { "gameKey": "quest/052/BanMam101_05261#TEXT_BANMAM101_05261_KAGEELJA_000_020", "hash": "C35387C8C993CBFF", "target": "A teraz wybacz. Czas doglądać sadzonek i rozprawić się z chwastami." }
   ]

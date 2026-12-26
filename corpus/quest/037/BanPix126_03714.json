@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_SEQ_00", "hash": "BF4445C919402728", "target": "Uin Nee ma kłopot z porxie.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
     { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_TODO_00", "hash": "3AE403FBCFD8F66E", "target": "Porozmawiaj z Lugg Aenc" },
-    { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_TODO_01", "hash": "FD7831A7361507AD", "target": "Na grzbiecie porxie użyj Siphon Snout na zielu z Voeburtu na południu Pla Enni" },
+    { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_TODO_01", "hash": "FD7831A7361507AD", "target": "Na grzbiecie porxie użyj umiejętności Zassanie ryjem na zielu z Voeburtu na południu Pla Enni" },
     { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_TODO_02", "hash": "0443D596FDB6FF40", "target": "Zdaj raport Uin Nee" },
     { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_UINNEE_000_001", "hash": "FFAF9A9B31D6F0BC", "target": "<if(gnum4,Śmiertelniczko,Śmiertelniku)>! Nasz porxie od zbierania nektaru ma kłopot! A skoro on ma kłopot, to teraz ja też!" },
     { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_UINNEE_000_002", "hash": "B4487DE7DA1CEC15", "target": "Chyba ma zatkany nos. Podtykam mu kwiaty, a on tylko trąca je ryjkiem. Raz za razem. I ani kropli nektaru!" },
@@ -16,7 +16,7 @@
     { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_SYSTEM_000_020", "hash": "020147788C2F278E", "target": "Porxie bez zastanowienia wciąga gałązki ziela z Voeburtu do obu nozdrzy, a potem wykichuje mnóstwo smarków. Chyba to dobry znak." },
     { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_SYSTEM_000_021", "hash": "C0320F06BD703566", "target": "Porxie bierze głęboki wdech, przypadkiem wciągając do nosa trochę ziół i trawy. Teraz jednak chyba oddycha swobodniej." },
     { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_SYSTEM_100_021", "hash": "7BD04624AE4A264D", "target": "Ziele z Voeburtu rzeczywiście mocno pachnie. Czujesz, jak od razu odtyka ci się nos. Przyprowadź tu porxie, żeby i on poczuł ulgę." },
-    { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_UINNEE_000_030", "hash": "58D0360C34317A8A", "target": "Dzięki, że załatwiasz za mnie tę obrzydliwą sprawę! Kiedyśmy mu to wszystko wpychali do nosa, do głowy mi nawet nie przyszło, że..." },
+    { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_UINNEE_000_030", "hash": "58D0360C34317A8A", "target": "Dzięki za załatwienie tej obrzydliwej sprawy! Kiedyśmy mu to wszystko wpychali do nosa, do głowy mi nawet nie przyszło, że..." },
     { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_UINNEE_000_031", "hash": "9FE1887798835A8A", "target": "Zaraz, przecież nie wiesz, skąd ten katar! Otóż w Ogrodzie Snów dzieci bawią się z porxie. Odkrywają, że potrafi wciągnąć nosem prawie wszystko, no i jedno pociąga za sobą drugie..." },
     { "gameKey": "quest/037/BanPix126_03714#TEXT_BANPIX126_03714_UINNEE_000_032", "hash": "6A19AE39C23E9544", "target": "Ach, ależ było zabawnie! Następnym razem dołącz do nas! ...Co?" }
   ]

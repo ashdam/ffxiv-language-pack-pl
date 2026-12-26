@@ -5,10 +5,10 @@
     { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_SEQ_00", "hash": "9A54575F0490DB29", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Yedjina potrzebuje pomocy w The Great Work." },
     { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_TODO_00", "hash": "B632809ECE0B7AA0", "target": "Dostarcz sakiewkę pełną monet handlarce w Yedlihmadzie" },
     { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_TODO_01", "hash": "8B4E24E225D7AC20", "target": "Dostarcz sakiewkę pełną kryształów Yedjinie" },
-    { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDJINA_000_001", "hash": "5D1203BDA8C9E235", "target": "To nie tobie Matsya zawdzięcza ratunek? Świetnie się składa! Jeśli masz chwilę, mam do ciebie prośbę." },
+    { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDJINA_000_001", "hash": "5D1203BDA8C9E235", "target": "To tobie Matsya zawdzięcza ratunek, prawda? Świetnie się składa! Jeśli masz chwilę, mam do ciebie prośbę." },
     { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDJINA_000_002", "hash": "BB46288FE1470049", "target": "Tancerze z Radz<-->at<-->Han planują występ, by podnieść ludzi na duchu. My, alchemicy, chcemy ich wesprzeć najpiękniejszymi ozdobami, jakie potrafimy wykonać." },
     { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDJINA_000_003", "hash": "92DBB4D8B3BB9A5C", "target": "Nie mamy jednak czasu zdobyć kryształów do ozdób. Odbierzesz je od handlarki w porcie w Yedlihmadzie? Damy ci pieniądze na zakup." },
-    { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDJINA_000_004", "hash": "0A0278088CE907AF", "target": "Wielkie dzięki! Handlarka wie już o zamówieniu i na pewno kogoś wypatruje. A wybór kamieni zostawiam tobie. Masz przecież świetny gust, prawda?" },
+    { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDJINA_000_004", "hash": "0A0278088CE907AF", "target": "Wielkie dzięki! Handlarka wie już o zamówieniu i spodziewa się, że ktoś po nie przyjdzie. A wybór kamieni zostawiam tobie. Masz przecież świetny gust, prawda?" },
     { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDJINA_000_005", "hash": "BFDA3AFFBB5A2B4A", "target": "Tyle pieniędzy powinno wystarczyć na dowolne kryształy, które wpadną ci w oko." },
     { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDLIHMADJEWELER_000_006", "hash": "3FAD1827382219E2", "target": "Dzień dobry! W czym mogę pomóc?" },
     { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDLIHMADJEWELER_000_007", "hash": "D4C27F271414018F", "target": "Kryształy dla alchemików? Tak, uprzedzili mnie. Czy wie już <if(gnum4,pani,pan)>, jakie życzenie chce w nich zamknąć?" },
@@ -21,7 +21,7 @@
     { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDLIHMADJEWELER_000_010", "hash": "7CD4C60EDF8FD603", "target": "Hmm... W takim razie polecam szmaragdy. Dawniej wierzono, że ich soczysta zieleń koi serce i leczy dolegliwości ciała." },
     { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDLIHMADJEWELER_000_011", "hash": "20DE4B85C14F2665", "target": "Rozumiem. Najlepiej sprawdzą się diamenty. Podobno ich blask i twardość skutecznie chronią przed wszelkim złem." },
     { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDLIHMADJEWELER_000_012", "hash": "80FB2EFDF1434F7E", "target": "Na pomyślność i dostatek polecam żółte szafiry. Wierzono kiedyś, że ich złoty blask przyciąga szczęście i pozwala zachować majątek." },
-    { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDLIHMADJEWELER_000_013", "hash": "488B3EE66D0BD78E", "target": "Dam tyle kamieni, na ile starczy monet. Proszę tylko uważać po drodze, żeby całe dotarły do alchemików w The Great Work." },
+    { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDLIHMADJEWELER_000_013", "hash": "488B3EE66D0BD78E", "target": "Dam tyle kamieni, na ile starczy monet. Proszę tylko uważać po drodze, żeby dotarły w całości do alchemików w The Great Work." },
     { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDLIHMADJEWELER_000_014", "hash": "1D2FA203107C8555", "target": "Proszę ostrożnie zanieść kryształy alchemikowi, który <if(gnum4,panią,pana)> przysłał." },
     { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDJINA_000_015", "hash": "0423AC61DF5CD8D2", "target": "O, jesteś! Masz dla mnie kamienie?" },
     { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDJINA_000_016", "hash": "16F59C6CD947C6C8", "target": "Są idealne. Dziękuję za pomoc! A jakie życzenie kryją, jeśli mogę zapytać?" },
@@ -31,6 +31,6 @@
     { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDJINA_000_020", "hash": "6157269DFDFAA21C", "target": "W Thavnairze wierzy się, że kryształy mają moc spełniania życzeń i leczenia chorób." },
     { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDJINA_000_021", "hash": "CFBE1E0D660CF85E", "target": "Brzmi jak przesąd, ale kryształy bywają niezwykłe. Mają w sobie coś zarówno z żywych istot, jak i z martwej materii. Dlatego tak łatwo zatrzymują energię żywiołów." },
     { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDJINA_000_022", "hash": "A5EC1BC19223EE63", "target": "Za pośrednictwem eteru w ciele oddziałują na myśli i ducha. I dlatego tak ważne jest życzenie, które się w nich zamknie. Jeśli kryje się w nim coś złego, odczuje to osoba, która nosi kryształ." },
-    { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDJINA_000_023", "hash": "7E01A68C1434D8D1", "target": "Dobrze, że to ciebie proszę o pomoc. Weź to, proszę, w podzięce." }
+    { "gameKey": "quest/042/AktKza021_04200#TEXT_AKTKZA021_04200_YEDJINA_000_023", "hash": "7E01A68C1434D8D1", "target": "Jak widać, warto było prosić właśnie ciebie o pomoc. Weź to, proszę, w podzięce." }
   ]
 }

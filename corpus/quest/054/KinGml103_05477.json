@@ -25,7 +25,7 @@
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_VISNA_000_112", "hash": "6355D33B8BADDB1B", "target": "Hurra!" },
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_KETILL_000_113", "hash": "ABDC34C716545680", "target": "Tylko nie wyruszymy od razu. Ta wyspa to akurat to, czego szukaliśmy." },
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_VISNA_100_113", "hash": "97608207ECB3913E", "target": "Mamy za zadanie zbierać surowce w tej części przestworzy." },
-    { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_VISNA_200_113", "hash": "03AA533AB2706901", "target": "Statek <italic(1)>Naglfar<italic(0)> ma kilka mniejszych statków do zbierania surowców. Na każdym jest osobna załoga ─ kapitan, pilot, runotwórca i cała reszta." },
+    { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_VISNA_200_113", "hash": "03AA533AB2706901", "target": "Do statku <italic(1)>Naglfar<italic(0)> należy kilka mniejszych jednostek do zbierania surowców. Na każdej jest osobna załoga ─ kapitan, pilot, runotwórca i cała reszta." },
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_VISNA_300_113", "hash": "11D3AE7B6BECBCF2", "target": "A nasza wesoła gromadka trafiła na pokład statku <italic(1)>Glaðr<italic(0)>!" },
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_ALPHINAUD_000_114", "hash": "9780279A862EFCDF", "target": "Rozumiem. Czyli zanim wyruszymy, wydobędziecie surowce z tej wyspy." },
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_ALPHINAUD_100_114", "hash": "ED5297EB81FAF1BE", "target": "Jeśli nie macie nic przeciwko, chętnie wam pomożemy." },
@@ -46,8 +46,8 @@
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_SALVAGECREWC_000_210", "hash": "F64D83E6C5FCC262", "target": "Dobre wieści! Skała jest cała, możemy spokojnie brać się do dalszej pracy." },
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_VISNA_000_300", "hash": "083D0AB28563E468", "target": "O, już po wszystkim? Ale szybko! Często robisz takie rzeczy?" },
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_VISNA_000_301", "hash": "A3035D33783DCF04", "target": "<if(gnum4,Poszukiwaczka przygód,Poszukiwacz przygód)>? Pierwszy raz słyszę o takim zawodzie. Tak po prostu jeździć po świecie i brać się za najróżniejsze zlecenia? U nas to nie do pomyślenia!" },
-    { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_VISNA_000_302", "hash": "DFAE05C0D716E43E", "target": "To znaczy... że u was każdy może sobie pojechać, dokąd tylko zechce?" },
-    { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_VISNA_000_303", "hash": "7E5F32FD53585B69", "target": "Czy może tylko ty możesz sobie na to pozwolić, bo tak dobrze sobie radzisz? Żeby dotrzeć aż do innego świata..." },
+    { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_VISNA_000_302", "hash": "DFAE05C0D716E43E", "target": "To znaczy, że... u was każdy może podróżować, dokąd tylko zechce?" },
+    { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_VISNA_000_303", "hash": "7E5F32FD53585B69", "target": "Czy może tylko tobie umiejętności pozwalają podróżować tak daleko, aż do innego świata...?" },
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_VISNA_000_304", "hash": "D547532726B08CE6", "target": "Wybacz. Ledwie się znamy, pewnie jeszcze próbujesz się w tym wszystkim połapać, a ja już zasypuję cię dziwnymi pytaniami..." },
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_VISNA_000_305", "hash": "6B8BA28F9DA66CC1", "target": "Dzięki, że tak szybko udało się rozłożyć kryształy! Kapitan zaraz powinien wrócić, poczekajcie jeszcze chwilę!" }
   ]

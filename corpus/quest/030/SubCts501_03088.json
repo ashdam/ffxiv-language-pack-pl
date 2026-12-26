@@ -2,7 +2,7 @@
   "conversation": "quest/030/SubCts501_03088",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/030/SubCts501_03088#TEXT_SUBCTS501_03088_WANDERINGMINSTREL_000_000", "hash": "0ECFC2380D632B99", "target": "<if(gnum4,Przyszłaś,Przyszedłeś)> posłuchać mojej harfy? Czy minstrel może sobie życzyć wspanialszej publiczności niż <if(gnum4,bohaterka,bohater)>, <if(gnum4,której,któremu)> zawdzięcza swoje pieśni?" },
+    { "gameKey": "quest/030/SubCts501_03088#TEXT_SUBCTS501_03088_WANDERINGMINSTREL_000_000", "hash": "0ECFC2380D632B99", "target": "<if(gnum4,Przyszłaś,Przyszedłeś)> posłuchać mojej harfy? Czy dla minstrela istnieje większy zaszczyt niż mieć za słuchacza <if(gnum4,bohaterkę\\, która,bohatera\\, który)> jest natchnieniem jego pieśni?" },
     { "gameKey": "quest/030/SubCts501_03088#TEXT_SUBCTS501_03088_WANDERINGMINSTREL_000_001", "hash": "58F18776F367AB06", "target": "Akurat nie mam dla ciebie żadnej nowej pieśni. Czym by cię tu zabawić..." },
     { "gameKey": "quest/030/SubCts501_03088#TEXT_SUBCTS501_03088_WANDERINGMINSTREL_000_002", "hash": "24D09ACE65A5DEB6", "target": "Ach, już wiem! Może to <italic(1)>ty<italic(0)> ułożysz pieśń o własnych przygodach? W jednym utworze wystąpisz jako <if(gnum4,autorka i bohaterka,autor i bohater)>!" },
     { "gameKey": "quest/030/SubCts501_03088#TEXT_SUBCTS501_03088_WANDERINGMINSTREL_000_003", "hash": "35A3542645992EB6", "target": "Tak, właśnie! Kiedy ułożysz epos o własnych czynach, spojrzysz na nie świeżym okiem. Może podsunie ci to pomysł, co następnym razem zrobić lepiej." },

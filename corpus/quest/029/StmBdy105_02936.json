@@ -2,7 +2,7 @@
   "conversation": "quest/029/StmBdy105_02936",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_SEQ_00", "hash": "035C6D557D1EBEC4", "target": "Estrild z zajazdu Shiokaze Hostelry przygląda się przechodniom. Chyba szuka rekrutów." },
+    { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_SEQ_00", "hash": "035C6D557D1EBEC4", "target": "Estrild z zajazdu Shiokaze Hostelry uważnie przygląda się przechodniom. Chyba szuka rekrutów." },
     { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_TODO_00", "hash": "20695CAB32D7EAC6", "target": "Porozmawiaj z Wlvevą" },
     { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_ESTRILD_000_001", "hash": "BDAC70A7A0EDDC3C", "target": "Hej, ty! Tak, do ciebie mówię. Wyglądasz na kogoś, kto ma parę w rękach. Jestem Estrild z klanu Centurio. Chcesz z nami zapolować?" },
     { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_ESTRILD_000_002", "hash": "6415C0741ABC2930", "target": "Chwila... Przecież <if(gnum4,niedawno dołączyłaś,niedawno dołączyłeś)> do klanu Centurio, prawda? <split(<string(gstr1)>, ,1)>, zgadza się?" },
@@ -10,16 +10,16 @@
     { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_ESTRILD_000_004", "hash": "A081F81222829163", "target": "To czemu wciąż jesteś wśród początkujących? Może masz złą opinię? Brak szacunku dla starszyzny? Trudny charakter? Nieważne, na polowaniu można odkupić wszystkie winy. Dorwij zwierzynę, a klan spojrzy na ciebie inaczej!" },
     { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_ESTRILD_000_005", "hash": "FB6D20E7DB5D32C1", "target": "Nie ma co gadać. Trzeba polować, polować i jeszcze raz polować! Im więcej bestii padnie z twojej ręki, tym większy zyskasz szacunek w klanie. No, pokaż, na co cię stać!" },
     { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_ESTRILD_000_006", "hash": "9840960E88BBC529", "target": "Ach, aż mi krew szybciej krąży od samego gadania o polowaniach! Pewnie chcesz wiedzieć więcej, bo kto by nie chciał? Idź do Wlvevy przed zajazd Shiokaze Hostelry. Wszystko ci wyjaśni. No już, ruszaj!" },
-    { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_WLVEVA_000_010", "hash": "4C0D6C209652773C", "target": "Estrild cię przysłała? A więc to ty, <split(<string(gstr1)>, ,1)>." },
+    { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_WLVEVA_000_010", "hash": "4C0D6C209652773C", "target": "Estrild cię przysłała? A więc to ty, <split(<string(gstr1)>, ,1)>, z naszego klanu." },
     { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_WLVEVA_000_011", "hash": "88002F8A7A7AA1DE", "target": "Miło cię poznać, <if(gnum4,siostro,bracie)>. Jestem Wlveva, weteranka klanu Centurio, tak samo jak Estrild. Odpowiadam za tablicę polowań klanu w Kugane." },
     { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_WLVEVA_000_012", "hash": "145DC048ACF9FD42", "target": "Przyznam, że trochę mnie dziwi, że przy takiej sławie wciąż nie masz wyższej rangi w klanie. Co takiego <if(gnum4,przeskrobałaś,przeskrobałeś)>?" },
     { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_WLVEVA_000_013", "hash": "240652A42C456540", "target": "Ach, więc nic takiego? W klanie Centurio na ogół szkoda nam marnować taki talent na najniższej randze." },
-    { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_WLVEVA_000_014", "hash": "0C273F92D8F99315", "target": "Z upoważnienia klanu Centurio pozwalam ci przyjmować jednogwiazdkowe listy gończe weteranów Klanu. Wypełnij dość takich zleceń, a pewnego dnia znajdziesz się w naszej elicie." },
-    { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_WLVEVA_000_015", "hash": "4CA13B28F1BABE21", "target": "Tylko nie lekceważ jednej gwiazdki. Tak silnej i zaciekłej zwierzyny jeszcze na polowaniach nie było. Odwaga się przyda, ale zachowaj ostrożność." },
-    { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_SYSTEM_000_016", "hash": "FE2E366A8D125FCA", "target": "Jednogwiazdkowe listy gończe weteranów Klanu możesz przyjmować z tablic polowań klanu w Kugane i Rhalgr's Reach." },
+    { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_WLVEVA_000_014", "hash": "0C273F92D8F99315", "target": "Z upoważnienia klanu Centurio pozwalam ci przyjmować listy gończe weteranów poziomu 1. Wypełnij dość takich zleceń, a pewnego dnia znajdziesz się w naszej elicie." },
+    { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_WLVEVA_000_015", "hash": "4CA13B28F1BABE21", "target": "Tylko nie lekceważ pierwszego poziomu. Tak silnej i zaciekłej zwierzyny jeszcze nie było na twoich łowach. Odwaga się przyda, ale zachowaj ostrożność." },
+    { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_SYSTEM_000_016", "hash": "FE2E366A8D125FCA", "target": "Listy gończe weteranów poziomu 1 możesz przyjmować z tablic polowań klanu w Kugane i Rhalgr's Reach." },
     { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_SYSTEM_000_017", "hash": "12A836FF548758FC", "target": "Za pokonanie potworów wymienionych w listach otrzymasz Centurio Seals. Możesz je wymienić na wyjątkowe przedmioty." },
     { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_SYSTEM_000_018", "hash": "C46B04A9D69860DC", "target": "Centurio Seals wymienisz u Estrild lub Satsuyi w zajeździe Shiokaze Hostelry albo u Billebauta lub Leuekina w Rhalgr's Reach." },
-    { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_SYSTEM_000_019", "hash": "75E20CB23535875F", "target": "Po osiągnięciu 63. poziomu u Estrild w zajeździe Shiokaze Hostelry pojawią się nowe misje i dwugwiazdkowe listy gończe weteranów Klanu." },
+    { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_SYSTEM_000_019", "hash": "75E20CB23535875F", "target": "Po osiągnięciu 63. poziomu u Estrild w zajeździe Shiokaze Hostelry będą dostępne nowe misje i listy gończe weteranów poziomu 2." },
     { "gameKey": "quest/029/StmBdy105_02936#TEXT_STMBDY105_02936_ESTRILD_000_020", "hash": "2740516DBEC1E9D2", "target": "Chcesz wiedzieć coś więcej o polowaniach? Pogadaj z Wlvevą." }
   ]
 }

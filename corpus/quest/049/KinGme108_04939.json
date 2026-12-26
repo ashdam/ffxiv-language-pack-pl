@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/049/KinGme108_04939#TEXT_KINGME108_04939_SEQ_00", "hash": "BBC037C0BFEF82FA", "target": "Wuk Lamat chce zaraz ruszyć za Gulool Ja do zrujnowanego miasta." },
-    { "gameKey": "quest/049/KinGme108_04939#TEXT_KINGME108_04939_TODO_00", "hash": "F6945A7E6D96AD86", "target": "Porozmawiaj z Wuk Lamat." },
-    { "gameKey": "quest/049/KinGme108_04939#TEXT_KINGME108_04939_TODO_01", "hash": "AD4E396DAB323DAB", "target": "Rozejrzyj się we wskazanym miejscu." },
+    { "gameKey": "quest/049/KinGme108_04939#TEXT_KINGME108_04939_TODO_00", "hash": "F6945A7E6D96AD86", "target": "Porozmawiaj z Wuk Lamat" },
+    { "gameKey": "quest/049/KinGme108_04939#TEXT_KINGME108_04939_TODO_01", "hash": "AD4E396DAB323DAB", "target": "Rozejrzyj się we wskazanym miejscu" },
     { "gameKey": "quest/049/KinGme108_04939#TEXT_KINGME108_04939_TODO_02", "hash": "213EED13BB1DD857", "target": "Idź za Gulool Ja tak, żeby cię nie zauważył." },
     { "gameKey": "quest/049/KinGme108_04939#TEXT_KINGME108_04939_TODO_03", "hash": "1A043EAECCDA4F57", "target": "Porozmawiaj z Otisem." },
     { "gameKey": "quest/049/KinGme108_04939#TEXT_KINGME108_04939_TODO_04", "hash": "D2DAE25F9EE7D1ED", "target": "Rozejrzyj się we wskazanym miejscu i upoluj młodego wełnogrzbieta, żeby zdobyć mięso." },
@@ -34,6 +34,6 @@
     { "gameKey": "quest/049/KinGme108_04939#TEXT_KINGME108_04939_ALISAIE_000_060", "hash": "C529A88B76F78DCA", "target": "Chyba jeszcze szukasz? Nawet tobie nie mogło pójść aż tak szybko!" },
     { "gameKey": "quest/049/KinGme108_04939#TEXT_KINGME108_04939_OTIS_000_070", "hash": "D447A41C14781334", "target": "Cóż to? Czyżby polowanie już się powiodło?" },
     { "gameKey": "quest/049/KinGme108_04939#TEXT_KINGME108_04939_OTIS_000_071", "hash": "4380E61513687271", "target": "Wielkie nieba, tak─i to jaki dorodny kawałek!" },
-    { "gameKey": "quest/049/KinGme108_04939#TEXT_KINGME108_04939_OTIS_000_072", "hash": "BA0B0150025EB39F", "target": "Widać, że walka ci nieobca. Gdybyśmy się poznali czterysta lat temu, zaraz bym cię przyjął do królewskiej straży. Hahaha!" }
+    { "gameKey": "quest/049/KinGme108_04939#TEXT_KINGME108_04939_OTIS_000_072", "hash": "BA0B0150025EB39F", "target": "Widać, że walka ci nieobca. Gdybyśmy się poznali czterysta lat temu, zaraz przyjąłbym cię w poczet królewskich rycerzy. Hahaha!" }
   ]
 }

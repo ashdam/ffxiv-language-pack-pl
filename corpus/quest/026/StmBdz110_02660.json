@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_SEQ_00", "hash": "5588C81A2A3948E6", "target": "Lucinne znów przydałaby się pomoc." },
-    { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_TODO_00", "hash": "6A147D693C427C02", "target": "Pobierz próbki gleby z Ogona Komety" },
+    { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_TODO_00", "hash": "6A147D693C427C02", "target": "Pobierz próbki ziemi z Ogona Komety" },
     { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_TODO_01", "hash": "D49BEB1BEF0AE9CF", "target": "Pobierz próbkę wody z Ogona Komety" },
     { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_TODO_02", "hash": "D7945B93280968AC", "target": "Dostarcz próbki Lucinne" },
     { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_LUCINNE_000_000", "hash": "C43B9CC4DE46AF6F", "target": "A, to <if(gnum4,pani,pan)>! Szuka <if(gnum4,pani,pan)> jeszcze jakiegoś zajęcia? Bardzo by mi się przydała pomoc." },
@@ -11,7 +11,7 @@
     { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_LUCINNE_000_002", "hash": "D14123D9E4D51556", "target": "Na południowy wschód stąd jest grota zwana Ogonem Komety. W ścianach i sklepieniu błyszczy ruda, jakby sami bogowie uwięzili w niej światło gwiazd. Stąd ta nazwa." },
     { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_LUCINNE_000_003", "hash": "248913263735901C", "target": "Podobno jest piękna, ale słyszałam, że mogło tam dojść do skażenia. Tak jak ostatnio potrzebuję trzech próbek ziemi i jednej próbki wody. Zobaczymy, co się tam naprawdę stało." },
     { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_LUCINNE_000_004", "hash": "D1E09B4499B507B3", "target": "Oby dało się naprawić szkody w grocie. Dopóki nie zbadam próbek ziemi i wody, niczego się nie dowiemy." },
-    { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_LUCINNE_000_010", "hash": "9CE0EEF69F504B71", "target": "Udało się pobrać próbki bez kłopotu?" },
+    { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_LUCINNE_000_010", "hash": "9CE0EEF69F504B71", "target": "Czy były jakieś trudności z pobraniem próbek?" },
     { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_LUCINNE_000_011", "hash": "498F4F650C9294D0", "target": "Tak, o to chodziło! Może już niedługo przywrócimy grocie dawny wygląd." },
     { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_LUCINNE_000_012", "hash": "EEB20D61F6CAA4FB", "target": "Ogon Komety był kiedyś miejscem kultu. Legenda głosi, że gdy podczas Szóstej Katastrofy Umbralnej wielki potop zalewał Eorzeę, Rhalgr zapalił na niebie światło i wyprowadził swój lud w bezpieczne miejsce. Światło spadło później na ziemię i to jego resztki do dziś rozświetlają grotę." },
     { "gameKey": "quest/026/StmBdz110_02660#TEXT_STMBDZ110_02660_LUCINNE_000_013", "hash": "291553CD2285B280", "target": "Alamhigańczycy wznieśli tam ołtarze i często przychodzili modlić się do Rhalgra. Wszystko się zmieniło, kiedy nadeszli Garleańczycy..." },

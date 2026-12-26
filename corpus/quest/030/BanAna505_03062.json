@@ -3,20 +3,20 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_SEQ_00", "hash": "ED0A6047ABB818FC", "target": "Eshana zmaga się z uporczywymi plamami.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
-    { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_TODO_00", "hash": "F24CA3E3F661BE78", "target": "Wypierz prześcieradło w Strumieniu Miraży" },
-    { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_TODO_01", "hash": "869C96C02BAA5FC5", "target": "Ponownie wypierz prześcieradło" },
-    { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_TODO_02", "hash": "2284BB06528DA8DE", "target": "Jeszcze raz wypierz prześcieradło" },
+    { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_TODO_00", "hash": "F24CA3E3F661BE78", "target": "Wypierz paskudnie brudne prześcieradło w Strumieniu Miraży" },
+    { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_TODO_01", "hash": "869C96C02BAA5FC5", "target": "Ponownie wypierz brudne prześcieradło" },
+    { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_TODO_02", "hash": "2284BB06528DA8DE", "target": "Jeszcze raz wypierz poplamione prześcieradło" },
     { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_TODO_03", "hash": "D3AEE82844F80167", "target": "Dostarcz czyste prześcieradło Eshanie" },
     { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_ESHANA_000_000", "hash": "88A3A8E92DA1D105", "target": "Kwatery mamy skromne, a pracy przy nich co niemiara. Najgorsze jest to ciągłe pranie." },
-    { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_ESHANA_000_001", "hash": "83E31C295669B568", "target": "Choćby to prześcieradło. Na sam widok chce mi się usiąść i płakać. Wypierzesz je za mnie?" },
+    { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_ESHANA_000_001", "hash": "83E31C295669B568", "target": "Choćby to paskudnie brudne prześcieradło. Na sam widok chce mi się usiąść i płakać. Wypierzesz je za mnie?" },
     { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_ESHANA_000_002", "hash": "052A5DFEAEABB923", "target": "Idź nad Strumień Miraży. Woda tam czysta i spokojna. Gdy spierzesz wszystkie plamy, przynieś mi prześcieradło. Ja je wysssuszę." },
-    { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_SYSTEM_000_010", "hash": "EDD6C738599BF5FA", "target": "Siłą, która powaliła niejedno bóstwo, spierasz najgorszy brud. Do czystego prześcieradła jeszcze daleko." },
-    { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_SYSTEM_000_011", "hash": "FDDF57073E9FE8B3", "target": "Zabierasz się znów do prania. Trzesz i wykręcasz tak mocno, że aż bieleją ci knykcie. Widać już, jaki materiał miał kolor, choć nadal zostało kilka plam." },
+    { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_SYSTEM_000_010", "hash": "EDD6C738599BF5FA", "target": "Siłą, która powaliła niejednego boga, spierasz najgorszy brud. Do czystego prześcieradła jeszcze daleko." },
+    { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_SYSTEM_000_011", "hash": "FDDF57073E9FE8B3", "target": "Zabierasz się znów do prania. Trzesz i wykręcasz tak mocno, że aż bieleją ci knykcie. Materiał odzyskuje cień dawnego koloru, choć nadal widać kilka plam." },
     { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_SYSTEM_000_012", "hash": "CAAAF4846C5127B1", "target": "Upór popłacił. Zniknęła nawet ostatnia plama. Prześcieradło wygląda jak świeżo zdjęte z krosna." },
     { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_SYSTEM_000_013", "hash": "2A3C516FD3A88A93", "target": "Upór popłacił. Zniknęła nawet ostatnia plama. Tylko materiał od całego tego szorowania aż stracił kształt..." },
     { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_SYSTEM_000_014", "hash": "3F2F70B5CBB3D62E", "target": "Upór popłacił. Zniknęła nawet ostatnia plama. Tylko materiał od całego tego szorowania się skurczył..." },
-    { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_ESHANA_000_020", "hash": "796182F59773C3A3", "target": "Oby prześcieradło nie dało ci się za bardzo we znaki. Dziękuję, <split(<string(gstr1)>, ,1)>. Już je odbiorę." },
-    { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_ESHANA_000_021", "hash": "3A7155D13E9686FE", "target": "...Ojej, niesamowite! Jak udało ci się je tak doprać? Własnoręcznie je utkałam, wiesz? Taka jestem szczęśliwa, że znów jest czyste!" },
-    { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_ESHANA_000_022", "hash": "3A752929DA053242", "target": "Na tę stertę brudu nie chciałam już nawet patrzeć. Po twoim praniu posłuży mi jeszcze lata... albo do następnej plamy." }
+    { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_ESHANA_000_020", "hash": "796182F59773C3A3", "target": "Mam nadzieję, że prześcieradło nie dało ci się za bardzo we znaki. Dziękuję, <split(<string(gstr1)>, ,1)>─już je odbiorę." },
+    { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_ESHANA_000_021", "hash": "3A7155D13E9686FE", "target": "...Aż trudno uwierzyć! Jak udało ci się je tak doprać? Sama tkałam ten materiał, wiesz? Cieszę się, że znów wygląda jak nowy!" },
+    { "gameKey": "quest/030/BanAna505_03062#TEXT_BANANA505_03062_ESHANA_000_022", "hash": "3A752929DA053242", "target": "Przez ten brud prawie miałam je wyrzucić. Dzięki twojemu uporowi posłuży mi jessszcze przez lata... albo dopóki znów się nie zabrudzi." }
   ]
 }

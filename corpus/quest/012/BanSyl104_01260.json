@@ -11,7 +11,7 @@
     { "gameKey": "quest/012/BanSyl104_01260#TEXT_BANSYL104_01260_TODO_01", "hash": "8818633A57268477", "target": "Użyj słodkiego soku, żeby uwolnić sylfy z wielkich paszczorośli" },
     { "gameKey": "quest/012/BanSyl104_01260#TEXT_BANSYL104_01260_TODO_02", "hash": "BD1D4AB631A46411", "target": "Zdaj relację Tonaxii" },
     { "gameKey": "quest/012/BanSyl104_01260#TEXT_BANSYL104_01260_TONAXIA_000_000", "hash": "28BB4F334F54E3E3", "target": "\\<szlocha> Czy ta tutaj już nigdy nie zobaczy swoich przyjaciół?" },
-    { "gameKey": "quest/012/BanSyl104_01260#TEXT_BANSYL104_01260_TONAXIA_000_001", "hash": "326D5CAE28DB5EFA", "target": "<if(gnum4,Chodząca,Chodzący)>! Niech posłucha! Dotknięci spłatali im straszny, straszny figiel! Przez nich wielkie paszczorośle połknęły przyjaciół tej tutaj w całości!" },
+    { "gameKey": "quest/012/BanSyl104_01260#TEXT_BANSYL104_01260_TONAXIA_000_001", "hash": "326D5CAE28DB5EFA", "target": "<if(gnum4,Chodząca,Chodzący)>! Niech posłucha! Dotknięci spłatali straszny, straszny figiel─podstępem sprawili, że wielkie paszczorośle połknęły przyjaciół tej tutaj w całości!" },
     { "gameKey": "quest/012/BanSyl104_01260#TEXT_BANSYL104_01260_TONAXIA_000_002", "hash": "6415F62053AF9CE4", "target": "Biedactwa! Niech <if(gnum4,chodząca,chodzący)> ich ratuje, zanim skończą jako obiad!" },
     { "gameKey": "quest/012/BanSyl104_01260#TEXT_BANSYL104_01260_TONAXIA_000_003", "hash": "F722004416F0AB6A", "target": "Od zapachu słodkiego soku paszczorośle otwierają paszcze! Niech <if(gnum4,chodząca,chodzący)> wyciągnie z nich przyjaciół tej tutaj! Proszę!" },
     { "gameKey": "quest/012/BanSyl104_01260#TEXT_BANSYL104_01260_TONAXIA_000_010", "hash": "0288EC6B0E2E340F", "target": "Od zapachu słodkiego soku paszczorośle otwierają paszcze! Niech <if(gnum4,chodząca,chodzący)> wyciągnie z nich przyjaciół tej tutaj! Proszę!" },
@@ -19,6 +19,6 @@
     { "gameKey": "quest/012/BanSyl104_01260#TEXT_BANSYL104_01260_SYLPHA_000_021", "hash": "811520D076FDF493", "target": "Dotknięci za to zapłacą! Ten tutaj się zemści!" },
     { "gameKey": "quest/012/BanSyl104_01260#TEXT_BANSYL104_01260_SYLPHA_000_022", "hash": "7FA82D016ED97DAD", "target": "Uff, nareszcie na wolności! Ale w środku śmierdziało! Ten tutaj radzi <if(gnum4,chodzącej,chodzącemu)> trzymać się z dala od tych paszczorośli." },
     { "gameKey": "quest/012/BanSyl104_01260#TEXT_BANSYL104_01260_TONAXIA_000_030", "hash": "84AC718CCF25D53D", "target": "Przyjaciele tej tutaj są bezpieczni! Jak tu dziękować <if(gnum4,chodzącej,chodzącemu)>?" },
-    { "gameKey": "quest/012/BanSyl104_01260#TEXT_BANSYL104_01260_TONAXIA_000_031", "hash": "9FE8CC2996210845", "target": "Kiedy <if(gnum4,chodząca pojawiła,chodzący pojawił)> się tu pierwszy raz, ta tutaj myślała tylko o tym, jakie figle można spłatać. A teraz ma <if(gnum4,prawdziwą przyjaciółkę,prawdziwego przyjaciela)>!" }
+    { "gameKey": "quest/012/BanSyl104_01260#TEXT_BANSYL104_01260_TONAXIA_000_031", "hash": "9FE8CC2996210845", "target": "Kiedy <if(gnum4,chodząca pojawiła się,chodzący pojawił się)> tu pierwszy raz, ta tutaj widziała tylko kolejną ofiarę swoich figlów. A teraz widzi <if(gnum4,prawdziwą przyjaciółkę,prawdziwego przyjaciela)>!" }
   ]
 }

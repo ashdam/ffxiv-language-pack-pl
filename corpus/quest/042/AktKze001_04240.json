@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/042/AktKze001_04240#TEXT_AKTKZE001_04240_SEQ_00", "hash": "1B0E18961E6B12AB", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Watchingway próbuje rozwikłać zagadkę." },
     { "gameKey": "quest/042/AktKze001_04240#TEXT_AKTKZE001_04240_TODO_00", "hash": "CD775482B7EA153B", "target": "Poszukaj żelaznych marchwi" },
-    { "gameKey": "quest/042/AktKze001_04240#TEXT_AKTKZE001_04240_TODO_01", "hash": "EDA89E2AC63D95D6", "target": "Zdaj sprawę Watchingwayowi" },
+    { "gameKey": "quest/042/AktKze001_04240#TEXT_AKTKZE001_04240_TODO_01", "hash": "EDA89E2AC63D95D6", "target": "Zdaj Watchingwayowi relację" },
     { "gameKey": "quest/042/AktKze001_04240#TEXT_AKTKZE001_04240_WATCHINGWAY_000_000", "hash": "654C0B27C65F7B14", "target": "Przepraszam, <if(gnum4,proszę pani,proszę pana)>! Nie <if(gnum4,widziała pani,widział pan)> gdzieś złodziei, którzy ukradli żelazne marchewki? Szkarłatne, delikatne, o dziwo ciężkie... Marchewki, oczywiście. Co do złodziei, nie wiem." },
     { "gameKey": "quest/042/AktKze001_04240#TEXT_AKTKZE001_04240_WATCHINGWAY_000_001", "hash": "076D881FB4750A64", "target": "Jeśli ich jeszcze nie widać, na pewno wkrótce się pojawią! Podobno wy, „poszukiwacze przygód”, świetnie rozwiązujecie zagadki kryminalne, których nikomu innemu nie chce się tykać." },
     { "gameKey": "quest/042/AktKze001_04240#TEXT_AKTKZE001_04240_WATCHINGWAY_000_002", "hash": "34F0CF7A0FABC0F1", "target": "Wspaniale! Liczę, że uda się rozwikłać tę marchewkową aferę. No bo co za potwór zabiera komuś z ludu Loporrit kolację..." },
@@ -17,8 +17,8 @@
     { "gameKey": "quest/042/AktKze001_04240#TEXT_AKTKZE001_04240_LOPORRITS04240_000_031", "hash": "2020E0A0AB4A5B0B", "target": "Co? Nie, niczego nie kradnę! To moje. Co złego w kolacji o wcześniejszej porze?" },
     { "gameKey": "quest/042/AktKze001_04240#TEXT_AKTKZE001_04240_SYSTEM_000_032", "hash": "80C80636FC9A0059", "target": "Mruczący pod nosem mieszkaniec Carrotorium z ludu Loporrit odchodzi ciężkim krokiem. Najwyraźniej szuka miejsca, gdzie w spokoju zje posiłek. To chyba nie twój marchewkowy złodziej." },
     { "gameKey": "quest/042/AktKze001_04240#TEXT_AKTKZE001_04240_WATCHINGWAY_000_040", "hash": "D78E2A472E89CCCB", "target": "O, już <if(gnum4,pani wróciła,pan wrócił)>! Proszę powiedzieć, że marchewki się znalazły." },
-    { "gameKey": "quest/042/AktKze001_04240#TEXT_AKTKZE001_04240_WATCHINGWAY_000_042", "hash": "71D3D99641895075", "target": "Jednostka wsparcia? Nigdy bym jej nie podejrzewał... Przecież ma pomagać przy uprawie marchwi! Kto mu pozwolił podjadać?" },
-    { "gameKey": "quest/042/AktKze001_04240#TEXT_AKTKZE001_04240_WATCHINGWAY_000_043", "hash": "5D3C4D96ECDCFFD2", "target": "Hm... Technicy chyba mówili, że miał pracować wydajniej, jeśli zaprogramują mu miłość do marchwi. Ale skoro zaczął ją kraść, chyba pokochał ją <italic(1)>trochę za bardzo<italic(0)>..." },
+    { "gameKey": "quest/042/AktKze001_04240#TEXT_AKTKZE001_04240_WATCHINGWAY_000_042", "hash": "71D3D99641895075", "target": "Jednostka wsparcia? Nigdy bym jej nie podejrzewał... Przecież ma pomagać przy uprawie marchwi! Kto jej pozwolił podjadać?" },
+    { "gameKey": "quest/042/AktKze001_04240#TEXT_AKTKZE001_04240_WATCHINGWAY_000_043", "hash": "5D3C4D96ECDCFFD2", "target": "Hm... Technicy chyba wspominali, że żeby zwiększyć jej wydajność, wzmocnili w jej programie zamiłowanie do marchwi. Ale skoro zaczęła ją kraść, chyba pokochała ją <italic(1)>trochę za bardzo<italic(0)>..." },
     { "gameKey": "quest/042/AktKze001_04240#TEXT_AKTKZE001_04240_WATCHINGWAY_000_044", "hash": "BEB2C02BC481A3AE", "target": "Ach, biedne marchewki! Przynajmniej wiemy, co się z nimi stało, i możemy temu zaradzić na przyszłość. Dziękuję za pomoc!" }
   ]
 }

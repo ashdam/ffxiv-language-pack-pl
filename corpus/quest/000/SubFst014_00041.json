@@ -14,7 +14,7 @@
     { "gameKey": "quest/000/SubFst014_00041#TEXT_SUBFST014_00041_SAMIANE_000_4", "hash": "9F716061FC2361B1", "target": "Dziękuję! Taka dobroć to prawdziwe błogosławieństwo żywiołaków. Owoce powinny leżeć na drodze stąd do Plantacji Greatloam. Proszę stąpać ostrożnie, żeby ich nie podeptać!" },
     { "gameKey": "quest/000/SubFst014_00041#TEXT_SUBFST014_00041_SAMIANE_000_10", "hash": "51F8573DE611EA42", "target": "<if(gnum4,Łaskawa pani,Łaskawy panie)>, proszę powiedzieć, że udało się zebrać wszystkie owoce, zanim rozdeptali je przechodnie!" },
     { "gameKey": "quest/000/SubFst014_00041#TEXT_SUBFST014_00041_SAMIANE_000_11", "hash": "EC10672B1CD537D1", "target": "Niech żywiołaki mają <if(gnum4,panią,pana)> w opiece! Już się bałam, że za rok wzdłuż całej drogi wyrosną róże." },
-    { "gameKey": "quest/000/SubFst014_00041#TEXT_SUBFST014_00041_SAMIANE_000_12", "hash": "B265D95A64F5F585", "target": "To byłby piękny widok, ale różom Azeymy to miejsce nie służy. Jako botaniczka muszę dbać o to, by rośliny Gridanii rosły tam, gdzie im najlepiej. Każde nasiono ma swoje miejsce. I właśnie tam powinno trafić." },
+    { "gameKey": "quest/000/SubFst014_00041#TEXT_SUBFST014_00041_SAMIANE_000_12", "hash": "B265D95A64F5F585", "target": "To byłby piękny widok, ale różom Azeymy to miejsce nie służy. Jako botaniczka muszę dbać o to, by rośliny Gridanii rosły tam, gdzie im najlepiej. Miejsce dla każdego nasionka i każde nasionko na swoim miejscu!" },
     { "gameKey": "quest/000/SubFst014_00041#TEXT_SUBFST014_00041_SAMIANE_000_13", "hash": "513EDDB6F4A3FB18", "target": "Dziękuję za pomoc w potrzebie. Oby żywiołaki okazały <if(gnum4,pani,panu)> tyle samo życzliwości." }
   ]
 }

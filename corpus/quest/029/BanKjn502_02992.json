@@ -2,14 +2,14 @@
   "conversation": "quest/029/BanKjn502_02992",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/029/BanKjn502_02992#TEXT_BANKJN502_02992_SEQ_00", "hash": "4E041329A5B4C8D3", "target": "Fale wyrzucają dziwne skrzynie na południowy brzeg Skały na Mieliźnie.<br><br>※Poziom trudności zadania został dostosowany do twojego obecnego poziomu. Do kontynuowania zadania wymagana jest ta sama klasa lub ten sam job co w chwili jego przyjęcia." },
+    { "gameKey": "quest/029/BanKjn502_02992#TEXT_BANKJN502_02992_SEQ_00", "hash": "4E041329A5B4C8D3", "target": "Fale wyrzucają dziwne skrzynie na południowy brzeg Skały na Mieliźnie.<br><br>※Poziom trudności tego zadania dostosowano do twojego obecnego poziomu. Aby kontynuować zadanie, musisz grać tą samą klasą lub tym samym jobem, co w chwili jego przyjęcia." },
     { "gameKey": "quest/029/BanKjn502_02992#TEXT_BANKJN502_02992_TODO_00", "hash": "DE2A4E756E683F2C", "target": "Zbadaj eorzejskie skrzynie i zabierz skarby" },
     { "gameKey": "quest/029/BanKjn502_02992#TEXT_BANKJN502_02992_TODO_01", "hash": "1336CED011862C00", "target": "Dostarcz monety Zukinowi" },
-    { "gameKey": "quest/029/BanKjn502_02992#TEXT_BANKJN502_02992_ZUKIN_000_000", "hash": "4CC28474927108F7", "target": "Jeden z naszych znalazł trzy skrzynie, które fale wyrzuciły na Skałę na Mieliźnie. Na oko eorzejska robota. Tyle że zamykał je tak wymyślny mechanizm, że nie miał pojęcia, jak się do nich dobrać." },
+    { "gameKey": "quest/029/BanKjn502_02992#TEXT_BANKJN502_02992_ZUKIN_000_000", "hash": "4CC28474927108F7", "target": "Jeden z naszych znalazł trzy skrzynie, które fale wyrzuciły na Skałę na Mieliźnie. Na oko eorzejska robota. Tyle że zamykał je jakiś nieznany nam mechanizm, więc nie dowiedział się niczego więcej." },
     { "gameKey": "quest/029/BanKjn502_02992#TEXT_BANKJN502_02992_ZUKIN_000_001", "hash": "7887CFC4480696A4", "target": "Z zamkniętymi skrzyniami nieraz mieliśmy do czynienia, ale tym zamkom z zachodu nie damy rady. Za to ty pewnie je rozgryziesz. Zajmiesz się tym?" },
     { "gameKey": "quest/029/BanKjn502_02992#TEXT_BANKJN502_02992_ZUKIN_000_020", "hash": "08B1EE901E56FAA0", "target": "Jak poszło z tymi skrzyniami?" },
     { "gameKey": "quest/029/BanKjn502_02992#TEXT_BANKJN502_02992_ZUKIN_000_021", "hash": "5FDF60C855AA4AB3", "target": "To było w środku? Pokaż... Stare monety z zachodu, i to ze szlachetnego kruszcu. Dzięki, że mi je przynosisz!" },
     { "gameKey": "quest/029/BanKjn502_02992#TEXT_BANKJN502_02992_ZUKIN_000_022", "hash": "2770B1632B83A617", "target": "Co? Skrzynie ożywają i kłapią wiekami?! To może złe duchy, które czyhają na nieszczęsnych poszukiwaczy skarbów? A może tsukumogami, którym coś odbiło? To już poważna sprawa." },
-    { "gameKey": "quest/029/BanKjn502_02992#TEXT_BANKJN502_02992_ZUKIN_000_023", "hash": "90E2CF73B8E0842F", "target": "Dobrze, że nic ci się nie stało. Nie przyszło mi do głowy, że grozi ci coś więcej niż zacięty zamek. Na szczęście znam kogoś, kto z niejednego pieca jadł chleb." }
+    { "gameKey": "quest/029/BanKjn502_02992#TEXT_BANKJN502_02992_ZUKIN_000_023", "hash": "90E2CF73B8E0842F", "target": "Dobrze, że nic ci się nie stało. Nie spodziewałem się żadnego niebezpieczeństwa, kiedy prosiłem cię o pomoc. Dobrze jednak, że mogłem liczyć na kogoś tak zahartowanego w przygodach jak ty." }
   ]
 }

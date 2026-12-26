@@ -3,16 +3,16 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/038/XxaUsa801_03864#TEXT_XXAUSA801_03864_SEQ_00", "hash": "1379F1B04DF15B90", "target": "Aideen ma pomysł, jak poprowadzić śledztwo dalej." },
-    { "gameKey": "quest/038/XxaUsa801_03864#TEXT_XXAUSA801_03864_SEQ_01", "hash": "B77D5DBFD3E6ED73", "target": "Wielu podejrzewa, że za zgony odpowiadają tutejsze ziz. Aideen proponuje pokonać trzy z nich i poszukać śladów." },
-    { "gameKey": "quest/038/XxaUsa801_03864#TEXT_XXAUSA801_03864_SEQ_02", "hash": "E1C659048BF4F08F", "target": "Na prośbę Aideen zabijasz trzy ziz. Wracasz z pogryzioną i podrapaną skórą, ale bez żadnego tropu. Odszukaj Aideen w Fallgourd Float i opowiedz jej, jak poszło." },
-    { "gameKey": "quest/038/XxaUsa801_03864#TEXT_XXAUSA801_03864_SEQ_03", "hash": "F1D7DBD35A1B6F34", "target": "Aideen skreśla ziz z listy podejrzanych. Na liście zostają człowiek w masce i jego skrzydlate oko." },
-    { "gameKey": "quest/038/XxaUsa801_03864#TEXT_XXAUSA801_03864_TODO_00", "hash": "CA058B0AE0D4455E", "target": "Zabij ziz" },
+    { "gameKey": "quest/038/XxaUsa801_03864#TEXT_XXAUSA801_03864_SEQ_01", "hash": "B77D5DBFD3E6ED73", "target": "Wielu podejrzewa, że za zgony odpowiadają tutejsze zizy. Aideen proponuje pokonać trzy z nich i poszukać śladów." },
+    { "gameKey": "quest/038/XxaUsa801_03864#TEXT_XXAUSA801_03864_SEQ_02", "hash": "E1C659048BF4F08F", "target": "Na prośbę Aideen zabijasz trzy zizy. Wracasz z pogryzioną i podrapaną skórą, ale bez żadnego tropu. Odszukaj Aideen w Fallgourd Float i opowiedz jej, jak poszło." },
+    { "gameKey": "quest/038/XxaUsa801_03864#TEXT_XXAUSA801_03864_SEQ_03", "hash": "F1D7DBD35A1B6F34", "target": "Aideen skreśla zizy z listy podejrzanych i znów kieruje uwagę na człowieka w masce i jego skrzydlate oko." },
+    { "gameKey": "quest/038/XxaUsa801_03864#TEXT_XXAUSA801_03864_TODO_00", "hash": "CA058B0AE0D4455E", "target": "Zabij zizy" },
     { "gameKey": "quest/038/XxaUsa801_03864#TEXT_XXAUSA801_03864_TODO_01", "hash": "80732AF0716B4DCE", "target": "Zdaj relację Aideen" },
-    { "gameKey": "quest/038/XxaUsa801_03864#TEXT_XXAUSA801_03864_SYSTEM_100_000", "hash": "43E201CE95BFD9D9", "target": "Aby przyjąć to zadanie, porzuć bieżącą misję głównego wątku. Otwórz odpowiedni wpis w Dzienniku lub na liście obowiązków i wybierz „Porzuć”." },
+    { "gameKey": "quest/038/XxaUsa801_03864#TEXT_XXAUSA801_03864_SYSTEM_100_000", "hash": "43E201CE95BFD9D9", "target": "Aby przyjąć to zadanie, porzuć bieżące zadanie głównego wątku fabularnego. Otwórz jego wpis w Dzienniku lub na Liście celów i wybierz „Porzuć”." },
     { "gameKey": "quest/038/XxaUsa801_03864#TEXT_XXAUSA801_03864_AIDEEN_000_000", "hash": "DECD5779E1C7A746", "target": "Tyle wiem na pewno: wszystkie ofiary znaleziono ze straszliwie poranionymi twarzami." },
-    { "gameKey": "quest/038/XxaUsa801_03864#TEXT_XXAUSA801_03864_AIDEEN_000_001", "hash": "D2390A0BBA237BF7", "target": "Z tutejszych stworzeń tylko łuskoskóre stworzenia zwane ziz mogłyby zadać takie rany. Dlatego niektórzy je podejrzewają." },
+    { "gameKey": "quest/038/XxaUsa801_03864#TEXT_XXAUSA801_03864_AIDEEN_000_001", "hash": "D2390A0BBA237BF7", "target": "Z tutejszych stworzeń tylko łuskoskóre zizy mogłyby zadać takie rany. Dlatego niektórzy je podejrzewają." },
     { "gameKey": "quest/038/XxaUsa801_03864#TEXT_XXAUSA801_03864_AIDEEN_000_002", "hash": "1B99434A420C5E2A", "target": "Wątpię, żeby to było takie proste, ale lepiej sprawdzić. Może zabijesz ze trzy i poszukasz czegoś, co by je wiązało z tymi zgonami?" },
-    { "gameKey": "quest/038/XxaUsa801_03864#TEXT_XXAUSA801_03864_AIDEEN_000_020", "hash": "01E2F7DA0E02173D", "target": "Już po ziz? Dobra robota! I co, jakiś trop? Coś wskazuje na to, że to one?" },
-    { "gameKey": "quest/038/XxaUsa801_03864#TEXT_XXAUSA801_03864_AIDEEN_000_021", "hash": "AFC0A8E3855CD8AF", "target": "...Nic? Szczerze mówiąc, nawet gdyby był jakiś dowód, chyba bym go nie poznała. Nooo, w każdym razie możemy skreślić ziz z listy podejrzanych. Czyli zostaje... człowiek w masce i jego skrzydlate oko!" }
+    { "gameKey": "quest/038/XxaUsa801_03864#TEXT_XXAUSA801_03864_AIDEEN_000_020", "hash": "01E2F7DA0E02173D", "target": "Już po zizach? Dobra robota! I co, jakiś trop? Coś wskazuje na to, że to one?" },
+    { "gameKey": "quest/038/XxaUsa801_03864#TEXT_XXAUSA801_03864_AIDEEN_000_021", "hash": "AFC0A8E3855CD8AF", "target": "...Nic? Szczerze mówiąc, nawet gdyby był jakiś dowód, chyba bym go nie poznała. Nooo, w każdym razie możemy skreślić zizy z listy podejrzanych. Czyli zostaje... człowiek w masce i jego skrzydlate oko!" }
   ]
 }

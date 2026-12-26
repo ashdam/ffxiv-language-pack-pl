@@ -2,7 +2,7 @@
   "conversation": "quest/029/BanKjn401_02985",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_SEQ_00", "hash": "F18E5AFE6CDC15EE", "target": "Zukinowi zaginęła młoda Kojin.<br><br>※Poziom trudności zadania został dostosowany do twojego obecnego poziomu. Do kontynuowania zadania wymagana jest ta sama klasa lub ten sam job co w chwili jego przyjęcia." },
+    { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_SEQ_00", "hash": "F18E5AFE6CDC15EE", "target": "Zukin prosi o odnalezienie zaginionej młodej Kojin.<br><br>※Poziom trudności tego zadania dostosowano do twojego obecnego poziomu. Aby kontynuować zadanie, musisz grać tą samą klasą lub tym samym jobem, co w chwili jego przyjęcia." },
     { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_TODO_00", "hash": "A5CE7D92D60AFFBF", "target": "We wskazanym miejscu wpisz na czacie <colortype(500)><edgecolortype(501)>Say<edgecolortype(0)><colortype(0)> dowolną wiadomość zawierającą „Itomaki”, by zawołać zaginioną Kojin" },
     { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_TODO_01", "hash": "D99552DCA2896CB1", "target": "Odszukaj Itomaki" },
     { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_TODO_02", "hash": "CBC6D0D7AA6D6045", "target": "Zdaj raport Zukinowi" },
@@ -11,12 +11,12 @@
     { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_SAYTODO_000_015", "hash": "1C2739C50201DC42", "target": "Itomaki" },
     { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_SYSTEM_100_009", "hash": "3AC19B0474072FD8", "target": "Żeby zawołać zaginioną Kojin, wpisz w trybie czatu <colortype(500)><edgecolortype(501)>Say<edgecolortype(0)><colortype(0)> dowolną wiadomość zawierającą „Itomaki”. Możesz użyć klawiatury fizycznej lub ekranowej." },
     { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_ITOMAKI_000_010", "hash": "E106ECBAF1EF1D5B", "target": "(-???-)Halo? Ktoś mnie wołał? Eee... Może mi <if(gnum4,pani,pan)> pokazać drogę do Tamamizu?" },
-    { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_SYSTEM_000_011", "hash": "8CCA63F76EF248A5", "target": "Słyszysz głos, który chyba należy do początkującej poszukiwaczki skarbów. Rozejrzyj się za Itomaki." },
+    { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_SYSTEM_000_011", "hash": "8CCA63F76EF248A5", "target": "Słyszysz głos, który chyba należy do niedoświadczonej poszukiwaczki skarbów. Rozejrzyj się za Itomaki." },
     { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_ITOMAKI_000_020", "hash": "330C5CF94C3BC7B5", "target": "To <if(gnum4,pani przyszła,pan przyszedł)> mi pomóc? Szukałam tu skarbów, ale prądy chyba się zmieniły i zupełnie się pogubiłam." },
     { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_ITOMAKI_000_021", "hash": "43866B1810670C72", "target": "Za to znalazłam skarb! Po wykonaniu widać, że jest sporo wart. Zukin przestanie się na mnie złościć, jak go zobaczy! To w którą stronę do wioski?" },
     { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_ITOMAKI_000_022", "hash": "3636995EAC4C509F", "target": "Nie znalazłam nawet zardzewiałej łyżeczki. Trudno. Zukin pewnie ucieszy się, że wróciłam cała i zdrowa, ze skarbem czy bez. Chyba. To w którą stronę?" },
-    { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_ITOMAKI_000_023", "hash": "95DE147FA49F7504", "target": "A, już widzę! To rzeczywiście droga do domu. Proszę się nie martwić. Wrócę, nim gyuki zdąży dwa razy machnąć ogonem! Do zobaczenia!" },
-    { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_ZUKIN_000_030", "hash": "6D1A8047B49FD0DE", "target": "Udało się ją znaleźć? Dzięki, <split(<string(gstr1)>, ,1)>. Ma dopiero siedemdziesiąt lat. Jeszcze za mało wie o prądach, żeby sobie sama poradzić na Ruby Sea." },
+    { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_ITOMAKI_000_023", "hash": "95DE147FA49F7504", "target": "A, już widzę! To rzeczywiście droga do domu. Proszę się nie martwić ─ wrócę, nim gyuki zdąży dwa razy machnąć ogonem! Do zobaczenia!" },
+    { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_ZUKIN_000_030", "hash": "6D1A8047B49FD0DE", "target": "Udało się ją znaleźć? Dzięki, <split(<string(gstr1)>, ,1)>. Ma dopiero siedemdziesiąt lat, a to za mało, żeby sama radziła sobie w ciągle zmieniających się wodach Ruby Sea." },
     { "gameKey": "quest/029/BanKjn401_02985#TEXT_BANKJN401_02985_ZUKIN_000_031", "hash": "EF792BEC49E87D01", "target": "Z jednego końca wsi na drugi ledwie trafia bez pytania o drogę. \\<wzdycha> Pewnie zaraz znów gdzieś zabłądzi." }
   ]
 }

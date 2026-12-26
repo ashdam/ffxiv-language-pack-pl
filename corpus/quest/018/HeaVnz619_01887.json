@@ -10,8 +10,8 @@
     { "gameKey": "quest/018/HeaVnz619_01887#TEXT_HEAVNZ619_01887_SEQ_05", "hash": "EF0A8DF1A5C6D264", "target": "Elezenowi przykro, że wuj tak się upiera. Dziękuje ci jednak za rozmowę z nim i rozprawienie się z potworami. Wciąż ma nadzieję, że wuj z czasem zmieni zdanie." },
     { "gameKey": "quest/018/HeaVnz619_01887#TEXT_HEAVNZ619_01887_TODO_00", "hash": "1AE5FFA5F428E952", "target": "Porozmawiaj z Emontem." },
     { "gameKey": "quest/018/HeaVnz619_01887#TEXT_HEAVNZ619_01887_TODO_01", "hash": "6D209D14513FA4CB", "target": "Pokonaj tursusy śródlądowe." },
-    { "gameKey": "quest/018/HeaVnz619_01887#TEXT_HEAVNZ619_01887_TODO_02", "hash": "58F33410276BF578", "target": "Zdaj sprawę Emontowi." },
-    { "gameKey": "quest/018/HeaVnz619_01887#TEXT_HEAVNZ619_01887_TODO_03", "hash": "F3A14703A0AAC536", "target": "Zdaj sprawę zmartwionemu Elezenowi." },
+    { "gameKey": "quest/018/HeaVnz619_01887#TEXT_HEAVNZ619_01887_TODO_02", "hash": "58F33410276BF578", "target": "Powiedz Emontowi, że się udało" },
+    { "gameKey": "quest/018/HeaVnz619_01887#TEXT_HEAVNZ619_01887_TODO_03", "hash": "F3A14703A0AAC536", "target": "Wróć do zmartwionego Elezena" },
     { "gameKey": "quest/018/HeaVnz619_01887#TEXT_HEAVNZ619_01887_NEPHEW01889_000_000", "hash": "0F71C56F820C6043", "target": "Zna <if(gnum4,pani,pan)> Przystań Pakuł? Mieszka tam mój wuj, Emont. Nie rozumiem, czemu na stare lata chce mieszkać wśród tylu groźnych potworów." },
     { "gameKey": "quest/018/HeaVnz619_01887#TEXT_HEAVNZ619_01887_NEPHEW01889_000_001", "hash": "1ECD028E1EB0D943", "target": "Czy <if(gnum4,mogłaby pani,mógłby pan)> go przekonać, żeby przeniósł się do mnie, do Falcon's Nest? Tu byłby o wiele bezpieczniejszy." },
     { "gameKey": "quest/018/HeaVnz619_01887#TEXT_HEAVNZ619_01887_NEPHEW01889_000_010", "hash": "845D402093E39BC1", "target": "Proszę spróbować przekonać wuja, żeby opuścił Przystań Pakuł i zamieszkał ze mną w Falcon's Nest." },
@@ -20,10 +20,10 @@
     { "gameKey": "quest/018/HeaVnz619_01887#TEXT_HEAVNZ619_01887_EMONT_000_012", "hash": "F45840A97A358734", "target": "Gdyby uciekać z każdego miejsca, gdzie coś człowiekowi grozi, nie byłoby gdzie mieszkać!" },
     { "gameKey": "quest/018/HeaVnz619_01887#TEXT_HEAVNZ619_01887_EMONT_000_013", "hash": "F89825E66BD4123E", "target": "Skoro uważasz, że jest tu tak niebezpiecznie, może zrób coś, żeby było bezpieczniej. Zabij trzy tursusy, a potem pogadamy." },
     { "gameKey": "quest/018/HeaVnz619_01887#TEXT_HEAVNZ619_01887_EMONT_000_023", "hash": "4E094E90A4730753", "target": "Ruszaj po te trzy tursusy. Potem pogadamy." },
-    { "gameKey": "quest/018/HeaVnz619_01887#TEXT_HEAVNZ619_01887_EMONT_000_030", "hash": "44EFFE9976334A8D", "target": "O, naprawdę się z nimi rozprawi<if(gnum4,łaś,łeś)>. Cóż, dziękuję. Ale dalej nigdzie się nie wybieram. Powiedz to temu mojemu krewniakowi. Tu jest bezpieczniej niż w Falcon's Nest." },
+    { "gameKey": "quest/018/HeaVnz619_01887#TEXT_HEAVNZ619_01887_EMONT_000_030", "hash": "44EFFE9976334A8D", "target": "O, naprawdę <if(gnum4,rozprawiłaś się z nimi,rozprawiłeś się z nimi)>. Cóż, dziękuję. Ale dalej nigdzie się nie wybieram. Powiedz to temu mojemu krewniakowi. Tu jest bezpieczniej niż w Falcon's Nest." },
     { "gameKey": "quest/018/HeaVnz619_01887#TEXT_HEAVNZ619_01887_EMONT_000_041", "hash": "1D642548706487F3", "target": "Powiedz młodemu, że nigdzie się stąd nie ruszam. Tu jest bezpieczniej niż w Falcon's Nest. Jak dla mnie, Drawańska Horda uderzy w twierdzę przy pierwszej okazji." },
     { "gameKey": "quest/018/HeaVnz619_01887#TEXT_HEAVNZ619_01887_NEPHEW01889_000_050", "hash": "EE6785542879B4A3", "target": "I jak? Udało się przekonać wuja, żeby wyniósł się stamtąd i tu zamieszkał?" },
-    { "gameKey": "quest/018/HeaVnz619_01887#TEXT_HEAVNZ619_01887_NEPHEW01889_000_051", "hash": "64D73660C80F18D8", "target": "Hm. Czyli naprawdę nie chce się przeprowadzić. Musi mu bardzo zależeć na tym miejscu. Cóż, zobaczymy, może mu przejdzie." },
+    { "gameKey": "quest/018/HeaVnz619_01887#TEXT_HEAVNZ619_01887_NEPHEW01889_000_051", "hash": "64D73660C80F18D8", "target": "Hm. Czyli naprawdę nie chce się przeprowadzić. Musi mu bardzo zależeć na tym miejscu. Cóż, pozostaje poczekać i zobaczyć, czy zmieni zdanie." },
     { "gameKey": "quest/018/HeaVnz619_01887#TEXT_HEAVNZ619_01887_NEPHEW01889_000_052", "hash": "CAE5C730B011466C", "target": "Proszę, to za trud. Wuj został tam, gdzie był, ale skoro te potwory już mu nie grożą, jest przynajmniej trochę bezpieczniejszy." }
   ]
 }

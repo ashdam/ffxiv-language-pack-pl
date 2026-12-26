@@ -11,10 +11,10 @@
     { "gameKey": "quest/029/StmBdy104_02922#TEXT_STMBDY104_02922_SUMITSUBO_000_010", "hash": "63FBC6ED0DE1EE35", "target": "Kto tak pachnie rybą, ten poczuje się z harpunem jak Kojin w wodzie. Moi Błękitni bracia chętnie cię nauczą." },
     { "gameKey": "quest/029/StmBdy104_02922#TEXT_STMBDY104_02922_KOUJIN02922_000_020", "hash": "212670645659B6EE", "target": "Chcesz łowić harpunem? To tak łatwe jak oddychanie pod wodą. A skoro nie siniejesz, pewnie od razu załapiesz." },
     { "gameKey": "quest/029/StmBdy104_02922#TEXT_STMBDY104_02922_KOUJIN02922_000_021", "hash": "27AA8E88FE10013E", "target": "Najpierw znajdź miejsce, w którym zbierają się ryby. Gdy trafisz na odpowiednią ławicę, przygotuj harpun i uderz jednym szybkim, płynnym ruchem." },
-    { "gameKey": "quest/029/StmBdy104_02922#TEXT_STMBDY104_02922_KOUJIN02922_000_022", "hash": "FA050E0488E0C01D", "target": "I to cała sztuka zamknięta w jednej muszli. Na nic się jednak zda gadanie, jeśli nie masz czym ćwiczyć. Masz, weź jeden z moich harpunów." },
+    { "gameKey": "quest/029/StmBdy104_02922#TEXT_STMBDY104_02922_KOUJIN02922_000_022", "hash": "FA050E0488E0C01D", "target": "I to cała sztuczka. Prosta jak otwieranie muszli! Na nic się jednak zda gadanie, jeśli nie masz czym ćwiczyć. Masz, weź jeden z moich harpunów." },
     { "gameKey": "quest/029/StmBdy104_02922#TEXT_STMBDY104_02922_KOUJIN02922_000_023", "hash": "B8AF3D40AB50E9EA", "target": "Rozejrzyj się, pewnie trafisz na jakąś zdobycz. Powodzenia na łowach, <if(gnum4,przyjaciółko,przyjacielu)>!" },
     { "gameKey": "quest/029/StmBdy104_02922#TEXT_STMBDY104_02922_SYSTEM_000_050", "hash": "40EC243729A13BB5", "target": "Możesz teraz łowić ryby harpunem. Najpierw załóż oścień rybacki jako narzędzie dodatkowe." },
-    { "gameKey": "quest/029/StmBdy104_02922#TEXT_STMBDY104_02922_SYSTEM_100_050", "hash": "E9CBE41E68CBD671", "target": "Podczas nurkowania użyj akcji Fathom, aby wykryć łowiska." },
+    { "gameKey": "quest/029/StmBdy104_02922#TEXT_STMBDY104_02922_SYSTEM_100_050", "hash": "E9CBE41E68CBD671", "target": "Podczas nurkowania użyj akcji „Sondowanie głębin”, aby wykryć łowiska." },
     { "gameKey": "quest/029/StmBdy104_02922#TEXT_STMBDY104_02922_SYSTEM_000_051", "hash": "03BF2B489B654215", "target": "Gdy masz na wyposażeniu oścień rybacki, wejdź w interakcję z łowiskiem, aby rozpocząć połów." }
   ]
 }

@@ -24,7 +24,7 @@
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_PAWLIN_000_004", "hash": "DD30A6C0F57B10D5", "target": "Wszystko gotowe? No to do kurnika!" },
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_SYSTEM_200_004", "hash": "5C1A719B4B3D1BB1", "target": "FATE „<sheet(Fate,1711,0)>” można ukończyć tylko jako Uczeń Wojny lub Uczeń Magii." },
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_Q1_000_000", "hash": "077E5B325101EEFD", "target": "Wejść do Marzycielskiego Kurnika?" },
-    { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_NONOTTA_000_005", "hash": "28EAB2A12DBF63C4", "target": "<split(<string(gstr1)>, ,1)>! Nikt tak nie zbiera jaj jak ty! Nie wiem, jak ci dziękować!" },
+    { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_NONOTTA_000_005", "hash": "28EAB2A12DBF63C4", "target": "<split(<string(gstr1)>, ,1)>! Nikt nie zbiera jaj tak jak ty! Nie wiem, jak ci dziękować!" },
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_PAWLIN_000_006", "hash": "54FA7A34754826E3", "target": "Ależ mistrzowska robota!" },
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_PAWLIN_100_006", "hash": "309F9D79B4BDAB42", "target": "Boję się jednak, że moje bojowe ślicznotki w tym całym rozgardiaszu zrobią sobie krzywdę. Mogę was prosić o dostarczenie jaj? Zostanę tu i przypilnuję kurnika." },
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_NONOTTA_100_008", "hash": "F608D9849CA975EE", "target": "Oczywiście!" },
@@ -40,7 +40,7 @@
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_NONOTTA_000_019", "hash": "1355F1106A004729", "target": "Eee... Po tym, co cię spotkało, trochę mi głupio prosić. Ale czy możesz mi wyświadczyć jeszcze jedną przysługę?" },
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_NONOTTA_000_020", "hash": "AE8012332F0AE079", "target": "Nasi pomocnicy niedługo wrócą z rozwieszania ozdób na Święto Wyklucia. Chcę im podziękować prezentami. Rozdasz je za mnie?" },
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_NONOTTA_000_021", "hash": "2F0469D8F66B9EFE", "target": "Miałam sama to zrobić, ale mój kostium trzeba natychmiast i porządnie wyszorować..." },
-    { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_NONOTTA_000_022", "hash": "08FD03C04E89E81B", "target": "Wspaniale! Przyjdź przed amfiteatr. Zaraz przygotuję dla ciebie prezenty." },
+    { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_NONOTTA_000_022", "hash": "08FD03C04E89E81B", "target": "Wspaniale! Spotkajmy się przed amfiteatrem. Zaraz przygotuję dla ciebie prezenty." },
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_JIHLIALIAPOH_100_022", "hash": "8882FDC1E817B6F2", "target": "Pozdrów ode mnie naszych niezastąpionych pomocników!" },
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_NONOTTA_000_010", "hash": "EDB252BCF031DFCC", "target": "To te prezenty, o których mówiłam. Przygotowałam trzy rodzaje. Daj każdemu to, co twoim zdaniem najbardziej mu się spodoba." },
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_NONOTTA_100_010", "hash": "3EAB6E17061FDD99", "target": "Jeszcze raz dziękuję! Na pewno dobrze wybierzesz!" },
@@ -81,7 +81,7 @@
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_A6_000_003", "hash": "8CD619073B72804D", "target": "Bogato zdobione jaja Archontów." },
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_KURENAI_000_043", "hash": "1CDC30EDBF9F24F2", "target": "Czy to... takie małe maskotki? Jakie cudownie miękkie!" },
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_SANANA_000_044", "hash": "C40C3F759DF94EE1", "target": "Oho, tu są smakołyki, prawda? Ładna oprawa i od razu wydają się czymś wyjątkowym. Dałoby się na nich nieźle zarobić, a ty je rozdajesz!" },
-    { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_KURENAI_000_045", "hash": "B3ABED2A1DC01EF9", "target": "Co za misterna robota! Jak <if(gnum4,pani,pan)> je nazywa? Jajo „Ar-kona”? To zbyt cenny skarb, bym mogła go przyjąć." },
+    { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_KURENAI_000_045", "hash": "B3ABED2A1DC01EF9", "target": "Co za misterna robota! Jak <if(gnum4,pani,pan)> je nazywa? Jajo „Ar-chonta”? To zbyt cenny skarb, bym mogła go przyjąć." },
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_SANANA_000_046", "hash": "AB4DF4D9840A2D61", "target": "Przecież właśnie po to tu jesteś, żeby poznać świat na powierzchni. Tu na Święto Wyklucia dostaje się jaja. Weź prezent, proszę." },
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_KURENAI_000_047", "hash": "8E8DFC1D3AB19218", "target": "Chyba masz rację. To będzie świetna pamiątka dla Hisui!" },
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_KURENAI_000_048", "hash": "4007AEFAE8FFBDCD", "target": "\\<wzdycha> Przejdę się jeszcze raz po mieście, potem chyba pora wracać do domu. Mam nadzieję, że wkrótce spotkamy się w Tamamizu!" },
@@ -104,9 +104,9 @@
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_JIHLIALIAPOH_000_103", "hash": "1615DCB3A4810969", "target": "Ledwie skończyłam robotę, otoczyły mnie sylfy i moogle! Chyba świąteczny gwar je zaciekawił." },
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_JIHLIALIAPOH_000_104", "hash": "4BC7491007198593", "target": "Moogle jeden po drugim wyciągają ode mnie ciastka... Chyba poproszę pana Pawlina o więcej jaj i upiekę następną porcję." },
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_JIHLIALIAPOH_000_105", "hash": "15535FAFE1F9C75D", "target": "Trochę się nam po drodze przytrafiło, ale króliki z kurami pięknie przystroiły miasto. Święto Wyklucia udało się na medal!" },
-    { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_JIHLIALIAPOH_000_106", "hash": "9531AB71DF9750FC", "target": "A po tym wszystkim, co dla nas robisz, pora wyjść do miasta i też się pobawić!" },
+    { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_JIHLIALIAPOH_000_106", "hash": "9531AB71DF9750FC", "target": "A po tym wszystkim, co udało ci się dla nas zrobić, pora wyjść do miasta i też się pobawić!" },
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_SYSTEM_100_106", "hash": "D003A060B26FBA7B", "target": "Porozmawiaj z Nonottą, jeśli chcesz jeszcze raz rozdać prezenty z zadania „Dróbna sumka”." },
     { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_SYSTEM_000_107", "hash": "903BEB360F7C490B", "target": "Żeby znów wziąć udział w FATE „<sheet(Fate,1711,0)>”, porozmawiaj z Pawlinem na Plantacji Greatloam." },
-    { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_SYSTEM_100_107", "hash": "7D458D0EBA23A944", "target": "Odblokowano minigrę „Egg Hunter Riggy”. Żeby zagrać, otwórz skrzynię z zabawkami w dowolnym pokoju w gospodzie." }
+    { "gameKey": "quest/040/FesEst702_04090#TEXT_FESEST702_04090_SYSTEM_100_107", "hash": "7D458D0EBA23A944", "target": "Odblokowano minigrę „Egg Hunter Riggy”. Żeby grać w minigry, otwórz skrzynię z zabawkami w dowolnym pokoju w gospodzie." }
   ]
 }

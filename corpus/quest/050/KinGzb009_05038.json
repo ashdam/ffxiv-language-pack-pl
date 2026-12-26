@@ -3,16 +3,16 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/050/KinGzb009_05038#TEXT_KINGZB009_05038_SEQ_00", "hash": "86190823000F40F2", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Mivli ma prośbę do kogoś, kto nie boi się ryzyka." },
-    { "gameKey": "quest/050/KinGzb009_05038#TEXT_KINGZB009_05038_TODO_00", "hash": "401C48C3BDCD9B31", "target": "Rozejrzyj się we wskazanym miejscu i pokonaj stworzenie „overgrown megamaguey”, by zdobyć powiększoną bulwę" },
+    { "gameKey": "quest/050/KinGzb009_05038#TEXT_KINGZB009_05038_TODO_00", "hash": "401C48C3BDCD9B31", "target": "Rozejrzyj się we wskazanym miejscu i pokonaj przerośniętego megamaguey, by zdobyć powiększoną bulwę" },
     { "gameKey": "quest/050/KinGzb009_05038#TEXT_KINGZB009_05038_TODO_01", "hash": "EC6D32215980AA6D", "target": "Zanieś powiększoną bulwę Mivli" },
     { "gameKey": "quest/050/KinGzb009_05038#TEXT_KINGZB009_05038_MIVLI_000_000", "hash": "B5CE68DEC47585CD", "target": "Hej, wyglądasz na kogoś, kto niełatwo się płoszy. Pomożesz mi w pewnej sprawie?" },
-    { "gameKey": "quest/050/KinGzb009_05038#TEXT_KINGZB009_05038_MIVLI_000_001", "hash": "02360C54968DA42C", "target": "Niedaleko stąd, w Chabameki, pojawiają się wyjątkowo wielkie ─ można by rzec, przerośnięte ─ stworzenia megamaguey." },
-    { "gameKey": "quest/050/KinGzb009_05038#TEXT_KINGZB009_05038_MIVLI_000_002", "hash": "29176F5FDE79D047", "target": "Pokonaj jedno z nich i przynieś mi jego powiększoną bulwę. Po co mi ona? Powiem ci, jak wrócisz!" },
-    { "gameKey": "quest/050/KinGzb009_05038#TEXT_KINGZB009_05038_MIVLI_000_003", "hash": "11646ECC1548D32C", "target": "No już, ruszaj po stworzenie „overgrown megamaguey”! Potrzebuję jego powiększonej bulwy. Później ci powiem, po co!" },
+    { "gameKey": "quest/050/KinGzb009_05038#TEXT_KINGZB009_05038_MIVLI_000_001", "hash": "02360C54968DA42C", "target": "Niedaleko stąd, w Chabameki, pojawiają się wyjątkowo wielkie─można by rzec, przerośnięte─megamaguey." },
+    { "gameKey": "quest/050/KinGzb009_05038#TEXT_KINGZB009_05038_MIVLI_000_002", "hash": "29176F5FDE79D047", "target": "Pokonaj jednego z nich i przynieś mi jego powiększoną bulwę. Po co mi ona? Powiem ci, jak wrócisz!" },
+    { "gameKey": "quest/050/KinGzb009_05038#TEXT_KINGZB009_05038_MIVLI_000_003", "hash": "11646ECC1548D32C", "target": "No już, ruszaj i pokonaj przerośniętego megamaguey! Potrzebuję jego powiększonej bulwy. Później ci powiem, po co!" },
     { "gameKey": "quest/050/KinGzb009_05038#TEXT_KINGZB009_05038_MIVLI_000_010", "hash": "2E845F1629D2B124", "target": "Witaj ponownie! Jak poszło?" },
     { "gameKey": "quest/050/KinGzb009_05038#TEXT_KINGZB009_05038_MIVLI_000_011", "hash": "4A4DF8E8FA078091", "target": "Co za bulwa! Wyjdzie z niej pierwszorzędny mezcal!" },
     { "gameKey": "quest/050/KinGzb009_05038#TEXT_KINGZB009_05038_MIVLI_000_012", "hash": "209E29609116DD5C", "target": "Wiesz, że to mieszkańcy Xak Turalu nauczyli nas, Pelupelu, robić mezcal?" },
-    { "gameKey": "quest/050/KinGzb009_05038#TEXT_KINGZB009_05038_MIVLI_000_013", "hash": "3D4292E791A09E80", "target": "Pokazali nam, jak robić go z agawy. Sami jednak odkryliśmy, że po dodaniu bulwy stworzenia megamaguey trunek nabiera prawdziwego kopa." },
+    { "gameKey": "quest/050/KinGzb009_05038#TEXT_KINGZB009_05038_MIVLI_000_013", "hash": "3D4292E791A09E80", "target": "Pokazali nam, jak robić go z agawy. Sami jednak odkryliśmy, że gdy użyjemy bulwy megamaguey, trunek nabierze prawdziwego kopa." },
     { "gameKey": "quest/050/KinGzb009_05038#TEXT_KINGZB009_05038_MIVLI_000_014", "hash": "9BE2920A2762D79E", "target": "Gdybym zaś spróbował sam dobrać mu się do bulwy, to <italic(1)>mnie<italic(0)> by kopnął, i to porządnie." },
     { "gameKey": "quest/050/KinGzb009_05038#TEXT_KINGZB009_05038_MIVLI_000_015", "hash": "CA2C2C8B2A15DDE4", "target": "Tym bardziej dziękuję ci za pomoc! Z tej bulwy wyjdzie mezcal, że palce lizać!" }
   ]

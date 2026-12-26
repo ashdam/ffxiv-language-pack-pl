@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/000/SubLak901_00018#TEXT_SUBLAK901_00018_SEQ_00", "hash": "0212D6A1AD790284", "target": "K'leytai reprezentuje Gildię Poszukiwaczy Przygód na Wykopaliskach Świętego Coinacha. Szuka chętnych do wykonania zleceń guildleve." },
-    { "gameKey": "quest/000/SubLak901_00018#TEXT_SUBLAK901_00018_SEQ_01", "hash": "E55230D19BBB2D77", "target": "K'leytai chce sprawdzić, jak sobie radzisz. Na początek powierza ci próbne zlecenie „Ropucha mniej uczęszczana”." },
+    { "gameKey": "quest/000/SubLak901_00018#TEXT_SUBLAK901_00018_SEQ_01", "hash": "E55230D19BBB2D77", "target": "K'leytai chce sprawdzić, jak sobie radzisz. Na początek powierza ci próbne zlecenie „Niepospolita ropucha”." },
     { "gameKey": "quest/000/SubLak901_00018#TEXT_SUBLAK901_00018_SEQ_02", "hash": "8B17B0E41452C203", "target": "Próbne zlecenie wykonane. Zgłoś się do K'leytai na Wykopaliskach Świętego Coinacha." },
     { "gameKey": "quest/000/SubLak901_00018#TEXT_SUBLAK901_00018_SEQ_03", "hash": "23193F5A0F95FB2F", "target": "K'leytai przekonała się, że poradzisz sobie w okolicach Wykopalisk Świętego Coinacha. Możesz teraz przyjmować od niej kolejne zlecenia guildleve." },
     { "gameKey": "quest/000/SubLak901_00018#TEXT_SUBLAK901_00018_TODO_00", "hash": "761BD4CDB9FDF61F", "target": "Wykonaj próbne zlecenie K'leytai" },
@@ -15,10 +15,10 @@
     { "gameKey": "quest/000/SubLak901_00018#TEXT_SUBLAK901_00018_KLEYTAI_000_004", "hash": "145C250E9B054290", "target": "Dlatego na początek sprawdzę cię na zleceniu battlecraft leve. Aha, tę posadę dostałam za służbę w wojsku. Nie licz na taryfę ulgową." },
     { "gameKey": "quest/000/SubLak901_00018#TEXT_SUBLAK901_00018_KLEYTAI_000_005", "hash": "C594A8D59331C9EC", "target": "Pamiętaj, że zleceniodawca chce żywych okazów. Pod żadnym pozorem nie zabijaj tych nixów." },
     { "gameKey": "quest/000/SubLak901_00018#TEXT_SUBLAK901_00018_KLEYTAI_000_006", "hash": "41C7BC15BFE810B8", "target": "Najpierw osłab bestię, potem przestań ją atakować i użyj gestu „<colortype(500)><edgecolortype(501)>Uspokajanie<edgecolortype(0)><colortype(0)>”. Tylko uważaj: jeśli się nie uda, bestia może na chwilę wpaść w szał." },
-    { "gameKey": "quest/000/SubLak901_00018#TEXT_SUBLAK901_00018_SYSTEM_000_007", "hash": "91A8BB9F3970519A", "target": "Użyj gestu Uspokajanie (/soothe) na osłabionym winter nix. Dla wygody możesz dodać ten gest do paska skrótów, zanim rozpoczniesz zlecenie guildleve." },
+    { "gameKey": "quest/000/SubLak901_00018#TEXT_SUBLAK901_00018_SYSTEM_000_007", "hash": "91A8BB9F3970519A", "target": "Użyj gestu Uspokajanie (/soothe) na osłabionym zimowym nixie. Dla wygody możesz dodać ten gest do paska skrótów, zanim rozpoczniesz zlecenie guildleve." },
     { "gameKey": "quest/000/SubLak901_00018#TEXT_SUBLAK901_00018_KLEYTAI_000_010", "hash": "C9FDD72FC7DC944A", "target": "Zacznij, kiedy będziesz <if(gnum4,gotowa,gotowy)>. Będziemy się przyglądać." },
     { "gameKey": "quest/000/SubLak901_00018#TEXT_SUBLAK901_00018_KLEYTAI_000_011", "hash": "E55EADB64BEB9492", "target": "Z tego, co mówią tutejsi obserwatorzy zleceń, spisujesz się lepiej, niż sądziłam. Zleceniodawca też jest zadowolony i prosił, żeby ci to dać." },
-    { "gameKey": "quest/000/SubLak901_00018#TEXT_SUBLAK901_00018_KLEYTAI_000_012", "hash": "BEF0087DD98F2EF5", "target": "Nie ma czasu do stracenia. Wróć do mnie, kiedy uspokoisz ropuchy." },
+    { "gameKey": "quest/000/SubLak901_00018#TEXT_SUBLAK901_00018_KLEYTAI_000_012", "hash": "BEF0087DD98F2EF5", "target": "Nie ma czasu do stracenia─lepiej więc się nie ociągaj. Wróć do mnie, kiedy uspokoisz nixy." },
     { "gameKey": "quest/000/SubLak901_00018#TEXT_SUBLAK901_00018_KLEYTAI_000_020", "hash": "3DD68E0DD075D757", "target": "Jeśli zechcesz wziąć kolejne zlecenie guildleve, po prostu daj znać. Chętnie znów cię tu zobaczymy." }
   ]
 }

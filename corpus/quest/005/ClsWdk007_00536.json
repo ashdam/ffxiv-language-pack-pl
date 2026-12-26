@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_SEQ_00", "hash": "CAD210C8DF22B08C", "target": "Mistrz stolarski Beatin zerka na ciebie z lekkim uśmieszkiem." },
-    { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_SEQ_01", "hash": "DC76227CEF9EB5E9", "target": "Gairhard, kapitan Zakonu Dwóch Żmij, znów korzysta z twoich usług po zamówieniu laski z orzecha. Tym razem wykonaj dla niego długi łuk z dębu najwyższej jakości i pokaż go Beatinowi do oceny." },
+    { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_SEQ_01", "hash": "DC76227CEF9EB5E9", "target": "Gairhard, kapitan Zakonu Dwóch Żmij, znów zwraca się do ciebie z zamówieniem. Ostatnio była to laska z orzecha. Tym razem wykonaj dla niego długi łuk z dębu najwyższej jakości i pokaż go Beatinowi do oceny." },
     { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_SEQ_02", "hash": "323AFD39E3A252D3", "target": "Beatin nie ma żadnych zastrzeżeń do twojej pracy. Zanieś łuk Gairhardowi w Gnieździe Żmij." },
     { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_SEQ_03", "hash": "28A18FC4D46545E6", "target": "Gairhard dziękuje ci za łuk. Wyjaśnia, że na dalekich zwiadach oddział musi mieć sprzęt, na którym można polegać. Niestety przez najbliższą wyprawę znowu nie znajdzie czasu, żeby zajrzeć do Gildii Stolarzy. Przekaż to Beatinowi." },
     { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_SEQ_04", "hash": "DF647F6BC38C68A3", "target": "Beatin wie, jakie obowiązki ma kapitan Zakonu Dwóch Żmij, a jednak na wieść o kolejnej wyprawie Gairharda wyjątkowo trudno mu ukryć niepokój. Szybko zmienia temat. Następnym razem odezwie się do ciebie, gdy dostanie dla ciebie zamówienie.<br><br>※ Następne zadanie klasy stolarza będzie dostępne u Beatina po osiągnięciu poz. 40." },
@@ -21,20 +21,20 @@
     { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_BEATINE_000_12", "hash": "942034FCA9CC041E", "target": "Niektórzy stolarze twierdzą, że dąb nie nadaje się na długie łuki, a inne gatunki drewna są znacznie lepsze." },
     { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_BEATINE_000_13", "hash": "0D80D037A5EB78D0", "target": "Tutaj drewno jest dobrze dobrane. Twarde, a zarazem sprężyste. Wątpię, żeby ten łuk się trwale wygiął." },
     { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_BEATINE_000_14", "hash": "14465847A064FC7D", "target": "Oczywiście zawdzięczamy to właśnie <italic(1)><if(gnum4,pani,panu)><italic(0)>. Najlepsze drewno na nic się zda w niewprawnych rękach." },
-    { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_BEATINE_000_15", "hash": "FD9247583677E420", "target": "Po tym łuku widać, jak bardzo <if(gnum4,pani podszlifowała,pan podszlifował)> swój warsztat." },
+    { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_BEATINE_000_15", "hash": "FD9247583677E420", "target": "Ten łuk pokazuje, ile się już <if(gnum4,pani nauczyła,pan nauczył)>." },
     { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_BEATINE_000_16", "hash": "634FDAFE86D50687", "target": "Gairhard będzie zadowolony. Proszę zanieść mu łuk do Gniazda Żmij." },
     { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_GAIRHARD_000_20", "hash": "C7DCE8A093C4AAE8", "target": "Ach, <split(<string(gstr1)>, ,1)>! Masz ten łuk, który zamawiałem?" },
     { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_GAIRHARD_000_21", "hash": "6F4F7E18CF3F1788", "target": "No proszę! Widzę, że słusznie ci zaufałem." },
     { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_GAIRHARD_000_22", "hash": "2171A6A64B1BF294", "target": "Mam pod komendą młodego łucznika, który bardzo się z niego ucieszy." },
     { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_GAIRHARD_000_23", "hash": "675CCCBCF0C89F92", "target": "Muszę dbać, żeby broń i pancerze były zawsze w doskonałym stanie. Na zwiadzie nieraz całymi tygodniami jesteśmy zdani na siebie." },
     { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_GAIRHARD_000_24", "hash": "9CC2529AD08603BA", "target": "Już jutro zresztą ruszamy na kolejny zwiad, więc znów muszę odłożyć wizytę w gildii." },
-    { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_GAIRHARD_000_25", "hash": "D98BBBF29B4332EF", "target": "Jeśli Beatin zacznie marudzić, daj mu ode mnie kawałek porządnego drewna. Zaraz zapomni, o co mu chodziło. Nic go tak nie zajmuje jak praca..." },
+    { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_GAIRHARD_000_25", "hash": "D98BBBF29B4332EF", "target": "Jeśli Beatin zacznie marudzić, daj mu ode mnie kawałek porządnego drewna. Od razu mu przejdzie. Nic go tak nie pochłania jak stolarka..." },
     { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_GAIRHARD_000_26", "hash": "122C0C477594802F", "target": "Ale to pewnie od dawna wiesz. Do zobaczenia, <split(<string(gstr1)>, ,1)>." },
     { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_BEATINE_000_30", "hash": "CB33FE569A182AEC", "target": "Gairhard był zadowolony? Dobrze, dobrze..." },
     { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_BEATINE_000_31", "hash": "79FA173E5059A92D", "target": "Hm? Kolejna misja?" },
     { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_BEATINE_000_32", "hash": "FCDADACD3E321592", "target": "Ja... rozumiem. Każdy z nas ma swoje obowiązki i nie może ich tak po prostu odłożyć. A mimo to za każdym razem się o niego martwię." },
     { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_BEATINE_000_33", "hash": "C9E193A861D149C8", "target": "Ufam mu i jako dowódcy, i jako łucznikowi. To może niemądre, ale ja..." },
-    { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_BEATINE_000_34", "hash": "2BE385DA9745EA59", "target": "Ach, proszę wybaczyć. Wyobraźnia zawsze za bardzo mnie ponosi. Nieważne." },
+    { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_BEATINE_000_34", "hash": "2BE385DA9745EA59", "target": "Ach, proszę wybaczyć. Zawsze sobie za dużo wyobrażam. Nieważne." },
     { "gameKey": "quest/005/ClsWdk007_00536#TEXT_CLSWDK007_00536_BEATINE_000_35", "hash": "5BCBD332E5B3A659", "target": "Porozmawiamy, gdy będę miał dla <if(gnum4,pani,pana)> kolejne zamówienie." }
   ]
 }

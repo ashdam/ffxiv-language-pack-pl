@@ -62,9 +62,9 @@
     { "gameKey": "quest/039/LucKhz103_03959#TEXT_LUCKHZ103_03959_HWDBOY03959_000_120", "hash": "591D152D175BBDB4", "target": "Mogę w czymś pomóc?" },
     { "gameKey": "quest/039/LucKhz103_03959#TEXT_LUCKHZ103_03959_LYCELLE_000_130", "hash": "3CCC31225F339F4B", "target": "Mamy chyba wszystko, czego trzeba. To co, zaczynamy?" },
     { "gameKey": "quest/039/LucKhz103_03959#TEXT_LUCKHZ103_03959_HWDGIRL03959_000_131", "hash": "456DC5500AB26E40", "target": "A z tym kawałkiem co mam zrobić...?" },
-    { "gameKey": "quest/039/LucKhz103_03959#TEXT_LUCKHZ103_03959_LYCELLE_000_132", "hash": "9068210405E4355A", "target": "O, przytrzymaj tu i zagnij. Tak, właśnie tak. I teraz zszyj o tutaj. Świetnie ci idzie!" },
+    { "gameKey": "quest/039/LucKhz103_03959#TEXT_LUCKHZ103_03959_LYCELLE_000_132", "hash": "9068210405E4355A", "target": "O, przytrzymaj tu i zagnij. Tak, właśnie tak. I teraz zszyj, o, tutaj. Świetnie ci idzie!" },
     { "gameKey": "quest/039/LucKhz103_03959#TEXT_LUCKHZ103_03959_LYCELLE_000_133", "hash": "E0857476F9AD5269", "target": "Leży jak ulał! Chyba jeszcze nic nam tak dobrze nie wyszło. I jak się pan w nim czuje?" },
-    { "gameKey": "quest/039/LucKhz103_03959#TEXT_LUCKHZ103_03959_MARCECHAMP_000_134", "hash": "BAFAAD2D78FC6686", "target": "Porządny, ciepły, a do tego dużo ładniejszy, niż się spodziewałem. Jestem zadowolonym klientem, dziewczyno." },
+    { "gameKey": "quest/039/LucKhz103_03959#TEXT_LUCKHZ103_03959_MARCECHAMP_000_134", "hash": "BAFAAD2D78FC6686", "target": "Porządny, ciepły, a do tego dużo ładniejszy, niż się spodziewałem. Masz we mnie zadowolonego klienta, dziewczyno." },
     { "gameKey": "quest/039/LucKhz103_03959#TEXT_LUCKHZ103_03959_MARCECHAMP_100_134", "hash": "F2438A12ACA386F1", "target": "To chyba powinno wystarczyć. Kupcie sobie coś ładnego." },
     { "gameKey": "quest/039/LucKhz103_03959#TEXT_LUCKHZ103_03959_HWDGIRL03959_000_135", "hash": "3B2C4C194FC8C73B", "target": "Och, dziękuję!" },
     { "gameKey": "quest/039/LucKhz103_03959#TEXT_LUCKHZ103_03959_HWDGIRL03959_000_136", "hash": "7432BFD15D15C953", "target": "I <italic(1)>wam<italic(0)> dziękuję. Bez was by się nie udało. Macie, to wasza część." },
@@ -81,6 +81,6 @@
     { "gameKey": "quest/039/LucKhz103_03959#TEXT_LUCKHZ103_03959_JULCHIEZAIN_000_147", "hash": "88A22473502B9F1B", "target": "Za to, co zarobiliśmy, kupimy mu jedzenie i wszystko, czego mu trzeba! O rany, jak się maluchy ucieszą, kiedy usłyszą, z kim będą mieszkać!" },
     { "gameKey": "quest/039/LucKhz103_03959#TEXT_LUCKHZ103_03959_PEYRAQUILE_000_0148", "hash": "A13CA38AA5234161", "target": "I Rasequin też! Przecież on uwielbia chocobo! Chodźcie, zaraz mu powiemy!" },
     { "gameKey": "quest/039/LucKhz103_03959#TEXT_LUCKHZ103_03959_MARCECHAMP_000_149", "hash": "F93008942B8D43CA", "target": "Wiesz, <split(<string(gstr1)>, ,1)>... Gdy patrzę na ciebie z tymi dzieciakami, przypomina mi się, jak spotkałem ciebie i Ysayle w Tailfeather. Na bogów, jak ten czas leci..." },
-    { "gameKey": "quest/039/LucKhz103_03959#TEXT_LUCKHZ103_03959_MARCECHAMP_000_150", "hash": "1384E1751E316CA8", "target": "A skoro tak leci, to i mnie pora w drogę. Mam jeszcze dostarczyć chocobo, a potem ruszam dalej. Do zobaczenia, <if(gnum4,dziewczyno,chłopcze)>." }
+    { "gameKey": "quest/039/LucKhz103_03959#TEXT_LUCKHZ103_03959_MARCECHAMP_000_150", "hash": "1384E1751E316CA8", "target": "A skoro już mowa o upływie czasu, mnie też pora w drogę. Mam jeszcze dostarczyć chocobo, a potem ruszam dalej. Do zobaczenia, <if(gnum4,dziewczyno,chłopcze)>." }
   ]
 }

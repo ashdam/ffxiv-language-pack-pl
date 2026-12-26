@@ -5,7 +5,7 @@
     { "gameKey": "guild_order/GuildOrderOfficer#TEXT_GUILDORDEROFFICER_MENU_00", "hash": "0CDA8E91FEE4C12F", "target": "Wycofaj się z operacji." },
     { "gameKey": "guild_order/GuildOrderOfficer#TEXT_GUILDORDEROFFICER_MENU_01", "hash": "279C841744E6F822", "target": "Wycofaj drużynę z operacji." },
     { "gameKey": "guild_order/GuildOrderOfficer#TEXT_GUILDORDEROFFICER_MENU_02", "hash": "339D983CB2DA9BF4", "target": "Wróć do zadania." },
-    { "gameKey": "guild_order/GuildOrderOfficer#TEXT_GUILDORDEROFFICER_RETURN_ME_MENU_TITLE", "hash": "4DB4E674B7DFA529", "target": "Nastąpi usunięcie cię z drużyny. Kontynuować?" },
+    { "gameKey": "guild_order/GuildOrderOfficer#TEXT_GUILDORDEROFFICER_RETURN_ME_MENU_TITLE", "hash": "4DB4E674B7DFA529", "target": "Opuścisz drużynę. Kontynuować?" },
     { "gameKey": "guild_order/GuildOrderOfficer#TEXT_GUILDORDEROFFICER_RETURN_ME_MENU_YES", "hash": "8C0CE5C7F0F5801A", "target": "Tak" },
     { "gameKey": "guild_order/GuildOrderOfficer#TEXT_GUILDORDEROFFICER_RETURN_ME_MENU_NO", "hash": "CA17FD3CAA7B411C", "target": "Nie" },
     { "gameKey": "guild_order/GuildOrderOfficer#TEXT_GUILDORDEROFFICER_RETURN_PARTY_MENU_TITLE", "hash": "CBD0C20B96369806", "target": "Porzucić obecne zadanie?" },
@@ -18,10 +18,10 @@
     { "gameKey": "guild_order/GuildOrderOfficer#TEXT_GUILDORDEROFFICER_AFTER_RWD_MENU_TITLE", "hash": "73F7688897896B1E", "target": "Opuścić instancję bez drużyny?" },
     { "gameKey": "guild_order/GuildOrderOfficer#TEXT_GUILDORDEROFFICER_AFTER_RWD_MENU_YES", "hash": "A5294DE2ADE6B9E8", "target": "Tak" },
     { "gameKey": "guild_order/GuildOrderOfficer#TEXT_GUILDORDEROFFICER_AFTER_RWD_MENU_NO", "hash": "696F2A6B980A62E4", "target": "Nie" },
-    { "gameKey": "guild_order/GuildOrderOfficer#TEXT_GUILDORDEROFFICER_AFTER_RWD_RETURN_MENU_TITLE", "hash": "FBA5C8DB431ABAF1", "target": "Nastąpi usunięcie cię z drużyny. Kontynuować?" },
+    { "gameKey": "guild_order/GuildOrderOfficer#TEXT_GUILDORDEROFFICER_AFTER_RWD_RETURN_MENU_TITLE", "hash": "FBA5C8DB431ABAF1", "target": "Opuścisz drużynę. Kontynuować?" },
     { "gameKey": "guild_order/GuildOrderOfficer#TEXT_GUILDORDEROFFICER_AFTER_RWD_RETURN_MENU_YES", "hash": "8145736891D746F3", "target": "Tak" },
     { "gameKey": "guild_order/GuildOrderOfficer#TEXT_GUILDORDEROFFICER_AFTER_RWD_RETURN_MENU_NO", "hash": "C4D94D4BE3CD216B", "target": "Nie" },
-    { "gameKey": "guild_order/GuildOrderOfficer#TEXT_GUILDORDEROFFICER_FIRST_BONUS_SYSTEM_TALK_00", "hash": "74593C64CFD084B1", "target": "Do nagrody dodano premię za pierwsze ukończenie tego guildhest klasą <if([gnum68==10],<sheet(ClassJob,gnum68,0)>,<if([gnum68==14],<sheet(ClassJob,gnum68,0)>,<if([gnum68==5],<sheet(ClassJob,gnum68,0)>,<if([gnum68==26],<sheet(ClassJob,gnum68,0)>,<if([gnum68==33],<sheet(ClassJob,gnum68,0)>,<sheet(ClassJob,gnum68,0)>)>)>)>)>)>." },
-    { "gameKey": "guild_order/GuildOrderOfficer#TEXT_GUILDORDEROFFICER_FIRST_BONUS_SYSTEM_TALK_01", "hash": "2CFB8D11B5F6DDD2", "target": "Do nagrody dodano <if(lnum1,dodatkową premię,premię)> za ukończenie operacji przez drużynę <switch(lnum2,z minimalną liczbą nokautów,bez ani jednego nokautu)>." }
+    { "gameKey": "guild_order/GuildOrderOfficer#TEXT_GUILDORDEROFFICER_FIRST_BONUS_SYSTEM_TALK_00", "hash": "74593C64CFD084B1", "target": "Do nagrody doliczono premię za pierwsze ukończenie tego zadania gildyjnego w klasie „<if([gnum68==10],<sheet(ClassJob,gnum68,0)>,<if([gnum68==14],<sheet(ClassJob,gnum68,0)>,<if([gnum68==5],<sheet(ClassJob,gnum68,0)>,<if([gnum68==26],<sheet(ClassJob,gnum68,0)>,<if([gnum68==33],<sheet(ClassJob,gnum68,0)>,<sheet(ClassJob,gnum68,0)>)>)>)>)>)>”." },
+    { "gameKey": "guild_order/GuildOrderOfficer#TEXT_GUILDORDEROFFICER_FIRST_BONUS_SYSTEM_TALK_01", "hash": "2CFB8D11B5F6DDD2", "target": "Do nagrody doliczono <if(lnum1,dodatkową premię,premię)> za ukończenie zadania gildyjnego <switch(lnum2,z niewielką liczbą nokautów,bez ani jednego nokautu)>." }
   ]
 }

@@ -22,7 +22,7 @@
     { "gameKey": "quest/040/LucKsa212_04028#TEXT_LUCKSA212_04028_ANNES_000_050", "hash": "6DC5F9191D76DBC7", "target": "Już <if(gnum4,pani wróciła,pan wrócił)>! I to bez szwanku. Czy w ruinach znalazło się coś ciekawego?" },
     { "gameKey": "quest/040/LucKsa212_04028#TEXT_LUCKSA212_04028_ANNES_000_060", "hash": "344AAFCBC2CABE5A", "target": "Niezwykłe. Po prostu niezwykłe. A to co...?" },
     { "gameKey": "quest/040/LucKsa212_04028#TEXT_LUCKSA212_04028_ANNES_000_061", "hash": "A9195603880B217F", "target": "Wśród tych przedmiotów są chyba jakieś starożytne monety. Kolekcjonerów pewnie by zachwyciły, ale nam nie przydadzą się do badań. Proszę je zatrzymać." },
-    { "gameKey": "quest/040/LucKsa212_04028#TEXT_LUCKSA212_04028_ANNES_000_062", "hash": "66ADE716C46DC98D", "target": "Mamy w każdym razie materiału aż nadto, jak na najbliższy czas. Dziękuję, Ostrze <split(<string(gstr1)>, ,2)>." },
+    { "gameKey": "quest/040/LucKsa212_04028#TEXT_LUCKSA212_04028_ANNES_000_062", "hash": "66ADE716C46DC98D", "target": "Na razie mamy materiału aż nadto. Dziękuję, Ostrze <split(<string(gstr1)>, ,2)>." },
     { "gameKey": "quest/040/LucKsa212_04028#TEXT_LUCKSA212_04028_ANNES_000_070", "hash": "E35486B3D8775DE7", "target": "Ma <if(gnum4,pani,pan)> oko do zabytków, Ostrze <split(<string(gstr1)>, ,2)>. Zaraz, a to co...?" },
     { "gameKey": "quest/040/LucKsa212_04028#TEXT_LUCKSA212_04028_ANNES_000_071", "hash": "0734B75A0F40F4BC", "target": "Znowu monety! Zgodnie z umową może <if(gnum4,pani,pan)> zrobić z nimi, co zechce. Jeszcze raz dziękuję za pomoc." }
   ]

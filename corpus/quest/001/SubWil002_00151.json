@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/001/SubWil002_00151#TEXT_SUBWIL002_00151_SEQ_00", "hash": "B9CFE62A73A5A75D", "target": "Didilata szuka pomocy w spłaceniu długu." },
     { "gameKey": "quest/001/SubWil002_00151#TEXT_SUBWIL002_00151_SEQ_01", "hash": "78B1B342FCDDCC76", "target": "Didilata chce spłacić dług, choćby miał sprzedać najdroższą pamiątkę po zmarłej matce, jej obrączkę. Zanieś krzykliwy pierścień do Ossuarium Arrzaneth i poproś Mamane o wycenę." },
-    { "gameKey": "quest/001/SubWil002_00151#TEXT_SUBWIL002_00151_SEQ_02", "hash": "E792A3E7979FF24F", "target": "Mamane z kamienną twarzą oznajmia, że obrączka to podróbka. Normalnie za wycenę trzeba by zapłacić, ale tym razem daruje ci opłatę i nawet za darmo „pozbędzie się” obrączki. Tobie nic już nie grozi, za to Didilata nadal tkwi w długach." },
+    { "gameKey": "quest/001/SubWil002_00151#TEXT_SUBWIL002_00151_SEQ_02", "hash": "E792A3E7979FF24F", "target": "Mamane z kamienną twarzą oznajmia, że obrączka to podróbka. Normalnie za wycenę trzeba by zapłacić, ale tym razem daruje ci opłatę i nawet za darmo „pozbędzie się” obrączki─tobie nie grozi już dług wobec Ossuarium, za to Didilacie nic to nie daje." },
     { "gameKey": "quest/001/SubWil002_00151#TEXT_SUBWIL002_00151_SEQ_06", "hash": "B9CC3C582AF371CB", "target": "" },
     { "gameKey": "quest/001/SubWil002_00151#TEXT_SUBWIL002_00151_TODO_00", "hash": "3E301FA0E2E25788", "target": "Zanieś krzykliwy pierścień Mamane do wyceny" },
     { "gameKey": "quest/001/SubWil002_00151#TEXT_SUBWIL002_00151_DIDILATA_000_1", "hash": "CD5DC09C685307CC", "target": "Słuchaj, nie m-m-mam teraz gilów, ale mam ten pierścień!" },
@@ -13,6 +13,6 @@
     { "gameKey": "quest/001/SubWil002_00151#TEXT_SUBWIL002_00151_MAMANE_000_5", "hash": "DC0DD0791D1CE7AA", "target": "Witam. Co sprowadza <if(gnum4,panią,pana)> do Ossuarium Arrzaneth?" },
     { "gameKey": "quest/001/SubWil002_00151#TEXT_SUBWIL002_00151_MAMANE_000_6", "hash": "379B86877931856F", "target": "Chce <if(gnum4,pani,pan)> sprzedać tę pamiątkę w imieniu niejakiego Didilaty? Dobrze. Przykro, kiedy człowiek musi się uciec do czegoś takiego..." },
     { "gameKey": "quest/001/SubWil002_00151#TEXT_SUBWIL002_00151_MAMANE_000_7", "hash": "747EFBDE6A5733E2", "target": "...a jeszcze przykrzej, kiedy obrączka okazuje się <italic(1)>podróbką<italic(0)>. I to jaką! Krzykliwą, niedbale zrobioną! Wie <if(gnum4,pani,pan)> też <italic(1)>chyba<italic(0)>, że wycena u nas kosztuje? Zwykle potrącamy opłatę z uzgodnionej ceny." },
-    { "gameKey": "quest/001/SubWil002_00151#TEXT_SUBWIL002_00151_MAMANE_000_8", "hash": "DBDA407185C53513", "target": "Tyle że ta obrączka jest nic niewarta, więc jeszcze trzeba by nam dopłacić. Ale w tych osobliwych okolicznościach ten jeden raz daruję opłatę. A o błyskotkę proszę się nie martwić. Sama się jej pozbędę." }
+    { "gameKey": "quest/001/SubWil002_00151#TEXT_SUBWIL002_00151_MAMANE_000_8", "hash": "DBDA407185C53513", "target": "Tyle że ta obrączka jest nic niewarta, więc jeszcze trzeba by nam dopłacić. Ale w tych osobliwych okolicznościach ten jeden raz daruję opłatę. A o błyskotkę proszę się nie martwić─sama się jej pozbędę." }
   ]
 }

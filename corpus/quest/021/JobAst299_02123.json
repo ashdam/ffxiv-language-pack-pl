@@ -2,7 +2,7 @@
   "conversation": "quest/021/JobAst299_02123",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/021/JobAst299_02123#TEXT_JOBAST299_02123_JANNEQUINARD_000_000", "hash": "2E316D61778D4A8A", "target": "Witam w Athenaeum Astrologicum. Czy los <if(gnum4,panią,pana)> tu przywiódł? A może to ciekawość, co sam los <if(gnum4,pani,panu)> szykuje?" },
+    { "gameKey": "quest/021/JobAst299_02123#TEXT_JOBAST299_02123_JANNEQUINARD_000_000", "hash": "2E316D61778D4A8A", "target": "Witam w Athenaeum Astrologicum. Czy los <if(gnum4,panią,pana)> tu przywiódł? A może pragnienie, by zgłębić tajemnice samego losu?" },
     { "gameKey": "quest/021/JobAst299_02123#TEXT_JOBAST299_02123_Q1_000_000", "hash": "0FE2C2D5DDDE38B9", "target": "Chcesz dowiedzieć się więcej o losie?" },
     { "gameKey": "quest/021/JobAst299_02123#TEXT_JOBAST299_02123_A1_000_001", "hash": "7F1206FC323C0958", "target": "Tak" },
     { "gameKey": "quest/021/JobAst299_02123#TEXT_JOBAST299_02123_A1_000_002", "hash": "E9853E2B0B83A44B", "target": "Nie" },

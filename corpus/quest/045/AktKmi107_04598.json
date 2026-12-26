@@ -41,7 +41,7 @@
     { "gameKey": "quest/045/AktKmi107_04598#TEXT_AKTKMI107_04598_ESTINIEN_000_205", "hash": "559C1144806B55E7", "target": "Nahbdeen na pewno ma wszystko pod kontrolą, ale i tak się martwię. Nie każmy im dłużej czekać." },
     { "gameKey": "quest/045/AktKmi107_04598#TEXT_AKTKMI107_04598_VOIDSENT04598_000_210", "hash": "27CF1C87501B26EE", "target": "Kiedy Barbariccia przemieszczała swoją domenę, czasem ktoś zostawał w tyle. Tu się o to nie martwię." },
     { "gameKey": "quest/045/AktKmi107_04598#TEXT_AKTKMI107_04598_VARSHAHN_000_220", "hash": "A87A1434F0C8793F", "target": "Jeśli teraz opuścimy Trzynasty, wrócimy dopiero wtedy, gdy będziemy gotowi wznowić poszukiwania. Możemy ruszać?" },
-    { "gameKey": "quest/045/AktKmi107_04598#TEXT_AKTKMI107_04598_SYSTEM_000_221", "hash": "7289267B0AC53616", "target": "Po wyjściu nie będzie można od razu wrócić na Trzynasty. Na pewno chcesz wyruszyć?" },
+    { "gameKey": "quest/045/AktKmi107_04598#TEXT_AKTKMI107_04598_SYSTEM_000_221", "hash": "7289267B0AC53616", "target": "Po wyjściu nie będzie już można swobodnie wrócić na Trzynasty. Czy na pewno chcesz odejść?" },
     { "gameKey": "quest/045/AktKmi107_04598#TEXT_AKTKMI107_04598_VARSHAHN_000_222", "hash": "547FA161A5EAD6A3", "target": "Wracajmy więc do Zamku Troia, a stamtąd do domu..." },
     { "gameKey": "quest/045/AktKmi107_04598#TEXT_AKTKMI107_04598_MEGHADUTAEMPLOYEE_000_400", "hash": "65E8EF866660E3E5", "target": "<if(gnum4,Pani,Panie)> <split(<string(gstr1)>, ,2)>, czekaliśmy na <if(gnum4,panią,pana)>. Proszę za mną. Pokażę <if(gnum4,pani,panu)> komnaty gościnne." },
     { "gameKey": "quest/045/AktKmi107_04598#TEXT_AKTKMI107_04598_SYSTEM_000_401", "hash": "D3D1A9E3E43FA8EE", "target": "Udać się do Komnat Gościnnych Meghaduta?" }

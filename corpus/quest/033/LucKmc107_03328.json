@@ -10,8 +10,8 @@
     { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_SEQ_05", "hash": "9FFE003E466635FF", "target": "Niebawem do Mroczni wchodzą żałobnicy. Y'shtola i Urianger przerywają pracę, by pożegnać zmarłą, i dołączają do ciebie pod ścianą. W komnacie zapada cisza. Runar staje przy Misie Widzenia i odprawia wzruszający obrzęd ku pamięci Toddii. Gdy zebrani się rozchodzą, Y'shtola prosi cię do siebie na rozmowę o tablicy." },
     { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_SEQ_06", "hash": "31D334E66D017D18", "target": "Y'shtola odczytała tablicę i jest gotowa opowiedzieć, czego się dowiedziała. Niewiele już brakuje, by odnaleźć Strażnika Światła." },
     { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_TODO_00", "hash": "17F85B79A61AF554", "target": "Porozmawiaj z Minfilią" },
-    { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_TODO_01", "hash": "D1B14B45CAA7808E", "target": "Porozmawiaj ze spokojną starszą kobietą" },
-    { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_TODO_02", "hash": "D7CE7D2E30F66ACC", "target": "Postaw świecę w wyznaczonym miejscu" },
+    { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_TODO_01", "hash": "D1B14B45CAA7808E", "target": "Porozmawiaj ze spokojną staruszką" },
+    { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_TODO_02", "hash": "D7CE7D2E30F66ACC", "target": "Postaw świecę o niebieskim płomieniu w wyznaczonym miejscu" },
     { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_TODO_03", "hash": "168FF4E55E83C010", "target": "Poczekaj w wyznaczonym miejscu" },
     { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_TODO_04", "hash": "90BC9969978F60E5", "target": "Porozmawiaj z Y'shtolą" },
     { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_RYNE_000_000", "hash": "981B6F782BD70D4E", "target": "Thancredzie, mogę to wyjaśnić." },
@@ -21,8 +21,8 @@
     { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_RUNAR_000_012", "hash": "F4B8AEF31F1E196B", "target": "Mam jeszcze dużo do przygotowania. Powiedz, proszę, pozostałym, że pogrzeb odbędzie się w Mroczni." },
     { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_RUNAR_000_013", "hash": "D34B6FE9D706F9F9", "target": "Na miejscu powinna czekać opiekunka. Powie ci, co robić." },
     { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_RYNE_000_020", "hash": "59D7E444672047D9", "target": "Kiedy cię nie było, <split(<string(gstr1)>, ,1)> i ja <if(gnum4,dowiedziałyśmy się,dowiedzieliśmy się)> mnóstwa rzeczy o Błogosławionych Nocy." },
-    { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_RYNE_000_021", "hash": "5E4329FEDD34C65D", "target": "I do tego udało nam się odzyskać z lasu ich pamiątkę. Wiem, że nie wolno mi było wychodzić, ale naprawdę potrzebowali pomocy! Byli tam pożeracze grzechów i..." },
-    { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_THANCRED_000_022", "hash": "0F2FBF33C4021491", "target": "Skoro <if(gnum4,była z tobą,był z tobą)>, to nie mam nic przeciwko. Ale uważaj na siebie następnym razem. Mogło ci się stać coś znacznie gorszego." },
+    { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_RYNE_000_021", "hash": "5E4329FEDD34C65D", "target": "Pomogliśmy im też odzyskać cenną pamiątkę zgubioną w lesie. Wiem, że nie wolno mi było wychodzić, ale naprawdę potrzebowali pomocy! Byli tam pożeracze grzechów i─" },
+    { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_THANCRED_000_022", "hash": "0F2FBF33C4021491", "target": "Skoro <if(gnum4,towarzyszyła ci,towarzyszył ci)>, to nie mam nic przeciwko. Ale uważaj na siebie następnym razem. Mogło ci się stać coś znacznie gorszego." },
     { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_RYNE_000_023", "hash": "52FDA1AB95FD744F", "target": "S-skąd wiedziałeś...?" },
     { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_THANCRED_000_024", "hash": "9F18D2BE0786ECEF", "target": "Powiedzmy, że ptaszki mi wyćwierkały. A teraz ćwierkają, że <split(<string(gstr1)>, ,1)> ma do nas sprawę." },
     { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_RYNE_000_025", "hash": "52B7AF6FAB93E750", "target": "Coś się stało?" },
@@ -38,6 +38,6 @@
     { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_RYNE_000_065", "hash": "B9B53902CEC64926", "target": "Jak myślisz, co wyczytała z tablicy?" },
     { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_URIANGER_000_070", "hash": "8A5B8D6A5E701042", "target": "Nie wątpię, że to, co odczytaliśmy z tablicy, wyda ci się nader interesujące." },
     { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_RUNAR_000_075", "hash": "C29E04763CE8DC14", "target": "Nie powinienem był wciągać was w nasze kłopoty. Ale bez was nie moglibyśmy pożegnać Toddii tak, jak trzeba. Błogosławieni Nocy są waszymi dłużnikami." },
-    { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_YSHTOLA_000_080", "hash": "E204174CF1819303", "target": "Dobrze, że jesteś. Dzięki <italic(1)>podarunkowi<italic(0)> od Egzarchy wiemy już, co dalej." }
+    { "gameKey": "quest/033/LucKmc107_03328#TEXT_LUCKMC107_03328_YSHTOLA_000_080", "hash": "E204174CF1819303", "target": "Dobrze, że już jesteście. Dzięki <italic(1)>podarunkowi<italic(0)> od Egzarchy wiemy, co dalej." }
   ]
 }

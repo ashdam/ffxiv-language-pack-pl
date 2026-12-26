@@ -2,14 +2,14 @@
   "conversation": "quest/009/GaiUsc502_00990",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/009/GaiUsc502_00990#TEXT_GAIUSC502_00990_SEQ_00", "hash": "83C5CE1DAF25C8A5", "target": "Kakamehi twierdzi, że u Synów Świętego Coinacha znajdziesz robotę i zarobisz parę groszy." },
+    { "gameKey": "quest/009/GaiUsc502_00990#TEXT_GAIUSC502_00990_SEQ_00", "hash": "83C5CE1DAF25C8A5", "target": "Kakamehi twierdzi, że u Synów Świętego Coinacha znajdziesz robotę i zarobisz trochę gili." },
     { "gameKey": "quest/009/GaiUsc502_00990#TEXT_GAIUSC502_00990_SEQ_01", "hash": "7053CE3527F4F4D3", "target": "Synowie Świętego Coinacha badają tajemnice starożytnego Imperium Allagańskiego. Rozbili obóz na południowy wschód od Myta Upiora. Kakamehi, twój kolega po fachu, ręczy za ciebie. Udaj się na wykopaliska i porozmawiaj z Nazylem Duzylem." },
     { "gameKey": "quest/009/GaiUsc502_00990#TEXT_GAIUSC502_00990_SEQ_02", "hash": "79417F3ADB97572C", "target": "Nazyl Duzyl wita cię z otwartymi ramionami. I chyba z otwartą sakiewką. Pracy mu nie brakuje, a tobie doświadczenie podpowiada, że wkrótce przyda się osełka..." },
     { "gameKey": "quest/009/GaiUsc502_00990#TEXT_GAIUSC502_00990_TODO_00", "hash": "1447FB99F70C76E4", "target": "Porozmawiaj z Nazylem Duzylem" },
     { "gameKey": "quest/009/GaiUsc502_00990#TEXT_GAIUSC502_00990_KAKAMEHI_000_000", "hash": "45A086A83C338DA6", "target": "<split(<string(gstr1)>, ,1)>, zgadza się? Słyszę, że wszędzie cię pełno! Też szukam przygód. Jestem Kakamehi.<br>...No co? Nie każdy może mieć tak ciekawe imię jak ty. Mam za to cynk o niezłym zarobku, jeśli cię to interesuje." },
-    { "gameKey": "quest/009/GaiUsc502_00990#TEXT_GAIUSC502_00990_KAKAMEHI_000_001", "hash": "5ABBA46E25DD36D5", "target": "Na wschód stąd rozbiła obóz ekipa, która nazywa się Synowie Świętego Coinacha. Uczone głowy, wiesz. Badają to... jak mu tam... Imperium Allagańskie. Podobno strasznie stara cywilizacja!" },
+    { "gameKey": "quest/009/GaiUsc502_00990#TEXT_GAIUSC502_00990_KAKAMEHI_000_001", "hash": "5ABBA46E25DD36D5", "target": "Na wschód stąd rozbiła obóz ekipa, która nazywa się Synowie Świętego Coinacha. Uczone głowy, wiesz. Badają─jak mu tam─Imperium Allagańskie. Podobno strasznie stara cywilizacja!" },
     { "gameKey": "quest/009/GaiUsc502_00990#TEXT_GAIUSC502_00990_KAKAMEHI_000_002", "hash": "C695D69F29839183", "target": "Pogadaj tam z niejakim Nazylem Duzylem. Na pewno znajdzie dla ciebie robotę. Porządni ludzie. Powiedz, że ja cię przysyłam." },
-    { "gameKey": "quest/009/GaiUsc502_00990#TEXT_GAIUSC502_00990_NAZYLDUZYL_000_020", "hash": "2030DC367B1DBD48", "target": "Witam serdecznie! Skoro przysyła <if(gnum4,panią,pana)> Kakamehi, to z pewnością nam się <if(gnum4,pani,pan)> przyda. Jest <if(gnum4,pani,pan)> <italic(1)>zainteresowan<if(gnum4,a,y)><italic(0)> pracą, jak rozumiem?" },
+    { "gameKey": "quest/009/GaiUsc502_00990#TEXT_GAIUSC502_00990_NAZYLDUZYL_000_020", "hash": "2030DC367B1DBD48", "target": "Witam serdecznie! Skoro przysyła <if(gnum4,panią,pana)> Kakamehi, to z pewnością nam się <if(gnum4,pani,pan)> przyda. Jest <if(gnum4,pani,pan)> <italic(1)><if(gnum4,zainteresowana,zainteresowany)><italic(0)> pracą, jak rozumiem?" },
     { "gameKey": "quest/009/GaiUsc502_00990#TEXT_GAIUSC502_00990_NAZYLDUZYL_000_021", "hash": "0409DCA1FF327B37", "target": "My, Synowie Świętego Coinacha, mamy ostatnio sporo kłopotów, więc pomoc bardzo nam się przyda. I <italic(1)><if(gnum4,pani,pan)><italic(0)> na tym skorzysta, jak sądzę." }
   ]
 }

@@ -2,11 +2,11 @@
   "conversation": "quest/001/ClsLnc998_00132",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_SEQ_00", "hash": "684434FB6F87511D", "target": "Jillian chce się upewnić, że nadal zamierzasz wstąpić do Gildii Kopijników." },
-    { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_SEQ_01", "hash": "4EE1469F298FF6AC", "target": "Jillian kieruje cię do Ywaina, mistrza Gildii Kopijników. Odszukaj go w sali na tyłach budynku." },
-    { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_SEQ_02", "hash": "096CBB41DE1ECBAC", "target": "Ywain przyjmuje cię do Gildii Kopijników i wręcza ci wysłużoną włócznię. Załóż tę broń i porozmawiaj z nim ponownie." },
-    { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_TODO_00", "hash": "EFB87F9DA36A112E", "target": "Porozmawiaj z Ywainem, mistrzem Gildii Kopijników" },
-    { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_JILLIAN_000_1", "hash": "6074E1C7B1118263", "target": "Czy decyzja o wstąpieniu do Gildii Kopijników już zapadła?" },
+    { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_SEQ_00", "hash": "684434FB6F87511D", "target": "Jillian chce się upewnić, że nadal zamierzasz wstąpić do Gildii Włóczników." },
+    { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_SEQ_01", "hash": "4EE1469F298FF6AC", "target": "Jillian kieruje cię do Ywaina, mistrza Gildii Włóczników. Odszukaj go w sali na tyłach budynku." },
+    { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_SEQ_02", "hash": "096CBB41DE1ECBAC", "target": "Ywain przyjmuje cię do Gildii Włóczników i wręcza ci wysłużoną włócznię. Załóż tę broń i porozmawiaj z nim ponownie." },
+    { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_TODO_00", "hash": "EFB87F9DA36A112E", "target": "Porozmawiaj z Ywainem, mistrzem Gildii Włóczników" },
+    { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_JILLIAN_000_1", "hash": "6074E1C7B1118263", "target": "Czy decyzja o wstąpieniu do Gildii Włóczników już zapadła?" },
     { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_JILLIAN_000_2", "hash": "9169C66EBC1C1D09", "target": "Do naszej gildii nie wstępuje się pochopnie. Cieszy mnie, że chce się <if(gnum4,pani,pan)> dobrze zastanowić." },
     { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_JILLIAN_000_3", "hash": "C61BCFB12AFD4C61", "target": "Jeśli kiedyś <if(gnum4,zechce pani,zechce pan)> poznać sztukę kopijników, nasze drzwi zawsze stoją otworem. Do tego czasu życzę powodzenia." },
     { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_JILLIAN_000_5", "hash": "335C4BE59A546A59", "target": "Znakomicie! Uprzedzę mistrza Ywaina o <if(gnum4,pani,pana)> przybyciu." },
@@ -35,7 +35,7 @@
     { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_YWAIN_000_33", "hash": "D7A4853F6B958EBC", "target": "Na powitanie dam ci włócznię na własność. Załóż ją i znów ze mną porozmawiaj." },
     { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_YWAIN_000_34", "hash": "801A4AA1162AD0FF", "target": "Dam ci pierwsze zadanie. Będzie to zarazem próba." },
     { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_SYSTEM_000_40", "hash": "06E57C9020652E09", "target": "Odblokowano nową klasę! Możesz się na nią przełączyć w dowolnej chwili, zakładając broń otrzymaną w tym zadaniu." },
-    { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_SYSTEM_000_41", "hash": "AB8AFFA8959F10F9", "target": "Gdy zmienisz klasę, zapisz obecny ekwipunek jako <colortype(500)><edgecolortype(501)>zestaw wyposażenia<edgecolortype(0)><colortype(0)>. Dzięki zestawom można zmieniać klasę od razu, bez ręcznego zakładania broni i pozostałego ekwipunku." },
-    { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_SYSTEM_000_42", "hash": "9061D22AE2C2958E", "target": "Przycisk „Zestawy wyposażenia” znajdziesz u góry okna <colortype(500)><edgecolortype(501)>Postać<edgecolortype(0)><colortype(0)>." }
+    { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_SYSTEM_000_41", "hash": "AB8AFFA8959F10F9", "target": "<colortype(500)><edgecolortype(501)>Zestawy wyposażenia<edgecolortype(0)><colortype(0)> pozwalają zapisać aktualny ekwipunek. Dzięki nim możesz szybko przełączać klasy bez ręcznej zmiany broni i reszty wyposażenia." },
+    { "gameKey": "quest/001/ClsLnc998_00132#TEXT_CLSLNC998_00132_SYSTEM_000_42", "hash": "9061D22AE2C2958E", "target": "Przycisk listy zestawów wyposażenia znajdziesz u góry okna <colortype(500)><edgecolortype(501)>Postać<edgecolortype(0)><colortype(0)>." }
   ]
 }

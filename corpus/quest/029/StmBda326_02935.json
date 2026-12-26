@@ -12,7 +12,7 @@
     { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_YUGIRI_000_020", "hash": "24D2EC9DAE8D8426", "target": "...Gosetsu poprosił <if(gnum4,panią,pana)>, żeby mnie powstrzymać?" },
     { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_YUGIRI_000_021", "hash": "E6F4FCE09EADDB94", "target": "A więc to <if(gnum4,pani,pana)> własna decyzja? Zdziwiłabym się, gdyby <if(gnum4,popierała pani,popierał pan)> mój plan. Nikt poza mną się za nim nie opowiedział." },
     { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_YUGIRI_000_022", "hash": "B4292203CBDA0FE1", "target": "Ten plan nie jest jednak tak szalony, jak sądzą. Jeden z naszych ludzi w zamku właśnie dał mi znać, dokąd wybiera się następca tronu." },
-    { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_YUGIRI_000_023", "hash": "9A186C0E85BA734B", "target": "Zenos najwyraźniej chce jak najkrócej zabawić w Domie. Jeszcze dziś wieczorem obejrzy Księżycowe Bramy Dairyu." },
+    { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_YUGIRI_000_023", "hash": "9A186C0E85BA734B", "target": "Zenos najwyraźniej chce jak najkrócej zabawić w Domie. Jeszcze dziś wieczorem przeprowadzi inspekcję Księżycowych Bram Dairyu." },
     { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_YUGIRI_000_024", "hash": "A9332E8FC5EB611B", "target": "Jego pośpiech jest nam na rękę. Przybył bez zapowiedzi, a Yotsuyu nie zdążyła niczego przygotować. Cały zamek stanął na głowie." },
     { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_YUGIRI_000_025", "hash": "3B39A77A1F174742", "target": "Żeby zyskać na czasie, zrezygnował z pełnej eskorty. Pojedzie z garstką żołnierzy. Kami nie mogły nam zesłać lepszej okazji. <italic(1)>Zabiję<italic(0)> go, <split(<string(gstr1)>, ,1)>. Naprawdę go zabiję." },
     { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_Q1_000_026", "hash": "809A452BD5966FD0", "target": "Co powiesz?" },
@@ -29,7 +29,7 @@
     { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_YUGIRI_000_037", "hash": "D702D9BF4846939C", "target": "Mamy sporo do omówienia, ale zrobimy to po drodze." },
     { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_YUGIRI_000_038", "hash": "B9B8438C2A103CAA", "target": "Stąd do Dworu Yuzuka kawał drogi. Trzeba się spieszyć!" },
     { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_ISSE_000_039", "hash": "5CFE704E71ABE8FA", "target": "...Tylko spokojnie. Nikt mnie tu nie widział. Nikt nie wie, co słyszałem." },
-    { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_ISSE_000_040", "hash": "E7A9E2BEC708A25E", "target": "Nikt nie wie, że podsłuchałem <if(gnum4,dwie buntowniczki,dwoje buntowników)>. To <if(gnum4,one,oni)> chcą... zabić następcę tronu..." },
+    { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_ISSE_000_040", "hash": "E7A9E2BEC708A25E", "target": "Nikt nie wie, że <if(gnum4,podsłuchałem dwie buntowniczki,podsłuchałem dwoje buntowników)>. Chcą... zabić następcę tronu..." },
     { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_ISSE_000_041", "hash": "74195A7B3FF020D7", "target": "Agh! Głupi, głupi, głupi! Przecież wiesz, jak to się skończy! <if(gnum4,Same będą sobie winne,Sami będą sobie winni)>! Musisz <if(gnum4,je,ich)> ostrzec. Musisz..." },
     { "gameKey": "quest/029/StmBda326_02935#TEXT_STMBDA326_02935_YUGIRI_000_050", "hash": "F4636119B7597267", "target": "Tu możemy stanąć. Omówmy plan ataku..." }
   ]

@@ -2,7 +2,7 @@
   "conversation": "quest/036/LucKyr001_03602",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/036/LucKyr001_03602#TEXT_LUCKYR001_03602_EIRIKUR_000_001", "hash": "2C9AB99934CBF63B", "target": "<if(gnum4,Rzemieślniczka,Rzemieślnik)>, co? Tak mi się zdawało. Chcesz wykorzystać swój fach, żeby wypełnić jedno czy dwa zlecenia levequest?" },
+    { "gameKey": "quest/036/LucKyr001_03602#TEXT_LUCKYR001_03602_EIRIKUR_000_001", "hash": "2C9AB99934CBF63B", "target": "<if(gnum4,Rzemieślniczka,Rzemieślnik)>, co? Tak mi się zdawało. Chcesz zrobić użytek z własnego fachu i wykonać jedno czy dwa zlecenia levequest?" },
     { "gameKey": "quest/036/LucKyr001_03602#TEXT_LUCKYR001_03602_EIRIKUR_000_002", "hash": "2A66DC795BBF0D17", "target": "Spokojnie, wszystko uczciwie. Sam Kryształowy Egzarcha nad tym czuwa. Dzień w dzień rozdzielamy całą górę zleceń. Zapisz się, a możesz je przeglądać, ile dusza zapragnie." },
     { "gameKey": "quest/036/LucKyr001_03602#TEXT_LUCKYR001_03602_EIRIKUR_000_003", "hash": "02D621AE8887E857", "target": "I płacimy, żeby nie było, że to jakaś działalność charytatywna. To wpisać cię do księgi?" },
     { "gameKey": "quest/036/LucKyr001_03602#TEXT_LUCKYR001_03602_EIRIKUR_000_004", "hash": "5CF3BAED0A545A02", "target": "No to dobrze! <string(gstr1)>, tak? Jeszcze tylko wypełnię resztę papierów i można zaczynać!" },

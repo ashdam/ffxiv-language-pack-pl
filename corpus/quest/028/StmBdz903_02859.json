@@ -2,12 +2,12 @@
   "conversation": "quest/028/StmBdz903_02859",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/028/StmBdz903_02859#TEXT_STMBDZ903_02859_SEQ_00", "hash": "68E93AE64D994D6D", "target": "Rawkin potrzebuje kogoś, kto jest dobry w nogach." },
+    { "gameKey": "quest/028/StmBdz903_02859#TEXT_STMBDZ903_02859_SEQ_00", "hash": "68E93AE64D994D6D", "target": "Rawkin potrzebuje pomocy kogoś, kto ma mocne nogi i dobrze sobie radzi w drodze." },
     { "gameKey": "quest/028/StmBdz903_02859#TEXT_STMBDZ903_02859_TODO_00", "hash": "BBBC715A0C907D16", "target": "Podnieś gliniany wazon" },
     { "gameKey": "quest/028/StmBdz903_02859#TEXT_STMBDZ903_02859_TODO_01", "hash": "94A58206F226F6A4", "target": "Zanieś gliniany wazon kupcowi z klanu Midlander w Ala Ghiri" },
     { "gameKey": "quest/028/StmBdz903_02859#TEXT_STMBDZ903_02859_TODO_02", "hash": "7BCC08636025ABDC", "target": "Wróć do Rawkina" },
     { "gameKey": "quest/028/StmBdz903_02859#TEXT_STMBDZ903_02859_RAWKIN_000_000", "hash": "5346803F916DC7FB", "target": "Widać po tobie, że dużo podróżujesz. I że nie boisz się długiej drogi. Może pomożesz mi w jednej sprawie?" },
-    { "gameKey": "quest/028/StmBdz903_02859#TEXT_STMBDZ903_02859_RAWKIN_000_001", "hash": "54E3D8DF7149F52E", "target": "Mam dostarczyć zapasy do Ala Ghiri. Tyle zeszło z przygotowaniami, że normalną drogą już nie zdążę na umówioną godzinę." },
+    { "gameKey": "quest/028/StmBdz903_02859#TEXT_STMBDZ903_02859_RAWKIN_000_001", "hash": "54E3D8DF7149F52E", "target": "Miałem dostarczyć zapasy do Ala Ghiri. Ale tyle zeszło mi z przygotowaniami, że zwykłą drogą już nie zdążę na umówioną godzinę." },
     { "gameKey": "quest/028/StmBdz903_02859#TEXT_STMBDZ903_02859_RAWKIN_000_002", "hash": "EF6A93E19CBE675A", "target": "Zdążyłbym jeszcze tylko na skróty, przez Pochwę." },
     { "gameKey": "quest/028/StmBdz903_02859#TEXT_STMBDZ903_02859_RAWKIN_000_003", "hash": "115AF38CE779D48F", "target": "O ile nie połamałbym sobie nóg przy schodzeniu z urwiska. A ty pewnie nawet byś się przy tym nie <if(gnum4,spociła,spocił)>." },
     { "gameKey": "quest/028/StmBdz903_02859#TEXT_STMBDZ903_02859_RAWKIN_000_004", "hash": "C497BF0666F9FD09", "target": "Jeśli chcesz pomóc, podnieś ten wazon i zanieś go do Ala Ghiri." },
@@ -18,7 +18,7 @@
     { "gameKey": "quest/028/StmBdz903_02859#TEXT_STMBDZ903_02859_MERCHANT02859_000_013", "hash": "86D460EED192B30C", "target": "Daję słowo. Jak tylko ładunek dotrze, odeślę pieniądze." },
     { "gameKey": "quest/028/StmBdz903_02859#TEXT_STMBDZ903_02859_RAWKIN_000_020", "hash": "A7BA213F83D096AD", "target": "Udało się na czas? Dzięki bogom." },
     { "gameKey": "quest/028/StmBdz903_02859#TEXT_STMBDZ903_02859_RAWKIN_000_021", "hash": "A808E6D49B6EC95D", "target": "Kiedyś dałbym radę wejść na tę górę i zejść z niej na jednej nodze. Jako żołnierz musiałem trzymać formę. Tylko że na wojnie różnie bywa. Tyle razy oberwałem, że to cud, że w ogóle wróciłem." },
-    { "gameKey": "quest/028/StmBdz903_02859#TEXT_STMBDZ903_02859_RAWKIN_000_022", "hash": "66A9E3D82FF9B60E", "target": "A kiedy tak sobie wspominałem służbę, pomyślałem, że dzisiejszym żołnierzom przyda się każde lekarstwo, jakie zdołają dostać." },
+    { "gameKey": "quest/028/StmBdz903_02859#TEXT_STMBDZ903_02859_RAWKIN_000_022", "hash": "66A9E3D82FF9B60E", "target": "Kiedy znów pomyślałem o czasach służby, przypomniało mi się, jak bardzo żołnierzom przydają się wszelkie lekarstwa, jakie tylko mogą dostać." },
     { "gameKey": "quest/028/StmBdz903_02859#TEXT_STMBDZ903_02859_RAWKIN_000_023", "hash": "59F1A2920EAB51F8", "target": "Niewiele tu mamy. Ale jak się wszyscy dołożą, zwykle sprzedamy dość, żeby jakoś wyżyć." },
     { "gameKey": "quest/028/StmBdz903_02859#TEXT_STMBDZ903_02859_RAWKIN_000_024", "hash": "C396365EC821B665", "target": "Starcza na ciepłe ubranie i coś do jedzenia. Ot, proste życie. Ale nie zamieniłbym go na żadne inne." }
   ]

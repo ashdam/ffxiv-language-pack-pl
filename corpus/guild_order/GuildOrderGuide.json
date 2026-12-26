@@ -13,9 +13,9 @@
     { "gameKey": "guild_order/GuildOrderGuide#TEXT_GUILDORDERGUIDE_START_MENU_NO", "hash": "BE6AF37340994896", "target": "Nie" },
     { "gameKey": "guild_order/GuildOrderGuide#TEXT_GUILDORDERGUIDE_INFO_TALK_00", "hash": "8B61FC6657494273", "target": "Zadania gildyjne to niewielkie operacje drużynowe nadzorowane przez Gildię Poszukiwaczy Przygód." },
     { "gameKey": "guild_order/GuildOrderGuide#TEXT_GUILDORDERGUIDE_INFO_TALK_01", "hash": "B05AFFBA88415412", "target": "Walki odbywają się w instancjach i mają różne limity czasu." },
-    { "gameKey": "guild_order/GuildOrderGuide#TEXT_GUILDORDERGUIDE_INFO_TALK_02", "hash": "1185AFE72F573802", "target": "Nagrody za ukończenie operacji zależą od wyników drużyny. Premię przyznaje się za pierwsze ukończenie danego guildhest każdą klasą." },
+    { "gameKey": "guild_order/GuildOrderGuide#TEXT_GUILDORDERGUIDE_INFO_TALK_02", "hash": "1185AFE72F573802", "target": "Nagroda za wykonanie zadania zależy od wyników drużyny. Za pierwsze ukończenie danego zadania gildyjnego każdą klasą otrzymasz premię." },
     { "gameKey": "guild_order/GuildOrderGuide#TEXT_GUILDORDERGUIDE_INFO_TALK_03", "hash": "EE149A8CFE8AEF5F", "target": "Premia przysługuje także za ukończenie operacji z minimalną liczbą nokautów." },
-    { "gameKey": "guild_order/GuildOrderGuide#TEXT_GUILDORDERGUIDE_INFO_TALK_04", "hash": "9F8C4D6BDD56D9E8", "target": "Nowe operacje stają się dostępne wraz ze wzrostem poziomu lub kończeniem istniejących guildhest. Niektóre można odblokować tylko rozmową z określonymi nadzorcami bojowymi." },
+    { "gameKey": "guild_order/GuildOrderGuide#TEXT_GUILDORDERGUIDE_INFO_TALK_04", "hash": "9F8C4D6BDD56D9E8", "target": "Kolejne zadania gildyjne odblokowują się wraz ze wzrostem poziomu lub po wykonaniu poprzednich. Aby odblokować niektóre z nich, trzeba porozmawiać z odpowiednim nadzorcą bojowym." },
     { "gameKey": "guild_order/GuildOrderGuide#TEXT_GUILDORDERGUIDE_ERROR_TALK", "hash": "21ECD85496B5887A", "target": "Nie udało się rozpocząć „<sheet(InstanceContent,lnum2,3)>”." }
   ]
 }

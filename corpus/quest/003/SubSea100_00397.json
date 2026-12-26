@@ -3,17 +3,17 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_SEQ_00", "hash": "535B9834381D0F28", "target": "Baderon, gospodarz tawerny Drowning Wench, ma dla ciebie pomysł na kolejną wyprawę." },
-    { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_SEQ_01", "hash": "FCBA9DC87150311C", "target": "Cały ładunek przewożony przez Uskok trafia do Podniebnej Windy. Robotnicy mają tyle pracy przy przewozie, że na nic innego nie starcza im czasu. Porozmawiaj z Wyrkrhitem, który nadzoruje windę." },
+    { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_SEQ_01", "hash": "FCBA9DC87150311C", "target": "Wszystkie towary przewożone przez Uskok trafiają do Podniebnej Windy. Robotnicy mają tyle pracy przy przewozie, że na nic innego nie starcza im czasu. Porozmawiaj z Wyrkrhitem, który nadzoruje windę." },
     { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_SEQ_02", "hash": "50F106A73E2471F2", "target": "Podniebną Windą bez przerwy jadą towary potrzebne do odbudowy. Pomóż robotnikom, żeby ładunki nie zalegały przy windzie." },
     { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_TODO_00", "hash": "572902E61C44D7C6", "target": "Porozmawiaj z Wyrkrhitem przy Podniebnej Windzie" },
     { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_BADERON_000_1", "hash": "E821333B6071D7B2", "target": "Jak leci, <split(<string(gstr1)>, ,1)>? Już po odpoczynku? Masz ochotę ruszyć gdzieś dalej?" },
     { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_BADERON_000_2", "hash": "32F1C2AF8B7E6D6A", "target": "To wiem nawet dokąd. Znasz Podniebną Windę w Middle La Noscea?" },
     { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_BADERON_000_3", "hash": "515F4314132105BF", "target": "Jeśli <if(gnum4,zaglądałaś,zaglądałeś)> do Kanionu Urzetowego Szeptu, pewnie masz już jeden kurs za sobą. To takie wielkie cholerne rusztowanie przy Uskoku." },
     { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_BADERON_000_4", "hash": "4684D548A6D1CD0D", "target": "Pewnie wiesz, że wciągają tam towar po ścianie urwiska. Ciężka harówka. Przydałby im się ktoś obrotny do spraw, na które robotnikom nie starcza czasu." },
-    { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_BADERON_000_5", "hash": "2402018A88907DDA", "target": "Wszystkim kieruje tam Wyrkrhit. Pogadaj z nim, a na pewno znajdzie ci robotę. Może i dwie." },
+    { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_BADERON_000_5", "hash": "2402018A88907DDA", "target": "Znajdź tego, który tam wszystkim kieruje─takiego Wyrkrhita─a na pewno znajdzie ci jakieś zadanie. Może i dwa." },
     { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_WYRKRHIT_000_11", "hash": "201D1E4CA56A843C", "target": "Baderon cię przysłał? No to witaj przy Podniebnej Windzie!" },
     { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_WYRKRHIT_000_12", "hash": "D24389648FA82B0C", "target": "Spójrz na to cholerne urwisko. Ten wielki smok raz plunął piekielnym ogniem i rozłupał ziemię na dwoje." },
     { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_WYRKRHIT_000_13", "hash": "0B4A203D07AE71E7", "target": "Towar i tak trzeba jakoś przewozić. Stąd całe to ustrojstwo z desek i bloczków." },
-    { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_WYRKRHIT_000_14", "hash": "9DBB4517D020CBEE", "target": "Tyle że to załatwia jedną sprawę. Gdyby bogowie mieli serce, a nie mają, podesłaliby mi jeszcze z tuzin ludzi do całej reszty..." }
+    { "gameKey": "quest/003/SubSea100_00397#TEXT_SUBSEA100_00397_WYRKRHIT_000_14", "hash": "9DBB4517D020CBEE", "target": "Tyle że to załatwia jedną sprawę. Gdyby bogowie mieli serce─a nie mają─ podesłaliby mi jeszcze z tuzin ludzi do całej reszty..." }
   ]
 }

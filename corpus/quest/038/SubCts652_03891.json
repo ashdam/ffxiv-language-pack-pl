@@ -2,8 +2,8 @@
   "conversation": "quest/038/SubCts652_03891",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/038/SubCts652_03891#TEXT_SUBCTS652_03891_SEQ_00", "hash": "CE29449279CA886E", "target": "Hautdilong aż się niecierpliwi, żeby ci coś powiedzieć." },
-    { "gameKey": "quest/038/SubCts652_03891#TEXT_SUBCTS652_03891_TODO_00", "hash": "A77394B0DA6584C2", "target": "Porozmawiaj z Arvide'em." },
+    { "gameKey": "quest/038/SubCts652_03891#TEXT_SUBCTS652_03891_SEQ_00", "hash": "CE29449279CA886E", "target": "Hautdilong już nie może się doczekać, żeby ci coś powiedzieć." },
+    { "gameKey": "quest/038/SubCts652_03891#TEXT_SUBCTS652_03891_TODO_00", "hash": "A77394B0DA6584C2", "target": "Porozmawiaj z Arvide'em" },
     { "gameKey": "quest/038/SubCts652_03891#TEXT_SUBCTS652_03891_HAUTDLONG_000_000", "hash": "A4579595C4D3678C", "target": "<if(gnum4,Pani,Panie)> <split(<string(gstr1)>, ,2)>! Razem z Ehll Tou zastanawialiśmy się, jak odwdzięczyć się za całą <if(gnum4,pani,pańską)> pomoc." },
     { "gameKey": "quest/038/SubCts652_03891#TEXT_SUBCTS652_03891_HAUTDLONG_000_001", "hash": "A622F7BB05972F3B", "target": "Długo o tym myśleliśmy. W końcu poprosiliśmy mistrza Arvide'a, żeby pomógł nam zrobić coś specjalnie dla <if(gnum4,pani,pana)>. Mam nadzieję, że się nie wygadał." },
     { "gameKey": "quest/038/SubCts652_03891#TEXT_SUBCTS652_03891_HAUTDLONG_000_002", "hash": "A90D5C4E2C7BFFE1", "target": "Ostatnio mówił, że już prawie skończył. Może prezent jest już gotowy? Oby się spodobał!" },
@@ -11,7 +11,7 @@
     { "gameKey": "quest/038/SubCts652_03891#TEXT_SUBCTS652_03891_ARVIDE_000_020", "hash": "37F5FFE77C3AF0D8", "target": "O, witaj! Hautdilong już ci powiedział, co? Proszę, to dla ciebie!" },
     { "gameKey": "quest/038/SubCts652_03891#TEXT_SUBCTS652_03891_ARVIDE_000_021", "hash": "8CEE23FA2135811B", "target": "Ehll Tou bardzo zależało, żebym zrobił ten róg właśnie tak. Wystarczy w niego zadąć, a mała smoczyca do ciebie przyleci, gdziekolwiek będziesz." },
     { "gameKey": "quest/038/SubCts652_03891#TEXT_SUBCTS652_03891_ARVIDE_000_022", "hash": "8E3034AA6BDC5673", "target": "Chociaż jaka tam z niej teraz mała smoczyca, co? Nic dziwnego, że im jest większa, tym więcej świata chce zobaczyć." },
-    { "gameKey": "quest/038/SubCts652_03891#TEXT_SUBCTS652_03891_ARVIDE_000_023", "hash": "B8073192A00AF906", "target": "Dlatego chciała ci dać ten róg. Pokaż jej najdalsze zakątki naszych krain i przedstaw ją najróżniejszymi ludźmi. Musi wiele zobaczyć, żeby móc opowiedzieć innym smokom, jacy naprawdę jesteśmy." },
+    { "gameKey": "quest/038/SubCts652_03891#TEXT_SUBCTS652_03891_ARVIDE_000_023", "hash": "B8073192A00AF906", "target": "Dlatego chciała ci dać ten róg. Pokaż jej najdalsze zakątki naszych krain i przedstaw ją najróżniejszym ludziom. Musi wiele zobaczyć, żeby móc opowiedzieć innym smokom, jacy naprawdę jesteśmy." },
     { "gameKey": "quest/038/SubCts652_03891#TEXT_SUBCTS652_03891_ARVIDE_000_024", "hash": "D14E96D778CF0A8C", "target": "Kiedy zgodziłem się jej pomóc, nie miałem pojęcia, że wezmę udział w czymś tak ważnym. Cokolwiek z tego wyniknie, to zaszczyt, że mogłem dołożyć swoją cegiełkę. Dziękuję za tę szansę." }
   ]
 }

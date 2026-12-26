@@ -3,11 +3,11 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz717_02820#TEXT_STMBDZ717_02820_SEQ_00", "hash": "F4CE658907597F1E", "target": "M'linhbo jest w kropce." },
-    { "gameKey": "quest/028/StmBdz717_02820#TEXT_STMBDZ717_02820_TODO_00", "hash": "14CB9ADBDBF3BBD7", "target": "Pokonuj wyżynne dhary, aż pojawi się dhara ze złotego pyłu, a potem ją pokonaj" },
+    { "gameKey": "quest/028/StmBdz717_02820#TEXT_STMBDZ717_02820_TODO_00", "hash": "14CB9ADBDBF3BBD7", "target": "Pokonuj wyżynne dhary, żeby zwabić dharę ze złotego pyłu. Gdy się pojawi, pokonaj ją" },
     { "gameKey": "quest/028/StmBdz717_02820#TEXT_STMBDZ717_02820_TODO_01", "hash": "C65470A4C15150B1", "target": "Wróć do M'linhbo" },
     { "gameKey": "quest/028/StmBdz717_02820#TEXT_STMBDZ717_02820_MLINHBO_000_001", "hash": "DE7A9FD56C62DEB5", "target": "No proszę! To <if(gnum4,pani walczyła,pan walczył)> w Castellum Velodyna? Nie mogłam oderwać wzroku. Pewnie <if(gnum4,pani,pan)> często to słyszy, ale właśnie kogoś takiego nam trzeba." },
     { "gameKey": "quest/028/StmBdz717_02820#TEXT_STMBDZ717_02820_MLINHBO_000_002", "hash": "0AC7B6DB4A831282", "target": "Na południu zaczęły się pojawiać dhary. Dają nam nieźle w kość." },
-    { "gameKey": "quest/028/StmBdz717_02820#TEXT_STMBDZ717_02820_MLINHBO_000_003", "hash": "1A35A80B93B82DA9", "target": "Próbujemy je odpędzać, ale od czasu do czasu trafi się istna góra skał obsypanych złotym pyłem. Wtedy uciekamy z podkulonymi ogonami. A dla <if(gnum4,pani,pana)> kilka dhar to jak parę much do ubicia." },
+    { "gameKey": "quest/028/StmBdz717_02820#TEXT_STMBDZ717_02820_MLINHBO_000_003", "hash": "1A35A80B93B82DA9", "target": "Próbujemy je odpędzać, ale od czasu do czasu trafi się istna góra skał obsypanych złotym pyłem. Wtedy uciekamy z podkulonymi ogonami. A <if(gnum4,pani by przegnała kilka takich dhar,pan by przegnał kilka takich dhar)> ot tak, jak się odgania muchy." },
     { "gameKey": "quest/028/StmBdz717_02820#TEXT_STMBDZ717_02820_MLINHBO_000_004", "hash": "2DCCDA9F55F37182", "target": "Wystarczy rozwalić kilka dhar, a któreś złote monstrum na pewno wylezie. Gdyby tylko udało się rozwalić choć jedno, byłoby nam o wiele łatwiej odzyskać łowiska." },
     { "gameKey": "quest/028/StmBdz717_02820#TEXT_STMBDZ717_02820_MLINHBO_000_005", "hash": "A317E24A5511FC39", "target": "Proszę tłuc te dhary, aż pojawi się któryś złoty stwór. I lepiej uważać. Na pewno się wścieknie, że giną jego pobratymcy." },
     { "gameKey": "quest/028/StmBdz717_02820#TEXT_STMBDZ717_02820_MLINHBO_000_010", "hash": "387AAFA16D37A64A", "target": "Nic nie trzeba mówić. Wszystko stąd widziałam! Wiedziałam, że warto <if(gnum4,panią,pana)> o to poprosić." },

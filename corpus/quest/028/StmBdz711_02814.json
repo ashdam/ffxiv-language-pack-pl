@@ -5,7 +5,7 @@
     { "gameKey": "quest/028/StmBdz711_02814#TEXT_STMBDZ711_02814_SEQ_00", "hash": "D741633A698A2BD7", "target": "Ranny samuraj Sekiseigumi krzywi się z bólu." },
     { "gameKey": "quest/028/StmBdz711_02814#TEXT_STMBDZ711_02814_TODO_00", "hash": "E84695DE972A7077", "target": "Ostrzeż samuraja Sekiseigumi o napadzie" },
     { "gameKey": "quest/028/StmBdz711_02814#TEXT_STMBDZ711_02814_TODO_01", "hash": "1672917AB9DC91AC", "target": "Posmaruj rany samuraja Sekiseigumi mlecznobiałą maścią" },
-    { "gameKey": "quest/028/StmBdz711_02814#TEXT_STMBDZ711_02814_SAMURAIA02814_000_000", "hash": "44463C429BDE7C50", "target": "Uch... \\<dyszy> Muszę go... ostrzec. Ale z tymi ranami... Nie dam rady." },
+    { "gameKey": "quest/028/StmBdz711_02814#TEXT_STMBDZ711_02814_SAMURAIA02814_000_000", "hash": "44463C429BDE7C50", "target": "Uch... \\<dyszy> Muszę... ostrzec towarzysza. Ale z tymi ranami... Nie dam rady." },
     { "gameKey": "quest/028/StmBdz711_02814#TEXT_STMBDZ711_02814_SAMURAIA02814_000_001", "hash": "DC4846F765B226BC", "target": "Ty... Chyba nie jesteś z nimi. Ryzykuję, ale nie mam wyboru. Ani czasu. Wysłuchaj mnie, proszę." },
     { "gameKey": "quest/028/StmBdz711_02814#TEXT_STMBDZ711_02814_SAMURAIA02814_000_002", "hash": "6374811B8DADE40D", "target": "Jestem z Sekiseigumi. \\<krzywi się> Na patrolu zaatakował mnie jakiś diabeł zza morza. Boję się, że dorwie mojego towarzysza, jeśli go nie ostrzeżesz." },
     { "gameKey": "quest/028/StmBdz711_02814#TEXT_STMBDZ711_02814_SAMURAIA02814_000_003", "hash": "4E184C695F0581E4", "target": "Nic mi... nie będzie. \\<stęka> Ale musisz ostrzec mojego towarzysza z Sekiseigumi. Patroluje zaułek przy Kogane Dori. Pospiesz się, proszę." },
@@ -16,9 +16,9 @@
     { "gameKey": "quest/028/StmBdz711_02814#TEXT_STMBDZ711_02814_SAMURAIA02814_000_020", "hash": "85245756E7EB0FFD", "target": "Udało ci się go ostrzec?" },
     { "gameKey": "quest/028/StmBdz711_02814#TEXT_STMBDZ711_02814_SAMURAIA02814_000_021", "hash": "E8FEC7BC0887FEA2", "target": "Przysłał cię z tą maścią? \\<jęczy> Dzięki. I dzięki bogom, że nic mu nie jest." },
     { "gameKey": "quest/028/StmBdz711_02814#TEXT_STMBDZ711_02814_SAMURAIA02814_000_022", "hash": "6C64E9ADA546F5CC", "target": "Nic się nie martw. Prawie przestało boleć. Wybacz, że cię w to wciągnąłem. Dobrze, że ci zaufałem." },
-    { "gameKey": "quest/028/StmBdz711_02814#TEXT_STMBDZ711_02814_SAMURAIA02814_000_023", "hash": "76E7A44EB17F3926", "target": "Tak jak mówiłem, to ludzie zza morza. W Kugane nie wolno się bić, ale te dranie nic sobie z naszych praw nie robią." },
+    { "gameKey": "quest/028/StmBdz711_02814#TEXT_STMBDZ711_02814_SAMURAIA02814_000_023", "hash": "76E7A44EB17F3926", "target": "Jak już mówiłem, ci, którzy na mnie napadli, przypłynęli zza morza. W Kugane nie wolno wszczynać bójek, ale te dranie nic sobie z naszych praw nie robią." },
     { "gameKey": "quest/028/StmBdz711_02814#TEXT_STMBDZ711_02814_SAMURAIA02814_000_024", "hash": "BAEFCA6A1025475C", "target": "Jakiś czas temu pokrzyżowaliśmy im z towarzyszem nielegalne interesy. Musieli się nieźle wściec. Pewnie zrzucili się i wynajęli zabójcę." },
     { "gameKey": "quest/028/StmBdz711_02814#TEXT_STMBDZ711_02814_SAMURAIA02814_000_025", "hash": "068F1CC702666A12", "target": "Tyle że nas, Sekiseigumi, nie tak łatwo zabić. Pewnie moi towarzysze już wytropili tych łajdaków i wsadzili ich za kratki." },
-    { "gameKey": "quest/028/StmBdz711_02814#TEXT_STMBDZ711_02814_SAMURAIA02814_000_026", "hash": "421666661D5372AF", "target": "Bardzo nam dziś pomagasz. Noszę haori Sekiseigumi, więc dziękuję ci w imieniu nas wszystkich." }
+    { "gameKey": "quest/028/StmBdz711_02814#TEXT_STMBDZ711_02814_SAMURAIA02814_000_026", "hash": "421666661D5372AF", "target": "Dziś naprawdę nam <if(gnum4,pomogłaś,pomogłeś)>. Jako ten, który nosi haori Sekiseigumi, dziękuję ci w imieniu nas wszystkich." }
   ]
 }

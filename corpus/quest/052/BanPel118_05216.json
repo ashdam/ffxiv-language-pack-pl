@@ -10,6 +10,6 @@
     { "gameKey": "quest/052/BanPel118_05216#TEXT_BANPEL118_05216_YUBLI_000_002", "hash": "BF41A3F09C37E3B8", "target": "Proszę udać się do Miyakabek'zoma i rozprawić z tym cuchnącym potworem. W Kozama'uka ma się czym oddychać i tak ma zostać!" },
     { "gameKey": "quest/052/BanPel118_05216#TEXT_BANPEL118_05216_YUBLI_000_005", "hash": "605D6D0701755DB1", "target": "Czyli <if(gnum4,rozprawiła się pani,rozprawił się pan)> z tym górskim morbolem? Teraz i ludzie, i punutiy mogą wreszcie odetchnąć pełną piersią." },
     { "gameKey": "quest/052/BanPel118_05216#TEXT_BANPEL118_05216_YUBLI_000_006", "hash": "F6FDAB611077B482", "target": "Przyroda Kozama'uka to skarb całego kraju. Dla niej przyjeżdża tylu gości. Warto słuchać sąsiadów, kiedy ostrzegają nas przed takim niebezpieczeństwem, i dbać, żeby nic jej się nie stało." },
-    { "gameKey": "quest/052/BanPel118_05216#TEXT_BANPEL118_05216_YUBLI_000_007", "hash": "1FCF11FC20ABDD1E", "target": "Bardzo dziękuję za pomoc. Będziemy mieli oko na okolicę. Jeśli znowu coś takiego wylezie z ukrycia, może jeszcze poprosić o <if(gnum4,pani,pana)> pomoc." }
+    { "gameKey": "quest/052/BanPel118_05216#TEXT_BANPEL118_05216_YUBLI_000_007", "hash": "1FCF11FC20ABDD1E", "target": "Bardzo dziękuję za pomoc. Będziemy mieli oko na okolicę. Jeśli znowu coś takiego wylezie z ukrycia, może jeszcze poprosimy o <if(gnum4,pani,pana)> pomoc." }
   ]
 }

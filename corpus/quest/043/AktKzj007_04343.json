@@ -30,11 +30,11 @@
     { "gameKey": "quest/043/AktKzj007_04343#TEXT_AKTKZJ007_04343_Q1_000_000", "hash": "DD0CE3A4D125876E", "target": "Co powiesz?" },
     { "gameKey": "quest/043/AktKzj007_04343#TEXT_AKTKZJ007_04343_A1_000_001", "hash": "167A0E314AEEA7D9", "target": "Oczywiście, że jest nadzieja!" },
     { "gameKey": "quest/043/AktKzj007_04343#TEXT_AKTKZJ007_04343_A1_000_002", "hash": "DF0E0BA88342D363", "target": "Żeby się o tym przekonać, trzeba żyć dalej." },
-    { "gameKey": "quest/043/AktKzj007_04343#TEXT_AKTKZJ007_04343_ROWROOTH_100_090", "hash": "790A1B029248687A", "target": "Dziwne... Może to właśnie dzięki tej miękkiej powłoce możesz się do śmierci trzymać czegoś tak nieuchwytnego. Masz szczęście." },
+    { "gameKey": "quest/043/AktKzj007_04343#TEXT_AKTKZJ007_04343_ROWROOTH_100_090", "hash": "790A1B029248687A", "target": "Dziwne... Może to właśnie dzięki tej miękkiej powłoce możesz aż do śmierci trzymać się czegoś tak nieuchwytnego. Masz szczęście." },
     { "gameKey": "quest/043/AktKzj007_04343#TEXT_AKTKZJ007_04343_ROWROOTH_000_090", "hash": "19435141478B232B", "target": "Fascynujące... To chyba właśnie dzięki tej miękkiej powłoce możesz aż do śmierci trzymać się czegoś tak nieuchwytnego. Masz szczęście." },
     { "gameKey": "quest/043/AktKzj007_04343#TEXT_AKTKZJ007_04343_ROWROOTH_100_100", "hash": "C1F17AF73C83A28F", "target": "Fascynujące... Wyruszyć w poszukiwaniu nadziei i podążać za nią aż do końca. Jak widać, to przywilej istot, które mają ciało." },
     { "gameKey": "quest/043/AktKzj007_04343#TEXT_AKTKZJ007_04343_ROWROOTH_000_100", "hash": "D09734172447BC43", "target": "Fascynujące... To ciało, choć miękkie i słabe, daje ci siłę, by żyć i wciąż szukać nadziei." },
     { "gameKey": "quest/043/AktKzj007_04343#TEXT_AKTKZJ007_04343_ROWROOTH_000_110", "hash": "08ADF20755E64EAC", "target": "Wiele mnie to nauczyło. Istoty z krwi i kości lubią błyszczące krążki, prawda? Przyjmij kilka w podzięce." },
-    { "gameKey": "quest/043/AktKzj007_04343#TEXT_AKTKZJ007_04343_ROWROOTH_100_110", "hash": "F42E1E31C98D9EAD", "target": "...Ach, rzeczywiście. Odprowadzę cię z powrotem do twojego ciała. Widzę, że jesteś do niego <if(gnum4,przywiązana,przywiązany)>." }
+    { "gameKey": "quest/043/AktKzj007_04343#TEXT_AKTKZJ007_04343_ROWROOTH_100_110", "hash": "F42E1E31C98D9EAD", "target": "...Ach, rzeczywiście. Zwrócę ci twoje ciało. Widzę, że jesteś do niego <if(gnum4,przywiązana,przywiązany)>." }
   ]
 }

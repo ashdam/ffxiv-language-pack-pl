@@ -5,7 +5,7 @@
     { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_SEQ_00", "hash": "D24BC74FF8A2D3C1", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Teanna chyba bierze cię za kogoś innego." },
     { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_TODO_00", "hash": "F5902AA52D5526CF", "target": "Zanieś Mynesowi zamówienie na zapasy do Okrągłej Wieży Radiski" },
     { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_TODO_01", "hash": "D38259AA9056FE75", "target": "Porozmawiaj ze strażnikami w Okrągłej Wieży Radiski" },
-    { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_TODO_02", "hash": "C1DEE626F8FE0518", "target": "Porozmawiaj z Mynesem" },
+    { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_TODO_02", "hash": "C1DEE626F8FE0518", "target": "Wróć do Mynesa" },
     { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_TEANNA_000_000", "hash": "3B07D097A0E4FEFB", "target": "Stój, <if(gnum4,rekrutko,rekrucie)>! Myślisz, że możesz sobie przejść obok starszej rangą, nawet nie pytając, czy czegoś nie potrzebuje? Grubo się mylisz." },
     { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_TEANNA_000_001", "hash": "885DE9301D874E5F", "target": "Akurat mam coś dla ciebie. To zamówienie na zapasy. Zaniesiesz je Mynesowi do Okrągłej Wieży Radiski. Tylko się pospiesz." },
     { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_TEANNA_000_010", "hash": "7C54C7AD5071E9D0", "target": "Czemu się tu jeszcze obijasz, <if(gnum4,rekrutko,rekrucie)>? Pędź z tym zamówieniem do Okrągłej Wieży Radiski albo każę ci szorować wychodek!" },
@@ -31,8 +31,8 @@
     { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_JOANARD_000_092", "hash": "F4A838FE36BB8EAA", "target": "To tutaj, przy wieży, znaleziono potem jego ciało. Od tamtej pory nosi jego imię. Aż człowieka duma bierze, że tu służy." },
     { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_LEWTOSAI_000_100", "hash": "4F34F7C606762231", "target": "Z Okrągłej Wieży Radiski pilnujemy, żeby pożeracze grzechów nie zaskoczyli Crystarium. Pamiętam, ile istnień od nas zależy." },
     { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_VARLIER_000_101", "hash": "8AB718CE9E586F99", "target": "Oby wróciły dawne, spokojne dni, kiedy ten dzwon zwyczajnie wybijał porę dnia..." },
-    { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_JOANARD_000_102", "hash": "FDA7A8F06B34D80D", "target": "Kiedy zbiera mi się na strach, myślę o Radisce i o tym, jak zginął. Byłoby mi wstyd, gdybym tutaj dawał z siebie mniej, niż mogę." },
+    { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_JOANARD_000_102", "hash": "FDA7A8F06B34D80D", "target": "Kiedy zaczyna ogarniać mnie strach, myślę o Radisce i o tym, jak zginął. Byłoby mi wstyd, gdybym tutaj dawał z siebie mniej, niż mogę." },
     { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_MYNES_000_110", "hash": "0B8806317C5049F2", "target": "I jak, moi ludzie mieli coś ciekawego do powiedzenia? Oby nie za bardzo ci się tu nudziło." },
-    { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_MYNES_000_111", "hash": "24EE4F5B73B9C29D", "target": "Zapasy są już spakowane i można je wieźć. Ale najpierw chciałbym ci zapłacić za pomoc." }
+    { "gameKey": "quest/033/LucKzc003_03386#TEXT_LUCKZC003_03386_MYNES_000_111", "hash": "24EE4F5B73B9C29D", "target": "Zapasy są już spakowane i można je dostarczyć. Ale najpierw chciałbym ci zapłacić za pomoc." }
   ]
 }

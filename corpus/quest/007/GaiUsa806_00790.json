@@ -9,13 +9,13 @@
     { "gameKey": "quest/007/GaiUsa806_00790#TEXT_GAIUSA806_00790_TODO_00", "hash": "53F64E05CE83C090", "target": "Polej pokaleczone drzewa wygazowanym piwem i zabij zwabione zające z Całunu" },
     { "gameKey": "quest/007/GaiUsa806_00790#TEXT_GAIUSA806_00790_TODO_01", "hash": "CDA777191FF45E3D", "target": "Wróć do Oriane" },
     { "gameKey": "quest/007/GaiUsa806_00790#TEXT_GAIUSA806_00790_ORIANE_000_000", "hash": "19F2F6F9BA3D10A4", "target": "Należę do Leśnych Płaczków i przysięgłam bronić Gridanii przed ludem Ixal. Ale jestem też Gridańczanką. Serce mi pęka, kiedy widzę, jak nasze drzewa usychają, a my walczymy gdzie indziej." },
-    { "gameKey": "quest/007/GaiUsa806_00790#TEXT_GAIUSA806_00790_ORIANE_000_001", "hash": "4E9B6AEDF4552193", "target": "Ostatnio rozpanoszyły się te paskudne zające z Całunu. Obgryzają korę i wyrywają krzewy z korzeniami. Ale przecież nie poprosimy ptakoludzi, żeby odłożyli włócznie, póki się z nimi nie rozprawimy." },
+    { "gameKey": "quest/007/GaiUsa806_00790#TEXT_GAIUSA806_00790_ORIANE_000_001", "hash": "4E9B6AEDF4552193", "target": "Ostatnio rozpanoszyły się te paskudne zające z Całunu. Obgryzają korę i wyrywają krzewy z korzeniami. Ale przecież nie poprosimy ptakoludzi, żeby odłożyli włócznie i poczekali, aż upolujemy przerośnięte ślimaki, prawda?" },
     { "gameKey": "quest/007/GaiUsa806_00790#TEXT_GAIUSA806_00790_ORIANE_000_002", "hash": "40ECBE7DAA075200", "target": "Dlatego proszę <if(gnum4,panią,pana)> o pomoc. Wystarczy polać pokaleczone drzewa tym wygazowanym piwem. Stoi już od tygodnia. Szkodniki zaraz się zjawią. Las odetchnie, jeśli się ich pozbędziemy." },
     { "gameKey": "quest/007/GaiUsa806_00790#TEXT_GAIUSA806_00790_BATTLE_000_011", "hash": "E321FF01CB627375", "target": "" },
     { "gameKey": "quest/007/GaiUsa806_00790#TEXT_GAIUSA806_00790_BATTLE_000_012", "hash": "3BB81D6604518282", "target": "" },
     { "gameKey": "quest/007/GaiUsa806_00790#TEXT_GAIUSA806_00790_ORIANE_000_020", "hash": "29BF16B9D81BE98D", "target": "Dziękuję. Teraz mogę z czystym sumieniem walczyć z ludem Ixal. Wiem, że las ma takich przyjaciół jak <if(gnum4,pani,pan)>." },
     { "gameKey": "quest/007/GaiUsa806_00790#TEXT_GAIUSA806_00790_ORIANE_000_021", "hash": "2B8351ED2984A3C5", "target": "Wieża nosi imię Florentela, jednego z największych bohaterów z czasów założenia Gridanii. Zasłynął z męstwa w boju, ale jeszcze bardziej z miłości do lasu." },
-    { "gameKey": "quest/007/GaiUsa806_00790#TEXT_GAIUSA806_00790_ORIANE_000_022", "hash": "DF3C9767404CBFF7", "target": "...I do Eugenii, której imię nosi bliźniacza wieża. Ach... czy od takich opowieści serce nie bije szybciej?" },
+    { "gameKey": "quest/007/GaiUsa806_00790#TEXT_GAIUSA806_00790_ORIANE_000_022", "hash": "DF3C9767404CBFF7", "target": "...I do Eugenii ─ to jej imię nosi bliźniacza wieża. Ach... czy od takich opowieści serce nie bije szybciej?" },
     { "gameKey": "quest/007/GaiUsa806_00790#TEXT_GAIUSA806_00790_POP_MESSAGE_000", "hash": "315BFA7E7596770C", "target": "Wyczuwasz wrogą obecność!" }
   ]
 }

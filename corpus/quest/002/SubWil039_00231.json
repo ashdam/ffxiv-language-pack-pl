@@ -10,7 +10,7 @@
     { "gameKey": "quest/002/SubWil039_00231#TEXT_SUBWIL039_00231_TODO_00", "hash": "F7451BDDC3405CA9", "target": "Obejrzyj Sluggera i zabij pasożytniczą biedronkę" },
     { "gameKey": "quest/002/SubWil039_00231#TEXT_SUBWIL039_00231_TODO_01", "hash": "E8462558485B2160", "target": "Porozmawiaj ze Sluggerem" },
     { "gameKey": "quest/002/SubWil039_00231#TEXT_SUBWIL039_00231_TODO_02", "hash": "6316CC9C10D3EE10", "target": "Porozmawiaj z Imme" },
-    { "gameKey": "quest/002/SubWil039_00231#TEXT_SUBWIL039_00231_IMME_001", "hash": "D6D80B9193F5ED40", "target": "Hej, ty! Tak, do ciebie mówię. <if(gnum4,Jesteś poszukiwaczką,jesteś poszukiwaczem)> przygód, prawda? Przemierzasz Eorzeę, zabijasz bestie, szukasz skarbów, takie tam?" },
+    { "gameKey": "quest/002/SubWil039_00231#TEXT_SUBWIL039_00231_IMME_001", "hash": "D6D80B9193F5ED40", "target": "Hej, ty! Tak, do ciebie mówię. <if(gnum4,Jesteś poszukiwaczką,Jesteś poszukiwaczem)> przygód, prawda? Przemierzasz Eorzeę, zabijasz bestie, znajdujesz skarby─takie tam?" },
     { "gameKey": "quest/002/SubWil039_00231#TEXT_SUBWIL039_00231_IMME_002", "hash": "5F66F6DB879A6C8E", "target": "Pomożesz mi? Muszę odebrać ładunek z Horizon, a mój chocobo, Slugger, nie chce się ruszyć ani o ilm." },
     { "gameKey": "quest/002/SubWil039_00231#TEXT_SUBWIL039_00231_IMME_003", "hash": "EF288AAC25661621", "target": "Próbowałam mu się przyjrzeć, ale spod piór sterczały dwa paskudne czułki i stchórzyłam. Kocham Sluggera, ale robale... Robali <italic(1)>nie znoszę<italic(0)>." },
     { "gameKey": "quest/002/SubWil039_00231#TEXT_SUBWIL039_00231_IMME_004", "hash": "6A6BC0A1B97164E4", "target": "Boję się, że wczepiła się w niego pasożytnicza biedronka i opija się jego krwią. Obejrzysz go za mnie? Jeśli ją znajdziesz, zabij to paskudztwo." },
@@ -19,6 +19,6 @@
     { "gameKey": "quest/002/SubWil039_00231#TEXT_SUBWIL039_00231_TALK_SCENE00003_000", "hash": "42A8B1C818777B23", "target": "Kweeeh! Kweh kweh kweh!" },
     { "gameKey": "quest/002/SubWil039_00231#TEXT_SUBWIL039_00231_IMME_011", "hash": "14BC80EAB1D50CC1", "target": "Slugger mówi „dziękuję”. Ja też dziękuję!" },
     { "gameKey": "quest/002/SubWil039_00231#TEXT_SUBWIL039_00231_IMME_012", "hash": "62F057C401809037", "target": "Wiedziałam, że to pasożytnicza biedronka. Pewnie przyczepiła się po drodze. Ale jak takie wielkie paskudztwo zdołało się schować? E, wolę nie wiedzieć. Czas ruszać w drogę i zapomnieć o całej sprawie." },
-    { "gameKey": "quest/002/SubWil039_00231#TEXT_SUBWIL039_00231_IMME_013", "hash": "A939244104781AE9", "target": "Jeśli nie zadbamy o chocobo, nie będzie czym wozić towarów. Wiele zawdzięczamy tym ptakom. Szkoda, że tak mało osób o tym pamięta." }
+    { "gameKey": "quest/002/SubWil039_00231#TEXT_SUBWIL039_00231_IMME_013", "hash": "A939244104781AE9", "target": "Jeśli nie zadbamy o zdrowie chocobo, nie będzie czym wozić towarów. Wiele zawdzięczamy tym ptakom─szkoda, że tak mało osób o tym pamięta." }
   ]
 }

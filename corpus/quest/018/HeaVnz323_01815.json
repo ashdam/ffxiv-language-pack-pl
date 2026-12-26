@@ -3,18 +3,18 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_SEQ_00", "hash": "0E3642BD0F2AFD3F", "target": "Kal Myhk chce wiedzieć, o co prosiła mama." },
-    { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_SEQ_01", "hash": "324F3D3C48A6DD67", "target": "Wreszcie przekazujesz Kal Myhkowi wiadomość: mama chce, żeby upolował coś do jedzenia. Mały zaraz rusza nad rzekę i prosi, żeby mu towarzyszyć. Spotkaj się z nim na południu." },
+    { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_SEQ_01", "hash": "324F3D3C48A6DD67", "target": "Wreszcie przekazujesz Kal Myhkowi prośbę matki─ma dziś upolować coś do jedzenia. Mały zaraz rusza nad rzekę i prosi, by mu towarzyszyć. Spotkaj się z nim na południu." },
     { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_SEQ_02", "hash": "AB221A02E32A7439", "target": "Nad rzeką Kal Myhk przyznaje, że jeszcze nigdy nie polował na własną rękę. Wie za to, jak starsze smoki wabią zdobycz. Upoluj słodkowodnego osobnika nanka i weź jego ogon na przynętę." },
     { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_SEQ_03", "hash": "7EA674B50FFE4D6B", "target": "Masz już ogon słodkowodnego osobnika nanka. Kal Myhk mówi, że starsze smoki zostawiają przynętę na skałach i czekają, aż coś się na nią skusi. Zrób to samo i rozpraw się z bestią, która przypłynie po łatwy posiłek." },
     { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_SEQ_04", "hash": "9429480F738455D0", "target": "Jagil wyskakuje z rzeki po przynętę, ale szybko się z nim rozprawiasz. Pokaż Kal Myhkowi zdobycz." },
     { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_SEQ_05", "hash": "351BBD2D2996CA37", "target": "Pokazujesz Kal Myhkowi, co udało ci się złowić. Jest pod takim wrażeniem, że chce zaraz spróbować swoich sił. Gdy będzie łowił, zanieś filet z jagila Gullinkambi." },
-    { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_SEQ_06", "hash": "3B06AA839C58CFD8", "target": "Oddajesz Gullinkambi jagila. Przeprasza, że trzeba było wyręczyć jej syna. Kal Myhk ma ledwie trzydzieści lat i jako smocze dziecko wciąż niewiele umie. Cieszy się jednak, że mały ci zaufał." },
+    { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_SEQ_06", "hash": "3B06AA839C58CFD8", "target": "Przynosisz Gullinkambi jagila. Przeprasza, że trzeba było wyręczyć jej syna. Kal Myhk ma ledwie trzydzieści lat. Jak na smoka to jeszcze dziecko i brakuje mu wprawy. Gullinkambi cieszy się jednak, że mały ci zaufał." },
     { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_TODO_00", "hash": "513E263893F8801F", "target": "Spotkaj się z Kal Myhkiem nad rzeką" },
     { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_TODO_01", "hash": "198CD79CCC0A1843", "target": "Upoluj słodkowodnego osobnika nanka i zdobądź ogon na przynętę" },
     { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_TODO_02", "hash": "ECBD33D13339CBDC", "target": "Połóż przynętę na skałach i zgładź zwabioną bestię" },
     { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_TODO_03", "hash": "4091915E161BBC1D", "target": "Porozmawiaj z Kal Myhkiem" },
     { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_TODO_04", "hash": "564048AFD2429B81", "target": "Zanieś filet z jagila Gullinkambi" },
-    { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_KALMYHK_000_000", "hash": "1C4A48388F9924E8", "target": "No to co mama kazała ci mi powiedzieć?" },
+    { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_KALMYHK_000_000", "hash": "1C4A48388F9924E8", "target": "No to co mama prosiła, żeby mi przekazać?" },
     { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_KALMYHK_000_001", "hash": "480BF1954926E94F", "target": "Aha, mam upolować coś do jedzenia? To proste! Chodź, złowimy coś w rzece!" },
     { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_KALMYHK_000_010", "hash": "736DE66FAE03C876", "target": "Wiesz co? Jeszcze nigdy sam nie polowałem. Zawsze tylko pomagałem." },
     { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_KALMYHK_000_011", "hash": "036BE304B95D47B0", "target": "Starsi zawsze rozkładają przynętę i czekają, aż coś przypłynie. Zwykle biorą kawałek mięsa ze słodkowodnego osobnika nanka." },
@@ -22,6 +22,6 @@
     { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_KALMYHK_000_020", "hash": "9B34702DAF02B6E9", "target": "Słodkowodne osobniki nanka to świetna przynęta. Połóż ogon na skałach, a zobaczysz, że zaraz coś się na niego skusi." },
     { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_KALMYHK_000_030", "hash": "9D59BD1A382A9613", "target": "No, nieźle ci poszło, <split(<string(gstr1)>, ,1)>! Zanieś to mamie, dobrze? A ja teraz spróbuję sam!" },
     { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_GULLINKAMBI_000_040", "hash": "92C8562C36AC0F35", "target": "Udało ci się znaleźć Kal Myhka? Ruszył już na łowy?" },
-    { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_GULLINKAMBI_000_041", "hash": "38181BEE1EEAF634", "target": "To ty zajmujesz się polowaniem za niego? Przepraszam. Ma dopiero trzydzieści lat, jeszcze wiele musi się nauczyć. Ale widzę, że ci zaufał. To mnie naprawdę cieszy." }
+    { "gameKey": "quest/018/HeaVnz323_01815#TEXT_HEAVNZ323_01815_GULLINKAMBI_000_041", "hash": "38181BEE1EEAF634", "target": "To <if(gnum4,ty polowałaś za niego,ty polowałeś za niego)>? Przepraszam. Ma dopiero trzydzieści lat, jeszcze wiele musi się nauczyć. Ale widzę, że ci zaufał. To mnie naprawdę cieszy." }
   ]
 }

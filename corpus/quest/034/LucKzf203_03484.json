@@ -7,14 +7,14 @@
     { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_TODO_01", "hash": "97778C5E6D1FC427", "target": "Pokonaj wojowniczki Viis i zdobądź dary Fanow" },
     { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_TODO_02", "hash": "8D65FA8D8CBB4A0E", "target": "Porozmawiaj z Tainą" },
     { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_TAINA_000_000", "hash": "91E31DD6BA369C64", "target": "Miło cię znów widzieć. I to w samą porę! Cała wieś aż huczy od opowieści o twoich wyczynach." },
-    { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_TAINA_000_001", "hash": "BB1352CB68103A0D", "target": "Kilka moich sióstr chce na własne oczy przekonać się, ile masz siły. Zmierzysz się z nimi?" },
+    { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_TAINA_000_001", "hash": "BB1352CB68103A0D", "target": "Kilka moich sióstr chce się z tobą zmierzyć, żeby na własne oczy przekonać się, ile masz siły. Przyjmiesz ich wyzwanie?" },
     { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_TAINA_000_002", "hash": "03321A4DCB40F63C", "target": "Świetnie. Czekają na ciebie przy Spoczynku Łuku." },
     { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_TAINA_000_003", "hash": "FE0A69D540A0DFF3", "target": "Powodzenia!" },
     { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_KEENEYEVIIS03484_000_010", "hash": "A21BDAEA7B5F0442", "target": "O, wreszcie jesteś! Witaj, <if(gnum4,sojuszniczko,sojuszniku)> Ronki." },
     { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_KEENEYEVIIS03484_000_011", "hash": "51AF3CF973BA771E", "target": "Na drzewach w pobliżu Fanowu ukryłyśmy trzy dary Fanow, liście z naszym znakiem. Masz je znaleźć." },
     { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_KEENEYEVIIS03484_000_012", "hash": "5C0CED58A68F0273", "target": "Tylko uważaj. Strzegą ich nasze najgroźniejsze wojowniczki." },
-    { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_KEENEYEVIIS03484_000_013", "hash": "CC2CF7CE111FC7D4", "target": "Jeśli je pokonasz i zdobędziesz dary, Taina da ci nagrodę. Powodzenia, <if(gnum4,sojuszniczko,sojuszniku)> Ronki. Niech las ci błogosławi." },
-    { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_KEENEYEVIIS03484_000_014", "hash": "49A49AF7D1DA6C37", "target": "Uważaj, nasze łowczynie będą walczyć na całego." },
+    { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_KEENEYEVIIS03484_000_013", "hash": "CC2CF7CE111FC7D4", "target": "Jeśli pokonasz strażniczki i zdobędziesz dary, Taina da ci nagrodę. Powodzenia, <if(gnum4,sojuszniczko,sojuszniku)> Ronki. Niech las ci błogosławi." },
+    { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_KEENEYEVIIS03484_000_014", "hash": "49A49AF7D1DA6C37", "target": "Uważaj, nasze łowczynie nie będą się oszczędzać." },
     { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_BALLOON_000_000", "hash": "2A6298DBBD4A1566", "target": "Broń się!" },
     { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_BALLOON_000_010", "hash": "A2DE53A2CAAD15CD", "target": "Ale masz siłę!" },
     { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_BALLOON_000_020", "hash": "F1E836932A288ACF", "target": "Masz!" },
@@ -22,9 +22,9 @@
     { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_BALLOON_000_040", "hash": "E36747B034280515", "target": "Mam cię!" },
     { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_BALLOON_000_050", "hash": "187CC7CB60AEDCDF", "target": "Dobrze walczysz..." },
     { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_BALLOON_000_060", "hash": "E886C1105E1AE15B", "target": "Jeszcze nie koniec!" },
-    { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_BALLOON_000_070", "hash": "E301BC44BE0EBB4C", "target": "Co za wspaniała porażka!" },
-    { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_TAINA_000_020", "hash": "FC9E54CF4254085D", "target": "Łowczynie wróciły porządnie poobijane, ale chyba są zadowolone. Nie udało ci się ich pokonać?" },
+    { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_BALLOON_000_070", "hash": "E301BC44BE0EBB4C", "target": "Przegrałam, ale było wspaniale!" },
+    { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_TAINA_000_020", "hash": "FC9E54CF4254085D", "target": "Łowczynie wróciły porządnie poobijane, a jednak wyglądały na bardzo z siebie zadowolone. Czyżby nie udało ci się ich pokonać?" },
     { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_TAINA_000_021", "hash": "69A3B3D4F46326B2", "target": "Ach, no tak! Pewnie się cieszą, że mogły przegrać z kimś, kogo tak szanują." },
-    { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_TAINA_000_022", "hash": "170B5D8F82ED5367", "target": "Dla nich to wielki dar. Pewnie do końca życia będą wspominały tę walkę. Jak obiecałam, oto nagroda." }
+    { "gameKey": "quest/034/LucKzf203_03484#TEXT_LUCKZF203_03484_TAINA_000_022", "hash": "170B5D8F82ED5367", "target": "To wielki dar z twojej strony. Pewnie do końca życia będą z radością wspominały tę walkę. Jak obiecałam, oto nagroda." }
   ]
 }

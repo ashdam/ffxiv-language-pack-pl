@@ -9,14 +9,14 @@
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERB03500_000_000", "hash": "CB30C127152D67C3", "target": "Jak nikt nas nie osłoni, to możemy się pakować do domu!" },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERA03500_000_010", "hash": "13CEB969B24CA8A5", "target": "Jeśli masz ochotę na jeszcze trochę roboty, przyda nam się pomoc." },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERA03500_000_011", "hash": "E770D6CA2A3F9772", "target": "Wiem, że to kopalnia, ale wcale nie przyszliśmy po kamienie. Szukamy drewna do naprawy domu. Ile znajdziemy, tyle weźmiemy." },
-    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERA03500_000_012", "hash": "35EA056F45C744A3", "target": "Wiesz co? Szybciej pójdzie, jak też pozbierasz drewno. Rozejdźmy się, tylko trzymajmy się blisko i miejmy na siebie oko." },
+    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERA03500_000_012", "hash": "35EA056F45C744A3", "target": "Wiesz co? Zamiast tylko nas pilnować, pomóż nam zbierać drewno. Rozdzielmy się, ale nie odchodźmy za daleko i miejmy się nawzajem na oku." },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERB03500_000_020", "hash": "56F72E6745CDB305", "target": "Każdy kawałek się przyda, dziękujemy!" },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERA03500_000_030", "hash": "6702A31783B5948E", "target": "Co tam masz?" },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERA03500_000_031", "hash": "C4DDFD530E98CD17", "target": "Porządne drewno, nigdzie nie zbutwiało. Na razie wystarczy." },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERA03500_000_032", "hash": "613A90591372C558", "target": "Zaniesiemy to z bratem do Twine. Annine chyba chciała zapłacić ci za ratunek. Powiem jej, żeby dorzuciła coś za drewno." },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_ANNINE_000_040", "hash": "30BF8A487DBE2875", "target": "O, już jesteś! Chłopcy mi opowiedzieli, jak im <if(gnum4,pomogłaś,pomogłeś)>." },
-    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_ANNINE_000_041", "hash": "DEB64E798362C2ED", "target": "Pomyślisz, że to głupcy, skoro poszli po drewno akurat do Mount Biran Mines. Głupcy z nich, owszem, ale ten pomysł wcale nie jest taki głupi." },
+    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_ANNINE_000_041", "hash": "DEB64E798362C2ED", "target": "Możesz pomyśleć, że to głupcy, bo po drewno poszli akurat do Mount Biran Mines. Głupcy z nich, nie przeczę, ale akurat ten pomysł miał sens." },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_ANNINE_000_042", "hash": "E1F6CC37E24BCDC3", "target": "Odkąd zamknęli Daedalus Stoneworks, jesteśmy zdani na towary sprowadzane z daleka. I albo kosztują krocie, albo jeszcze więcej." },
-    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_ANNINE_000_043", "hash": "1AB6F5C9CF235A31", "target": "Łatamy więc, czym możemy. A czym możemy, widać gołym okiem. Ale choćbyśmy nie mieli nic, mamy siebie. Brak mi słów, żeby ci podziękować. Dzięki tobie moi bracia wrócili cali i zdrowi." }
+    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_ANNINE_000_043", "hash": "1AB6F5C9CF235A31", "target": "Łatamy więc, czym się da. A jak widać, nie ma tego wiele. Ale choćbyśmy nie mieli nic, mamy siebie. Brak mi słów, żeby ci podziękować. Dzięki tobie moi bracia wrócili cali i zdrowi." }
   ]
 }

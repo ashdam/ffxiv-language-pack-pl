@@ -2,13 +2,13 @@
   "conversation": "quest/042/AktKzg012_04287",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_SEQ_00", "hash": "0771DB32BCC2B120", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Wokół panuje spokój, ale Blaste najwyraźniej coś martwi." },
+    { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_SEQ_00", "hash": "0771DB32BCC2B120", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Wokół panuje spokój, ale Blaste najwyraźniej się czymś martwi." },
     { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_TODO_00", "hash": "D46DF2D6F1F8CE13", "target": "Odszukaj kasztanowłosą kobietę" },
     { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_TODO_01", "hash": "5AF9864E533E8573", "target": "Porozmawiaj z Blaste" },
     { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_BLASTE_000_000", "hash": "D72CDD7A78BAC2F5", "target": "Ach, to znowu ty. To ty <if(gnum4,byłaś,byłeś)> wtedy z Charmion, prawda? Wybacz, że jestem trochę roztargniona. Szukam kogoś." },
     { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_BLASTE_000_001", "hash": "2B7C8B5C6E7F7AD2", "target": "Och, jeszcze się nie znamy, prawda? Chętnie bym z tobą dłużej porozmawiała, ale właśnie kogoś szukam." },
-    { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_BLASTE_000_002", "hash": "DF0A210D03AC94F7", "target": "Szukam swojej mentorki. To od niej dowiedziałam się prawie wszystkiego, co wiem. Zakończyła już pracę obserwatorki i zamierza wyruszyć w ostatnią podróż. Przed odejściem musi się jeszcze o czymś dowiedzieć." },
-    { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_BLASTE_000_003", "hash": "05F0A07A2AA44091", "target": "Jej ostatnie stworzenie, przepiękna skrzydlata istota, dostało zgodę na wypuszczenie na wolność na Etheirys!" },
+    { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_BLASTE_000_002", "hash": "DF0A210D03AC94F7", "target": "Szukam swojej mentorki. To ona nauczyła mnie niemal wszystkiego. Złożyła już swój urząd i szykuje się do ostatniej podróży. Zanim odejdzie, muszę jej coś przekazać." },
+    { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_BLASTE_000_003", "hash": "05F0A07A2AA44091", "target": "Ostatnie stworzenie, nad którym czuwała, to przepiękna skrzydlata istota. Właśnie zatwierdzono jej wypuszczenie na wolność na Etheirys!" },
     { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_BLASTE_000_004", "hash": "B51BDCC3142AAC16", "target": "Pomożesz mi jej poszukać? Pewnie jest gdzieś w Philomythes Notos. Poznasz ją po kasztanowych włosach spiętych w długi kucyk. Trochę przypomina ogon monocerosa." },
     { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_BLASTE_000_010", "hash": "E76CEE0F52E77D56", "target": "Wysłałam już własnego chowańca na północ. Możesz poszukać jej gdzie indziej? Zacznij od południa Philomythes Notos." },
     { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_BROWNHAIRWOMAN04287_000_020", "hash": "98697BBE881B33E1", "target": "Tak? Co cię tu sprowadza?" },
@@ -16,11 +16,11 @@
     { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_Q1_000_000", "hash": "7F814B90FFE81B90", "target": "Co powiesz?" },
     { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_A1_000_001", "hash": "C0573C287E4FFA37", "target": "A to skrzydlate stworzenie? Przecież dostało zgodę!" },
     { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_A1_000_002", "hash": "5414C8A816D41AEE", "target": "Cóż, przynajmniej nie powie, że nie <if(gnum4,próbowałam,próbowałem)>." },
-    { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_BROWNHAIRWOMAN04287_000_022", "hash": "240FBB7E22E504A6", "target": "To dobra wiadomość, ale moja praca już się skończyła. Wystarczy mi wiedzieć, że stworzenie sobie poradzi. Dziękuję, że mi o tym mówisz." },
+    { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_BROWNHAIRWOMAN04287_000_022", "hash": "240FBB7E22E504A6", "target": "Rzeczywiście dobra wiadomość. Ale moja praca już się skończyła. Wystarczy mi to, co mi mówisz. Dziękuję za wieści." },
     { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_BROWNHAIRWOMAN04287_000_023", "hash": "EC252428C5C72C4B", "target": "Nic nie zmieni mojej decyzji. Pora dołączyć do tych, którzy odeszli przede mną. Powiedz Blaste, żeby nazwała stworzenie, jak zechce... I przekaż jej, że życzę jej szczęścia." },
     { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_BROWNHAIRWOMAN04287_000_024", "hash": "3434148B8DE576A0", "target": "Na tym kończy się nasze spotkanie. Żegnaj." },
     { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_BLASTE_000_030", "hash": "B2E747B5D3AEDA59", "target": "Nie ma jej z tobą... Udało ci się ją chociaż znaleźć?" },
     { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_BLASTE_000_031", "hash": "576C188420262A73", "target": "Mogłam się domyślić, że nie zmieni zdania. Oby znalazła spokój w morzu eteru... Może kiedyś spotkamy się w innym życiu." },
-    { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_BLASTE_000_032", "hash": "7CF804BE824DC7D6", "target": "Do tego czasu będę kontynuowała jej pracę. Na początek nadam nazwę stworzeniu, o które tak dbała. Niech nosi jej imię. W ten sposób cząstka niej zostanie w tym, co stworzyła... na zawsze." }
+    { "gameKey": "quest/042/AktKzg012_04287#TEXT_AKTKZG012_04287_BLASTE_000_032", "hash": "7CF804BE824DC7D6", "target": "Do tego czasu będę kontynuowała jej pracę. Zacznę od nazwania stworzenia, którym tak troskliwie się opiekowała. Niech nosi jej imię. W ten sposób jakaś jej cząstka będzie żyła w tym, co stworzyła... na zawsze." }
   ]
 }

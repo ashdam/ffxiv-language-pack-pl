@@ -55,7 +55,7 @@
     { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_ALPHINAUD_000_101", "hash": "5C8D37F6CB6C315C", "target": "Do licha. A ty, <split(<string(gstr1)>, ,1)>? Udało ci się coś znaleźć?" },
     { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_GABU_000_102", "hash": "CFBB049660240B3D", "target": "Nie ma, nie ma, nie ma! Ale jak to? Przecież Ga Bu je widział! Sam wypatrzył, sam widział!" },
     { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_ALISAIE_000_103", "hash": "04D4B2CBEA8E7AEF", "target": "Pomyśl, Alphinaud. Musieli je przenieść. Tylko dokąd i po co?" },
-    { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_ALPHINAUD_000_104", "hash": "DA45B8D895399D10", "target": "...Do wnętrza O'Ghomoro, gdzie już raz przywołali Tytana i zamierzają zrobić to ponownie. To jedyne wyjaśnienie." },
+    { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_ALPHINAUD_000_104", "hash": "DA45B8D895399D10", "target": "...Do wnętrza O'Ghomoro, gdzie już raz przyzwali Tytana i zamierzają zrobić to ponownie. To jedyne wyjaśnienie." },
     { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_GABU_000_105", "hash": "01B4E7E7A870B144", "target": "A mama, tata i inni!? Musimy im pomóc!" },
     { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_ALISAIE_000_106", "hash": "EDD245EC737A39BD", "target": "Pomożemy im, Ga Bu. Obiecuję. Spokojnie, jeszcze jest czas." },
     { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_ALPHINAUD_000_107", "hash": "1C1B7E45C4780893", "target": "Nie kazali jeszcze przynieść pozostałych skrzyń, prawda? Gdyby tak było, znaleźliby puste składy i podnieśli alarm." },
@@ -107,7 +107,7 @@
     { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_ALPHINAUD_000_345", "hash": "A10F32664065D059", "target": "Jeśli Tytan opuści O'Ghomoro, zginą kolejni ludzie. Maelstrom zmobilizuje wojsko i wszystko zacznie się od nowa." },
     { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_ALPHINAUD_100_345", "hash": "4109083B1F34AF52", "target": "<split(<string(gstr1)>, ,1)>, wiesz, co trzeba zrobić. Czy jeszcze raz staniesz do walki z Władcą Skał?" },
     { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_ALPHINAUD_000_346", "hash": "26E13A72F0DF1AC0", "target": "Dziękuję ci, <if(gnum4,moja przyjaciółko,mój przyjacielu)>." },
-    { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_ALPHINAUD_000_347", "hash": "7A7317B2631D50BC", "target": "Alisaie i ja zajmiemy się Ga Bu. Gdy pokonasz bożka, wróć do nas do Camp Overlook. Będziemy czekać." },
+    { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_ALPHINAUD_000_347", "hash": "7A7317B2631D50BC", "target": "Alisaie i ja zajmiemy się Ga Bu. Gdy pokonasz bożka, wróć do nas w Camp Overlook. Będziemy czekać." },
     { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_ALPHINAUD_000_350", "hash": "AF4A6A99600E3905", "target": "Wierzę, że wrócisz do nas, jak zawsze." },
     { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_ALISAIE_000_355", "hash": "95FBEF7CCC626E3D", "target": "Walcz dzielnie, <split(<string(gstr1)>, ,1)>. Walcz dzielnie..." },
     { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_ALISAIE_000_360", "hash": "C85E20D26C24D7FD", "target": "Jesteś! Dzięki bogom..." },
@@ -118,7 +118,7 @@
     { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_ALPHINAUD_000_374", "hash": "6100E5A4BA69F73A", "target": "Pewnie wciąż jest w szoku, ale...<br>Nie możemy wykluczyć, że bożek go zniewolił. Gdyby tak było..." },
     { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_ALISAIE_000_375", "hash": "E2725E73F257DE35", "target": "Trzeba go zgładzić jak każdego innego zniewolonego. Takie jest prawo Sojuszu, prawda?" },
     { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_ALPHINAUD_000_376", "hash": "2368F465715DB614", "target": "...Masz rację." },
-    { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_ALPHINAUD_000_377", "hash": "028E0E9EC7369C8B", "target": "Nie wyciągajmy jednak pochopnych wniosków. Kiedyś sądziliśmy, że nie da się dojść do porozumienia z wyznawcami Ysayle. Wielu z nich złożyło broń i przyjęło pokój z Ishgardem." },
+    { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_ALPHINAUD_000_377", "hash": "028E0E9EC7369C8B", "target": "Nie wyciągajmy jednak pochopnych wniosków. Kiedyś sądziliśmy, że nie da się dojść do porozumienia z wyznawcami Ysayle. Wielu z nich złożyło broń i pogodziło się z Ishgardem." },
     { "gameKey": "quest/023/HeaVne105_02345#TEXT_HEAVNE105_02345_ALISAIE_000_378", "hash": "6958AA53BAEE8E18", "target": "...Możemy tylko czuwać, czekać i modlić się." }
   ]
 }

@@ -58,14 +58,14 @@
     { "gameKey": "quest/000/GaiUse402_00053#TEXT_GAIUSE402_00053_ILBERD_000_125", "hash": "833ED29664344CEC", "target": "Zgadza się, dowódco. Dopilnuję, żeby moi ludzie mieli się na baczności." },
     { "gameKey": "quest/000/GaiUse402_00053#TEXT_GAIUSE402_00053_ILBERD_000_126", "hash": "0771A995B83CCA63", "target": "Może to jeszcze potrwać, ale nie spocznę, dopóki nie ustalimy, kim jest Bluszcz, i go nie schwytamy." },
     { "gameKey": "quest/000/GaiUse402_00053#TEXT_GAIUSE402_00053_ALPHINAUD_000_127", "hash": "83CB47B895A3CDFD", "target": "Nie mam wątpliwości, że ci się to uda, kapitanie." },
-    { "gameKey": "quest/000/GaiUse402_00053#TEXT_GAIUSE402_00053_ALPHINAUD_000_128", "hash": "6978446B73001622", "target": "Wiem, że ledwie <if(gnum4,złapałaś,złapałeś)> oddech, <split(<string(gstr1)>, ,1)>, ale muszę cię prosić o jeszcze jedno. Pojedziesz ze mną do Coerthas?" },
+    { "gameKey": "quest/000/GaiUse402_00053#TEXT_GAIUSE402_00053_ALPHINAUD_000_128", "hash": "6978446B73001622", "target": "Co do ciebie, <split(<string(gstr1)>, ,1)>─wiem, że ledwie <if(gnum4,złapałaś,złapałeś)> oddech, ale muszę cię prosić o jeszcze jedno. Pojedziesz ze mną do Coerthas?" },
     { "gameKey": "quest/000/GaiUse402_00053#TEXT_GAIUSE402_00053_ALPHINAUD_000_129", "hash": "08AAB303A875AE97", "target": "Pewien dostojnik z Ishgardu zgodził się mnie przyjąć. Zależy mu, żeby i ciebie zobaczyć." },
     { "gameKey": "quest/000/GaiUse402_00053#TEXT_GAIUSE402_00053_ALPHINAUD_000_130", "hash": "CAB2B13B422BBF73", "target": "Och, nie patrz tak. Przy twojej sławie takie prośby to nic dziwnego. Ruszymy, kiedy będziesz <if(gnum4,gotowa,gotowy)>." },
     { "gameKey": "quest/000/GaiUse402_00053#TEXT_GAIUSE402_00053_ACCESS_MESSAGE", "hash": "B2309828521B61D6", "target": "Masz teraz pilniejsze sprawy!" },
     { "gameKey": "quest/000/GaiUse402_00053#TEXT_GAIUSE402_00053_BALLOON_000_140", "hash": "6C8D78DD1D0F37FA", "target": "Po tę dziewczynę, co?" },
-    { "gameKey": "quest/000/GaiUse402_00053#TEXT_GAIUSE402_00053_BALLOON_000_150", "hash": "9BAA3E6A8FCAFDD4", "target": "Wykryto intruza!" },
+    { "gameKey": "quest/000/GaiUse402_00053#TEXT_GAIUSE402_00053_BALLOON_000_150", "hash": "9BAA3E6A8FCAFDD4", "target": "<if(gnum4,Wykryto intruzkę,Wykryto intruza)>!" },
     { "gameKey": "quest/000/GaiUse402_00053#TEXT_GAIUSE402_00053_BALLOON_000_160", "hash": "1E577B8C029CE68A", "target": "Nie wyjdziesz stąd <if(gnum4,żywa,żywy)>!" },
     { "gameKey": "quest/000/GaiUse402_00053#TEXT_GAIUSE402_00053_BALLOON_000_170", "hash": "FF7089BC1D729A3A", "target": "Ogłosić alarm!" },
-    { "gameKey": "quest/000/GaiUse402_00053#TEXT_GAIUSE402_00053_BALLOON_000_171", "hash": "5C5385E81EC4BBB1", "target": "Wszystkie oddziały, do ataku! Zlikwidować intruza!" }
+    { "gameKey": "quest/000/GaiUse402_00053#TEXT_GAIUSE402_00053_BALLOON_000_171", "hash": "5C5385E81EC4BBB1", "target": "Wszystkie oddziały, do ataku! Zlikwidować <if(gnum4,intruzkę,intruza)>!" }
   ]
 }

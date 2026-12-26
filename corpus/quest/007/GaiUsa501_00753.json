@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/007/GaiUsa501_00753#TEXT_GAIUSA501_00753_SEQ_00", "hash": "2A5FABF52FC12CD0", "target": "Claudianowi brakuje środków na dalsze badania." },
-    { "gameKey": "quest/007/GaiUsa501_00753#TEXT_GAIUSA501_00753_SEQ_01", "hash": "2C2B3EEE206C5976", "target": "Claudian dokonał ważnych odkryć, ale nie ma dość ludzi ani materiałów, żeby odrestaurować zabytki z Belah'dii. Zanieś siostrze Kyokyozo raport z Highbridge do Wytchnienia Thala. Może uda się jej przysłać pomoc." },
+    { "gameKey": "quest/007/GaiUsa501_00753#TEXT_GAIUSA501_00753_SEQ_01", "hash": "2C2B3EEE206C5976", "target": "Claudian dokonał ważnych odkryć, ale nie ma dość ludzi ani materiałów, żeby odrestaurować zabytki z Belah'dii. Zanieś siostrze Kyokyozo raport z Highbridge do Wytchnienia Thala. Może w ten sposób uda się ją przekonać, żeby przysłała pomoc." },
     { "gameKey": "quest/007/GaiUsa501_00753#TEXT_GAIUSA501_00753_SEQ_02", "hash": "41608EEF09C31054", "target": "Odkrycia Claudiana zrobiły na Kyokyozo wrażenie. Obiecuje, że zaraz wyśle do Highbridge dodatkowych badaczy i zaopatrzenie." },
     { "gameKey": "quest/007/GaiUsa501_00753#TEXT_GAIUSA501_00753_TODO_00", "hash": "1B63A88A9944D7CB", "target": "Dostarcz raport z Highbridge Kyokyozo" },
     { "gameKey": "quest/007/GaiUsa501_00753#TEXT_GAIUSA501_00753_CLAUDIEN_000_000", "hash": "98EC50E56D3F6EAD", "target": "Ach, witam. Dzięki <if(gnum4,pani,panu)> badania wreszcie ruszyły z miejsca. Tyle jeszcze do odkrycia! Tyle starożytnych cudów czeka, aż ktoś je odrestauruje! A ja mam tylko dwie ręce." },

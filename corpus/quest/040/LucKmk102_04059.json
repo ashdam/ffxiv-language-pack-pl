@@ -25,7 +25,7 @@
     { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_LUCIA_000_092", "hash": "5F673FBB427D0AF3", "target": "Może chciał się spotkać z ser Aymerikiem, a skoro go nie zastał, już wyjechał?" },
     { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_LUCIA_000_093", "hash": "57CDBE76F1CFBF80", "target": "Obawiam się, że nic więcej nie wiem. Może komuś z <if(gnum4,pani,pana)> towarzyszy poszło lepiej." },
     { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_LUCIA_000_100", "hash": "9DDDAC8DB4AC0A66", "target": "Wielu podróżnych trafia do Ishgardu przez lądowisko statków powietrznych. Radziłabym tam zaczekać." },
-    { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_GRAHATIA_000_105", "hash": "876A3B7B28160018", "target": "Ser Estinien naprawdę tak się wymyka, jak uprzedzał Urianger." },
+    { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_GRAHATIA_000_105", "hash": "876A3B7B28160018", "target": "Ser Estiniena faktycznie tak trudno znaleźć, jak uprzedzał Urianger." },
     { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_ALISAIE_000_200", "hash": "A24B492FC579CCC7", "target": "Nie żebym narzekała, ale nie myślałam, że wrócę tu <italic(1)>aż<italic(0)> tak szybko." },
     { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_GRAHATIA_000_205", "hash": "A4B22B32A9030612", "target": "Więc to Kwadrant Delta. Wciąż więżą tu niezliczone smoki... a wśród nich samą Tiamat." },
     { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_ESTINIEN_000_210", "hash": "8E04E8645467A1F3", "target": "Tiamat raz już przywołała Bahamuta. Mogła zrobić to znowu, choćby pod przymusem." },
@@ -38,14 +38,14 @@
     { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_A3_000_100", "hash": "32E101BE46D5C0DB", "target": "..." },
     { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_ALISAIE_000_260", "hash": "17AB52B49685D47D", "target": "Tak, od końca wojny z Meracydią. \\<wzdycha> Tyle lat w niewoli..." },
     { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_GRAHATIA_000_265", "hash": "8F0AFE26A20AC6C8", "target": "Ach, tak! Przecież jej ojciec był twoim przyjacielem!" },
-    { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_ALISAIE_000_270", "hash": "999CC76CE8EFB073", "target": "Nie wszystko da się opowiedzieć. Trudno mi nawet sobie wyobrazić, jak to jest odezwać się do niej jako pierwszy śmiertelnik po tylu latach..." },
+    { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_ALISAIE_000_270", "hash": "999CC76CE8EFB073", "target": "Nie wszystko da się opowiedzieć. Trudno mi nawet sobie wyobrazić, jak to jest odezwać się do niej jako <if(gnum4,pierwsza śmiertelniczka,pierwszy śmiertelnik)> po tylu latach..." },
     { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_ESTINIEN_000_275", "hash": "5C907F84D9A898AA", "target": "Ja również spotkałem Tiamat." },
-    { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_ESTINIEN_000_276", "hash": "6552747DEC128579", "target": "Po zakończeniu Wojny Smoczej Pieśni przybyłem tu porozmawiać z kimś, kto przed wiekami toczył własną wojnę z ludźmi." },
+    { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_ESTINIEN_000_276", "hash": "6552747DEC128579", "target": "Po zakończeniu Wojny Smoczej Pieśni przybyłem tu porozmawiać ze smoczycą, która przed wiekami toczyła własną wojnę z ludźmi." },
     { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_ESTINIEN_000_277", "hash": "D1BABD6123FA10E2", "target": "Zapytałem ją wprost, czy wciąż chce się zemścić. Powiedziała, że nie." },
     { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_ESTINIEN_000_278", "hash": "88A0A47C213856A5", "target": "„Już dawno przestałam nienawidzić ludzi”." },
     { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_ESTINIEN_000_279", "hash": "94F8BDF857523FD4", "target": "Ale nie przestała obwiniać się o wskrzeszenie Bahamuta. Do dziś ją to <italic(1)>dręczy<italic(0)>." },
     { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_ALPHINAUD_000_280", "hash": "E6A6AEBEF1B0AF65", "target": "...Rozumiem. Przybyłeś więc, bo się <italic(1)>obawiałeś<italic(0)>, że ktoś zmusił Tiamat do przywołania Bahamuta." },
-    { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_ESTINIEN_000_281", "hash": "A5730B1BFCFC4E1F", "target": "Nidhogg jest częścią mnie. Czuję to, co on czuł. I wiem, że nie pozwoliłby nikomu wykorzystać do takich celów własnej siostry." },
+    { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_ESTINIEN_000_281", "hash": "A5730B1BFCFC4E1F", "target": "Nidhogg jest częścią mnie. Jego uczucia odczuwam jak własne. I wiem, że nie pozwoliłby nikomu wykorzystać do takich celów własnej siostry." },
     { "gameKey": "quest/040/LucKmk102_04059#TEXT_LUCKMK102_04059_ESTINIEN_000_282", "hash": "A1C8DAF85D21FD45", "target": "Skoro jego już nie ma, to ja muszę nad nią czuwać." }
   ]
 }

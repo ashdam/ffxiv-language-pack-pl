@@ -17,7 +17,7 @@
     { "gameKey": "quest/003/GaiUse502_00364#TEXT_GAIUSE502_00364_ILBERD_000_010", "hash": "646DE0F014351F3D", "target": "Widzę jednego, ale na pewno są i inni..." },
     { "gameKey": "quest/003/GaiUse502_00364#TEXT_GAIUSE502_00364_ILBERD_000_012", "hash": "67E0CA346AA2E4D1", "target": "Mam plan. Podejdź do wartownika i odwróć jego uwagę. Ja z ludźmi przemknę obok i zaskoczę handlarza." },
     { "gameKey": "quest/003/GaiUse502_00364#TEXT_GAIUSE502_00364_ILBERD_000_013", "hash": "150ECAC0AA857949", "target": "Gdy rozprawisz się ze zbirami, czekaj na nas przed wejściem do tunelu. Pytania? Zatem do dzieła. Powodzenia, <if(gnum4,przyjaciółko,przyjacielu)>." },
-    { "gameKey": "quest/003/GaiUse502_00364#TEXT_GAIUSE502_00364_SENTRY00364_000_020", "hash": "DE5D985A5F1BE172", "target": "Kto idzie!? Ktoś od poszukiwaczy przygód? Trzeba było trzymać się z daleka!" },
+    { "gameKey": "quest/003/GaiUse502_00364#TEXT_GAIUSE502_00364_SENTRY00364_000_020", "hash": "DE5D985A5F1BE172", "target": "Kto idzie!? <if(gnum4,Poszukiwaczka przygód,Poszukiwacz przygód)>? Co za głupota! Trzeba było trzymać się z daleka!" },
     { "gameKey": "quest/003/GaiUse502_00364#TEXT_GAIUSE502_00364_BALLOON_100_020", "hash": "AF2871A94AF9F63B", "target": "Phi! Precz stąd!" },
     { "gameKey": "quest/003/GaiUse502_00364#TEXT_GAIUSE502_00364_BALLOON_100_021", "hash": "7F5B5E89112E1EEA", "target": "<if(gnum4,Zabić ją,Zabić go)> i po sprawie!" },
     { "gameKey": "quest/003/GaiUse502_00364#TEXT_GAIUSE502_00364_BALLOON_100_022", "hash": "36A2F3A445F4E77D", "target": "Na nic się nie zdajecie, wszyscy jak jeden! Sam to załatwię!" },

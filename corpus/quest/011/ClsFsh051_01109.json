@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_SEQ_00", "hash": "52E0E95676A99856", "target": "Sisipu ma dla ciebie kolejną próbę." },
-    { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_SEQ_01", "hash": "98C5AB57322FECC1", "target": "Sisipu wyjaśnia, że na każdą rybę trzeba znaleźć odpowiednią przynętę. Na próbę każe złowić na kulanki trzy śledzie portowe (Harbor Herring) w wodach przy dolnych pokładach Limsy Lominsy." },
+    { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_SEQ_01", "hash": "98C5AB57322FECC1", "target": "Sisipu wyjaśnia, że na każdą rybę trzeba znaleźć odpowiednią przynętę. Na próbę każe złowić na kulanki trzy śledzie portowe w wodach przy dolnych pokładach Limsy Lominsy." },
     { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_SEQ_02", "hash": "0CF23BFDA2C16B81", "target": "Przynosisz trzy śledzie portowe. Sisipu uznaje, że umiesz myśleć jak ryba. Radzi pamiętać o tym podczas dalszych ćwiczeń, żeby przygotować się do następnej lekcji.<br><br>※ Kolejna misja klasy rybaka będzie dostępna u Sisipu po osiągnięciu poz. 10." },
-    { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_TODO_00", "hash": "81DC98C800167D83", "target": "Zanieś Sisipu śledzie portowe (Harbor Herring)" },
+    { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_TODO_00", "hash": "81DC98C800167D83", "target": "Zanieś Sisipu śledzie portowe" },
     { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_SISIPU_000_000", "hash": "EC9E366F895635DB", "target": "Hmm... Po zapachu poznaję, że wędka nie leży odłogiem." },
     { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_SISIPU_000_001", "hash": "61EC150891CD46A7", "target": "I bardzo dobrze. Od ćwiczeń jeszcze nikt nie wyszedł z wprawy. Przynajmniej nikt, kogo znam." },
     { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_SISIPU_000_002", "hash": "199AF60ADD6383A7", "target": "Ale co ryba, to inny sposób. Żadna nie urosłaby tak duża, gdyby rzucała się na wszystko, co wije się na haczyku." },
@@ -16,7 +16,7 @@
     { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_SISIPU_000_010", "hash": "93FC0B1BAAAC7D76", "target": "Proszę mi przynieść trzy śledzie portowe, <split(<string(gstr1)>, ,1)>. Sprawdzimy, czy umie <if(gnum4,pani,pan)> łowić na kulanki. I liczyć do trzech." },
     { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_SISIPU_000_011", "hash": "C73D0CDBB1AFA895", "target": "Nie ma to jak solony śledź portowy. No, może smażony. Albo z rusztu... Nie, solony najlepszy." },
     { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_WAWALAGO_000_013", "hash": "DEC588A3BE955570", "target": "Za młodu każdą złowioną rybę zakładałem na haczyk, żeby złowić jeszcze większą. Świetny sposób, póki nie połakomiło się na nią coś większego ode mnie! Chciwość człowieka gubi." },
-    { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_SISIPU_000_014", "hash": "0F5807884667CC17", "target": "S-skąd się tu wziąłeś... <italic(1)>Cóż<italic(0)>, czasem lepiej duże sztuki wypuścić." },
+    { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_SISIPU_000_014", "hash": "0F5807884667CC17", "target": "S-skąd się tu─ <italic(1)>Cóż<italic(0)>, czasem lepiej duże sztuki wypuścić." },
     { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_WAWALAGO_000_015", "hash": "0E73C25C53AADF1C", "target": "Na bogów, co ma zrobić mistrz gildii, żeby ktoś mu wreszcie podziękował?" },
     { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_SISIPU_000_016", "hash": "55FC8F00100CCFB0", "target": "Na początek mógłbyś się zachowywać przyzwoicie!" },
     { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_WAWALAGO_000_017", "hash": "87035C84B4A61215", "target": "Przyzwoicie!? Przepłynąłem morza i łowiłem wszystko, co w nich pływało!" },
@@ -25,7 +25,7 @@
     { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_SISIPU_000_020", "hash": "70C5D612834F25F6", "target": "Widać, że umie <if(gnum4,pani,pan)> myśleć po rybiemu. Należy się nagroda." },
     { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_SISIPU_000_021", "hash": "61D2196C847DA505", "target": "Z początku niektóre zapiski mogą wyglądać jak bełkot. Jak dopisze <if(gnum4,pani,pan)> własne obserwacje, to już całość będzie wyglądać jak bełkot!" },
     { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_SISIPU_000_022", "hash": "59BCF27D6DC1E090", "target": "Proszę sobie trochę poczytać, tylko nie usmażyć tego rybiego móżdżku. Przyda się na następnej lekcji." },
-    { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_SYSTEM_000_023", "hash": "6939AC80B357A72D", "target": "W <colortype(500)><edgecolortype(501)>Dzienniku wędkarskim<edgecolortype(0)><colortype(0)> możesz sprawdzić swoje dotychczasowe połowy." },
+    { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_SYSTEM_000_023", "hash": "6939AC80B357A72D", "target": "<colortype(500)><edgecolortype(501)>Dziennik wędkarski<edgecolortype(0)><colortype(0)> zawiera zapis twoich dotychczasowych połowów." },
     { "gameKey": "quest/011/ClsFsh051_01109#TEXT_CLSFSH051_01109_SYSTEM_000_024", "hash": "3D4DE0129E6A553F", "target": "W zakładce <colortype(500)><edgecolortype(501)>Atlas ryb<edgecolortype(0)><colortype(0)> znajdziesz łowiska i szczegółowy opis ryb. Swoje najlepsze wyniki sprawdzisz w zakładce <colortype(500)><edgecolortype(501)>Rekordy<edgecolortype(0)><colortype(0)>." }
   ]
 }

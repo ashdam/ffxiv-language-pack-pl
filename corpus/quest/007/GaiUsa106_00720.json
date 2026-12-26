@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/007/GaiUsa106_00720#TEXT_GAIUSA106_00720_SEQ_00", "hash": "A92ED3D096F31185", "target": "Laxio z Małej Pociechy wciąż ci nie ufa." },
-    { "gameKey": "quest/007/GaiUsa106_00720#TEXT_GAIUSA106_00720_SEQ_01", "hash": "34E0F5029762C375", "target": "Laxio chce dowodu, że sylfy mogą ci ufać. Na początek szturchnij go w swędzące miejsce na plecach (/poke)." },
+    { "gameKey": "quest/007/GaiUsa106_00720#TEXT_GAIUSA106_00720_SEQ_01", "hash": "34E0F5029762C375", "target": "Laxio żąda, by spełniać każdą jego zachciankę. Tylko tak udowodnisz, że sylfy mogą ci ufać. Na początek szturchnij go w swędzące miejsce na plecach (/poke)." },
     { "gameKey": "quest/007/GaiUsa106_00720#TEXT_GAIUSA106_00720_SEQ_02", "hash": "457CC07A5F8A1107", "target": "Ledwie dotykasz Laxia, a już dopada cię sylfia klątwa. Podobno skóra obrasta ci mchem. Przyjrzyj się sobie (/examineself) i sprawdź, czy to prawda." },
     { "gameKey": "quest/007/GaiUsa106_00720#TEXT_GAIUSA106_00720_SEQ_03", "hash": "69066CA0A14894B5", "target": "Laxio tylko cię nabierał. Żadnej klątwy nie ma. Pogratuluj mu udanego figla (/congratulate)." },
     { "gameKey": "quest/007/GaiUsa106_00720#TEXT_GAIUSA106_00720_SEQ_04", "hash": "9DCD30C5E557C327", "target": "Laxiowi podoba się twoje poczucie humoru. Teraz wita cię w Małej Pociesze z otwartymi skrzydłami." },
@@ -20,7 +20,7 @@
     { "gameKey": "quest/007/GaiUsa106_00720#TEXT_GAIUSA106_00720_LAXIO_000_035", "hash": "39E7C6AF92CF236D", "target": "Hi, hi, hi! Ale z <if(gnum4,chodzącej,chodzącego)> głuptas! Nie ma żadnej klątwy!" },
     { "gameKey": "quest/007/GaiUsa106_00720#TEXT_GAIUSA106_00720_LAXIO_000_036", "hash": "E660F14E90CD0821", "target": "Ten tutaj nieźle nabrał głuptasa, co? Sprytny ten tutaj! Niech głuptas użyje gestu <colortype(500)><edgecolortype(501)>Gratulacje<edgecolortype(0)><colortype(0)>." },
     { "gameKey": "quest/007/GaiUsa106_00720#TEXT_GAIUSA106_00720_LAXIO_000_040", "hash": "78CADE0380812517", "target": "Czy <if(gnum4,chodzącej,chodzącemu)> mózg też obrasta mchem? Ten tutaj mówił, żeby użyć gestu <colortype(500)><edgecolortype(501)>Przyglądanie się sobie<edgecolortype(0)><colortype(0)>. Na co <if(gnum4,omszała,omszały)> czeka?" },
-    { "gameKey": "quest/007/GaiUsa106_00720#TEXT_GAIUSA106_00720_LAXIO_000_050", "hash": "56AAF34F421F8ED5", "target": "Sprytny ten tutaj. Niech głuptas użyje gestu <colortype(500)><edgecolortype(501)>Gratulacje<edgecolortype(0)><colortype(0)>." },
+    { "gameKey": "quest/007/GaiUsa106_00720#TEXT_GAIUSA106_00720_LAXIO_000_050", "hash": "56AAF34F421F8ED5", "target": "Sprytny ten tutaj. Niech głuptas użyje gestu <colortype(500)><edgecolortype(501)>Gratulacje<edgecolortype(0)><colortype(0)>, żeby pochwalić spryt tego tutaj." },
     { "gameKey": "quest/007/GaiUsa106_00720#TEXT_GAIUSA106_00720_LAXIO_000_055", "hash": "644E2C8795740386", "target": "Głuptas ma rację! Ten tutaj jest bardzo, bardzo sprytny. A głuptas jest bystry, skoro to wie." },
     { "gameKey": "quest/007/GaiUsa106_00720#TEXT_GAIUSA106_00720_LAXIO_000_056", "hash": "869BF3C922958B57", "target": "Głuptas rozśmiesza tego tutaj. Ten tutaj lubi się śmiać. Może z głuptasem da się jednak dogadać." },
     { "gameKey": "quest/007/GaiUsa106_00720#TEXT_GAIUSA106_00720_LAXIO_000_060", "hash": "6B9D557FFCB679F9", "target": "Głuptas nie umie się bawić! Ten tutaj nieźle go nabrał. Niech głuptas użyje gestu <colortype(500)><edgecolortype(501)>Gratulacje<edgecolortype(0)><colortype(0)>." }

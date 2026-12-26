@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/034/LucKzf014_03473#TEXT_LUCKZF014_03473_SEQ_00", "hash": "AD3DC6DAD3BA2280", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Coś w lesie zaalarmowało czujną łowczynię." },
-    { "gameKey": "quest/034/LucKzf014_03473#TEXT_LUCKZF014_03473_TODO_00", "hash": "79E8D323EC85077A", "target": "Porozmawiaj z zatroskaną jeźdźczynią jaculus" },
-    { "gameKey": "quest/034/LucKzf014_03473#TEXT_LUCKZF014_03473_TODO_01", "hash": "32821B1961EF5EC9", "target": "Opatrz rannego jaculusa ziołami leczniczymi" },
+    { "gameKey": "quest/034/LucKzf014_03473#TEXT_LUCKZF014_03473_TODO_00", "hash": "79E8D323EC85077A", "target": "Porozmawiaj z zatroskaną jeźdźczynią jaculusa" },
+    { "gameKey": "quest/034/LucKzf014_03473#TEXT_LUCKZF014_03473_TODO_01", "hash": "32821B1961EF5EC9", "target": "Użyj fiolki ziół leczniczych na rannym jaculusie" },
     { "gameKey": "quest/034/LucKzf014_03473#TEXT_LUCKZF014_03473_TODO_02", "hash": "EB35D1F8B93E9379", "target": "Porozmawiaj z czujną łowczynią" },
     { "gameKey": "quest/034/LucKzf014_03473#TEXT_LUCKZF014_03473_FANOW03473_000_000", "hash": "D302A67F5CB7135C", "target": "...Słyszysz?" },
     { "gameKey": "quest/034/LucKzf014_03473#TEXT_LUCKZF014_03473_FANOW03473_000_001", "hash": "0528DCE17E717B8D", "target": "To jaculus. Słychać, że strasznie cierpi." },
@@ -19,12 +19,12 @@
     { "gameKey": "quest/034/LucKzf014_03473#TEXT_LUCKZF014_03473_GRIFFIN03473_000_015", "hash": "ADFD58E1C9A65BFE", "target": "\\<rzęzi> ..." },
     { "gameKey": "quest/034/LucKzf014_03473#TEXT_LUCKZF014_03473_GRIFFIN03473_000_020", "hash": "0E35A9F1C219B7EC", "target": "Kraaa..." },
     { "gameKey": "quest/034/LucKzf014_03473#TEXT_LUCKZF014_03473_TRAINERVIIS03473_000_021", "hash": "1642DA339E89C547", "target": "Wyjdziesz z tego, zobaczysz." },
-    { "gameKey": "quest/034/LucKzf014_03473#TEXT_LUCKZF014_03473_TRAINERVIIS03473_000_022", "hash": "B0181D2289189DEC", "target": "Dosłownie zasypały go strzały. Nie mogłam uwierzyć, że to się stało. Żadna z moich sióstr nie zrobiłaby czegoś takiego." },
+    { "gameKey": "quest/034/LucKzf014_03473#TEXT_LUCKZF014_03473_TRAINERVIIS03473_000_022", "hash": "B0181D2289189DEC", "target": "Dosłownie zasypały go strzały. Z początku nie mogłam tego pojąć─żadna z moich sióstr nie zrobiłaby czegoś takiego." },
     { "gameKey": "quest/034/LucKzf014_03473#TEXT_LUCKZF014_03473_TRAINERVIIS03473_000_023", "hash": "4519DECC44BCAB9F", "target": "Ale kiedy się przyjrzałam, zobaczyłam, że mają złote groty. Tylko Dzieci Wiecznej Ciemności używałyby tak krzykliwej broni. Od ataku wojsk Eulmore nabrali śmiałości. Aż za bardzo..." },
     { "gameKey": "quest/034/LucKzf014_03473#TEXT_LUCKZF014_03473_TRAINERVIIS03473_000_024", "hash": "6EF7D32BEBCA059E", "target": "Tym bardziej trzeba mieć się na baczności. Dziękuję za pomoc. Daj reszcie znać, że jaculusowi już nic nie grozi. Jeszcze przy nim zostanę." },
     { "gameKey": "quest/034/LucKzf014_03473#TEXT_LUCKZF014_03473_GRIFFIN03473_000_025", "hash": "6479C18244943D15", "target": "Kraaa..." },
     { "gameKey": "quest/034/LucKzf014_03473#TEXT_LUCKZF014_03473_TRAINERVIIS03473_000_026", "hash": "C9AF53B5627B19D8", "target": "Nie martw się o nas. Powiedz innym, że wszystko już dobrze." },
     { "gameKey": "quest/034/LucKzf014_03473#TEXT_LUCKZF014_03473_FANOW03473_000_030", "hash": "B91A083196D315CB", "target": "A więc to Dzieci. Od dawna ostrzą sobie zęby na bogactwa lasu Yx'Maja." },
-    { "gameKey": "quest/034/LucKzf014_03473#TEXT_LUCKZF014_03473_FANOW03473_000_031", "hash": "07E68571820D1B7B", "target": "Są zdesperowani, a obecność żołnierzy Eulmore tylko ich ośmieliła. Ale póki żyjemy, niczego z lasu nie dostaną." }
+    { "gameKey": "quest/034/LucKzf014_03473#TEXT_LUCKZF014_03473_FANOW03473_000_031", "hash": "07E68571820D1B7B", "target": "Są zdesperowani, a obecność żołnierzy Eulmore tylko ich ośmieliła. Ale póki żyjemy, ten las pozostanie poza ich zasięgiem." }
   ]
 }

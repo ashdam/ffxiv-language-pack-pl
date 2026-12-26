@@ -11,7 +11,7 @@
     { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_TODO_05", "hash": "6FC6B7E0D47B2671", "target": "Rozejrzyj się w drugim wskazanym miejscu" },
     { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_TODO_06", "hash": "4F4AA1FB4E7F06AC", "target": "Rozejrzyj się w trzecim wskazanym miejscu" },
     { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_TODO_07", "hash": "6C5DC8BF3C4B0DE7", "target": "Porozmawiaj z Matsyą" },
-    { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_ALISAIE_000_000", "hash": "21D982B13F49FD4D", "target": "Jest ciężko ranny, ale mogę go jeszcze uratować. Pomóż pozostałym!" },
+    { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_ALISAIE_000_000", "hash": "21D982B13F49FD4D", "target": "Jest ciężko ranny, ale można go jeszcze uratować. Ja się nim zajmę, a ty pomóż pozostałym!" },
     { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_MATSYA_000_005", "hash": "E08EBEE57B38D664", "target": "Jeszcze niedawno sprzedawałem tu ryby. Wszyscy byli tacy weseli. To jakiś koszmar..." },
     { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_YERUVVET_000_010", "hash": "A3DCB027A02FC35B", "target": "Co za okropność... Siostry, błagam, pomóżcie nam to przetrwać..." },
     { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_SYSTEM_000_015", "hash": "06C8DFFC416A2F5D", "target": "Dla tej osoby jest już za późno." },
@@ -38,7 +38,7 @@
     { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_MATSYA_000_090", "hash": "7098546137E9141D", "target": "Świątynia jest tuż przed nami..." },
     { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_MATSYA_000_091", "hash": "16517FFB40C97C74", "target": "Wznieśli ją ludzie, którzy czcili świętego Agamę. Dziś zostały z niej głównie ruiny." },
     { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_MATSYA_000_092", "hash": "2F3A761086079F71", "target": "Jeśli dotarli aż tutaj, pewnie gdzieś się w tych ruinach ukrywają." },
-    { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_QERASAF_000_093", "hash": "91C8DB031ED22A3C", "target": "(-???-)Nie! Błagam! Nie podchodź... Aaach... Aaaargh!" },
+    { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_QERASAF_000_093", "hash": "91C8DB031ED22A3C", "target": "(-???-)Nie! Błagam! Nie podcho─aaach... Aaaargh!" },
     { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_MATSYA_000_094", "hash": "1DA8107D35964744", "target": "To był Qerasaf! O nie... Oby nic mu się nie stało!" },
     { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_Q1_000_095", "hash": "33638192E643E96D", "target": "Co powiesz?" },
     { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_A1_000_096", "hash": "3357972E12CF8732", "target": "Pójdę sprawdzić." },
@@ -73,7 +73,7 @@
     { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_SYSTEM_000_170", "hash": "197D7F2D5D5462B9", "target": "Jeśli Mehvan z córką tędy szły, nie widać po nich żadnego śladu..." },
     { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_ALPHINAUD_000_180", "hash": "29CBC802EF930F09", "target": "Już dobrze. Rany się zasklepiły. Da pan radę wstać?" },
     { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_ALISAIE_000_185", "hash": "3852D3449AA60D31", "target": "Jeszcze chwila, <split(<string(gstr1)>, ,1)>. Zaraz do ciebie dołączę." },
-    { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_MATSYA_000_190", "hash": "24A51AEFBFA4AEA3", "target": "I-I co? Widzisz jakiś ślad? Ja niczego nie znalazłem!" },
+    { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_MATSYA_000_190", "hash": "24A51AEFBFA4AEA3", "target": "I-I co? Udało ci się znaleźć jakiś ślad? Ja niczego nie znalazłem!" },
     { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_MATSYA_000_191", "hash": "1E49D8D75FFE4375", "target": "Może bestie zapędziły je jeszcze dalej od wioski..." },
     { "gameKey": "quest/044/AktKmd105_04413#TEXT_AKTKMD105_04413_MATSYA_000_192", "hash": "96879E13A025B2CA", "target": "Bogowie, błagam was! Miejcie w opiece Mehvan i jej maleństwo..." }
   ]

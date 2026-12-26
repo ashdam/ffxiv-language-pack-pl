@@ -7,9 +7,9 @@
     { "gameKey": "quest/028/StmBdz806_02834#TEXT_STMBDZ806_02834_TODO_01", "hash": "BDDBD2BD9CC2B7E7", "target": "Porozmawiaj z bojowniczką ruchu oporu" },
     { "gameKey": "quest/028/StmBdz806_02834#TEXT_STMBDZ806_02834_TODO_02", "hash": "46732C67FE76E768", "target": "Podnieś skrzynię zaopatrzenia" },
     { "gameKey": "quest/028/StmBdz806_02834#TEXT_STMBDZ806_02834_TODO_03", "hash": "FB2C3FB929307895", "target": "Zanieś skrzynię zaopatrzenia Guntmarowi" },
-    { "gameKey": "quest/028/StmBdz806_02834#TEXT_STMBDZ806_02834_LADYSOLDIER02834_000_000", "hash": "FD848AA17C4686F9", "target": "O, szukam kogoś do pomocy. Jeden z naszych ludzi poszedł z zapasami do obozu na północy i wciąż nie wrócił." },
-    { "gameKey": "quest/028/StmBdz806_02834#TEXT_STMBDZ806_02834_LADYSOLDIER02834_000_001", "hash": "FBAEA38DCE6907FC", "target": "Boję się, że coś go napadło po drodze. Ale w Ala Ghiri wciąż jest tyle pracy, że nikogo nie mogę zabrać na poszukiwania." },
-    { "gameKey": "quest/028/StmBdz806_02834#TEXT_STMBDZ806_02834_LADYSOLDIER02834_000_003", "hash": "79191469B77173C5", "target": "Z <if(gnum4,panią,panem)> u boku na pewno uda mi się sprowadzić go do domu. Ruszajmy! Jeśli ciężko oberwał, każda chwila jest ważna." },
+    { "gameKey": "quest/028/StmBdz806_02834#TEXT_STMBDZ806_02834_LADYSOLDIER02834_000_000", "hash": "FD848AA17C4686F9", "target": "Ach, nareszcie ktoś, kto może mi pomóc. Jeden z naszych ludzi miał zanieść zapasy do obozu na północy. Dawno już powinien wrócić." },
+    { "gameKey": "quest/028/StmBdz806_02834#TEXT_STMBDZ806_02834_LADYSOLDIER02834_000_001", "hash": "FBAEA38DCE6907FC", "target": "Boję się, że coś go napadło po drodze. Ale w Ala Ghiri mamy tyle roboty, że nikt nie może pójść ze mną go szukać." },
+    { "gameKey": "quest/028/StmBdz806_02834#TEXT_STMBDZ806_02834_LADYSOLDIER02834_000_003", "hash": "79191469B77173C5", "target": "Jeśli pójdziemy razem, na pewno sprowadzimy go bezpiecznie do miasta. Ruszajmy! Jeśli jest ciężko ranny, liczy się każda chwila." },
     { "gameKey": "quest/028/StmBdz806_02834#TEXT_STMBDZ806_02834_LADYSOLDIER02834_000_010", "hash": "133CF9BA32CD2A72", "target": "Dobrze, że <if(gnum4,pani przyszła,pan przyszedł)> mi pomóc. Trzeba opatrzyć mu rany, ale na szczęście nie są groźne." },
     { "gameKey": "quest/028/StmBdz806_02834#TEXT_STMBDZ806_02834_LADYSOLDIER02834_000_011", "hash": "2F3B2D8C2CCE94AE", "target": "Ja go odprowadzę do miasta. Czy <if(gnum4,pani,pan)> w tym czasie zaniesie zapasy Guntmarowi? Jego obóz jest kawałek dalej na północ." },
     { "gameKey": "quest/028/StmBdz806_02834#TEXT_STMBDZ806_02834_LADYSOLDIER02834_000_015", "hash": "1AB996F1B9244054", "target": "Proszę się o nas nie martwić. Droga powrotna jest bezpieczna. Najważniejsze, żeby zapasy dotarły do Guntmara." },
@@ -17,7 +17,7 @@
     { "gameKey": "quest/028/StmBdz806_02834#TEXT_STMBDZ806_02834_GUNTMAR_000_020", "hash": "B332CB598CF7A659", "target": "O, nasze zapasy! Skąd je masz?" },
     { "gameKey": "quest/028/StmBdz806_02834#TEXT_STMBDZ806_02834_GUNTMAR_000_021", "hash": "6B6003FFEAFBAC45", "target": "A to tak... Dobrze, że nic poważnego mu się nie stało." },
     { "gameKey": "quest/028/StmBdz806_02834#TEXT_STMBDZ806_02834_GUNTMAR_000_022", "hash": "A87EF569F9C4C307", "target": "Mogło być gorzej. Na północy grasują Qiqirn, a bogowie wiedzą, co jeszcze się tu czai." },
-    { "gameKey": "quest/028/StmBdz806_02834#TEXT_STMBDZ806_02834_GUNTMAR_000_023", "hash": "0B2B6F621E189FDB", "target": "Wolałbym służyć w mieście, ale rozkaz to rozkaz. Dzięki, że udało ci się przytaszczyć tę skrzynię." },
-    { "gameKey": "quest/028/StmBdz806_02834#TEXT_STMBDZ806_02834_GUNTMAR_000_024", "hash": "2C510FA14931DDAF", "target": "Teraz mam jedzenia na cały tydzień. I jeszcze arak, żebym sobie mógł poprawić humor w zimną noc." }
+    { "gameKey": "quest/028/StmBdz806_02834#TEXT_STMBDZ806_02834_GUNTMAR_000_023", "hash": "0B2B6F621E189FDB", "target": "Wolałbym służyć w mieście, ale rozkaz to rozkaz." },
+    { "gameKey": "quest/028/StmBdz806_02834#TEXT_STMBDZ806_02834_GUNTMAR_000_024", "hash": "2C510FA14931DDAF", "target": "Dzięki tobie mam co jeść i pić przez następny tydzień. Arak przyda się, żeby się rozgrzać w zimną noc." }
   ]
 }

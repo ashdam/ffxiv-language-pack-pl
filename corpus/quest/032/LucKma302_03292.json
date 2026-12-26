@@ -6,11 +6,11 @@
     { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_TODO_00", "hash": "94E24F1049B39261", "target": "Porozmawiaj z Ghen Genem" },
     { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_TODO_01", "hash": "12FF94DCE9D109B9", "target": "Porozmawiaj z Rhon Ronem i obejrzyj jego towary" },
     { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_TODO_02", "hash": "B6E9B15799B89A92", "target": "Porozmawiaj z Ghen Genem" },
-    { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_CASSARD_000_000", "hash": "D412955877D3758F", "target": "Mord Souq... Mieszkają tu nie tylko Mord, ale i Hume, i kto tylko chcesz! Od czasu Potopu przyjmuje się tu tych, którzy musieli opuścić domy. Stąd tylu różnych ludzi." },
-    { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_CASSARD_000_001", "hash": "07350A069520FB37", "target": "Znasz już kogoś z ludu Mord? Może wyglądają na małych krętaczy, ale gościnniejszego ludu nie znajdziesz!" },
-    { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_CASSARD_000_002", "hash": "FED0E10BCED71EFA", "target": "A skoro o tym mowa, wypada się przywitać z panem Ghen Genem. Pójdę pierwszy i powiem mu, że idziesz." },
-    { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_CASSARD_000_005", "hash": "AA330145F0A3D10A", "target": "No, przedstaw się panu Ghen Genowi!" },
-    { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_CASSARD_000_010", "hash": "E1C8AC219C612A9D", "target": "Cała złota moneta z Voeburtu za pogiętą patelnię albo miskę robaków? A co, Egzarcha przegrał z tobą w karty?!" },
+    { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_CASSARD_000_000", "hash": "D412955877D3758F", "target": "Mord Souq... Mieszkają tu nie tylko Mordowie, ale i Hume, i kto tylko chcesz! Od czasu Potopu przyjmuje się tu tych, którzy musieli opuścić domy. Stąd tylu różnych ludzi." },
+    { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_CASSARD_000_001", "hash": "07350A069520FB37", "target": "Czy <if(gnum4,miała pani,miał pan)> już okazję poznać kogoś z ludu Mord? Może wyglądają na małych krętaczy, ale gościnniejszego ludu trudno szukać!" },
+    { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_CASSARD_000_002", "hash": "FED0E10BCED71EFA", "target": "A skoro o tym mowa, wypada się przywitać z panem Ghen Genem. Pójdę pierwszy i uprzedzę go o naszym przybyciu." },
+    { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_CASSARD_000_005", "hash": "AA330145F0A3D10A", "target": "No, proszę się przedstawić panu Ghen Genowi!" },
+    { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_CASSARD_000_010", "hash": "E1C8AC219C612A9D", "target": "Cała złota moneta z Voeburtu za pogiętą patelnię albo miskę robaków? A co, Egzarcha przegrał z <if(gnum4,panią,panem)> w karty?!" },
     { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_GHENGEN_000_015", "hash": "C6A8D658B747B6D7", "target": "Najlepsze jedzenie u Rhon Rona! Otwórz sakiewkę, napchaj brzuch smakołykami!" },
     { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_RHONRON_000_020", "hash": "F1C5138D1234011A", "target": "Witaj u Rhon Rona, <if(gnum4,podróżniczko,podróżniku)>! Tu się opróżnia sakiewkę i napełnia brzuch!" },
     { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_RHONRON_000_021", "hash": "02CEAAA87C823FDE", "target": "Bez pośpiechu! Patrz, wąchaj, wybieraj! Tylko nie pośliń mi towaru, dobrze?" },
@@ -37,12 +37,12 @@
     { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_A2_000_001", "hash": "208EE57442E10C66", "target": "Do ostatniego kęsa!" },
     { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_A2_000_002", "hash": "8CE387F3A0EA5756", "target": "Resztą się chyba... p-podzielę..." },
     { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_RHONRON_000_053", "hash": "50CBE7CF6B378BCC", "target": "Co za apetyt! Co za brzuch! Już mamy w Mord Souq nową legendę!" },
-    { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_RHONRON_000_054", "hash": "77DF81D00F9B769A", "target": "Mamy zaproszenie na ucztę! Dziękujmy <if(gnum4,naszej podróżniczce,naszemu podróżnikowi)> za wielką hojność i mały apetyt!" },
+    { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_RHONRON_000_054", "hash": "77DF81D00F9B769A", "target": "Mamy zaproszenie na ucztę! Dziękujmy <if(gnum4,naszej podróżniczce,naszemu podróżnikowi)> za wielką hojność ─ i mały apetyt!" },
     { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_RHONRON_000_055", "hash": "5C89F17B68E7F643", "target": "I pierwszy zakup za nami! Cieszę się, że coś u mnie kupujesz, a Ghen Gen się ucieszy, że nasz zwyczaj uszanowany!" },
     { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_RHONRON_000_056", "hash": "5FDAA1492CF13963", "target": "...Ale towar zostanie w brzuchu, prawda? Zwrotów nie przyjmuję!" },
     { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_RHONRON_000_060", "hash": "7674F3F81CBB50E5", "target": "Zaszczyt dla Rhon Rona, że twój pierwszy zakup padł na mój sklep! Idź do Ghen Gena i powiedz mu, że sakiewka należycie otwarta." },
     { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_CASSARD_000_065", "hash": "62614D6E56A435EE", "target": "Jeszcze nikt przy mnie nie zjadł tyle „specjałów” Rhon Rona za jednym posiedzeniem... Masz żołądek mocniejszy od mojego!" },
     { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_GHENGEN_000_070", "hash": "C056728541B73A18", "target": "Stąd wszystko widziałem, <split(<string(gstr1)>, ,1)>! Nasz zwyczaj uszanowany. I to z wielkim smakiem!" },
-    { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_GHENGEN_000_071", "hash": "F58BC928274B932E", "target": "W Mord Souq zawsze znajdzie się dla ciebie miejsce. Jak czegoś potrzebujesz w Amh Araeng, mów śmiało!" }
+    { "gameKey": "quest/032/LucKma302_03292#TEXT_LUCKMA302_03292_GHENGEN_000_071", "hash": "F58BC928274B932E", "target": "W Mord Souq zawsze znajdzie się dla ciebie miejsce ─ jak czegoś potrzebujesz w Amh Araeng, mów śmiało!" }
   ]
 }

@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_SEQ_00", "hash": "C92E713E2C2AF441", "target": "Aranami potrzebuje pomocy kogoś, kto umie napędzić ludziom strachu." },
     { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_TODO_00", "hash": "EAA5894976B2A509", "target": "Porozmawiaj z Umibetą" },
-    { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_TODO_01", "hash": "73F35800E2BADAA3", "target": "Użyj emotki /battlestance przed wartownikiem" },
+    { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_TODO_01", "hash": "73F35800E2BADAA3", "target": "Przyjmij postawę bojową (/battlestance) przed wartownikiem" },
     { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_TODO_02", "hash": "B81B6C860F039E5A", "target": "Zdaj raport Umibecie" },
     { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_TODO_03", "hash": "61034BAFAFBF615C", "target": "Zdaj raport Aranami" },
     { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_ARANAMI_000_000", "hash": "E0A53955135D6614", "target": "Podejdź. Mam dla ciebie robotę. Wielkiej przygody z tego nie będzie, ale to dla nas naprawdę ważne." },
@@ -17,14 +17,14 @@
     { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_UMIBETA_000_014", "hash": "80CE4A103014BE89", "target": "Idź na południowy wschód stąd, w okolice Skały na Mieliźnie. Podejdź do wartownika, użyj emotki <colortype(500)><edgecolortype(501)>Postawa bojowa<edgecolortype(0)><colortype(0)> i zobacz, co zrobi." },
     { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_ARANAMI_000_020", "hash": "68EBAA41466FF41F", "target": "Umibeta już ci wszystko wyjaśnił? Dobrze. Liczymy na ciebie." },
     { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_WATCHMAN02686_000_030", "hash": "9AA4D7F9E4942A40", "target": "Nic podejrzanego! Hę? Jak widzisz, jestem zajęty. Jak czegoś chcesz, przyjdź później." },
-    { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_WATCHMAN02686_000_031", "hash": "FB7D03E70299ADA5", "target": "Ch-chcesz się bić? T-to się zaraz przekonasz, z kim zadzierasz!" },
+    { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_WATCHMAN02686_000_031", "hash": "FB7D03E70299ADA5", "target": "Ch-chcesz się bić? T-to będziesz mieć walkę!" },
     { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_WATCHMAN02686_000_032", "hash": "B40F0D69A38B118F", "target": "\\<wzdycha> Nie mam czasu na twoje wygłupy. Zejdź mi z oczu!" },
     { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_UMIBETA_000_040", "hash": "CF935A5A2B78B1A3", "target": "No, mów, jak wartownik zareagował, kiedy <if(gnum4,udałaś,udałeś)>, że go zaatakujesz?" },
     { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_UMIBETA_000_041", "hash": "679C1CB9615AE3CB", "target": "Dał nogę i krzyczał o posiłki? Doskonale." },
     { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_UMIBETA_000_042", "hash": "1189A6F1DFBD4F24", "target": "Pewnie cię to dziwi. Muszę się do czegoś przyznać. On wcale nie zaniedbywał obowiązków. Chciałem go sprawdzić, dlatego kazałem ci go nastraszyć." },
     { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_UMIBETA_000_043", "hash": "385F46C12919E22F", "target": "Gdyby ktoś groził atakiem na Koralową Ucztę, nasi ludzie mają rzucić wszystko i pędzić do kwatery po posiłki. Chcieliśmy wiedzieć, czy wartownik tak zrobi." },
     { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_UMIBETA_000_044", "hash": "EA7B35E3D6FF826E", "target": "Gdybyś od początku <if(gnum4,znała,znał)> prawdę, nie <if(gnum4,wyglądałabyś,wyglądałbyś)> tak groźnie. Ha, ha! Dzięki za pomoc. Powiedz Aranami, że rekrut zdał próbę." },
-    { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_UMIBETA_000_045", "hash": "2EC8AC38C05E9FF8", "target": "Wybacz, że cię okłamałem. Musiałem, żeby próba coś nam powiedziała. Świetnie to <if(gnum4,rozegrałaś,rozegrałeś)>. Dzięki!" },
+    { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_UMIBETA_000_045", "hash": "2EC8AC38C05E9FF8", "target": "Wybacz, że cię okłamałem. Musiałem to zrobić, żeby próba była miarodajna. Świetnie to <if(gnum4,rozegrałaś,rozegrałeś)>. Dzięki!" },
     { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_ARANAMI_000_050", "hash": "6FD8581ACBF20A12", "target": "O, już jesteś. Wygląda na to, że ćwiczenie się udało. Przybiegł do nas jeden z nowych wartowników i wrzeszczał, że nas atakują, aż mu tchu zabrakło!" },
     { "gameKey": "quest/026/StmBdz214_02686#TEXT_STMBDZ214_02686_ARANAMI_000_051", "hash": "768C06FDEE39FF85", "target": "Ha, ha, ha! Musisz mi kiedyś pokazać, jak się tak ludziom napędza strachu." }
   ]

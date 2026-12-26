@@ -9,7 +9,7 @@
     { "gameKey": "quest/039/FesGsc402_03964#TEXT_FESGSC402_03964_TODO_00", "hash": "ADFD17154400D610", "target": "Porozmawiaj z przewodnikiem Gold Saucer" },
     { "gameKey": "quest/039/FesGsc402_03964#TEXT_FESGSC402_03964_TODO_01", "hash": "37068CF2F2A7D263", "target": "Powiedz głównemu pracownikowi obsługi, jak poszło" },
     { "gameKey": "quest/039/FesGsc402_03964#TEXT_FESGSC402_03964_STAFFF_000_000", "hash": "748DEE33A66FEE1F", "target": "Tłum wcale nie maleje... Czy <if(gnum4,pomoże nam pani,pomoże nam pan)> obsłużyć jeszcze trochę gości?" },
-    { "gameKey": "quest/039/FesGsc402_03964#TEXT_FESGSC402_03964_STAFFF_000_001", "hash": "8C897E63DCF81A9B", "target": "Wspaniale! Znów ruszamy na pierwszą linię. Największy tłok jest teraz na placach Event Square, Round Square i Wonder Square." },
+    { "gameKey": "quest/039/FesGsc402_03964#TEXT_FESGSC402_03964_STAFFF_000_001", "hash": "8C897E63DCF81A9B", "target": "Wspaniale! Znów wyślę <if(gnum4,panią,pana)> na pierwszą linię. Największy tłok jest teraz na placach Event Square, Round Square i Wonder Square." },
     { "gameKey": "quest/039/FesGsc402_03964#TEXT_FESGSC402_03964_STAFFF_000_002", "hash": "39F7354B0555DBAC", "target": "Proszę zgłosić się do przewodnika na jednym z tych placów i pomóc mu z gośćmi." },
     { "gameKey": "quest/039/FesGsc402_03964#TEXT_FESGSC402_03964_STAFFF_000_003", "hash": "E860E354C5BC20F6", "target": "Na placach Event Square, Round Square i Wonder Square brakuje nam rąk do pracy. Wybór należy do <if(gnum4,pani,pana)>!" },
     { "gameKey": "quest/039/FesGsc402_03964#TEXT_FESGSC402_03964_STAFF03964_000_010", "hash": "E6403F67F1882236", "target": "Dziękuję za przybycie! Możemy zaczynać?" },

@@ -8,7 +8,7 @@
     { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_TODO_02", "hash": "60EBE910ABCC2CA8", "target": "Popytaj w Dotharl Khaa" },
     { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_TODO_03", "hash": "F95D8B265343B571", "target": "Porozmawiaj z Gosetsu" },
     { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_DOTHARL02511_000_000", "hash": "AEEDE32400D8E350", "target": "Dziękuję raz jeszcze, ale poradzę już sobie sam." },
-    { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_GOSETSU_000_010", "hash": "E3CAB275E5031F14", "target": "Niech <if(gnum4,pani,pan)> wybaczy, <split(<string(gstr1)>, ,1)>, ale sumienie nie pozwala mi przejść do porządku nad tym, jak ta kobieta potraktowała poległego z własnego plemienia!" },
+    { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_GOSETSU_000_010", "hash": "E3CAB275E5031F14", "target": "Niech <if(gnum4,pani,pan)> wybaczy, <split(<string(gstr1)>, ,1)>, ale sumienie nie pozwala mi przejść do porządku dziennego nad tym, jak obojętnie ta kobieta potraktowała poległego z własnego plemienia!" },
     { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_GOSETSU_000_011", "hash": "935200DE4709499E", "target": "Musimy ją natychmiast odnaleźć. Za mną!" },
     { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_GOSETSU_000_020", "hash": "4F4881AEF3B3965A", "target": "Jeszcze nigdy nie widziałem w niczyich oczach takiej pogardy... Trudno mi jednak uwierzyć, że dusza wraca do życia tak, jak powiadają." },
     { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_GOSETSU_000_021", "hash": "6CE57C00926CC0A0", "target": "Czy naprawdę wszyscy w to wierzą? Że można umrzeć, narodzić się na nowo... i odpłacić za doznane krzywdy?" },

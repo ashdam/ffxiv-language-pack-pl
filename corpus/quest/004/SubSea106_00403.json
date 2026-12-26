@@ -2,19 +2,19 @@
   "conversation": "quest/004/SubSea106_00403",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_SEQ_00", "hash": "6510E742E667371A", "target": "Fraeloef pełni wartę w Swiftperch. Martwi się, że Latarnia Piwowara świeci coraz słabiej, i prosi, żeby sprawdzić dlaczego." },
+    { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_SEQ_00", "hash": "6510E742E667371A", "target": "Fraeloef pełni wartę w osadzie Swiftperch. Martwi się, że Latarnia Piwowara świeci coraz słabiej, i prosi, żeby sprawdzić dlaczego." },
     { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_SEQ_01", "hash": "8DAE99F24C3F493C", "target": "Latarnia ledwo świeci. Załogi mogą nie dostrzec niebezpieczeństwa i rozbić statki. Udaj się do Latarni Piwowara i dowiedz się od latarniczki Khanswys, co się stało." },
     { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_SEQ_02", "hash": "3F7F64B5FDFE1D77", "target": "Znajdź stracha na wróble na środku lęgowiska dodo zwanego Stadem. Postaw przy nim żelazny kosz paleniskowy." },
     { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_SEQ_03", "hash": "2D51C0ACF3C550A8", "target": "Rozpal ogień w żelaznym zniczu, żeby zwabić zbiegłą bombę „Światło pochodni”. Pokonaj ją i zabierz szpon bomby." },
     { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_SEQ_04", "hash": "E85E564DD49BC4DD", "target": "Masz już szpon bomby, którym Khanswys może rozpalić piec. Zanieś jej tę tlącą się zdobycz do Latarni Piwowara." },
-    { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_SEQ_05", "hash": "A7ED86953912946C", "target": "Szpon bomby na jakiś czas wystarczy, ale Khanswys wątpi, czy piec długo wytrzyma po takiej prowizorce. Wróć do Swiftperch i powiedz Fraeloefowi, co się stało." },
+    { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_SEQ_05", "hash": "A7ED86953912946C", "target": "Szpon bomby na jakiś czas wystarczy, ale Khanswys wątpi, czy piec długo wytrzyma po takiej prowizorce. Wróć do osady Swiftperch i powiedz Fraeloefowi, co się stało." },
     { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_SEQ_06", "hash": "9D54EEFF9538DEAD", "target": "Fraeloef zawiadomi przełożonych o awarii latarni. Piec trzeba jednak naprawić jak najszybciej. Idź do Gildii Płatnerzy i poproś H'naanzę, żeby zajęła się naprawą." },
     { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_SEQ_07", "hash": "290A41F1DAE5F4FB", "target": "H'naanza zgadza się zlecić naprawę pieca. Irytuje ją, że dopiero co go naprawiano. Może bomba, którą w nim zamknięto, była zbyt wybuchowa... A może piec zepsuł się z innego powodu?" },
     { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_TODO_00", "hash": "718864AA82937986", "target": "Porozmawiaj z Khanswys" },
     { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_TODO_01", "hash": "C613B8153CD2A1E8", "target": "Postaw żelazny kosz paleniskowy obok stracha na wróble" },
     { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_TODO_02", "hash": "5C177B3909E09D22", "target": "Rozpal żelazny znicz, pokonaj zwabioną bombę „Światło pochodni” i zabierz jej szpon" },
     { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_TODO_03", "hash": "2AE858B5DA4E4011", "target": "Dostarcz szpon bomby Khanswys" },
-    { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_TODO_04", "hash": "224244676B8A5C24", "target": "Wróć do Swiftperch i zdaj relację Fraeloefowi" },
+    { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_TODO_04", "hash": "224244676B8A5C24", "target": "Wróć do osady Swiftperch i zdaj relację Fraeloefowi" },
     { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_TODO_05", "hash": "CC3B2693E9C70CF5", "target": "Porozmawiaj z mistrzynią kuźni H'naanzą w Limsie Lominsie" },
     { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_SYSTEM_100_000", "hash": "A5070F9838C4BF0A", "target": "Żeby przyjąć to zadanie, porzuć aktywne zadanie głównego wątku. Wybierz je w dzienniku lub na liście zadań i kliknij „Porzuć”." },
     { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_FRAELOEF_000_1", "hash": "F4C1AB2F00D588B1", "target": "Hej, <if(gnum4,poszukiwaczko,poszukiwaczu)> przygód! Spójrz na Latarnię Piwowara. Nie wydaje ci się, że ledwo świeci?" },
@@ -31,7 +31,7 @@
     { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_KHANSWYS_000_21", "hash": "C1A424B9A3304B85", "target": "Wystarczy dorwać tę zbiegłą bombę i przynieść mi jeden z jej szponów." },
     { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_KHANSWYS_000_22", "hash": "B8F4D0C08AC7A939", "target": "A, <if(gnum4,dopadłaś,dopadłeś)> tę kupę popiołu! Wrzucę szpon do pieca i na jakiś czas będzie spokój." },
     { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_KHANSWYS_000_23", "hash": "CF70D9A02092BF33", "target": "Jak cię nie było, przyjrzałam się piecowi. Niech mnie Llymlaen przeklnie, cały się powyginał i popękał. Nic dziwnego, że ta cholerna bomba zwiała." },
-    { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_KHANSWYS_000_24", "hash": "24864B9F02335853", "target": "Załatałam, co mogłam, ale żadna ze mnie kowalka. Zagadaj do tego swojego znajomego z Żółtych Kurtek w Swiftperch. Niech da znać komuś w Limsie." },
+    { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_KHANSWYS_000_24", "hash": "24864B9F02335853", "target": "Załatałam, co mogłam, ale żadna ze mnie kowalka. Zagadaj do tego swojego znajomego z Żółtych Kurtek w osadzie Swiftperch. Niech da znać komuś w Limsie." },
     { "gameKey": "quest/004/SubSea106_00403#TEXT_SUBSEA106_00403_POP_MESSAGE", "hash": "95B434B89B48712A", "target": "Wyczuwasz wrogą obecność!" }
   ]
 }

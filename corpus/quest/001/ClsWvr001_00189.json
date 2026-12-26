@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_000", "hash": "130CBB7043E83DBE", "target": "Witam <if(gnum4,panią,pana)> w Ul'dah, u samego źródła mody!" },
-    { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_001", "hash": "841A0848FC31237C", "target": "Z najzwyklejszej nici nasi tkacze potrafią wyczarować cuda. Tkają marzenia!" },
+    { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_001", "hash": "841A0848FC31237C", "target": "Z najzwyklejszej nici nasi niezrównani rzemieślnicy potrafią wyczarować cuda. Tkają marzenia!" },
     { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_002", "hash": "39B71B8E84607C8A", "target": "W całej Eorzei słyniemy z najlepszych tkanin. To u nas rozstrzyga się, co będzie modne." },
     { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_003", "hash": "25CBC191DCB99FB1", "target": "Na tę sławę trzeba było zapracować. Nasz fach wiele wymaga, ale daje też ogromną satysfakcję. Nic dziwnego, że tylu poszukiwaczy przygód chce do nas dołączyć. Czy <if(gnum4,pani,pan)> również?" },
     { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_Q1_000_1", "hash": "90D36D9D3A357551", "target": "Dołączyć do Gildii Tkaczy?" },
@@ -14,7 +14,7 @@
     { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_020", "hash": "B7E23B7AD7C4B42E", "target": "Doskonale! Proszę pozwolić, że... Chwileczkę, czy dobrze widzę, że...?" },
     { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_021", "hash": "50F781BCEA13C918", "target": "Och, chyba trochę się pospieszyliśmy. Teraz widzę, że <if(gnum4,niewiele się jeszcze pani najeździła,niewiele się jeszcze pan najeździł)>..." },
     { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_022", "hash": "7A57CDD162FDCDEE", "target": "Proszę nas zrozumieć. Żeby tworzyć, trzeba najpierw trochę poznać świat. Radziłabym nabrać wprawy w swoim fachu, a dopiero potem spróbować sił w naszym." },
-    { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_SYSTEM_023", "hash": "24D54A06AFCFD967", "target": "Zanim podejmiesz naukę innej dyscypliny, musisz ukończyć zadanie na poz. 10 swojej początkowej klasy." },
+    { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_SYSTEM_023", "hash": "24D54A06AFCFD967", "target": "Aby rozpocząć naukę w innej klasie, najpierw ukończ zadanie klasowe na poz. 10 w swojej klasie początkowej." },
     { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_030", "hash": "81CA78F10083FFC1", "target": "Ach, tak też myślałam! Pewnie chce <if(gnum4,pani,pan)> poznać dzieje naszej sławnej gildii." },
     { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_031", "hash": "7597D5B3A81C0063", "target": "Jak <if(gnum4,pani zapewne wie,pan zapewne wie)>, pustynie Thanalanu nie wybaczają braku przygotowania. Po piaskach krążą drapieżne bestie, ale największym wrogiem podróżnych jest południowe słońce." },
     { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_032", "hash": "29E154F1B458877C", "target": "Już pierwsi mieszkańcy tych stron cenili lekkie, zwiewne tkaniny. Osłaniały przed słońcem i pozwalały skórze oddychać." },
@@ -23,12 +23,12 @@
     { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_035", "hash": "6630A599A6DC8CCD", "target": "A kiedy handlarze z tych samych stron próbowali nam sprzedać w Thanalanie swój gorszy towar..." },
     { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_036", "hash": "79BC3747C7B99D76", "target": "Cóż... Jakoś nie spędzało nam to snu z powiek." },
     { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_037", "hash": "CA117CCB4709CC47", "target": "W Ul'dah handel tkaninami jest w rękach Sunsilk Tapestries. Kto chce nam tu wciskać tanie szmaty, szybko się dowiaduje, jaką <italic(1)>cenę<italic(0)> płaci się za handel na naszym terenie." },
-    { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_038", "hash": "0776A020B525227D", "target": "Kto <italic(1)>rozsądniejszy<italic(0)> i ma ochotę na ten fach, wstępuje do gildii, którą Sunsilk łaskawie utrzymuje dla dobra mieszkańców Ul'dah." },
+    { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_038", "hash": "0776A020B525227D", "target": "Kto ma <italic(1)>więcej rozumu<italic(0)> i interesuje się tym fachem, wstępuje do gildii, którą Sunsilk tak hojnie utrzymuje dla dobra mieszkańców Ul'dah." },
     { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_039", "hash": "AD7F4E5952DEC0BB", "target": "Dajemy naszym członkom narzędzia i uczymy ich, jak z nich korzystać. Najzdolniejsi mogą nawet dostać posadę w Sunsilk!" },
     { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_040", "hash": "AFF01A69286BA80E", "target": "Proszę sobie wyobrazić, że kiedyś całe Ul'dah ubiera się według <if(gnum4,pani,pana)> projektów!" },
     { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_041", "hash": "33D225E4293A869B", "target": "Jeśli marzy się <if(gnum4,pani,panu)> taka sława i taki wpływ na modę, może znajdzie się u nas miejsce..." },
     { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_042", "hash": "D7D38E6E9DA6E560", "target": "O ile ciężka praca <if(gnum4,pani,pana)> nie odstrasza." },
-    { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_043", "hash": "64DCC0BF4474ED5B", "target": "Mistrz gildii sam ocenia każdego kandydata. Chce mieć pewność, że żaden nie zniechęci się trudami naszego fachu." },
+    { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_043", "hash": "64DCC0BF4474ED5B", "target": "Mistrz gildii osobiście ocenia każdego kandydata. Chce mieć pewność, że podoła on trudom naszego fachu." },
     { "gameKey": "quest/001/ClsWvr001_00189#TEXT_CLSWVR001_00189_MARONNE_044", "hash": "7A745991A4459A8E", "target": "Proszę dać znać, kiedy <if(gnum4,będzie pani gotowa,będzie pan gotów)> stanąć przed mistrzem. Potrafi być surowy." }
   ]
 }

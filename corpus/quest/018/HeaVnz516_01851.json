@@ -9,8 +9,8 @@
     { "gameKey": "quest/018/HeaVnz516_01851#TEXT_HEAVNZ516_01851_TODO_00", "hash": "0518423280AB3DB7", "target": "Pokonaj sękate melie i zbierz ich gałęzie." },
     { "gameKey": "quest/018/HeaVnz516_01851#TEXT_HEAVNZ516_01851_TODO_01", "hash": "5D2E49F193E756DB", "target": "Zanieś gałęzie melii Mogzunowi." },
     { "gameKey": "quest/018/HeaVnz516_01851#TEXT_HEAVNZ516_01851_MOGZUN_000_000", "hash": "7A18B7FE67D344B2", "target": "O, tam jest melia! To mój cel na dziś. Lepiej ją dorwę, zanim mi ucieknie ze strachu, kupo." },
-    { "gameKey": "quest/018/HeaVnz516_01851#TEXT_HEAVNZ516_01851_MOGZUN_000_001", "hash": "5764394936A0B1D1", "target": "Ale potrzebuję najpierw pokazu! Zetnij trzy melie i przynieś po gałęzi z każdej. To mi da do myślenia, kupo!" },
-    { "gameKey": "quest/018/HeaVnz516_01851#TEXT_HEAVNZ516_01851_MOGZUN_000_010", "hash": "074FFA18072B1724", "target": "Wezmę z ciebie przykład, <if(gnum4,dowódczyni,dowódco)>! Do rąbania drewna, kupo!" },
+    { "gameKey": "quest/018/HeaVnz516_01851#TEXT_HEAVNZ516_01851_MOGZUN_000_001", "hash": "5764394936A0B1D1", "target": "Ale potrzebuję najpierw pokazu! Zetnij trzy melie i przynieś po gałęzi z każdej. Wtedy będę wiedział, jak się do tego zabrać!" },
+    { "gameKey": "quest/018/HeaVnz516_01851#TEXT_HEAVNZ516_01851_MOGZUN_000_010", "hash": "074FFA18072B1724", "target": "Wezmę z ciebie przykład, <if(gnum4,dowódczyni,dowódco)>! Czas narąbać drewna, kupo!" },
     { "gameKey": "quest/018/HeaVnz516_01851#TEXT_HEAVNZ516_01851_MOGZUN_000_020", "hash": "236919320E36FDE1", "target": "Najlepiej się uczyć, patrząc na innych. Masz już gałęzie melii, kupo?" },
     { "gameKey": "quest/018/HeaVnz516_01851#TEXT_HEAVNZ516_01851_MOGZUN_000_021", "hash": "9C02CE3EE50B9F2C", "target": "A tak, to gałęzie melii. Nieźle im się dostało! Od razu mam ochotę spróbować twoich sztuczek, <if(gnum4,dowódczyni,dowódco)>!" },
     { "gameKey": "quest/018/HeaVnz516_01851#TEXT_HEAVNZ516_01851_MOGZUN_000_022", "hash": "D13BA151C87228AF", "target": "Chociaż już od samego patrzenia padam z nóg! Rekrut nie powinien się przemęczać na samym początku. Odpocznę i przemyślę to, czego się dziś nauczyłem. Koniec ćwiczeń, kupo!" }
