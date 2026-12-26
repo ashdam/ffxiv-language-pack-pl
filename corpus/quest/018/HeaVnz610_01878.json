@@ -4,16 +4,16 @@
   "entries": [
     { "gameKey": "quest/018/HeaVnz610_01878#TEXT_HEAVNZ610_01878_SEQ_00", "hash": "2CACD9F0DA01016D", "target": "Maenne nie może pozbyć się wrażenia, że ktoś ją obserwuje." },
     { "gameKey": "quest/018/HeaVnz610_01878#TEXT_HEAVNZ610_01878_SEQ_01", "hash": "E737960C7A66E7F9", "target": "Od chwili przybycia Maenne ma wrażenie, że ktoś śledzi jej zwiadowców. Obawia się, że smoki szykują zasadzkę. Prosi cię o przeszukanie okolicy, a sama i jej smoczy rycerze zostaną na posterunkach." },
-    { "gameKey": "quest/018/HeaVnz610_01878#TEXT_HEAVNZ610_01878_SEQ_02", "hash": "E5C3575B04AA8E6D", "target": "Wykrywasz smoki zaczajone na smoczych rycerzy i szybko się z nimi rozprawiasz. Zdaj sprawę Maenne, żeby mogła zaplanować dalszy zwiad." },
+    { "gameKey": "quest/018/HeaVnz610_01878#TEXT_HEAVNZ610_01878_SEQ_02", "hash": "E5C3575B04AA8E6D", "target": "Wykrywasz smoki zaczajone na smoczych rycerzy i szybko się z nimi rozprawiasz. Złóż meldunek Maenne, żeby mogła zaplanować dalszy zwiad." },
     { "gameKey": "quest/018/HeaVnz610_01878#TEXT_HEAVNZ610_01878_SEQ_03", "hash": "A93AE5C58E3F3522", "target": "Maenne nie dziwi się, że miała rację, ale zastanawia się, skąd smoki wiedziały o ruchach jej oddziału. Zwiad może okazać się groźniejszy, niż zakładała." },
     { "gameKey": "quest/018/HeaVnz610_01878#TEXT_HEAVNZ610_01878_TODO_00", "hash": "7455A25E909A2A4D", "target": "Sprawdź wskazane miejsca i zabij wszystkich napotkanych wrogów." },
-    { "gameKey": "quest/018/HeaVnz610_01878#TEXT_HEAVNZ610_01878_TODO_01", "hash": "BBB550F81FCAF805", "target": "Zdaj sprawę Maenne." },
+    { "gameKey": "quest/018/HeaVnz610_01878#TEXT_HEAVNZ610_01878_TODO_01", "hash": "BBB550F81FCAF805", "target": "Złóż meldunek Maenne" },
     { "gameKey": "quest/018/HeaVnz610_01878#TEXT_HEAVNZ610_01878_AIRPORTINVESTIGATOR01871_000_011", "hash": "1128608515A46DB2", "target": "Kto by pomyślał, że w The Churning Mists znajdziemy takie wspaniałe budowle... Szkoda, że od lat stoją zaniedbane." },
     { "gameKey": "quest/018/HeaVnz610_01878#TEXT_HEAVNZ610_01878_MAENNE_000_000", "hash": "F96D2FD85996105A", "target": "Od kiedy tu jesteśmy, czuję się nieswojo. Jakby coś nas obserwowało..." },
     { "gameKey": "quest/018/HeaVnz610_01878#TEXT_HEAVNZ610_01878_MAENNE_000_001", "hash": "C771EF98BEF9FDE4", "target": "Zostaniemy tutaj i będziemy udawać, że niczego się nie spodziewamy. Może smoki już się na nas czają. Proszę się rozejrzeć, <split(<string(gstr1)>, ,1)>, i sprawdzić, czy gdzieś tu nie zastawiły zasadzki." },
     { "gameKey": "quest/018/HeaVnz610_01878#TEXT_HEAVNZ610_01878_MAENNE_000_010", "hash": "027A552C73AF5A2B", "target": "Kiepsko by się zaczęła ta wyprawa, gdybyśmy od razu wpadli w zasadzkę. Proszę zbadać okolicę, zanim ruszymy dalej." },
     { "gameKey": "quest/018/HeaVnz610_01878#TEXT_HEAVNZ610_01878_BALOON_000_015", "hash": "96ECCB2BC97886C9", "target": "Giń, <if(gnum4,śmiertelniczko,śmiertelniku)>!" },
     { "gameKey": "quest/018/HeaVnz610_01878#TEXT_HEAVNZ610_01878_MAENNE_000_020", "hash": "B963AD194EFD132E", "target": "Tak myślałam. Smoki chciały nas zaskoczyć. W powietrzu udało nam się umknąć Hordzie pod osłoną chmur, ale te tutaj jakoś dowiedziały się, że przybyliśmy." },
-    { "gameKey": "quest/018/HeaVnz610_01878#TEXT_HEAVNZ610_01878_MAENNE_000_021", "hash": "F43F551ABC928079", "target": "Mimo to ruszamy na zwiad zgodnie z planem. Proszę się przygotować, <split(<string(gstr1)>, ,1)>. Ta misja może okazać się trudniejsza, niż sądziliśmy." }
+    { "gameKey": "quest/018/HeaVnz610_01878#TEXT_HEAVNZ610_01878_MAENNE_000_021", "hash": "F43F551ABC928079", "target": "Nie możemy teraz ustąpić tylko dlatego, że grozi nam niebezpieczeństwo. Ruszamy na zwiad zgodnie z planem. Proszę się przygotować, <split(<string(gstr1)>, ,1)> ─ ta misja może okazać się trudniejsza, niż sądziliśmy." }
   ]
 }

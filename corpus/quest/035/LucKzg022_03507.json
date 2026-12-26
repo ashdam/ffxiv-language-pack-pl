@@ -16,6 +16,6 @@
     { "gameKey": "quest/035/LucKzg022_03507#TEXT_LUCKZG022_03507_DALRIC_000_021", "hash": "4B4A9D808D79770B", "target": "A więc po wszystkim. Mój brat został pomszczony." },
     { "gameKey": "quest/035/LucKzg022_03507#TEXT_LUCKZG022_03507_DALRIC_000_022", "hash": "3BE947AF5A756C72", "target": "Był jednym z najlepszych górników w okolicy. Trzeba było iść w jego ślady, zamiast szukać, gdzie by tu szybko zarobić parę gilów." },
     { "gameKey": "quest/035/LucKzg022_03507#TEXT_LUCKZG022_03507_DALRIC_000_023", "hash": "943F6B31C65B1FB4", "target": "Jeden z moich durnych pomysłów kosztował go życie. Jestem tak samo winny jak to przeklęte ptaszysko. Od tamtej pory boję się wystawić nos z Twine. Nawet kopalnię rzuciłem." },
-    { "gameKey": "quest/035/LucKzg022_03507#TEXT_LUCKZG022_03507_DALRIC_000_024", "hash": "C2301B76989E2A8F", "target": "Może teraz odważę się ruszyć gdzieś dalej. Zobaczę, co się przede mną otworzy. Masz, zasłużona nagroda." }
+    { "gameKey": "quest/035/LucKzg022_03507#TEXT_LUCKZG022_03507_DALRIC_000_024", "hash": "C2301B76989E2A8F", "target": "Może teraz odważę się ruszyć gdzieś dalej i spróbować czegoś nowego. Masz, <if(gnum4,w pełni na to zasłużyłaś,w pełni na to zasłużyłeś)>." }
   ]
 }

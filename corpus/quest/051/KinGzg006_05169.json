@@ -2,7 +2,7 @@
   "conversation": "quest/051/KinGzg006_05169",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SEQ_00", "hash": "72C7DB901178176C", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Pogrążony w żałobie Shetona szuka kogoś, kto go zrozumie." },
+    { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SEQ_00", "hash": "72C7DB901178176C", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Pogrążony w żałobie Shetona przeczuwa, że możesz zrozumieć jego ból." },
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_TODO_00", "hash": "34CE6C399CC04D10", "target": "Porozmawiaj z Melancholy" },
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_TODO_01", "hash": "6D4A10917F42D20B", "target": "Zanieś worek monet sprzedawczyni w pasażu Nexus Arcade" },
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_TODO_02", "hash": "CCAE2181457649CD", "target": "Wręcz butelkę aleksandryjskiego wina pogrążonemu w żałobie Shetonie" },
@@ -19,9 +19,9 @@
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_ARCADESHOPLADY05169_000_021", "hash": "F08FF687AB174B43", "target": "Dziękuję za zakup. Oto wino." },
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_ARCADESHOPLADY05169_000_022", "hash": "E675765CEC5F2D59", "target": "Gdyby jeszcze czegoś było trzeba, proszę się nie krępować." },
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_030", "hash": "9724198FE590A6EA", "target": "O, jesteś. Właśnie udało mi się zebrać jego rzeczy. Masz wino?" },
-    { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_031", "hash": "21F91DD782762C4B", "target": "Dzięki, że udało ci się je znaleźć. To było jego ulubione..." },
+    { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_031", "hash": "21F91DD782762C4B", "target": "Dzięki, że udało ci się je znaleźć. To było jego ulubione wino..." },
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_032", "hash": "DC5A844506F0D469", "target": "Pochodziliśmy z zupełnie różnych stron, ale zawsze się dogadywaliśmy. Trzydzieści lat temu było mi naprawdę ciężko─wszystko wokół się zmieniało─a on przez cały ten czas był przy mnie." },
-    { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_033", "hash": "CD2804C21F139547", "target": "Tylko co do regulatorów nigdy się nie dogadaliśmy. Uparł się, że też mam nosić to cholerstwo. Ale kiedy <italic(1)>ja<italic(0)> umrę, chcę odejść po swojemu─wrócić do ziemi i tyle." },
+    { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_033", "hash": "CD2804C21F139547", "target": "Tylko co do regulatorów nigdy się nie dogadaliśmy. Uparł się, że też mam nosić to cholerstwo. Ale kiedy <italic(1)>ja<italic(0)> umrę, chcę odejść naturalną koleją rzeczy─wrócić do ziemi i tyle." },
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_034", "hash": "3EE995E3658AB8E9", "target": "Podczas ataku ginął raz za razem, aż skończyły mu się dusze. Nie mam pretensji do tych, którzy chcą dalej nosić regulatory. Ja nie mogę się do nich przekonać." },
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_035", "hash": "6C0F249E2A51FED9", "target": "Wygląda na to, że tylko ja go jeszcze pamiętam. Mogę coś pokręcić przy pogrzebie─jego lud ma przecież swoje zwyczaje─ale jakoś mi to chyba wybaczy." },
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_036", "hash": "BE400A3A47FCA901", "target": "No dobrze, czas ruszać do Heritage Found. Jeszcze raz dzięki za pomoc. Mam u ciebie dług." }

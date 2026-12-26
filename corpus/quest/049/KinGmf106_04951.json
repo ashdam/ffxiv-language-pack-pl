@@ -16,13 +16,13 @@
     { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_CAHCIUA_000_005", "hash": "BC2255492AC590FC", "target": "Nie zadręczajcie się. Sama was o to prosiłam i biorę za to odpowiedzialność." },
     { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_CAHCIUA_000_006", "hash": "F486F9DA4719DFA7", "target": "Pamiętajcie, Wieczni są odtworzeni ze wspomnień. Nie musicie mieć wyrzutów sumienia, że nas wymazujecie." },
     { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_KRILE_000_007", "hash": "220FC88E71A0FA80", "target": "A jednak tak trudno się żegnać..." },
-    { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_WUKLAMAT_000_008", "hash": "E3495E9A0BF4DF4B", "target": "Tak. My, którzy wciąż żyjemy, możemy ich chociaż poznać i zapamiętać." },
+    { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_WUKLAMAT_000_008", "hash": "E3495E9A0BF4DF4B", "target": "Tak. My, którzy wciąż żyjemy, mamy obowiązek ich poznać i zapamiętać." },
     { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_WUKLAMAT_000_009", "hash": "C5BDC540EFA7296F", "target": "Więc otrzyjmy łzy i idźmy dalej. Chcę ich poznać." },
     { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_CAHCIUA_000_010", "hash": "EB502177217D15E1", "target": "Dziękuję wam. Idziemy do następnej części miasta." },
     { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_CAHCIUA_000_011", "hash": "49BA7706FB2DE822", "target": "Nazywa się Yesterland. Dostaniecie się tam tyrolką spod bramy Gate of Remembrance." },
     { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_CAHCIUA_000_012", "hash": "858AF677F4ADB248", "target": "Aha, jeszcze jedno..." },
     { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_CAHCIUA_000_013", "hash": "7023F23B334885EF", "target": "Wyłączenie terminala wymazuje Wiecznych, których wspomnienia były w nim zapisane. Ale jeśli coś ważnego jeszcze ich tutaj trzyma, mogą zostać przez jakiś czas." },
-    { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_CAHCIUA_000_014", "hash": "FE2FA4479EAD72E1", "target": "Jeśli kogoś takiego spotkacie, wysłuchajcie go, proszę. Skoro wciąż mają nadzieje i pragnienia, to znaczy, że naprawdę kiedyś żyli." },
+    { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_CAHCIUA_000_014", "hash": "FE2FA4479EAD72E1", "target": "Jeśli spotkacie takich Wiecznych, wysłuchajcie ich, proszę. Skoro wciąż mają nadzieje i pragnienia, to znaczy, że naprawdę kiedyś żyli." },
     { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_KRILE_000_015", "hash": "87DCBBED2813B904", "target": "Yesterland wygląda zupełnie inaczej. Chyba każda część miasta ma swój klimat." },
     { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_GRAHATIA_000_016", "hash": "398C8CAC864A543D", "target": "Widzisz, ile się tam dzieje? To chyba Yesterland. Ciekawe, kogo tam spotkamy." },
     { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_ERENVILLE_000_017", "hash": "420EC42B3E6B112B", "target": "...Nie martw się o mnie, <split(<string(gstr1)>, ,1)>. Ja też idę dalej." },
@@ -57,10 +57,10 @@
     { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_CHILDENDLESS04951_000_065", "hash": "B101E662A5F3D2E3", "target": "Jak dorosnę, będę silny jak ser Otis! I będę bronić królowej Sphene!" },
     { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_SYSTEM_000_070", "hash": "AB71CC3FD8BDAC67", "target": "Dzieci mówią o ser Otisie. Czy może mieć coś wspólnego z Otisem z Heritage Found? Warto go odszukać." },
     { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_SYSTEM_000_080", "hash": "330C3F3E984CC6C5", "target": "Jakiś mężczyzna walczy z potworami. Chyba przyda mu się pomoc." },
-    { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_OTIS_000_085", "hash": "0FD6AAEF38B8D5BA", "target": "Widać, że walka ci nieobca. Zajmij się, proszę, tą bestią, a ja osłonię dzieci!" },
+    { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_OTIS_000_085", "hash": "0FD6AAEF38B8D5BA", "target": "Widać, że walka nie jest <if(gnum4,pani,panu)> obca. Proszę zająć się tą bestią, a ja osłonię dzieci!" },
     { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_WUKLAMAT_000_110", "hash": "E88EC66323DE9C41", "target": "Na bogów, kogo jak kogo, ale Otisa bym się tu nie spodziewała!" },
     { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_WUKLAMAT_000_111", "hash": "C2D42669FA865DE5", "target": "Może nie jest taki sam jak ten, którego znamy z Heritage Found, ale i tak..." },
-    { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_WUKLAMAT_000_112", "hash": "FC9BAA6618A0FDA3", "target": "Pamiętasz, mówił, że brał udział w eksperymencie z przechowywaniem dusz. Może dlatego tutaj wygląda właśnie tak." },
+    { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_WUKLAMAT_000_112", "hash": "FC9BAA6618A0FDA3", "target": "Pamiętasz, mówił, że był obiektem eksperymentu z przechowywaniem dusz. Może dlatego tutaj wygląda właśnie tak." },
     { "gameKey": "quest/049/KinGmf106_04951#TEXT_KINGMF106_04951_WUKLAMAT_000_113", "hash": "4148A2257D17D1C7", "target": "Tak czy inaczej, chcę z nim pogadać. Mam mu parę rzeczy do powiedzenia." }
   ]
 }

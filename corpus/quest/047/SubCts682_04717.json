@@ -2,23 +2,23 @@
   "conversation": "quest/047/SubCts682_04717",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_SEQ_00", "hash": "CE467C8F448E36E4", "target": "Eo Tyr wygląda na wyjątkowo z siebie zadowoloną." },
+    { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_SEQ_00", "hash": "CE467C8F448E36E4", "target": "Eo Tyr aż promienieje z zadowolenia." },
     { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_TODO_00", "hash": "1CFEAC1AD343AF67", "target": "Odszukaj Another Anden" },
     { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_EOTYR_000_001", "hash": "09648D11954630D4", "target": "O, królewska sadzonko! Mam dla ciebie niespodziankę!" },
     { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_EOTYR_000_002", "hash": "6D7372133F692910", "target": "...Tylko że gdzieś mi powędrował. Poszukasz go, proszę?" },
-    { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_EOTYR_000_003", "hash": "3A7F8A878361B7B9", "target": "Kogo? Tego, którego nazywam Another Anden! Jak tylko go zobaczysz, od razu poznasz." },
-    { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_EOTYR_100_003", "hash": "AD21EA6AD019D30D", "target": "Nie mógł odejść daleko. No już, już! Znajdź go, szukaj imienia Another Anden!" },
-    { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_SYSTEM_000_005", "hash": "28DEF4EB7886C0AF", "target": "Ta sterta liści do złudzenia przypomina Andena, jakiego pamiętasz sprzed przemiany. Chyba właśnie jego szuka Eo Tyr." },
+    { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_EOTYR_000_003", "hash": "3A7F8A878361B7B9", "target": "Kogo? Tego, którego nazywam Another Anden! Od razu go poznasz─ zobaczysz!" },
+    { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_EOTYR_100_003", "hash": "AD21EA6AD019D30D", "target": "Nie mógł odejść daleko. No już, już! Odszukaj Another Anden!" },
+    { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_SYSTEM_000_005", "hash": "28DEF4EB7886C0AF", "target": "Ta sterta liści do złudzenia przypomina Andena z czasów, gdy był liściarzem. Chyba to właśnie jego szuka Eo Tyr." },
     { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_ANDENIII_100_006", "hash": "3F95760E2AA83765", "target": "...! ...... ... ......! ...... ... ...... ... ......? ...... ... ... ...... ... ... ..." },
-    { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_SYSTEM_100_007", "hash": "E0EF6202CCCB46F2", "target": "Liściarz aż się wyrywa, żeby coś przekazać. Ale wygląda na to, że ani słowa z siebie nie wydobędzie." },
+    { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_SYSTEM_100_007", "hash": "E0EF6202CCCB46F2", "target": "Liściarz bardzo chce ci coś powiedzieć. Ale w odróżnieniu od Andena chyba nie potrafi mówić." },
     { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_EOTYR_000_010", "hash": "DAF73BB250FD333C", "target": "(-Eo Tyr-)Och, <if(gnum4,znalazłaś,znalazłeś)> go!" },
     { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_EOTYR_000_011", "hash": "5B42336EEEC3201F", "target": "Zrobiłam tego ślicznego krzaczka z bardzo ważnego powodu. Chcesz wiedzieć, z jakiego?" },
     { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_EOTYR_000_012", "hash": "9E7C36D2972B447A", "target": "Odkąd znam Andena, zawsze, ale to <italic(1)>zawsze<italic(0)> chciałam z nim porozmawiać. Och, ile ja się naczekałam, ile natęskniłam!" },
-    { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_EOTYR_000_013", "hash": "E9D15B692C2F1E3D", "target": "Aż tu nagle życzenie się spełniło! Teraz codziennie gadam z wami, śmieję się i bawię. Chyba żadna pixie nigdy jeszcze tak dobrze się nie bawiła!" },
-    { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_EOTYR_000_014", "hash": "B9AD0EF514793470", "target": "Dlatego mam dla ciebie drobny upominek. Liściarz, który nie mówi, za to umie <italic(1)>chodzić<italic(0)>! Ma na imię Anden III." },
+    { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_EOTYR_000_013", "hash": "E9D15B692C2F1E3D", "target": "I nagle moje życzenie się spełniło! Teraz codziennie gadam z wami, śmieję się i bawię. Żadne pixie nie miało chyba nigdy takiej frajdy!" },
+    { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_EOTYR_000_014", "hash": "B9AD0EF514793470", "target": "Dlatego chcę ci podziękować małym upominkiem─ liściarzem, który nie mówi, za to umie <italic(1)>chodzić<italic(0)>! Ma na imię Anden III." },
     { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_ANDENIII_100_014", "hash": "D109EB689566D899", "target": "(-Anden III-)... ... ... ... ......... ... ...?" },
-    { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_EOTYR_000_015", "hash": "D54FE545709535AF", "target": "Kiedy przycinałam pierwszego Andena, odłożyłam sobie trochę liści.<br>Tu zagiąć gałązkę, tam uszczknąć pączek i gotowe! Czyż nie jest uroczy? Twój własny Anden!" },
-    { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_EOTYR_000_016", "hash": "A1E20FDE51BC5C35", "target": "A teraz nie będę cię dłużej zatrzymywać, bo władczyni jeszcze pomyśli, że chcę jej wykraść ukochaną sadzonkę." },
-    { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_EOTYR_000_017", "hash": "F65FBDC7EC74E889", "target": "Jakbym miała na to ochotę, kiedy mam Andena! Och, Anden!" }
+    { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_EOTYR_000_015", "hash": "D54FE545709535AF", "target": "Kiedy przycinałam pierwszego Andena, odłożyłam sobie trochę liści.<br>Tu dogiąć gałązkę, tam uszczknąć pączek─ i gotowe! Czyż nie jest uroczy? Twój własny Anden!" },
+    { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_EOTYR_000_016", "hash": "A1E20FDE51BC5C35", "target": "A teraz nie będę cię dłużej zatrzymywać, bo król jeszcze posądzi mnie o próbę porwania swojej ukochanej sadzonki." },
+    { "gameKey": "quest/047/SubCts682_04717#TEXT_SUBCTS682_04717_EOTYR_000_017", "hash": "F65FBDC7EC74E889", "target": "Jakbym miała na to ochotę, skoro mam Andena! Och, Andenie!" }
   ]
 }

@@ -5,14 +5,14 @@
     { "gameKey": "quest/027/StmBdz306_02702#TEXT_STMBDZ306_02702_SEQ_00", "hash": "A278A122B259D049", "target": "Mozu nerwowo się rozgląda." },
     { "gameKey": "quest/027/StmBdz306_02702#TEXT_STMBDZ306_02702_TODO_00", "hash": "406899B4F34B9069", "target": "Pokonaj gasame z gorących źródeł" },
     { "gameKey": "quest/027/StmBdz306_02702#TEXT_STMBDZ306_02702_TODO_01", "hash": "AC8B186535AF0020", "target": "Złóż raport Mozu" },
-    { "gameKey": "quest/027/StmBdz306_02702#TEXT_STMBDZ306_02702_MOZU_000_000", "hash": "E3D1D386EFA290A6", "target": "Ojej, ktoś z powierzchni! Zwykle trzymam się od takich ludzi z daleka, ale teraz bez pomocy z zewnątrz sobie nie poradzimy." },
-    { "gameKey": "quest/027/StmBdz306_02702#TEXT_STMBDZ306_02702_MOZU_000_001", "hash": "89D4196553A828C4", "target": "Dwa kraby warmspring gasame dostały się do Ogrodów Ukwiałów. Kilku naszych poszło je zabić, ale nie umieją walczyć na lądzie. Żaden nie wrócił żywy..." },
+    { "gameKey": "quest/027/StmBdz306_02702#TEXT_STMBDZ306_02702_MOZU_000_000", "hash": "E3D1D386EFA290A6", "target": "Ojej─ktoś z powierzchni! Zwykle trzymam się od takich ludzi z daleka, ale teraz bez pomocy z zewnątrz sobie nie poradzimy." },
+    { "gameKey": "quest/027/StmBdz306_02702#TEXT_STMBDZ306_02702_MOZU_000_001", "hash": "89D4196553A828C4", "target": "Dwa gasame z gorących źródeł dostały się do Ogrodów Ukwiałów. Kilku naszych poszło je zabić, ale nie umieli walczyć na lądzie. Żaden nie wrócił żywy..." },
     { "gameKey": "quest/027/StmBdz306_02702#TEXT_STMBDZ306_02702_MOZU_000_002", "hash": "6A0DDDA1C17BD65D", "target": "Jeśli ich szybko nie powstrzymamy, pożrą wszystko, co możemy tam zbierać! Proszę, niech <if(gnum4,pani nam pomoże,pan nam pomoże)>!" },
     { "gameKey": "quest/027/StmBdz306_02702#TEXT_STMBDZ306_02702_MOZU_000_003", "hash": "6EEE321CC3B7033F", "target": "Nawet teraz siedzą w jaskiniach i żrą, co popadnie. Błagam, proszę się ich szybko pozbyć!" },
     { "gameKey": "quest/027/StmBdz306_02702#TEXT_STMBDZ306_02702_SYSTEM_000_009", "hash": "0440990818B6C189", "target": "Atakują cię!" },
     { "gameKey": "quest/027/StmBdz306_02702#TEXT_STMBDZ306_02702_MOZU_000_010", "hash": "1381220013952749", "target": "Już po nich? Dziękuję. Z całego serca! <if(gnum4,Uchroniła nas pani,Uchronił nas pan)> przed głodem." },
     { "gameKey": "quest/027/StmBdz306_02702#TEXT_STMBDZ306_02702_MOZU_000_011", "hash": "480421B110F3FDE7", "target": "Wodorosty i mięczaki z Ogrodów to jedno z głównych źródeł naszego pożywienia. Zwłaszcza yumemi, bo są bardzo pożywne. Bez nich nie przetrwamy." },
     { "gameKey": "quest/027/StmBdz306_02702#TEXT_STMBDZ306_02702_MOZU_000_012", "hash": "CC3B3D447E76A90E", "target": "Niestety tym krabom yumemi też bardzo smakują. Gdyby nie udało się ich w porę zabić, mielibyśmy poważne kłopoty." },
-    { "gameKey": "quest/027/StmBdz306_02702#TEXT_STMBDZ306_02702_MOZU_000_013", "hash": "999FB77169A021DC", "target": "Co gorsza, kraby zdają się rosnąć w siłę. Może to przez te coraz częstsze erupcje Hells' Lid. Choć <if(gnum4,jest pani silna,jest pan silny)>, lepiej na nie uważać." }
+    { "gameKey": "quest/027/StmBdz306_02702#TEXT_STMBDZ306_02702_MOZU_000_013", "hash": "999FB77169A021DC", "target": "Co gorsza, kraby zdają się rosnąć w siłę─może to przez coraz częstsze erupcje Hells' Lid. Choć <if(gnum4,jest pani silna,jest pan silny)>, lepiej na nie uważać." }
   ]
 }

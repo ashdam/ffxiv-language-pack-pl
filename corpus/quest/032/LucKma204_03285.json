@@ -2,7 +2,7 @@
   "conversation": "quest/032/LucKma204_03285",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/032/LucKma204_03285#TEXT_LUCKMA204_03285_SEQ_00", "hash": "995194A33DC8279F", "target": "Widać, że Alphinauda coś mocno trapi." },
+    { "gameKey": "quest/032/LucKma204_03285#TEXT_LUCKMA204_03285_SEQ_00", "hash": "995194A33DC8279F", "target": "Po minie Alphinauda widać, jak bardzo nie podoba mu się to, co widzi." },
     { "gameKey": "quest/032/LucKma204_03285#TEXT_LUCKMA204_03285_TODO_00", "hash": "7A25986A6266BEDD", "target": "Porozmawiaj z Mosha-Moą" },
     { "gameKey": "quest/032/LucKma204_03285#TEXT_LUCKMA204_03285_TODO_01", "hash": "E01EB565D4D910A6", "target": "Odnajdź Mystela we wskazanym miejscu" },
     { "gameKey": "quest/032/LucKma204_03285#TEXT_LUCKMA204_03285_TODO_02", "hash": "C34DBB6713CE63BE", "target": "Porozmawiaj z niebieskowłosym Mystelem" },
@@ -19,7 +19,7 @@
     { "gameKey": "quest/032/LucKma204_03285#TEXT_LUCKMA204_03285_ALPHINAUD_000_007", "hash": "870468AD94D3CCA0", "target": "W końcu nie zostaje im prawie nic poza szukaniem schronienia w Gatetown. Wioski i pola pustoszeją, a cała wyspa popada przez to w ruinę." },
     { "gameKey": "quest/032/LucKma204_03285#TEXT_LUCKMA204_03285_ALPHINAUD_000_008", "hash": "AD69CDA6C743C194", "target": "Nie wierzę, żeby ta cała hojność Eulmore naprawdę wychodziła Kholusii na dobre." },
     { "gameKey": "quest/032/LucKma204_03285#TEXT_LUCKMA204_03285_ALPHINAUD_000_009", "hash": "D2CF3F703A5BE577", "target": "Nie jestem tak naiwny, żeby liczyć na cudowne rozwiązanie. Ale jak mam patrzeć spokojnie, kiedy pracowici ludzie na wsi ledwo mogą przeżyć, a garstka szczęśliwców świętuje, bo jakiś kapryśny możny wyciągnął ich z biedy?" },
-    { "gameKey": "quest/032/LucKma204_03285#TEXT_LUCKMA204_03285_ALPHINAUD_000_010", "hash": "3BF7B2BC780F903E", "target": "<italic(1)>Musi<italic(0)> być jakiś lepszy sposób. Ale dopóki nie wejdę do Eulmore, nie dowiem się jaki." },
+    { "gameKey": "quest/032/LucKma204_03285#TEXT_LUCKMA204_03285_ALPHINAUD_000_010", "hash": "3BF7B2BC780F903E", "target": "<italic(1)>Musi<italic(0)> być jakiś lepszy sposób. Ale dopóki nie wejdę do Eulmore, nie dowiem się, jaki." },
     { "gameKey": "quest/032/LucKma204_03285#TEXT_LUCKMA204_03285_ALPHINAUD_000_011", "hash": "F931F789F09118D0", "target": "Dobrze, że <if(gnum4,przybyłaś,przybyłeś)> właśnie teraz, <split(<string(gstr1)>, ,1)>. Mam plan, jak wejść do miasta. Jeśli wszystko się uda, już niedługo się tam dostanę." },
     { "gameKey": "quest/032/LucKma204_03285#TEXT_LUCKMA204_03285_ALPHINAUD_000_012", "hash": "D844617D77A2A4CA", "target": "W morzu wokół wyspy żyje plemię zwierzoludzi. Tutaj nazywają się Ondo. U nas znamy ich jako Sahagin." },
     { "gameKey": "quest/032/LucKma204_03285#TEXT_LUCKMA204_03285_ALPHINAUD_000_013", "hash": "A9CB078941510F76", "target": "Zazwyczaj siedzą w podwodnych grotach. Rzadko mają coś do czynienia z mieszkańcami lądu." },

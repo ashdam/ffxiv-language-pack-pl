@@ -11,6 +11,6 @@
     { "gameKey": "quest/036/LucKyb006_03662#TEXT_LUCKYB006_03662_PARALLELMINSTREL_000_005", "hash": "1094826B5F39CC40", "target": "Z tego, co mówisz, chyba ci kogoś przypominam. Ale zapewniam cię, że widzimy się po raz pierwszy." },
     { "gameKey": "quest/036/LucKyb006_03662#TEXT_LUCKYB006_03662_PARALLELMINSTREL_000_006", "hash": "3ECAE3D4F2CE39C7", "target": "Nie wierzysz? To się zaprzyjaźnijmy. Im lepiej mnie poznasz, tym wyraźniej dostrzeżesz, jak wiele mnie różni od tego drugiego „mnie”." },
     { "gameKey": "quest/036/LucKyb006_03662#TEXT_LUCKYB006_03662_PARALLELMINSTREL_000_007", "hash": "44737D80BEE7BD1C", "target": "Z zawodu wędrowiec, z powołania minstrel. Strzegę opowieści, śpiewam pieśni i ocalam od zapomnienia dawne prawdy. Choć zwykle jestem w drodze, tym razem postanowiłem zatrzymać się tu na dłużej i coś napisać." },
-    { "gameKey": "quest/036/LucKyb006_03662#TEXT_LUCKYB006_03662_PARALLELMINSTREL_000_008", "hash": "CCEDD55D604F50C5", "target": "<if(gnum4,Wędrowna grzesznica,Wędrowny grzesznik)> ma za sobą niejedną przygodę, prawda? Z takich historii rodzą się najlepsze pieśni. Może opowiesz mi jedną albo dwie?" }
+    { "gameKey": "quest/036/LucKyb006_03662#TEXT_LUCKYB006_03662_PARALLELMINSTREL_000_008", "hash": "CCEDD55D604F50C5", "target": "Jako <if(gnum4,wędrowna grzesznica,wędrowny grzesznik)> masz za sobą niejedną przygodę, prawda? Z takich historii rodzą się najlepsze pieśni. Może opowiesz mi jedną albo dwie?" }
   ]
 }

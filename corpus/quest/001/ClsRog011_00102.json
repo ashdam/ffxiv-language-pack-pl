@@ -7,7 +7,7 @@
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_SEQ_02", "hash": "B749D32EE48B9BEE", "target": "Jacke opowiada ci o robocie gildii. Udaje ci się go przekonać, że życie w cieniu ci niestraszne. Wyposaż się w sfatygowane sztylety i porozmawiaj z nim ponownie." },
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_TODO_00", "hash": "4140FA0D947CB306", "target": "Porozmawiaj z Jackiem" },
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_LONWOERD_000_000", "hash": "05CF32DD98A3E038", "target": "Czyli cię nie odstraszyłem? Dobrze. Mówili, że z ciebie <if(gnum4,odważna dziewczyna,odważny chłopak)>. I jak widać, nie kłamali." },
-    { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_LONWOERD_000_001", "hash": "EB21F6324739543F", "target": "I dobrze, bo odwagi jeszcze ci się przyda. Wchodź i pogadaj z Jackiem. To nasz Prawy Człowiek, mistrz gildii." },
+    { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_LONWOERD_000_001", "hash": "EB21F6324739543F", "target": "I dobrze, bo jeszcze ci się przyda sporo odwagi. Wchodź i pogadaj z Jackiem. To nasz Prawy Człowiek, mistrz gildii." },
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_SYSTEM_000_002", "hash": "7A08D897721DC632", "target": "Możesz już swobodnie wchodzić do Gildii Łotrzyków. Aby dostać się do siedziby, porozmawiaj z Lonwoerdem." },
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_JACKE_000_010", "hash": "F1B07A00E88962B8", "target": "Tak, mówią na mnie Jacke. Dziwne, że o mnie wiesz. Może podasz mi <italic(1)>swoje<italic(0)> imię i jeszcze powiesz, kto był tak miły, że zdradził ci moje?" },
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_JACKE_000_011", "hash": "29BE873E91D75228", "target": "Aaa! <split(<string(gstr1)>, ,1)> we własnej osobie! Stary Lonny Lewa Łata cię wpuścił, co?" },
@@ -22,7 +22,7 @@
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_JACKE_000_020", "hash": "36A88D72FA0B8621", "target": "Jak prawa pilnują Żółte Kurtki, tak kodeksu pilnujemy my, łotrzycy." },
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_JACKE_000_021", "hash": "F7E24363F0BFFED2", "target": "W najciemniejszych zaułkach dobieramy się do skóry tym, którzy łamią kodeks. Jakiś zalany rumem typ ukradnie komuś towar? My mu go podprowadzimy. Taka robota, <if(gnum4,spryciaro,spryciarzu)>." },
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_JACKE_000_022", "hash": "36A3823BFABBBE82", "target": "Oczywiście nie zmykamy też z podkulonym ogonem, gdy trzeba użyć ostrzy." },
-    { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_JACKE_000_023", "hash": "B66C0738639E897D", "target": "My umiemy sztyletem więcej niż dźgać ostrym końcem. Osłabiamy cel trucizną, znikamy z oczu i uderzamy pod osłoną nocy. Robimy, co trzeba, żeby załatwić sprawę." },
+    { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_JACKE_000_023", "hash": "B66C0738639E897D", "target": "Walka sztyletami to coś więcej niż dźganie ludzi ostrzem. Osłabiamy cel trucizną, znikamy z oczu i uderzamy z ciemności. Robimy, co trzeba, żeby załatwić sprawę." },
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_JACKE_000_024", "hash": "9DB8C798EFDF8283", "target": "No i co, <split(<string(gstr1)>, ,1)>? Masz dość odwagi, żeby wziąć się do roboty łotrzyka?" },
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_Q1_000_030", "hash": "B9EDFEAEDD46D8A4", "target": "<italic(1)>Masz<italic(0)> dość odwagi, żeby wziąć się do roboty łotrzyka?" },
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_A1_000_031", "hash": "A30EF19E06CB66A6", "target": "Tak" },
@@ -36,8 +36,8 @@
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_Q9_000_901", "hash": "4BF3063221B56AFC", "target": "Wejść do Gildii Łotrzyków?" },
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_A9_000_902", "hash": "A2C9874CBFFF2288", "target": "Tak" },
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_A9_000_903", "hash": "9E59188FF685D54E", "target": "Nie" },
-    { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_SYSTEM_000_060", "hash": "43951BAF560A8030", "target": "Odblokowano nową klasę! Aby się na nią przełączyć w dowolnym momencie, wyposaż się w broń otrzymaną w tej misji." },
+    { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_SYSTEM_000_060", "hash": "43951BAF560A8030", "target": "Odblokowano nową klasę! Możesz się na nią przełączyć w dowolnej chwili, zakładając broń otrzymaną w tym zadaniu." },
     { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_SYSTEM_000_061", "hash": "00AD4FF20D9CBE42", "target": "<colortype(500)><edgecolortype(501)>Zestawy wyposażenia<edgecolortype(0)><colortype(0)> pozwalają zapisać aktualny ekwipunek. Dzięki nim możesz szybko przełączać klasy bez ręcznej zmiany broni i reszty wyposażenia." },
-    { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_SYSTEM_000_062", "hash": "25783784695D337E", "target": "Przycisk „Zestawy wyposażenia” znajdziesz u góry okna <colortype(500)><edgecolortype(501)>Postać<edgecolortype(0)><colortype(0)>." }
+    { "gameKey": "quest/001/ClsRog011_00102#TEXT_CLSROG011_00102_SYSTEM_000_062", "hash": "25783784695D337E", "target": "Przycisk listy zestawów wyposażenia znajdziesz u góry okna <colortype(500)><edgecolortype(501)>Postać<edgecolortype(0)><colortype(0)>." }
   ]
 }

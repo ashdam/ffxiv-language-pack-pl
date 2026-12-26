@@ -4,8 +4,8 @@
   "entries": [
     { "gameKey": "quest/001/SubFst036_00130#TEXT_SUBFST036_00130_SEQ_00", "hash": "C6A161A8BE4C3B2C", "target": "Gabineaux, ten od Chaty Gabineaux, szuka kogoś, na kim może polegać. W okolicy namnożyło się microchu i trzeba je przetrzebić." },
     { "gameKey": "quest/001/SubFst036_00130#TEXT_SUBFST036_00130_SEQ_01", "hash": "9C212A9058AA713D", "target": "Gabineaux aż kipi z gniewu, kiedy opowiada, co te microchu wyprawiają. Zabij osiem szkodników, które wyjaławiają ziemię. Może las odżyje, a Gabineaux wreszcie się uspokoi." },
-    { "gameKey": "quest/001/SubFst036_00130#TEXT_SUBFST036_00130_SEQ_02", "hash": "3BAEEAB5C7C8C649", "target": "Osiem microchu nie żyje. Daj znać Ealdfrithowi przed Chatą Gabineaux." },
-    { "gameKey": "quest/001/SubFst036_00130#TEXT_SUBFST036_00130_SEQ_03", "hash": "FE2EDDC01004F5D0", "target": "Po przetrzebieniu microchu drzewa znów powinny mieć z czego rosnąć. Oby i Gabineaux wreszcie się uspokoił." },
+    { "gameKey": "quest/001/SubFst036_00130#TEXT_SUBFST036_00130_SEQ_02", "hash": "3BAEEAB5C7C8C649", "target": "Osiem microchu padło. Daj znać Ealdfrithowi przed Chatą Gabineaux." },
+    { "gameKey": "quest/001/SubFst036_00130#TEXT_SUBFST036_00130_SEQ_03", "hash": "FE2EDDC01004F5D0", "target": "Kiedy microchu jest mniej, drzewa powinny znów rosnąć jak należy. Oby i Gabineaux wreszcie się uspokoił." },
     { "gameKey": "quest/001/SubFst036_00130#TEXT_SUBFST036_00130_TODO_00", "hash": "3FD309FEEED9CA93", "target": "Zabij osiem microchu" },
     { "gameKey": "quest/001/SubFst036_00130#TEXT_SUBFST036_00130_TODO_01", "hash": "5CFA4F8DD612A1E5", "target": "Zgłoś się do Ealdfritha przy Chacie Gabineaux" },
     { "gameKey": "quest/001/SubFst036_00130#TEXT_SUBFST036_00130_GABINEAUX_000_1", "hash": "363ACCB3B3F2F4BF", "target": "Ach, to ty, <split(<string(gstr1)>, ,1)>! Po tym, jaki <italic(1)>łomot<italic(0)> <if(gnum4,sprawiłaś,sprawiłeś)> tym piekielnym funguarom, wiem już, do kogo się zwrócić w sprawie microchu!" },

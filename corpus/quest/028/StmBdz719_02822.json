@@ -6,9 +6,9 @@
     { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_TODO_00", "hash": "87AD41CBC1B78B82", "target": "Porozmawiaj z mieszkankami Vira Nilya z plemienia Ananta" },
     { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_TODO_01", "hash": "1BE5E35C41A4FF97", "target": "Wróć do M'septhy" },
     { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_TODO_02", "hash": "644DF899D17078D3", "target": "Zbierz żywicę we wskazanym miejscu" },
-    { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_TODO_03", "hash": "F60F68B69119C2C5", "target": "Zanieś słój wypełniony żywicą M'sepcie" },
+    { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_TODO_03", "hash": "F60F68B69119C2C5", "target": "Zanieś słój wypełniony żywicą do M'septhy" },
     { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_000_001", "hash": "9679A82E017AEC6C", "target": "Przepraszam, znajdzie <if(gnum4,pani,pan)> chwilkę?" },
-    { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_000_002", "hash": "08369A4F811E3D2C", "target": "Niedługo będziemy się wymieniać towarami z Ananta. Chciałabym je zaskoczyć czymś spoza naszego zwykłego asortymentu. Czymś szczególnym." },
+    { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_000_002", "hash": "08369A4F811E3D2C", "target": "Niedługo znów spotkamy się z Ananta na wymianę. Chciałabym im zaproponować coś, czego zwykle nie przywozimy. Coś szczególnego." },
     { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_000_003", "hash": "3E9886CE399617AF", "target": "Chcę się dowiedzieć, czego im naprawdę potrzeba. Ale jak sama je zapytam, od razu się domyślą, co planuję. Czy może <if(gnum4,pani,pan)> porozmawiać z nimi za mnie?" },
     { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_000_004", "hash": "A2E0BD250E770534", "target": "Oczywiście nie trzeba wypytywać <italic(1)>wszystkich<italic(0)> we wsi. Wystarczy porozmawiać z pięcioma, a już sporo się wyjaśni. Wtedy przygotuję coś, co je naprawdę ucieszy." },
     { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_000_010", "hash": "1EF6045E9A239ABA", "target": "Po co wypytywać całą wioskę Vira Nilya? Wystarczy zapytać pięć mieszkanek, a dowiemy się, czego potrzebują." },
@@ -27,6 +27,6 @@
     { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_SYSTEM_000_080", "hash": "B884E9E73FD53121", "target": "Nacinasz drzewo, ale żywica nie wypływa." },
     { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_000_090", "hash": "98709E374DE74C03", "target": "I jak, udało się zdobyć żywicę w East End?" },
     { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_000_091", "hash": "D5E3B5652BF7BD03", "target": "Wspaniale, jest jej aż nadto. Ale się ucieszą!" },
-    { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_000_092", "hash": "975B9E457581F367", "target": "Może to <if(gnum4,panią,pana)> zaskoczy, ale nieraz się z nimi kłóciliśmy o łowiska. Na szczęście potrafimy się dogadać, a wymiana towarów dobrze robi naszym stosunkom. Dzięki tej przysłudze dalej tak będzie." }
+    { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_000_092", "hash": "975B9E457581F367", "target": "Może to <if(gnum4,panią,pana)> zaskoczy, ale nieraz się z nimi kłóciliśmy o łowiska. Na szczęście potrafimy się dogadać, a takie wymiany pomagają nam żyć ze sobą w zgodzie. Dzięki <if(gnum4,pani,panu)> dalej tak będzie." }
   ]
 }

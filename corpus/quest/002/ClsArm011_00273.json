@@ -4,9 +4,9 @@
   "entries": [
     { "gameKey": "quest/002/ClsArm011_00273#TEXT_CLSARM011_00273_SEQ_00", "hash": "BBA677C8768EC1B0", "target": "G'wahnako chce się upewnić, że nadal zamierzasz wstąpić do Gildii Płatnerzy." },
     { "gameKey": "quest/002/ClsArm011_00273#TEXT_CLSARM011_00273_SEQ_01", "hash": "3DCB8191DE18731E", "target": "G'wahnako odsyła cię do mistrzyni kuźni H'naanzy. Znajdziesz ją na placu przed warsztatem gildii." },
-    { "gameKey": "quest/002/ClsArm011_00273#TEXT_CLSARM011_00273_SEQ_02", "hash": "FE75996A6A0229FD", "target": "Mistrzyni kuźni H'naanza przyjmuje cię do Gildii Płatnerzy. Wyposaż postać w otrzymany „Sfatygowany młotek do wytłaczania” i porozmawiaj z nią ponownie." },
+    { "gameKey": "quest/002/ClsArm011_00273#TEXT_CLSARM011_00273_SEQ_02", "hash": "FE75996A6A0229FD", "target": "Mistrzyni kuźni H'naanza przyjmuje cię do Gildii Płatnerzy. Weź do ręki sfatygowany młotek do wytłaczania, który ci dała, i porozmawiaj z nią ponownie." },
     { "gameKey": "quest/002/ClsArm011_00273#TEXT_CLSARM011_00273_TODO_00", "hash": "DD10AAB41E85709A", "target": "Porozmawiaj z H'naanzą" },
-    { "gameKey": "quest/002/ClsArm011_00273#TEXT_CLSARM011_00273_GWAHNAKO_000_1", "hash": "1B0BF828DCF5A5BD", "target": "Decyzja podjęta? Trzymasz z nami, z płatnerzami?" },
+    { "gameKey": "quest/002/ClsArm011_00273#TEXT_CLSARM011_00273_GWAHNAKO_000_1", "hash": "1B0BF828DCF5A5BD", "target": "Decyzja podjęta? Chcesz do nas dołączyć i uczyć się płatnerstwa?" },
     { "gameKey": "quest/002/ClsArm011_00273#TEXT_CLSARM011_00273_GWAHNAKO_000_2", "hash": "21973224041BA703", "target": "Hmpf. Chyba jednak nie." },
     { "gameKey": "quest/002/ClsArm011_00273#TEXT_CLSARM011_00273_GWAHNAKO_000_3", "hash": "032DB3E891C6B5BA", "target": "Cóż, dobrze, że nie decydujesz pochopnie. Płatnerstwo wymaga dokładności, a to nie robota dla niecierpliwych, <if(gnum4,dziewczyno,chłopcze)>." },
     { "gameKey": "quest/002/ClsArm011_00273#TEXT_CLSARM011_00273_GWAHNAKO_000_4", "hash": "1E85A8983551365A", "target": "Pora więc przedstawić się mistrzyni kuźni." },
@@ -24,9 +24,9 @@
     { "gameKey": "quest/002/ClsArm011_00273#TEXT_CLSARM011_00273_HNAANZA_000_26", "hash": "1769DEB415D3A807", "target": "Dobrze. Przyjmuję cię do gildii." },
     { "gameKey": "quest/002/ClsArm011_00273#TEXT_CLSARM011_00273_HNAANZA_000_27", "hash": "11483D82D734E7E4", "target": "Jeśli jednak choć raz zobaczę, że się nie przykładasz, wylecisz za drzwi, zanim poczujesz kopniaka w zadek. Rozumiemy się?" },
     { "gameKey": "quest/002/ClsArm011_00273#TEXT_CLSARM011_00273_HNAANZA_000_28", "hash": "684FE9E28EB3D310", "target": "Dobrze. Skoro się rozumiemy, zacznijmy od podstaw. Jak ci na imię?" },
-    { "gameKey": "quest/002/ClsArm011_00273#TEXT_CLSARM011_00273_HNAANZA_000_29", "hash": "69DB8C7A9191F1B3", "target": "<split(<string(gstr1)>, ,1)>? Dobrze, <split(<string(gstr1)>, ,1)>. To młotek do wyoblania. Masz, chwyć mocno i poczuj, ile waży." },
+    { "gameKey": "quest/002/ClsArm011_00273#TEXT_CLSARM011_00273_HNAANZA_000_29", "hash": "69DB8C7A9191F1B3", "target": "<split(<string(gstr1)>, ,1)>? Dobrze, <split(<string(gstr1)>, ,1)>. To młotek do wytłaczania. Masz, chwyć mocno i poczuj, ile waży." },
     { "gameKey": "quest/002/ClsArm011_00273#TEXT_CLSARM011_00273_HNAANZA_000_30", "hash": "6EEFF0F7EC4B3CE0", "target": "Daj mi znać, kiedy się oswoisz z jego ciężarem. Sprawdzę, czy trzymasz go jak należy." },
-    { "gameKey": "quest/002/ClsArm011_00273#TEXT_CLSARM011_00273_SYSTEM_000_40", "hash": "A70D4E54456804F3", "target": "Odblokowano nową klasę! Możesz na nią przejść w każdej chwili. Wystarczy wyposażyć postać w narzędzie otrzymane za tę misję." },
+    { "gameKey": "quest/002/ClsArm011_00273#TEXT_CLSARM011_00273_SYSTEM_000_40", "hash": "A70D4E54456804F3", "target": "Odblokowano nową klasę! Możesz na nią przejść w każdej chwili. Wystarczy wziąć do ręki narzędzie otrzymane za tę misję." },
     { "gameKey": "quest/002/ClsArm011_00273#TEXT_CLSARM011_00273_SYSTEM_000_41", "hash": "1ECB06031180EFAF", "target": "W <colortype(500)><edgecolortype(501)>zestawach wyposażenia<edgecolortype(0)><colortype(0)> możesz zapisać ekwipunek poszczególnych klas. Potem w każdej chwili zmienisz klasę, wybierając odpowiedni zestaw, bez zakładania każdego przedmiotu z osobna." },
     { "gameKey": "quest/002/ClsArm011_00273#TEXT_CLSARM011_00273_SYSTEM_000_42", "hash": "11F19796CC6287AB", "target": "Przycisk „Lista zestawów wyposażenia” znajdziesz u góry okna <colortype(500)><edgecolortype(501)>Postać<edgecolortype(0)><colortype(0)>." }
   ]

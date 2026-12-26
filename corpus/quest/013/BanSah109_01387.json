@@ -18,11 +18,11 @@
     { "gameKey": "quest/013/BanSah109_01387#TEXT_BANSAH109_01387_A1_000_002", "hash": "D15CC334519F8665", "target": "Nie" },
     { "gameKey": "quest/013/BanSah109_01387#TEXT_BANSAH109_01387_FYUU_000_020", "hash": "E484B5E08C576494", "target": "I jak, <if(gnum4,brzegołazko,brzegołazie)>? Masz skradziony ładunek?" },
     { "gameKey": "quest/013/BanSah109_01387#TEXT_BANSAH109_01387_FYUU_000_025", "hash": "DBBAA73E9366CA7F", "target": "Psssz... Dzięki. Resztą się zajmiemy. Sami oddamy skrzynie." },
-    { "gameKey": "quest/013/BanSah109_01387#TEXT_BANSAH109_01387_FYUU_000_026", "hash": "88884958983EAB40", "target": "Załoga może się przerazić na nasz widok, ale musimy pokazać im, że nie wszystkim Sahaginom w głowie tylko wojna i chaosss." },
-    { "gameKey": "quest/013/BanSah109_01387#TEXT_BANSAH109_01387_POPMESSAGE_000_000", "hash": "F834DAA57F47A08D", "target": "Wartownik (surftooth sentry) próbuje cię odciągnąć od skrzyni!" },
+    { "gameKey": "quest/013/BanSah109_01387#TEXT_BANSAH109_01387_FYUU_000_026", "hash": "88884958983EAB40", "target": "Załoga może się przerazić na nasz widok, ale musimy pokazać im, że nie wszystkim z ludu Sahagin w głowie tylko wojna i chaosss." },
+    { "gameKey": "quest/013/BanSah109_01387#TEXT_BANSAH109_01387_POPMESSAGE_000_000", "hash": "F834DAA57F47A08D", "target": "Falozęb strażnik próbuje cię odciągnąć od skrzyni!" },
     { "gameKey": "quest/013/BanSah109_01387#TEXT_BANSAH109_01387_POPMESSAGE_000_001", "hash": "45B3B871306FED5C", "target": "Wróg nadal jest w pobliżu!" },
     { "gameKey": "quest/013/BanSah109_01387#TEXT_BANSAH109_01387_BALLOON_000_030", "hash": "65416258C7007565", "target": "Psssz! Nie dostaniesz naszych łupów!" },
     { "gameKey": "quest/013/BanSah109_01387#TEXT_BANSAH109_01387_BALLOON_000_031", "hash": "2F4C60F41C41B863", "target": "Psssz! Odetnę ci te złodziejskie ręce!" },
-    { "gameKey": "quest/013/BanSah109_01387#TEXT_BANSAH109_01387_BALLOON_000_032", "hash": "733B76CEF50B97A1", "target": "Podstępn<if(gnum4,a brzegołazko,y brzegołazie)>! Tylko sssztuczki ci w głowie!" }
+    { "gameKey": "quest/013/BanSah109_01387#TEXT_BANSAH109_01387_BALLOON_000_032", "hash": "733B76CEF50B97A1", "target": "<if(gnum4,Podstępna brzegołazko,Podstępny brzegołazie)>! Tylko sssztuczki ci w głowie!" }
   ]
 }

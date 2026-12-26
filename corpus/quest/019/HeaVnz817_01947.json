@@ -3,15 +3,15 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/019/HeaVnz817_01947#TEXT_HEAVNZ817_01947_SEQ_00", "hash": "62833F5F6CCA9AD8", "target": "Tapklix mamrocze coś pod nosem i rozciera zadek." },
-    { "gameKey": "quest/019/HeaVnz817_01947#TEXT_HEAVNZ817_01947_SEQ_01", "hash": "BB2C604924828547", "target": "Dzikie ratele napadły na Tapklixa i teraz goblin domaga się zemsty. Upoluj trzy ratele (Ratel) w The Makers' Quarter." },
+    { "gameKey": "quest/019/HeaVnz817_01947#TEXT_HEAVNZ817_01947_SEQ_01", "hash": "BB2C604924828547", "target": "Dzikie ratele napadły na Tapklixa i teraz goblin domaga się zemsty. Upoluj trzy ratele w The Makers' Quarter." },
     { "gameKey": "quest/019/HeaVnz817_01947#TEXT_HEAVNZ817_01947_SEQ_02", "hash": "70DA71B2FE386835", "target": "Trzy najbardziej zajadłe ratele, jakie udaje ci się wypatrzyć, padają trupem na przestrogę reszcie stada. Wróć do Tapklixa w Biwaku Bigwest i powiedz mu, że zemsta się dokonała." },
-    { "gameKey": "quest/019/HeaVnz817_01947#TEXT_HEAVNZ817_01947_SEQ_03", "hash": "82699AAABFC58684", "target": "Tapklixowi ulżyło. Za pogryziony zadek i urażoną dumę odpłacono z nawiązką. Goblin opowiada, że odkąd mieszkańcy dawnego Sharlayanu opuścili te ziemie, z gór schodzą dzikie bestie. Tapklix zamierza je przepędzić, żeby wreszcie dało się tu mieszkać bez strachu." },
-    { "gameKey": "quest/019/HeaVnz817_01947#TEXT_HEAVNZ817_01947_TODO_00", "hash": "8E250530FCDF8D03", "target": "Upoluj ratele (Ratel)." },
-    { "gameKey": "quest/019/HeaVnz817_01947#TEXT_HEAVNZ817_01947_TODO_01", "hash": "C1266527EECDB819", "target": "Zdaj sprawę Tapklixowi." },
+    { "gameKey": "quest/019/HeaVnz817_01947#TEXT_HEAVNZ817_01947_SEQ_03", "hash": "82699AAABFC58684", "target": "Tapklixowi ulżyło. Pogryziony zadek─i urażona duma─zostały pomszczone. Goblin opowiada, że odkąd mieszkańcy dawnego Sharlayanu opuścili te ziemie, z gór schodzą dzikie bestie. Tapklix zamierza je przepędzić, żeby wreszcie dało się tu mieszkać bez strachu." },
+    { "gameKey": "quest/019/HeaVnz817_01947#TEXT_HEAVNZ817_01947_TODO_00", "hash": "8E250530FCDF8D03", "target": "Upoluj ratele" },
+    { "gameKey": "quest/019/HeaVnz817_01947#TEXT_HEAVNZ817_01947_TODO_01", "hash": "C1266527EECDB819", "target": "Zgłoś się do Tapklixa" },
     { "gameKey": "quest/019/HeaVnz817_01947#TEXT_HEAVNZ817_01947_TAPKLIX_000_000", "hash": "5A93AAE39D91371C", "target": "Szkoo... Auuu... Paskudne ratele napadły na biednego Tapklixa i cap go w zadek! \\<pociąga nosem> <if(gnum4,Wierzchniaczko,Wierzchniaku)>, zabij trzy sztuki! I to pędem!" },
     { "gameKey": "quest/019/HeaVnz817_01947#TEXT_HEAVNZ817_01947_TAPKLIX_000_010", "hash": "DB702172B3C52A36", "target": "Pszszkoo... Ratele z innym zwierzyńcem schodzą z gór, bo im pachnie delikatne goblomięso. Jak trzy padną, to może reszta sobie wbije do mózgopudeł, że Gobki to nie kąski!" },
     { "gameKey": "quest/019/HeaVnz817_01947#TEXT_HEAVNZ817_01947_TAPKLIX_000_020", "hash": "0BD27D0F1DDB4261", "target": "Pszszkoo... Trzy ratele padły, a twój zadek cały? Tapklix wiedział, że może na tobie polegać!" },
     { "gameKey": "quest/019/HeaVnz817_01947#TEXT_HEAVNZ817_01947_TAPKLIX_000_021", "hash": "FD8F8A413A29363D", "target": "Piętnaście lat temu wierzchniaki z Sharlayanu wyjechały całą gromadą. Egzodus, tak to zwą. Dzicz zlazła z gór, zajęła domy na legowiska, a dachy na gniazda. Teraz wszędzie rządzą bestie..." },
-    { "gameKey": "quest/019/HeaVnz817_01947#TEXT_HEAVNZ817_01947_TAPKLIX_000_022", "hash": "85036B40F192638F", "target": "Tylko że goblostado też chce tutaj mieszkać! Żeby było bezpiecznie, trzeba bestie wytępić albo zagonić z powrotem w góry. Tapklix zrobi tu dom dla wszystkich goblopobratymców, choćby nie wiem co!" }
+    { "gameKey": "quest/019/HeaVnz817_01947#TEXT_HEAVNZ817_01947_TAPKLIX_000_022", "hash": "85036B40F192638F", "target": "Tylko że goblostado też chce tutaj mieszkać! Żeby było bezpiecznie, trzeba bestie wytępić albo zagonić z powrotem w góry. Tapklix zrobi tu dom dla wszystkich goblopobratymców─choćby nie wiem co!" }
   ]
 }

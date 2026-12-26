@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/001/ClsBsm001_00185#TEXT_CLSBSM001_00185_RANDWULF_000_1", "hash": "B98F192448EF91F3", "target": "Jeśli nie jesteś <if(gnum4,ślepa i głucha,ślepy i głuchy)>, to pewnie nie <if(gnum4,trafiłaś,trafiłeś)> tu przypadkiem. Ani chybi przyciągnęły cię nasze młoty. Śpiewają jak syreny, co?" },
-    { "gameKey": "quest/001/ClsBsm001_00185#TEXT_CLSBSM001_00185_RANDWULF_000_2", "hash": "3ACF5DBDA2FBDE9A", "target": "Tutaj najlepsi kowale Limsy kują broń i narzędzia. A jak mówię „Limsy”, to mam na myśli całą cholerną Eorzeę. Sama krzepa nie wystarczy, żeby się do nas dostać." },
+    { "gameKey": "quest/001/ClsBsm001_00185#TEXT_CLSBSM001_00185_RANDWULF_000_2", "hash": "3ACF5DBDA2FBDE9A", "target": "W tych oto murach najlepsi kowale Limsy kują najrozmaitszą broń i narzędzia. A jak mówię „Limsy”, to mam na myśli całą cholerną Eorzeę. Sama krzepa nie wystarczy, żeby się do nas dostać." },
     { "gameKey": "quest/001/ClsBsm001_00185#TEXT_CLSBSM001_00185_RANDWULF_000_3", "hash": "A1EB5FD7ECF52C62", "target": "Ale jeśli masz żelazo w żyłach i błogosławieństwo Budowniczego, mów śmiało." },
     { "gameKey": "quest/001/ClsBsm001_00185#TEXT_CLSBSM001_00185_Q1_000_1", "hash": "8F387EE736D8F47A", "target": "Dołączyć do Gildii Kowali?" },
     { "gameKey": "quest/001/ClsBsm001_00185#TEXT_CLSBSM001_00185_A1_000_1", "hash": "7A3CD150BA15964D", "target": "Tak" },
@@ -12,7 +12,7 @@
     { "gameKey": "quest/001/ClsBsm001_00185#TEXT_CLSBSM001_00185_RANDWULF_000_12", "hash": "7B7701D507031801", "target": "To zmykaj. Mam dość roboty na recepcji i nie będę tracił czasu na poszukiwaczy przygód, którym się nudzi. Wróć, kiedy zechcesz wstąpić do gildii." },
     { "gameKey": "quest/001/ClsBsm001_00185#TEXT_CLSBSM001_00185_RANDWULF_000_21", "hash": "C340B16924047717", "target": "Hmm... Zapału ci nie brakuje, <if(gnum4,dziewczyno,chłopcze)>, to muszę przyznać. Może jeszcze wyrośnie z ciebie <if(gnum4,nie najgorsza kowalka,nie najgorszy kowal)>." },
     { "gameKey": "quest/001/ClsBsm001_00185#TEXT_CLSBSM001_00185_RANDWULF_000_22", "hash": "079090942B1A8CB1", "target": "Tylko jeszcze za wcześnie. Najpierw nabierz wprawy w tym, czym się już zajmujesz. Potem poszukaj nowego zajęcia." },
-    { "gameKey": "quest/001/ClsBsm001_00185#TEXT_CLSBSM001_00185_SYSTEM_000_23", "hash": "03FF47E5AC981E46", "target": "Zanim zaczniesz naukę innego fachu, ukończ misję swojej początkowej klasy na poziomie 10." },
+    { "gameKey": "quest/001/ClsBsm001_00185#TEXT_CLSBSM001_00185_SYSTEM_000_23", "hash": "03FF47E5AC981E46", "target": "Aby rozpocząć naukę w innej klasie, najpierw ukończ zadanie klasowe na poz. 10 w swojej klasie początkowej." },
     { "gameKey": "quest/001/ClsBsm001_00185#TEXT_CLSBSM001_00185_RANDWULF_000_31", "hash": "DFD7F19C2954BCB1", "target": "He! Pewności siebie ci nie brakuje!" },
     { "gameKey": "quest/001/ClsBsm001_00185#TEXT_CLSBSM001_00185_RANDWULF_000_32", "hash": "AA3DA37E459E8B9F", "target": "Ale czy naprawdę wiesz, w co się pakujesz, <if(gnum4,dziewczyno,chłopcze)>?" },
     { "gameKey": "quest/001/ClsBsm001_00185#TEXT_CLSBSM001_00185_RANDWULF_000_33", "hash": "46147CBCC0F4A883", "target": "Nasz fach wyrósł z krwi i morskiej soli. Odkąd piraci pływają po wodach Rhotano, kuje się dla nich broń i wyposaża ich okręty od stępki po działa." },

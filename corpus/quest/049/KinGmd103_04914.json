@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_SEQ_00", "hash": "4EEA97DFCDE4F49A", "target": "Erenville wygląda na spokojnego, ale już się pali do pomocy Namikce." },
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_TODO_00", "hash": "48B171E2D78D335D", "target": "Porozmawiaj z Erenville" },
-    { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_TODO_01", "hash": "44A41E7B2C14A1CC", "target": "Zbadaj miejsca docelowe" },
+    { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_TODO_01", "hash": "44A41E7B2C14A1CC", "target": "Zbadaj wskazane miejsca" },
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_TODO_02", "hash": "E27010BE206B7DDA", "target": "Porozmawiaj z Erenville" },
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_TODO_03", "hash": "E4B11E8D6758615E", "target": "Ponownie porozmawiaj z Erenville" },
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_TODO_04", "hash": "0F47DD83BFE42DE2", "target": "Zbierz odchody yeheheceyaa" },
@@ -22,7 +22,7 @@
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_IYAATE_000_016", "hash": "1EA687483C0FD3FA", "target": "<if(gnum4,Ocaliłaś,Ocaliłeś)> świat?! Śmiałe słowa. Ale jeśli to prawda, to faktycznie masz się czym pochwalić!" },
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_IYAATE_000_017", "hash": "AB91B7700B57F337", "target": "Ależ skromność! Tylko mówisz to z takim spokojem, że chyba sporo przemilczasz." },
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_IYAATE_000_018", "hash": "48D0FD3CFF396449", "target": "T-To nie tak, że wątpię w twoje siły. Takiego milczenia spodziewałabym się właśnie po <if(gnum4,niezrównanej wojowniczce,niezrównanym wojowniku)>!" },
-    { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_ERENVILLE_000_019", "hash": "4DDBB0E997C3C689", "target": "Skoro już wiesz, co cię ciekawiło, powiedz nam, co sama wiesz─o tych bandytach." },
+    { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_ERENVILLE_000_019", "hash": "4DDBB0E997C3C689", "target": "Skoro już zaspokoiłaś ciekawość, pozwól, że zaspokoję swoją─wiesz coś o tych bandytach?" },
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_IYAATE_000_020", "hash": "84EECC67D5A999A5", "target": "Niech pomyślę..." },
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_IYAATE_000_021", "hash": "6E6CB1A3C3A3F661", "target": "Podobno jacyś podejrzani ludzie kręcą się ostatnio po Tonatenyawi, na południowy zachód stąd." },
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_NAMIKKA_000_022", "hash": "B5ECC46B4918AC78", "target": "To dawne miasteczko górnicze, w którym już nikt nie mieszka?" },
@@ -35,7 +35,7 @@
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_ERENVILLE_000_040", "hash": "8573026856A4A428", "target": "Wygląda na to, że bandyci się tu urządzili." },
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_ERENVILLE_000_041", "hash": "DC1B949C8CCCBF25", "target": "Nawet nie próbują się ukrywać. Jak Straż Pyłu mogła ich dotąd nie zauważyć?" },
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_ERENVILLE_000_042", "hash": "0E56DD5A299A286F", "target": "Zostawmy to na później. Najpierw bransoletka." },
-    { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_ERENVILLE_000_043", "hash": "4825DC9B125F518D", "target": "Nie widzę, żeby ktoś miał przy sobie bransoletkę. Może jest w którymś z budynków." },
+    { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_ERENVILLE_000_043", "hash": "4825DC9B125F518D", "target": "Nie widzę złodziejki, która miała bransoletkę. Może siedzi w którymś z budynków." },
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_ERENVILLE_000_044", "hash": "1481C2E8F458D42C", "target": "Te rudery ledwie stoją. Łatwo będzie usłyszeć, o czym rozmawiają w środku." },
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_ERENVILLE_000_045", "hash": "D3364C0FCAB0F210", "target": "Rozejrzyj się, a ja stanę na czatach." },
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_SYSTEM_000_049", "hash": "759DDF9D52CA1352", "target": "Bandyci cię stąd nie zobaczą. Możesz bezpiecznie posłuchać, o czym mówią w środku." },
@@ -93,7 +93,7 @@
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_SYSTEM_000_115", "hash": "8B7A79517785370A", "target": "Znajdujesz stertę odchodów yeheheceyaa i ostrożnie przekładasz je do worka." },
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_ERENVILLE_000_120", "hash": "2A1CF4774FA6A51A", "target": "Już masz wszystko?" },
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_ERENVILLE_000_121", "hash": "A72DDBA4894E3870", "target": "Świetnie, to w zupełności wystarczy." },
-    { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_ERENVILLE_000_122", "hash": "64AF161220210550", "target": "Teraz wystarczy zmieszać odchody z włóknami toczykraba, suszonym korzeniem nopalitender i porządną porcją zwierzęcego tłuszczu." },
+    { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_ERENVILLE_000_122", "hash": "64AF161220210550", "target": "Teraz wystarczy zmieszać odchody z włóknami toczykraba, suszonym korzeniem nopalitendera i porządną porcją zwierzęcego tłuszczu." },
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_ERENVILLE_000_123", "hash": "0AE88FAB6651E774", "target": "No chodź. Wracamy do Tonatenyawi." },
     { "gameKey": "quest/049/KinGmd103_04914#TEXT_KINGMD103_04914_ERENVILLE_000_130", "hash": "84738B740A758C00", "target": "Wszystko gotowe. Czas działać." }
   ]

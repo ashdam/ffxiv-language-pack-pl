@@ -3,12 +3,12 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_000", "hash": "CB3EAA5DDDCE338F", "target": "No proszę, kogo my tu mamy? Zdawało mi się, że znam <if(gnum4,wszystkie wybitne rzemieślniczki i zbieraczki odwiedzające Solution Nine,wszystkich wybitnych rzemieślników i zbieraczy odwiedzających Solution Nine)>. Zakładam, że chodzi ci o umowę?" },
-    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_001", "hash": "EC44C5BD03064C51", "target": "Nie przejmuj się szczegółami─to bardzo proste. Ty dostarczasz towar, a ja płacę ci w scrips. <if(gnum4,Taka fachowczyni,Taki fachowiec)> jak ty od razu pozna, że to dobry interes." },
-    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_002", "hash": "6F8E9F8CA0EFF913", "target": "Właściwie to mieszkańcy Turalu pokazali mi, jak wygodnie handluje się za scrips. U nich wprowadziła je kupczyni imieniem Rowena. Ale mniejsza z tym." },
-    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_003", "hash": "228A18FD905190AB", "target": "Dostaniesz dobrą zapłatę─oczywiście w scrips─a za to kupisz u nas, co ci wpadnie w oko. Co ty na to?" },
+    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_001", "hash": "EC44C5BD03064C51", "target": "Nie przejmuj się szczegółami─to bardzo proste. Ty dostarczasz towar, a ja płacę ci w bonach. <if(gnum4,Taka fachowczyni,Taki fachowiec)> jak ty od razu pozna, że to dobry interes." },
+    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_002", "hash": "6F8E9F8CA0EFF913", "target": "Właściwie to mieszkańcy Turalu pokazali mi, jak wygodnie handluje się za bony. U nich wprowadziła je kupczyni imieniem Rowena. Ale mniejsza z tym." },
+    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_003", "hash": "228A18FD905190AB", "target": "Dostaniesz dobrą zapłatę─oczywiście w bonach─a za to kupisz u nas, co ci wpadnie w oko. Co ty na to?" },
     { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_004", "hash": "41E4AA0168CFBA9C", "target": "Wspaniale! Po prostu wspaniale. I spokojnie, żadnych norm. Coś cię natchnie, to coś przyniesiesz!" },
     { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_006", "hash": "70F0A72BF3144F73", "target": "Za udaną i dochodową współpracę! Już się nie mogę doczekać wspólnych interesów." },
     { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_007", "hash": "2B3277573BCA72F9", "target": "\\<wzdycha> <if(gnum4,Jak bardzo przydałaby mi się zdolna rzemieślniczka lub zbieraczka,Jak bardzo przydałby mi się zdolny rzemieślnik lub zbieracz)>... Jak teraz sprzedać te wszystkie towary?" },
-    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_SYSTEM_000_008", "hash": "62A15AB3BED7C7BE", "target": "Aby podjąć to zadanie, wybierz klasę Ucznia Ręki lub Ucznia Ziemi na poziomie co najmniej 90." }
+    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_SYSTEM_000_008", "hash": "62A15AB3BED7C7BE", "target": "Aby podjąć to zadanie, wybierz klasę Ucznia Rzemiosła lub Ucznia Ziemi na poziomie co najmniej 90." }
   ]
 }

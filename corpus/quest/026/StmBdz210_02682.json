@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/026/StmBdz210_02682#TEXT_STMBDZ210_02682_SEQ_00", "hash": "199B485C861C5454", "target": "Członek Konfederacji odwraca się do ciebie z niepewną miną." },
     { "gameKey": "quest/026/StmBdz210_02682#TEXT_STMBDZ210_02682_TODO_00", "hash": "8EBDF29DE1C2577E", "target": "Rozejrzyj się przez lunetę z punktu obserwacyjnego" },
-    { "gameKey": "quest/026/StmBdz210_02682#TEXT_STMBDZ210_02682_TODO_01", "hash": "C10C120FDC6FB7DB", "target": "Powiedz zakłopotanemu członkowi Konfederacji, co widać przez lunetę" },
+    { "gameKey": "quest/026/StmBdz210_02682#TEXT_STMBDZ210_02682_TODO_01", "hash": "C10C120FDC6FB7DB", "target": "Powiedz zakłopotanemu członkowi Konfederacji, co udało ci się dostrzec przez lunetę" },
     { "gameKey": "quest/026/StmBdz210_02682#TEXT_STMBDZ210_02682_TODO_02", "hash": "3A6E453B4C15CD4C", "target": "Rusz na ratunek dziewczynie o szafirowych włosach" },
     { "gameKey": "quest/026/StmBdz210_02682#TEXT_STMBDZ210_02682_TODO_03", "hash": "F4EBF6A97EB62CB4", "target": "Pomóż dziewczynie o szafirowych włosach" },
     { "gameKey": "quest/026/StmBdz210_02682#TEXT_STMBDZ210_02682_TODO_04", "hash": "45DF95D4C04EA094", "target": "Wróć do zakłopotanego członka Konfederacji" },
@@ -17,7 +17,7 @@
     { "gameKey": "quest/026/StmBdz210_02682#TEXT_STMBDZ210_02682_MAN02682_000_021", "hash": "D65980018A57B96E", "target": "Wyświadczysz mi jeszcze jedną przysługę? Sprawdzisz, co z nią?" },
     { "gameKey": "quest/026/StmBdz210_02682#TEXT_STMBDZ210_02682_MAN02682_000_022", "hash": "34E9945EAF943092", "target": "Sam boję się zejść. Ona może być... no wiesz... m-martwa. Brr, aż mnie ciarki przechodzą na samą myśl!" },
     { "gameKey": "quest/026/StmBdz210_02682#TEXT_STMBDZ210_02682_MAN02682_000_023", "hash": "BF86979E27E3155D", "target": "Idź sprawdzić, czy nic jej nie jest, proszę. Ja tu zostanę, bo jeszcze trzeba będzie cucić nas oboje." },
-    { "gameKey": "quest/026/StmBdz210_02682#TEXT_STMBDZ210_02682_AOGAMI_000_040", "hash": "16812D3C986E571B", "target": "D-dziękuję. <if(gnum4,Uratowała mi pani życie,Uratował mi pan życie)>. Zbierałam pożywienie w morzu, kiedy napadły na mnie przybrzeżne meduzy. Sparaliżowały mnie, a prąd wyniósł na brzeg." },
+    { "gameKey": "quest/026/StmBdz210_02682#TEXT_STMBDZ210_02682_AOGAMI_000_040", "hash": "16812D3C986E571B", "target": "D-dziękuję. <if(gnum4,Uratowała mi pani życie,Uratował mi pan życie)>. Zbierałam pożywienie w morzu, kiedy napadły na mnie przybrzeżne meduzy. Ich ukłucia mnie sparaliżowały, a prąd wyniósł na brzeg." },
     { "gameKey": "quest/026/StmBdz210_02682#TEXT_STMBDZ210_02682_AOGAMI_000_041", "hash": "30FE24B06EB2A809", "target": "U mnie w domu od dziecka uczą nas unikać obcych. Nikt by się nie kwapił, żeby ich ratować. Gdyby nie <if(gnum4,pani,pana)> dobre serce, pewnie bym umarła na tej plaży, tak daleko od domu." },
     { "gameKey": "quest/026/StmBdz210_02682#TEXT_STMBDZ210_02682_AOGAMI_000_042", "hash": "7F06D2EEC2417C3A", "target": "Chciałabym się odwdzięczyć, ale nie mam przy sobie nic cennego. Jeśli jeszcze kiedyś się spotkamy, obiecuję, że coś <if(gnum4,pani podaruję,panu podaruję)>." },
     { "gameKey": "quest/026/StmBdz210_02682#TEXT_STMBDZ210_02682_MAN02682_000_042", "hash": "F24B4F9D56F069D5", "target": "O, już jesteś. C-czy ona... jeszcze żyje?" },

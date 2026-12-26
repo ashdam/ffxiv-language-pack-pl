@@ -20,7 +20,7 @@
     { "gameKey": "quest/002/ManFst208_00272#TEXT_MANFST208_00272_MUTAMIX_000_23", "hash": "65EC61191AEB443D", "target": "Wtedy wielkooko! Bojonarzędzie zyskuje moc wietrzoduszy!" },
     { "gameKey": "quest/002/ManFst208_00272#TEXT_MANFST208_00272_MUTAMIX_000_24", "hash": "514BC2CFC4E590D6", "target": "Pszsz... Szkoo...<br>Mutamix zgaduje, że to <if(gnum4,przyjaciółka,przyjaciel)> Minfilii." },
     { "gameKey": "quest/002/ManFst208_00272#TEXT_MANFST208_00272_MUTAMIX_000_25", "hash": "1E722DBA804890A4", "target": "Taaak, językotrzepy szybko dotarły do uszu Mutamiksa." },
-    { "gameKey": "quest/002/ManFst208_00272#TEXT_MANFST208_00272_MUTAMIX_000_26", "hash": "E917D72DCB5ABF3A", "target": "Minfilia chce pokazać moc materii. Bojonarzędzie jest dla Mutamiksa, tak?" },
+    { "gameKey": "quest/002/ManFst208_00272#TEXT_MANFST208_00272_MUTAMIX_000_26", "hash": "E917D72DCB5ABF3A", "target": "Minfilia chce, żeby <if(gnum4,wierzchniaczka,wierzchniak)> <if(gnum4,poznała,poznał)> moc materii. Bojonarzędzie jest dla Mutamiksa, tak?" },
     { "gameKey": "quest/002/ManFst208_00272#TEXT_MANFST208_00272_MUTAMIX_000_27", "hash": "949CBAD6CB106A33", "target": "Szkoo! Bojonarzędzie niemocne jak jadłonarzędzie! Nada się na pokaz mocy materii!" },
     { "gameKey": "quest/002/ManFst208_00272#TEXT_MANFST208_00272_SWYNBROES_000_28", "hash": "F7088646E611B875", "target": "Materia, mistrzu." },
     { "gameKey": "quest/002/ManFst208_00272#TEXT_MANFST208_00272_MUTAMIX_000_29", "hash": "5D438D2C554AD31D", "target": "Teraz patrzeć na bojonarzędzie, dobrze?<br>Pszsz... Szkoo... Materia łączy się z bojonarzędziem..." },

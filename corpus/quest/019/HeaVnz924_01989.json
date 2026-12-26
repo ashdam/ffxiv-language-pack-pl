@@ -4,13 +4,13 @@
   "entries": [
     { "gameKey": "quest/019/HeaVnz924_01989#TEXT_HEAVNZ924_01989_SEQ_00", "hash": "4909B4DB851B495D", "target": "Allagański węzeł montażowy drży z niecierpliwości." },
     { "gameKey": "quest/019/HeaVnz924_01989#TEXT_HEAVNZ924_01989_SEQ_01", "hash": "FD24D6C623D641B9", "target": "Węzłowi montażowemu zabrakło surowców. Prosi o zniszczenie trzech kolosów magitek Mark III w Katedrze, żeby odzyskać potrzebne części." },
-    { "gameKey": "quest/019/HeaVnz924_01989#TEXT_HEAVNZ924_01989_SEQ_02", "hash": "7A2BFD06A7B7B88E", "target": "Stalowe olbrzymy zniszczone. Powiadom węzeł montażowy, że może sprawdzić ich części." },
+    { "gameKey": "quest/019/HeaVnz924_01989#TEXT_HEAVNZ924_01989_SEQ_02", "hash": "7A2BFD06A7B7B88E", "target": "Kolosy magitek Mark III zniszczone. Powiadom węzeł montażowy, że może sprawdzić ich części." },
     { "gameKey": "quest/019/HeaVnz924_01989#TEXT_HEAVNZ924_01989_SEQ_03", "hash": "72AE4E5CB640A249", "target": "Węzeł montażowy potwierdza zniszczenie maszyn, ale nie znajduje w nich żadnych części nadających się do odzysku. Po chwili znów nadaje ten sam komunikat co przedtem." },
     { "gameKey": "quest/019/HeaVnz924_01989#TEXT_HEAVNZ924_01989_TODO_00", "hash": "D99710D41EDCD796", "target": "Zniszcz kolosy magitek Mark III." },
-    { "gameKey": "quest/019/HeaVnz924_01989#TEXT_HEAVNZ924_01989_TODO_01", "hash": "1FD84BA13B7E430C", "target": "Zdaj sprawę węzłowi montażowemu." },
+    { "gameKey": "quest/019/HeaVnz924_01989#TEXT_HEAVNZ924_01989_TODO_01", "hash": "1FD84BA13B7E430C", "target": "Złóż meldunek węzłowi montażowemu." },
     { "gameKey": "quest/019/HeaVnz924_01989#TEXT_HEAVNZ924_01989_MANUFACTURINGSYSTEM_000_000", "hash": "9D5B9E623AC64EF0", "target": "\\<pik> \\<pik> Brak materiałów do wznowienia produkcji. Proszę uzupełnić zapasy.<br>\\<pik> \\<pik> Brak materiałów do wznowienia produkcji. Proszę uzupełnić zapasy." },
-    { "gameKey": "quest/019/HeaVnz924_01989#TEXT_HEAVNZ924_01989_MANUFACTURINGSYSTEM_000_001", "hash": "980D7C0517FFF722", "target": "W razie braku surowców można je odzyskać ze zbędnego sprzętu. Proszę zniszczyć trzy stalowe olbrzymy, żeby umożliwić odzysk części." },
-    { "gameKey": "quest/019/HeaVnz924_01989#TEXT_HEAVNZ924_01989_MANUFACTURINGSYSTEM_000_010", "hash": "FBDDF420735B6C5D", "target": "Proszę zniszczyć trzy stalowe olbrzymy. Po odzyskaniu części będzie można wznowić produkcję." },
+    { "gameKey": "quest/019/HeaVnz924_01989#TEXT_HEAVNZ924_01989_MANUFACTURINGSYSTEM_000_001", "hash": "980D7C0517FFF722", "target": "W razie braku surowców można je odzyskać ze zbędnego sprzętu. Proszę zniszczyć trzy kolosy magitek Mark III, żeby umożliwić odzysk części." },
+    { "gameKey": "quest/019/HeaVnz924_01989#TEXT_HEAVNZ924_01989_MANUFACTURINGSYSTEM_000_010", "hash": "FBDDF420735B6C5D", "target": "Proszę zniszczyć trzy kolosy magitek Mark III. Po odzyskaniu części będzie można wznowić produkcję." },
     { "gameKey": "quest/019/HeaVnz924_01989#TEXT_HEAVNZ924_01989_MANUFACTURINGSYSTEM_000_020", "hash": "EC9F7CB29D3A091D", "target": "Sprawdzam, czy zbędny sprzęt został zniszczony... \\<pik> \\<pik> Potwierdzono.<br>Sprawdzam stan części... \\<pik> Nie można potwierdzić jakości materiałów. Wznowienie produkcji niemożliwe." }
   ]
 }

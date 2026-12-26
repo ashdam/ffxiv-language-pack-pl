@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SEQ_00", "hash": "5CCF455CB2E72125", "target": "Athelyna chce potwierdzić, że nadal chcesz wstąpić do Gildii Łuczników." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SEQ_01", "hash": "347DB6C8839B1CC2", "target": "Athelyna odsyła cię do Luciane, mistrzyni Gildii Łuczników. Znajdziesz ją w sali na tyłach budynku." },
-    { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SEQ_02", "hash": "0F9B786D86326655", "target": "Żeby dostać się do Gildii Łuczników, trzeba wykazać się w terenie. Wyjdź za miasto i zabij po trzy wiewiórki, biedronki i funguary." },
+    { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SEQ_02", "hash": "0F9B786D86326655", "target": "Żeby dostać się do Gildii Łuczników, trzeba wykazać się w terenie. Wyjdź za miasto i zabij po trzy susły, małe biedronki i funguary leśne." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SEQ_03", "hash": "35BB78E4DD8A04AF", "target": "Wszystkie wyznaczone stworzenia padły. Wróć do Luciane w Gildii Łuczników i zdaj jej relację." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SEQ_04", "hash": "BEF8A43FD0A67E65", "target": "Po udanej próbie Luciane przyjmuje cię do Gildii Łuczników. Na początek radzi skupić się na technice i wypuszczać strzałę za strzałą, aż ten ruch wejdzie ci w krew.<br><br>※ Kolejna misja klasy łucznika będzie dostępna u Luciane po osiągnięciu poz. 5." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_TODO_00", "hash": "05F590FE1E273780", "target": "Porozmawiaj z Luciane, mistrzynią Gildii Łuczników" },
@@ -19,7 +19,7 @@
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_ATHELYNA_000_6", "hash": "761C0059DE22848E", "target": "Nie ma się czego obawiać. Luciane jest serdeczna i życzliwa. Nawet ci spoza gildii przychodzą do niej po radę, a ona każdego uważnie wysłucha." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_ATHELYNA_000_7", "hash": "E572481079BEC79D", "target": "Luciane czeka na placu ćwiczeń. Proszę się przedstawić i powiedzieć, jak bardzo zależy <if(gnum4,pani,panu)> na przyjęciu do gildii." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_10", "hash": "6E563F253A8968AB", "target": "Dzień dobry. Słyszałam, że chce <if(gnum4,pani,pan)> do nas dołączyć." },
-    { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_11", "hash": "3AA8CFB086161839", "target": "Jestem Luciane, mistrzyni Gildii Łuczników. Witam w naszych progach. Przyjmujemy każdego, kto chce się uczyć." },
+    { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_11", "hash": "3AA8CFB086161839", "target": "Jestem Luciane, mistrzyni Gildii Łuczników. Witam w naszej gildii. Przyjmujemy każdego, kto chce się uczyć." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_12", "hash": "443A739583E83974", "target": "Najpierw opowiem trochę o łucznictwie i o tym, czego uczymy w gildii." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_13", "hash": "ED1357961D58440D", "target": "Największą zaletą łuku jest zasięg. Tam, gdzie miecznik albo włócznik musi podejść, my możemy trafić wroga z daleka." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_14", "hash": "0E45F76B47C5F133", "target": "Łuk nie ma niszczycielskiej siły miecza czy włóczni, ale jego liczne zastosowania taktyczne z nawiązką to wynagradzają. Doświadczony łucznik potrafi unieruchomić wroga strzałem w nogę albo osłabić zatrutą strzałą." },
@@ -33,9 +33,9 @@
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_A1_000_1", "hash": "703E04A190266EDE", "target": "Tak" },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_A1_000_2", "hash": "813591657D2C32F3", "target": "Nie" },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_25", "hash": "6D7D1D3828613B7B", "target": "Szkoda. Ale cenię <if(gnum4,kobietę,mężczyznę)>, <if(gnum4,która wie,który wie)>, czego chce." },
-    { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_26", "hash": "EBCC3671E1D5F3CE", "target": "Ma <if(gnum4,pani zadatki na dobrą łuczniczkę,pan zadatki na dobrego łucznika)>. Gdyby zdanie się zmieniło, proszę znów mnie odwiedzić." },
+    { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_26", "hash": "EBCC3671E1D5F3CE", "target": "Ma <if(gnum4,pani zadatki na dobrą łuczniczkę,pan zadatki na dobrego łucznika)>. Jeśli <if(gnum4,zmieni pani,zmieni pan)> zdanie, proszę znów mnie odwiedzić." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_30", "hash": "7DD50C974A2B1CE8", "target": "Dobrze. Najpierw muszę zobaczyć, jak radzi sobie <if(gnum4,pani,pan)> z łukiem. Mam na to prostą próbę..." },
-    { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_31", "hash": "66052EC8B375A460", "target": "Tuż za bramami miasta kręcą się wiewiórki, biedronki i funguary. Proszę zabić po trzy z każdego gatunku." },
+    { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_31", "hash": "66052EC8B375A460", "target": "Tuż za bramami miasta kręcą się susły, małe biedronki i funguary leśne. Proszę zabić po trzy z każdego gatunku." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_32", "hash": "7F874365CA0D1901", "target": "Tak udowodni <if(gnum4,pani,pan)>, że zasługuje na przyjęcie do Gildii Łuczników." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_33", "hash": "81ACE4E6B6BEEAA2", "target": "Proszę wrócić, gdy będzie po wszystkim. Nie sądzę, żeby ta próba sprawiła kłopot." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_40", "hash": "78E8AB09C88FF32A", "target": "Witam z powrotem, <split(<string(gstr1)>, ,1)>. Widzę, że <if(gnum4,zdała pani,zdał pan)> próbę." },
@@ -44,7 +44,7 @@
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_43", "hash": "7173105CCE5BF038", "target": "W Gildii Łuczników nikt nie będzie prowadził <if(gnum4,pani,pana)> za rękę. To <if(gnum4,pani sama musi,pan sam musi)> szukać okazji do ćwiczeń w terenie." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_44", "hash": "BD0D6CE014BE4D21", "target": "Dlatego daję <if(gnum4,pani,panu)> dziennik łowiecki. Są w nim nazwy stworzeń w sam raz do ćwiczeń. Warto do niego zajrzeć, gdy zabraknie pomysłów na dalszą naukę." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_45", "hash": "D17E772E3AB83CA9", "target": "Na początek proszę ćwiczyć technikę. Wypuszczać strzałę za strzałą, pilnować postawy, aż ten ruch wejdzie w krew." },
-    { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_46", "hash": "34D930E3650C44B2", "target": "Proszę wrócić, kiedy naciąganie cięciwy stanie się równie naturalne jak oddech, a świat, na który patrzy się wzdłuż strzały, nabierze ostrości. Powodzenia w nauce." },
+    { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_LUCIANE_000_46", "hash": "34D930E3650C44B2", "target": "Proszę wrócić, kiedy naciąganie cięciwy stanie się równie naturalne jak oddech, a spojrzenie wzdłuż strzały pozwoli ujrzeć świat wyraźniej. Powodzenia w nauce." },
     { "gameKey": "quest/000/ClsArc000_00021#TEXT_CLSARC000_00021_SYSTEM_000_50", "hash": "AC0E177636B34927", "target": "Kolejna misja klasy łucznika będzie dostępna u Luciane po osiągnięciu poz. 5." }
   ]
 }

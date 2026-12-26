@@ -8,11 +8,11 @@
     { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_SEQ_03", "hash": "3F0C93BEDC419E48", "target": "Gawędziarz tłumaczy, czemu smoki od tak dawna nie napadają na Vath. Kiedy pali się srebrną rosę, unosi się dym o ostrym zapachu. Smoki tej woni nie znoszą i omijają całą okolicę Loth ast Vath." },
     { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_TODO_00", "hash": "E1E186E76CDFF25B", "target": "Zbierz trzy pędy srebrnej rosy" },
     { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_TODO_01", "hash": "AD8236D00E572972", "target": "Zanieś srebrną rosę gawędziarzowi Vath" },
-    { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_STORYTELLER_000_000", "hash": "6E197AC1CDAA06D9", "target": "Witaj, <if(gnum4,dzielna łowczyni,dzielny łowco)>. Mam jeszcze jedną prośbę. \\<klik> \\<klik> Przynieś nam trzy pędy srebrnej rosy." },
+    { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_STORYTELLER_000_000", "hash": "6E197AC1CDAA06D9", "target": "Witaj, <if(gnum4,dzielna łowczyni,dzielny łowco)>. Mamy jeszcze jedną prośbę. \\<klik> \\<klik> Przynieś nam trzy pędy srebrnej rosy." },
     { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_STORYTELLER_000_001", "hash": "CF6A5D20EE762A0E", "target": "Srebrna rosa rośnie przy Tailfeather. Na zachód od Tailfeather jest wzniesienie. Tam rośnie. Zerwij ją i nam przynieś." },
     { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_STORYTELLER_000_010", "hash": "AEA045A4F2AE708E", "target": "Masz już srebrną rosę? Rośnie na zachód od Tailfeather." },
     { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_STORYTELLER_100_020", "hash": "EB9895178AAE73EF", "target": "\\<klik> \\<klik> Masz srebrną rosę?" },
     { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_STORYTELLER_000_020", "hash": "AAFF9FCABDC26184", "target": "Dziękujemy, <if(gnum4,łowczyni,łowco)>. Nareszcie możemy odetchnąć." },
-    { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_STORYTELLER_000_031", "hash": "FBE161FAAD189025", "target": "Smoki nie znoszą dymu z palonej srebrnej rosy. Ten zapach je odpędzi. W Loth ast Vath będzie spokojnie. Przynajmniej przez jakiś czas." }
+    { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_STORYTELLER_000_031", "hash": "FBE161FAAD189025", "target": "Zapach palonej srebrnej rosy─dym, który się z niej unosi─jest dla smoków nie do zniesienia. Będą się trzymały z daleka, a w Loth ast Vath będzie bezpiecznie─przez jakiś czas." }
   ]
 }

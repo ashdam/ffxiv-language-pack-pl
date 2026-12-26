@@ -13,12 +13,12 @@
     { "gameKey": "quest/042/AktKzf008_04263#TEXT_AKTKZF008_04263_FATHER04263_000_002", "hash": "F46A2917EFE369D7", "target": "Kiedy ostatnio ją widziałem, miała czerwony płaszczyk. Sam też pójdę w stronę świątyni Purusa. Jeśli ją znajdziesz, spotkajmy się przed wejściem. Niech bogowie mają ją w opiece." },
     { "gameKey": "quest/042/AktKzf008_04263#TEXT_AKTKZF008_04263_DAUGHTER04263_000_010", "hash": "C58FD93F176CE3BC", "target": "Och... Kim jesteś?" },
     { "gameKey": "quest/042/AktKzf008_04263#TEXT_AKTKZF008_04263_DAUGHTER04263_000_011", "hash": "56AFE6DF1F3CA71F", "target": "Tata mnie szuka? Oj, chyba narobiłam mu zmartwień... Chciałam tylko nazbierać kwiatów, zanim pójdę do świątyni Purusa." },
-    { "gameKey": "quest/042/AktKzf008_04263#TEXT_AKTKZF008_04263_DAUGHTER04263_000_012", "hash": "7E52B8B168CF577B", "target": "Pomożesz mi? Do świątyni Purusa trzeba przynieść dwa kwiaty. Jeden dla bogów Manusya, drugi dla Mrga. Jak je znajdziemy, możemy iść." },
+    { "gameKey": "quest/042/AktKzf008_04263#TEXT_AKTKZF008_04263_DAUGHTER04263_000_012", "hash": "7E52B8B168CF577B", "target": "Pomożesz mi? Do świątyni Purusa trzeba przynieść po kwiatku dla bogów Manusya i Mrga─jak je znajdziemy, możemy iść." },
     { "gameKey": "quest/042/AktKzf008_04263#TEXT_AKTKZF008_04263_Q1_000_000", "hash": "2203D4D000772C5C", "target": "Co zrobisz?" },
     { "gameKey": "quest/042/AktKzf008_04263#TEXT_AKTKZF008_04263_A1_000_001", "hash": "19E2CDE81B8EB9E0", "target": "Porozmawiam z dziewczynką." },
     { "gameKey": "quest/042/AktKzf008_04263#TEXT_AKTKZF008_04263_A1_000_002", "hash": "870599E446961FD4", "target": "Rozstanę się z dziewczynką." },
     { "gameKey": "quest/042/AktKzf008_04263#TEXT_AKTKZF008_04263_A1_000_003", "hash": "31A233ACE1637612", "target": "Nic." },
-    { "gameKey": "quest/042/AktKzf008_04263#TEXT_AKTKZF008_04263_DAUGHTER04263_000_020", "hash": "CB9C08BC109BB483", "target": "Do świątyni nie chodzi się bez kwiatów dla Manusya i Mrga. Każdy to wie!" },
+    { "gameKey": "quest/042/AktKzf008_04263#TEXT_AKTKZF008_04263_DAUGHTER04263_000_020", "hash": "CB9C08BC109BB483", "target": "Do świątyni nie chodzi się bez kwiatów dla Manusya i Mrga─każdy to wie!" },
     { "gameKey": "quest/042/AktKzf008_04263#TEXT_AKTKZF008_04263_Q2_000_000", "hash": "A8CF741B6303C179", "target": "Czy na pewno chcesz rozstać się z zagubioną dziewczynką?" },
     { "gameKey": "quest/042/AktKzf008_04263#TEXT_AKTKZF008_04263_DAUGHTER04263_000_030", "hash": "8C3FD72C6230186E", "target": "Nie masz teraz czasu szukać kwiatów? No dobrze, jeszcze trochę mi to zajmie. Jeśli wrócisz, pewnie wciąż tu będę." },
     { "gameKey": "quest/042/AktKzf008_04263#TEXT_AKTKZF008_04263_DAUGHTER04263_000_040", "hash": "84CA444D2D7F756D", "target": "O, znowu jesteś! To co, poszukamy kwiatów?" },
@@ -42,6 +42,6 @@
     { "gameKey": "quest/042/AktKzf008_04263#TEXT_AKTKZF008_04263_FATHER04263_000_092", "hash": "F860BC7E85E43006", "target": "Dziękuję ci za wszystko. Spotkajmy się w wiosce, tam będę mógł ci się odwdzięczyć." },
     { "gameKey": "quest/042/AktKzf008_04263#TEXT_AKTKZF008_04263_FATHER04263_000_100", "hash": "BB5D06D2D3B185D3", "target": "Witaj. Córka jest już w domu, cała i zdrowa. Dawno jej nie widziałem w takim dobrym humorze." },
     { "gameKey": "quest/042/AktKzf008_04263#TEXT_AKTKZF008_04263_FATHER04263_000_101", "hash": "428242D3F7CB9CA3", "target": "Podobno w świątyni Purusa można rozmawiać z duchami przodków. Chyba uwierzyła, że dzięki tej wyprawie sprowadzi mamę z powrotem..." },
-    { "gameKey": "quest/042/AktKzf008_04263#TEXT_AKTKZF008_04263_FATHER04263_000_102", "hash": "88194BCDA4BE92A8", "target": "Dopilnuję, żeby więcej nie wychodziła z wioski sama. Wiele o tobie słyszałem. Po tym, co dziś <if(gnum4,zrobiłaś,zrobiłeś)>, wiem, że ta sława ci się należy." }
+    { "gameKey": "quest/042/AktKzf008_04263#TEXT_AKTKZF008_04263_FATHER04263_000_102", "hash": "88194BCDA4BE92A8", "target": "Dopilnuję, żeby więcej nie wychodziła z wioski sama. Wiele o tobie słyszałem. Po tym, co dziś <if(gnum4,zrobiłaś,zrobiłeś)>, wiem, że naprawdę zasługujesz na tę sławę." }
   ]
 }

@@ -2,9 +2,9 @@
   "conversation": "quest/050/KinGla506_05001",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_SEQ_00", "hash": "4FFBF452E2ECC056", "target": "Donuhanu aż nastroszył pióra, tak czeka na powrót Pashenine." },
+    { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_SEQ_00", "hash": "4FFBF452E2ECC056", "target": "Donuhanu nie może się doczekać powrotu Pashenine. Aż mu się pióra stroszą!" },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_SEQ_01", "hash": "22AE587D1F0E8401", "target": "Donuhanu prosi cię o złowienie ryb „Raging Hanuhead”, żeby Pashenine odzyskał siły.<br><br>Zarzucaj wędkę we Wschodniej Części Zorgor, używając przynęty „Ważka”.<br><br>※ Minimalna wartość kolekcjonerska ryb przyjmowanych w tej dostawie wynosi 228. Za ryby o wartości co najmniej 535 otrzymasz większą nagrodę." },
-    { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_SEQ_02", "hash": "559C0494487A7C81", "target": "Zanosisz Donuhanu ryby „Raging Hanuhead”. Pashenine odzyskuje ducha walki. Jest gotów spróbować jeszcze raz i wreszcie przejść próbę dorosłości. Wspieraj swoich miłośników ryb do samego końca!" },
+    { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_SEQ_02", "hash": "559C0494487A7C81", "target": "Zanosisz Donuhanu ryby „Raging Hanuhead”. Pashenine odzyskuje ducha walki. Jest gotów spróbować jeszcze raz i wreszcie przejść próbę dorosłości. Wspieraj swoich przyjaciół, miłośników ryb, do samego końca!" },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_TODO_00", "hash": "D141615D1076D41A", "target": "Złów ryby „Raging Hanuhead” we Wschodniej Części Zorgor i dostarcz je Donuhanu." },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_SYSTEM_000_000", "hash": "A1DC4DC4EFBBC5E2", "target": "Aby podjąć to zadanie, ukończ najpierw zadanie głównego scenariusza „Długa droga do Xak Tural”." },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_DONUHANU_000_010", "hash": "2643B4F3FDA9DD50", "target": "Pashenine zaraz powinien wrócić z wieściami..." },
@@ -17,12 +17,12 @@
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_DONUHANU_000_017", "hash": "4CCA942F8B99CBE6", "target": "Powiedz, <split(<string(gstr1)>, ,1)>─masz przepustkę do Xak Tural?" },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_DONUHANU_000_018", "hash": "1AB35A5D8A4DB92C", "target": "Doskonale! W Shaaloani pływa niezwykła ryba. Podobno każdemu przywraca siły i młodzieńczy zapał. W sam raz dla naszego Pashenine!" },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_PASHENINE_000_019", "hash": "E481D4B7065858DE", "target": "...Czy ma pan na myśli „Raging Hanuhead”?" },
-    { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_DONUHANU_000_020", "hash": "93DBA281B17AD4A7", "target": "Tę samą! Znasz więc naszą Szaloną Głowę?" },
-    { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_PASHENINE_000_021", "hash": "48130B4F797A1B8B", "target": "Nigdy jej na własne oczy nie widziałem, ale podobno przypomina Hanuhanu. I kiedy dorośnie, z wody przenosi się w chmury." },
-    { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_DONUHANU_000_022", "hash": "7EA8B0873C9BF5BB", "target": "To się nazywa ryba z charakterem─nic jej nie zatrzyma! Potrzeba nam sześciu, <split(<string(gstr1)>, ,1)>. Przejdź przez most do Shaaloani i zarzuć wędkę we Wschodniej Części Zorgor. Tylko pamiętaj o przynęcie „Ważka”!" },
+    { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_DONUHANU_000_020", "hash": "93DBA281B17AD4A7", "target": "Tę samą! Znasz więc tę wściekłą rybią łepetynę?" },
+    { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_PASHENINE_000_021", "hash": "48130B4F797A1B8B", "target": "Nigdy jej na własne oczy nie widziałem, ale podobno przypomina kogoś z ludu Hanuhanu. A kiedy dorośnie, z wody przenosi się w chmury." },
+    { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_DONUHANU_000_022", "hash": "7EA8B0873C9BF5BB", "target": "To się nazywa ryba z charakterem─nic jej nie zatrzyma! Potrzeba nam sześciu, <split(<string(gstr1)>, ,1)>. Przejdź przez most do Shaaloani i zarzuć wędkę we Wschodniej Części Zorgor. Tylko pamiętaj, żeby użyć ważki jako przynęty!" },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_DONUHANU_000_023", "hash": "9430A15ED7EA28AF", "target": "Liczymy na ciebie!" },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_DONUHANU_000_024", "hash": "1159D1040F127573", "target": "Wiem, że w kraju nie brakuje kłopotów. Ale choćby nie wiem jak było źle, przyjaciół się nie zostawia. Ani ryb!" },
-    { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_DONUHANU_000_030", "hash": "2E03714B7B8C88E2", "target": "Co może być lepszego niż rybi sobowtór? Zarzuć ważkę we Wschodniej Części Zorgor i złów nam kilka ryb „Raging Hanuhead”, <split(<string(gstr1)>, ,1)>!" },
+    { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_DONUHANU_000_030", "hash": "2E03714B7B8C88E2", "target": "Co może być lepszego niż rybi sobowtór? Załóż ważkę na haczyk we Wschodniej Części Zorgor i złów nam kilka ryb „Raging Hanuhead”, <split(<string(gstr1)>, ,1)>!" },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_PASHENINE_000_035", "hash": "11C22303FD0BB3E6", "target": "Po takiej pomocy wciąż nie dałem rady. Bardzo mi przykro..." },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_DONUHANU_000_040", "hash": "86FC315F6FD202B0", "target": "Ho, ho! Więc <italic(1)>to<italic(0)> jest słynna „Raging Hanuhead”? No, no, niezła z niej piękność!" },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_DONUHANU_000_041", "hash": "A856E55393F492D7", "target": "Niech mi płetwy wyrosną! Tyle lat handluję rybami, a jeszcze nie widziałem przystojniejszego okazu niż „Raging Hanuhead”!" },
@@ -35,7 +35,7 @@
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_DONUHANU_000_056", "hash": "47375BB9E325548E", "target": "Gotuj, Pashenine─ja sobie tylko popatrzę, jak to robisz. Jeśli ryba z nieba może smakować jeszcze bardziej niebiańsko, klienci muszą wiedzieć, jak ją przyrządzić!" },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_DONUHANU_000_057", "hash": "069B442EA9BA019B", "target": "No to wyprawmy sobie szaloną ucztę!" },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_DONUHANU_000_058", "hash": "C8B6730544DAEB33", "target": "...Chociaż dziwnie tak jeść sobowtóra. Prawie jak kanibalizm." },
-    { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_PASHENINE_000_059", "hash": "8F12C34644B8C2CA", "target": "Czy <if(gnum4,życzyłaby pani,życzyłby pan)> sobie porcyjkę „Raging Hanuhead”, <split(<string(gstr1)>, ,1)>?" },
+    { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_PASHENINE_000_059", "hash": "8F12C34644B8C2CA", "target": "Czy <if(gnum4,życzyłaby pani,życzyłby pan)> sobie porcji ryby „Raging Hanuhead”, <split(<string(gstr1)>, ,1)>?" },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_Q1_000_000", "hash": "78221CD391A069CB", "target": "Co powiesz?" },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_A1_000_001", "hash": "2A91BDFD64A7B6E6", "target": "Poproszę porcję─ciekawi mnie, jak to smakuje." },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_A1_000_002", "hash": "204BF703FAF028AC", "target": "J-już jestem po posiłku. Może następnym razem..." },
@@ -46,7 +46,7 @@
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_DONUHANU_000_064", "hash": "56A5DCCFC82EAAE5", "target": "Pewnie że tak! Nie ma to jak zjeść coś świeżo złowionego... choćby nawet było trochę do ciebie podobne." },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_DONUHANU_000_065", "hash": "BE2E66B3581E5D61", "target": "Dzięki za taki przysmak, <split(<string(gstr1)>, ,1)>. Pashenine odzyskał rumieńce, to możemy pomyśleć o rybie na ostatnią próbę. Stary Donuhanu trochę pogłówkuje i coś wymyśli..." },
     { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_SYSTEM_000_070", "hash": "55DB6626C6EA3B5F", "target": "Donuhanu jest zachwycony twoją pracą. Uważa cię teraz za <colortype(500)><edgecolortype(501)><if(gnum4,Fenomenalną tropicielkę ryb,Fenomenalnego tropiciela ryb)><edgecolortype(0)><colortype(0)>!" },
-    { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_SYSTEM_000_080", "hash": "B6E8450F8C1783DB", "target": "Kolejne zlecenie u Donuhanu odblokujesz po osiągnięciu poz. 100 jako rybak." },
-    { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_SYSTEM_000_081", "hash": "3869E7B52873DA85", "target": "Ukończenie kolejnego zlecenia wymaga ukończenia zadania głównego scenariusza „Zatopione pozostałości”." }
+    { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_SYSTEM_000_080", "hash": "B6E8450F8C1783DB", "target": "Kolejne zadanie związane z historią sklepu Rybne frykasy Donuhanu jest już dostępne. Porozmawiaj z Donuhanu jako rybak na poz. 100 lub wyższym." },
+    { "gameKey": "quest/050/KinGla506_05001#TEXT_KINGLA506_05001_SYSTEM_000_081", "hash": "3869E7B52873DA85", "target": "Aby ukończyć kolejne zlecenie, musisz najpierw ukończyć zadanie głównego scenariusza „Zatopione pozostałości”." }
   ]
 }

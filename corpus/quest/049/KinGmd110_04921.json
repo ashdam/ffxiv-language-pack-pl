@@ -6,7 +6,7 @@
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_TODO_00", "hash": "9D02A88A95B754B1", "target": "Zbadaj powalonego żołnierza" },
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_TODO_01", "hash": "394C449709F98B5F", "target": "Porozmawiaj z Alisaie" },
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_TODO_02", "hash": "D65FB970EC840710", "target": "Porozmawiaj z Alisaie" },
-    { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_TODO_03", "hash": "B7E7AC50637BD313", "target": "Porozmawiaj z Wuk Lamat w pałacu Sunperch" },
+    { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_TODO_03", "hash": "B7E7AC50637BD313", "target": "Porozmawiaj z Wuk Lamat w sali tronowej Sunperch" },
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_ALISAIE_000_001", "hash": "7817E8D4B0CB4259", "target": "Na pewno nie jest człowiekiem. Ale nie przypomina też żadnego automatu ani broni magitekowej, jakie dotąd widziałam." },
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_ALISAIE_000_002", "hash": "08FB00700ADA4A47", "target": "Znasz już kawał świata. Może zdarzyło ci się gdzieś zobaczyć coś podobnego." },
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_ALISAIE_000_003", "hash": "4E7F7A939049D011", "target": "Przyjrzysz mu się z bliska? Może trafisz na jakiś ślad, który wyjaśni, skąd Zoraal Ja ma tę nową moc." },
@@ -27,7 +27,7 @@
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_ALISAIE_000_019", "hash": "A99BD6E5BECC81F8", "target": "Hm, no tak. Ale kamień z pałacu nijak nie przypomina tego, z czego zrobiono tę maszynę." },
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_ALISAIE_000_020", "hash": "7776FC6F96E169C5", "target": "Spójrz, to gładki kamień i do tego świeci─zupełnie jak ten w komnacie z bramą do złotego miasta." },
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_ALISAIE_000_021", "hash": "7C8FD36328F1CF96", "target": "A chociaż żołnierze mają inny kolor, okręty są czarne jak kamień, z którego zrobiono samą bramę." },
-    { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_ALISAIE_000_022", "hash": "FE4B08516ADB4A59", "target": "To musi się jakoś łączyć. Opowiedzmy reszcie, co udało nam się ustalić, kiedy się spotkamy w pałacu Sunperch." },
+    { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_ALISAIE_000_022", "hash": "FE4B08516ADB4A59", "target": "To musi się jakoś łączyć. Opowiedzmy reszcie, co udało nam się ustalić, kiedy się spotkamy w sali tronowej Sunperch." },
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_ALISAIE_000_023", "hash": "6177BEDD8A2B445D", "target": "Im szybciej rozwikłamy tę zagadkę, tym lepiej." },
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_ALISAIE_000_025", "hash": "D0FFF7DC4FE515B1", "target": "Z początku myślałam, że to żołnierze w zbrojach. Ale kiedy padli pod moim ostrzem, zrozumiałam, że mam do czynienia z czymś innym." },
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_ALISAIE_000_030", "hash": "142D695FA7A35246", "target": "Chyba wszyscy już są." },
@@ -40,6 +40,6 @@
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_ERENVILLE_000_070", "hash": "3B4F31B098CB5138", "target": "Oby wszystko było w porządku..." },
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_WUKLAMAT_000_090", "hash": "759433F5BAC64129", "target": "Już wiem, co muszę zrobić." },
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_SUNPERCHGATEKEEPER_000_100", "hash": "D0122BB961623488", "target": "Powierniczka Wuk Lamat już czeka. Pozostali również. Proszę tędy." },
-    { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_SYSTEM_000_101", "hash": "550C961598AE9F70", "target": "Wejść do pałacu Sunperch?" }
+    { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_SYSTEM_000_101", "hash": "550C961598AE9F70", "target": "Wejść do sali tronowej Sunperch?" }
   ]
 }

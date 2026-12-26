@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/008/GaiUsb207_00838#TEXT_GAIUSB207_00838_SEQ_00", "hash": "99F62F7FD1F1684F", "target": "Fyrilsunn wygląda, jakby nie był dziś sobą. Coś go najwyraźniej gryzie." },
-    { "gameKey": "quest/008/GaiUsb207_00838#TEXT_GAIUSB207_00838_SEQ_01", "hash": "BD8FEE6781EA226E", "target": "Fyrilsunn zgubił trzy medale z lwem, na których bardzo mu zależy. Poszukaj ich tam, gdzie ostatnio je widział. Radzi wejść na szczyt Wieży Mewiej Grzędy i rozejrzeć się, używając gestu Wypatrywanie (/lookout)." },
+    { "gameKey": "quest/008/GaiUsb207_00838#TEXT_GAIUSB207_00838_SEQ_01", "hash": "BD8FEE6781EA226E", "target": "Fyrilsunn zgubił coś, na czym bardzo mu zależy─trzy medale z lwem. Poszukaj ich tam, gdzie ostatnio je widział. Radzi wejść na szczyt Wieży Mewiej Grzędy i rozejrzeć się, używając gestu Wypatrywanie (/lookout)." },
     { "gameKey": "quest/008/GaiUsb207_00838#TEXT_GAIUSB207_00838_SEQ_02", "hash": "1A1E41C1A67AA274", "target": "Z góry widać trzy miejsca, w których coś połyskuje. Sprawdź każde z nich. Może to medale." },
     { "gameKey": "quest/008/GaiUsb207_00838#TEXT_GAIUSB207_00838_SEQ_03", "hash": "03B119402AE7C9DD", "target": "Masz już zgubione medale. Oddaj je Fyrilsunnowi w Costa del Sol." },
     { "gameKey": "quest/008/GaiUsb207_00838#TEXT_GAIUSB207_00838_SEQ_04", "hash": "A9B4E223CE6D08CC", "target": "Medale to jedyne pamiątki Fyrilsunna po przyjaciołach poległych na wojnie. Cieszy się, że je odzyskał. Przypominają mu jednak, ile może jeszcze stracić, kiedy znów przyjdzie walczyć." },
@@ -17,6 +17,6 @@
     { "gameKey": "quest/008/GaiUsb207_00838#TEXT_GAIUSB207_00838_DUMMY_000_020", "hash": "7F35FD1F8B486720", "target": "" },
     { "gameKey": "quest/008/GaiUsb207_00838#TEXT_GAIUSB207_00838_FYRILSUNN_000_020", "hash": "29E836CAACEA606F", "target": "I jak? Udało ci się... udało ci się znaleźć moje medale?" },
     { "gameKey": "quest/008/GaiUsb207_00838#TEXT_GAIUSB207_00838_FYRILSUNN_000_021", "hash": "5D07A3AED18177DF", "target": "\\<łapie oddech> Są! Nawigatorka była dziś dla mnie łaskawa...<br>Każdy z nas dostał taki medal, kiedy wstępował do Kompanii Bohaterów. Kiedy ktoś poległ, jego medal zabierał najbliższy przyjaciel." },
-    { "gameKey": "quest/008/GaiUsb207_00838#TEXT_GAIUSB207_00838_FYRILSUNN_000_022", "hash": "FA6A55A55EC7D593", "target": "Miałem trzech przyjaciół. Zostałem tylko ja. Czuję, że znowu idzie wojna. Tyle że tym razem już wiem, jak to jest. I ten sam strach wraca. Czasem myślę, że żyję już o wiele za długo." }
+    { "gameKey": "quest/008/GaiUsb207_00838#TEXT_GAIUSB207_00838_FYRILSUNN_000_022", "hash": "FA6A55A55EC7D593", "target": "Miałem trzech przyjaciół. Zostałem tylko ja. Czuję, że znowu idzie wojna. Tyle że tym razem już nic mnie nie zaskoczy, a wraz z wojną powróci dawno znajomy strach. Czasem myślę, że żyję już o wiele za długo." }
   ]
 }

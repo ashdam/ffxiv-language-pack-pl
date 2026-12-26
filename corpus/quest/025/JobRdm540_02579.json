@@ -31,7 +31,7 @@
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_SAILOR02579_000_070", "hash": "63F7E926D786AD2F", "target": "Ten kupiecki statek, co dopiero wpłynął? Gówno o nim wiem, nawet cholernej nazwy nie znam! Tyle ci powiem, że załoga żwawa jak kajuta pełna trupów. To nienaturalne..." },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_SAILOR02579_000_071", "hash": "E2AF82B5369BD35F", "target": "Gadają, że Żółte Kurtki mają ich na oku, więc na wszelki wypadek trzymam się od nich z daleka. Dobra, koniec pytań. Zmykaj!" },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_PIRATE02579_000_080", "hash": "256830296923020D", "target": "Ten statek to same kłopoty, wspomnisz moje słowa! Kumple przysięgają, że widzieli go burta w burtę z imperialnymi okrętami!" },
-    { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_PIRATE02579_000_081", "hash": "D242A4C3AB5BBE7E", "target": "Bogowie raczą wiedzieć, co trzymają w ładowni. Może broń, może jeńców. Na sam widok tej łajby wąsy mi drżą..." },
+    { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_PIRATE02579_000_081", "hash": "D242A4C3AB5BBE7E", "target": "Tylko bogowie wiedzą, co trzymają w ładowni. Może broń, może jeńców. Na sam widok tej łajby wąsy mi drżą..." },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_090", "hash": "82D169FD9621CCC7", "target": "<if(gnum4,Dowiedziałaś,Dowiedziałeś)> się czegoś ciekawego? ...Dziwna załoga? Tajemniczy ładunek? Nikt nie zna nazwy? Tak, słyszałem to samo." },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_091", "hash": "49D027A700196805", "target": "Zaczynam sądzić, że zabójcy używają tego statku jako pływającej bazy. Bez stałego obozu na lądzie znacznie łatwiej uniknąć uwagi miejscowych sił, nie wspominając o ciekawskich poszukiwaczach przygód." },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_092", "hash": "DE3B7471F2354E09", "target": "Rozmawiałem też ze znajomym z Żółtych Kurtek. Potwierdził, że oficjalnie statek handluje z Radz<-->at<-->Han... mimo licznych plotek o kontaktach z garleańskimi agentami na otwartym morzu." },
@@ -39,14 +39,14 @@
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_094", "hash": "A813907F7F2B8A7C", "target": "Skoro brakuje im podstaw do wszczęcia śledztwa, może pomożemy im znaleźć dowody, co?" },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_095", "hash": "848D417E0AC43A02", "target": "Zajrzyjmy do kilku skrzyń, które złożyli w dokach. Tak z czystej ciekawości!" },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_100", "hash": "684D7527A4B7CFF8", "target": "Zaglądałem do ładunku, ale jedna skrzynia jest zamknięta na klucz. Rozbijanie skrzyń byłoby chyba lekką przesadą..." },
-    { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_SYSTEM_000_120", "hash": "DEE7C56D11C66006", "target": "W skrzyni znajduje się zbiornik ceruleum imperialnej konstrukcji..." },
+    { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_SYSTEM_000_120", "hash": "DEE7C56D11C66006", "target": "W skrzyni znajduje się zbiornik na ceruleum konstrukcji garleańskiej..." },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_POP_MESSAGE", "hash": "4285808DC6C4B767", "target": "Ktoś cię atakuje!" },
-    { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_150", "hash": "F585E42917D4A636", "target": "Jak poszło? Znalazłem mnóstwo zapasów wojskowych. Zbiorniki ceruleum, racje żywnościowe, wszystko z godłem Imperium!" },
+    { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_150", "hash": "F585E42917D4A636", "target": "Jak poszło? Znalazłem mnóstwo zapasów wojskowych. Zbiorniki na ceruleum, imperialne racje żywnościowe, wszystko z godłem Imperium!" },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_151", "hash": "58715E095207FA5F", "target": "Założę się, że władze chętnie o tym usłyszą.<br>...Co tam masz?" },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_160", "hash": "D5B47E921A636F5B", "target": "No proszę. Upuścił go ktoś z załogi, mówisz? A ja akurat znalazłem skrzynię, której, jak na złość, nie da się otworzyć." },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_161", "hash": "C5DEAAC07E24834C", "target": "Pójdę przekazać Żółtym Kurtkom nasze odkrycia. Na pewno wymyślisz, do czego użyć tego klucza!" },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_SYSTEM_000_180", "hash": "FE4BBDDA17512E99", "target": "Z wnętrza skrzyni dobiega cichy jęk..." },
-    { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_ARYA_000_190", "hash": "AA6F308F8D4B1808", "target": "(-???-)Co... Gdzie ja jestem...?" },
+    { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_ARYA_000_190", "hash": "AA6F308F8D4B1808", "target": "(-???-)Co─ Gdzie ja jestem...?" },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_ARYA_000_191", "hash": "7A4FC853BA3F0920", "target": "(-???-)Spałam? ...W skrzyni? Czemu miałabym spać w skrzyni...?" },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_Q1_000_200", "hash": "81EAE1D3B75D0AF8", "target": "Co powiesz?" },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_A1_000_201", "hash": "3A457AFFF2780043", "target": "Nic nie pamiętasz?" },
@@ -63,7 +63,7 @@
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_ARYA_000_260", "hash": "8CAA08B83AAB315D", "target": "<split(<string(gstr1)>, ,1)>. Postaram się zapamiętać. Dziękuję za wypuszczenie mnie stąd!" },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_261", "hash": "EF6583945853841B", "target": "Co tu się stało? Coś jest nie tak?" },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_262", "hash": "F4DFC61687C3F802", "target": "...Ona była <italic(1)>w środku<italic(0)>? Mógłbym pomyśleć, że płynie na gapę, ale raczej ktoś ją porwał." },
-    { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_263", "hash": "8375F86E27711B2A", "target": "Porywacze mogą jeszcze kręcić się w pobliżu. Lepiej się stąd oddalmy..." },
+    { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_263", "hash": "8375F86E27711B2A", "target": "Porywacze mogą jeszcze kręcić się w pobliżu. Lepiej się stąd oddalmy─" },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_264", "hash": "9248A8E1A7F6BFAE", "target": "No już, nie musisz się mnie bać. <split(<string(gstr1)>, ,1)>, może ty jej powiesz coś na uspokojenie?" },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_Q3_000_270", "hash": "7C48E42E158F827C", "target": "Co powiesz?" },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_A3_000_271", "hash": "5A16A4657F9724B9", "target": "Jest łagodny jak kociak." },
@@ -79,6 +79,6 @@
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_382", "hash": "615B87B5E578F92A", "target": "Teraz trzeba pomyśleć, co zrobić z Aryą. Wyczułem w jej oddechu dziwną woń, ledwie zauważalną. Może dlatego niczego nie pamięta..." },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_383", "hash": "EAE804033D67F519", "target": "Podejrzewam, że kazali jej wdychać dym z kadzidła, które odbiera pamięć. Potem pewnie wypaliliby na niej jedno z tych przeklętych znamion. Odebraliby jej wolną wolę już na dobre." },
     { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_384", "hash": "87E0890B19A429E4", "target": "Całe szczęście, że <if(gnum4,uwolniłaś ją,uwolniłeś ją)> w porę! Arya wciąż jest oszołomiona, ale dajmy jej trochę czasu, a powinna dojść do siebie..." },
-    { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_385", "hash": "BE334D7A23101009", "target": "A gdy wróci jej pamięć, dowiemy się, kim jest. I może co ważniejsze, jak doszło do porwania." }
+    { "gameKey": "quest/025/JobRdm540_02579#TEXT_JOBRDM540_02579_XRHUNTIA_000_385", "hash": "BE334D7A23101009", "target": "A gdy wróci jej pamięć, dowiemy się, kim jest. A co równie ważne, może wreszcie ustalimy, jak doszło do porwania." }
   ]
 }

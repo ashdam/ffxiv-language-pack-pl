@@ -12,7 +12,7 @@
     { "gameKey": "quest/012/BanSyl203_01269#TEXT_BANSYL203_01269_PONNIXIA_000_001", "hash": "A50BB48470E9393D", "target": "Ta tutaj widziała, jak posypują śmierdziogrzyby jakimś proszkiem. Od niego śmierdzą jeszcze gorzej! Ci tutaj tylko pociągają nosami i kichają." },
     { "gameKey": "quest/012/BanSyl203_01269#TEXT_BANSYL203_01269_PONNIXIA_000_002", "hash": "44047CB972D119B4", "target": "Proszę, <if(gnum4,przyjazna,przyjazny)>! Niech zmyje ten paskudny proszek ze śmierdziogrzybów, zanim ci tutaj pochorują się na dobre." },
     { "gameKey": "quest/012/BanSyl203_01269#TEXT_BANSYL203_01269_PONNIXIA_000_005", "hash": "FD4DB526477EB870", "target": "Proszę, <if(gnum4,przyjazna,przyjazny)>! Niech zmyje proszek ze śmierdziogrzybów, zanim ci tutaj pochorują się na dobre." },
-    { "gameKey": "quest/012/BanSyl203_01269#TEXT_BANSYL203_01269_PONNIXIA_000_010", "hash": "E0586F2825210B7F", "target": "Nos tej tutaj już nie swędzi. <if(gnum4,Przyjazna zmyła,Przyjazny zmył)> proszek ze śmierdziogrzybów, tak?" },
+    { "gameKey": "quest/012/BanSyl203_01269#TEXT_BANSYL203_01269_PONNIXIA_000_010", "hash": "E0586F2825210B7F", "target": "Nos tej tutaj już nie swędzi. <if(gnum4,Przyjazna już rozprawiła się,Przyjazny już rozprawił się)> z tym smrodem, tak?" },
     { "gameKey": "quest/012/BanSyl203_01269#TEXT_BANSYL203_01269_PONNIXIA_000_011", "hash": "28A481B11F35BE75", "target": "Ci tutaj wreszcie mogą odetchnąć. Aaaach! Czy <if(gnum4,przyjazna,przyjazny)> też tak lubi ten słodki zapach lasu?" }
   ]
 }

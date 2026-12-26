@@ -3,17 +3,17 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/017/HeaVnz307_01799#TEXT_HEAVNZ307_01799_SEQ_00", "hash": "8B3A60066D0ACB92", "target": "Toh Y Thrahowi burczy w brzuchu." },
-    { "gameKey": "quest/017/HeaVnz307_01799#TEXT_HEAVNZ307_01799_SEQ_01", "hash": "21AB4C8EF5A5CF51", "target": "Pobratymcy Toh Y Thraha zachwalali mięso stworzeń zwanych miacidami. Młody smok też chce go spróbować, ale nie jest jeszcze dość silny, by sam na nie polować. Upoluj trzy miacidy i przynieś mu trzy kawałki mięsa z ich ogonów." },
+    { "gameKey": "quest/017/HeaVnz307_01799#TEXT_HEAVNZ307_01799_SEQ_01", "hash": "21AB4C8EF5A5CF51", "target": "Pobratymcy Toh Y Thraha zachwalali mięso miacidów. Młody smok też chce go spróbować, ale nie jest jeszcze dość silny, by sam na nie polować. Upoluj miacidy i przynieś mu trzy kawałki mięsa z ich ogonów." },
     { "gameKey": "quest/017/HeaVnz307_01799#TEXT_HEAVNZ307_01799_SEQ_02", "hash": "37A6ECE27838C023", "target": "Udaje ci się upolować trzy miacidy i zdobyć mięso. Zanieś je Toh Y Thrahowi. Wreszcie dowie się, jak smakuje, i zaspokoi głód." },
     { "gameKey": "quest/017/HeaVnz307_01799#TEXT_HEAVNZ307_01799_SEQ_03", "hash": "F58E849068B5CB76", "target": "Ledwie Toh Y Thrah bierze pierwszy kęs, a już oczy robią mu się wielkie ze zdumienia. Mięso jest tak soczyste, jak mu mówiono. Nie może się doczekać, aż sam zacznie polować na te stworzenia." },
     { "gameKey": "quest/017/HeaVnz307_01799#TEXT_HEAVNZ307_01799_TODO_00", "hash": "696637E0A76A38CE", "target": "Upoluj miacidy i zdobądź kawałki mięsa z ich ogonów" },
     { "gameKey": "quest/017/HeaVnz307_01799#TEXT_HEAVNZ307_01799_TODO_01", "hash": "240A299975B5E072", "target": "Zanieś mięso Toh Y Thrahowi" },
-    { "gameKey": "quest/017/HeaVnz307_01799#TEXT_HEAVNZ307_01799_TOHYTHRAH_000_000", "hash": "B371B092225E5875", "target": "Ej, a znasz smak mięsa stworzenia miacid? Moi bracia mówią, że jest przepyszne!" },
+    { "gameKey": "quest/017/HeaVnz307_01799#TEXT_HEAVNZ307_01799_TOHYTHRAH_000_000", "hash": "B371B092225E5875", "target": "Ej, <if(gnum4,jadłaś,jadłeś)> kiedyś mięso stworzenia miacid? Moi bracia mówią, że jest przepyszne!" },
     { "gameKey": "quest/017/HeaVnz307_01799#TEXT_HEAVNZ307_01799_TOHYTHRAH_000_001", "hash": "7043D2356F885C8C", "target": "Ale ja jeszcze nie mam siły na nie polować. Jak trafisz na miacidy za wieżą, przyniesiesz mi trochę mięsa?" },
     { "gameKey": "quest/017/HeaVnz307_01799#TEXT_HEAVNZ307_01799_TOHYTHRAH_000_002", "hash": "E53790EFD661B1AA", "target": "Przynieś mi trzy kawałki. Chcę wiedzieć, jak smakują!" },
-    { "gameKey": "quest/017/HeaVnz307_01799#TEXT_HEAVNZ307_01799_TOHYTHRAH_000_010", "hash": "4224A8E6A0137C1E", "target": "Jeszcze dziś niczego nie upolowałem, a robię się głodny. Trzema kawałkami mięsa z ogona stworzenia miacid chyba się najem." },
+    { "gameKey": "quest/017/HeaVnz307_01799#TEXT_HEAVNZ307_01799_TOHYTHRAH_000_010", "hash": "4224A8E6A0137C1E", "target": "Jeszcze dziś niczego nie upolowałem, a robię się głodny. Trzy kawałki mięsa z ogona stworzenia miacid powinny mi wystarczyć." },
     { "gameKey": "quest/017/HeaVnz307_01799#TEXT_HEAVNZ307_01799_TOHYTHRAH_000_020", "hash": "BE67EAABF0FB8020", "target": "I co, <if(gnum4,znalazłaś,znalazłeś)> miacidy? Masz mięso?" },
-    { "gameKey": "quest/017/HeaVnz307_01799#TEXT_HEAVNZ307_01799_TOHYTHRAH_000_030", "hash": "28D040F73DE50C15", "target": "A więc to jest mięso stworzenia miacid! Wreszcie się dowiem, czemu moi bracia tak lubią na nie polować... \\<przełyka><br>To... to jest..." },
+    { "gameKey": "quest/017/HeaVnz307_01799#TEXT_HEAVNZ307_01799_TOHYTHRAH_000_030", "hash": "28D040F73DE50C15", "target": "A więc tak wygląda mięso stworzenia miacid! Wreszcie się dowiem, czemu moi bracia tak lubią na nie polować...\\<przełyka><br>To... to jest..." },
     { "gameKey": "quest/017/HeaVnz307_01799#TEXT_HEAVNZ307_01799_TOHYTHRAH_000_031", "hash": "75682B9C41DB83A8", "target": "Ale pyszne! I jakie kruche! Już się nie mogę doczekać, aż sam coś upoluję i najem się do syta!" }
   ]
 }

@@ -2,7 +2,7 @@
   "conversation": "quest/042/AktKzg003_04278",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/042/AktKzg003_04278#TEXT_AKTKZG003_04278_SEQ_00", "hash": "08EEFBD057BB85F2", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Zeuxis potrzebuje kogoś o stalowej skórze, kto pomoże mu w pracy." },
+    { "gameKey": "quest/042/AktKzg003_04278#TEXT_AKTKZG003_04278_SEQ_00", "hash": "08EEFBD057BB85F2", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Zeuxis potrzebuje pomocnika o skórze ze stali." },
     { "gameKey": "quest/042/AktKzg003_04278#TEXT_AKTKZG003_04278_TODO_00", "hash": "17460F348F869A31", "target": "Zbierz szkodliwe owoce" },
     { "gameKey": "quest/042/AktKzg003_04278#TEXT_AKTKZG003_04278_TODO_01", "hash": "23D4F5F3A5F1B661", "target": "Zanieś szkodliwe owoce Zeuxisowi" },
     { "gameKey": "quest/042/AktKzg003_04278#TEXT_AKTKZG003_04278_ZEUXIS_000_000", "hash": "981ECFCE9740DEA2", "target": "Hm, nie wiem, czyim jesteś chowańcem, ale może mi w czymś pomożesz?" },
@@ -14,10 +14,10 @@
     { "gameKey": "quest/042/AktKzg003_04278#TEXT_AKTKZG003_04278_ZEUXIS_000_020", "hash": "00FFE6AE65C69AD0", "target": "O, już jesteś. Masz owoce?" },
     { "gameKey": "quest/042/AktKzg003_04278#TEXT_AKTKZG003_04278_ZEUXIS_000_021", "hash": "4B489870AA08547E", "target": "Oho, ale okazy! Dzięki!" },
     { "gameKey": "quest/042/AktKzg003_04278#TEXT_AKTKZG003_04278_ZEUXIS_000_024", "hash": "17E0C754AFEAFBD9", "target": "Widzę, że nic ci się nie stało. Czyli <if(gnum4,użyłaś,użyłeś)> balsamu, jak ci radziłem. Bardzo dobrze." },
-    { "gameKey": "quest/042/AktKzg003_04278#TEXT_AKTKZG003_04278_ZEUXIS_000_025", "hash": "187A0BDF9487619F", "target": "Pewnie ciekawi cię, skąd się bierze ten kwas. Z każdego owocu może wyrosnąć mięsożerna roślina. Będzie łapała roślinożerców, żeby za bardzo się nie rozmnożyli." },
-    { "gameKey": "quest/042/AktKzg003_04278#TEXT_AKTKZG003_04278_ZEUXIS_000_026", "hash": "9F995B6A17546FC6", "target": "Tyle że póki te rośliny nie dojrzeją, same potrzebują ochrony przed roślinożercami. Dlatego spróbowaliśmy sprawić, by roślina macierzysta spryskiwała owoce swoimi sokami trawiennymi." },
-    { "gameKey": "quest/042/AktKzg003_04278#TEXT_AKTKZG003_04278_ZEUXIS_000_027", "hash": "C26D15CD03415285", "target": "Zbadamy te owoce, żeby sprawdzić, na ile są odporne na kwas. W razie potrzeby poprawimy koncepcję. Dziękuję za pomoc!" },
-    { "gameKey": "quest/042/AktKzg003_04278#TEXT_AKTKZG003_04278_ZEUXIS_000_028", "hash": "00D76EC244A16C57", "target": "...Chwila, coś kiepsko wyglądasz. Ojej, chyba ta wydzielina cię ochlapała. Muszę cię czym prędzej opatrzyć." },
+    { "gameKey": "quest/042/AktKzg003_04278#TEXT_AKTKZG003_04278_ZEUXIS_000_025", "hash": "187A0BDF9487619F", "target": "Pewnie się zastanawiasz, po co ten kwas. Z każdego owocu wyrośnie mięsożerna roślina. Będzie polować na roślinożerców, żeby nie rozmnożyli się nadmiernie." },
+    { "gameKey": "quest/042/AktKzg003_04278#TEXT_AKTKZG003_04278_ZEUXIS_000_026", "hash": "9F995B6A17546FC6", "target": "Ale póki rośliny nie dojrzeją, trzeba je chronić przed tymi samymi roślinożercami. Dlatego spróbowaliśmy wykształcić u rośliny macierzystej odruch spryskiwania owoców sokami trawiennymi." },
+    { "gameKey": "quest/042/AktKzg003_04278#TEXT_AKTKZG003_04278_ZEUXIS_000_027", "hash": "C26D15CD03415285", "target": "Zbadamy, na ile owoce są odporne na ten kwas, i w razie potrzeby wprowadzimy poprawki. Dziękuję za pomoc!" },
+    { "gameKey": "quest/042/AktKzg003_04278#TEXT_AKTKZG003_04278_ZEUXIS_000_028", "hash": "00D76EC244A16C57", "target": "...Chwila, coś kiepsko wyglądasz. Ojej, chyba ta wydzielina cię ochlapała. Trzeba cię szybko opatrzyć." },
     { "gameKey": "quest/042/AktKzg003_04278#TEXT_AKTKZG003_04278_ZEUXIS_000_029", "hash": "0D211F842022C7FD", "target": "O, teraz już będzie dobrze. Dzielnie <if(gnum4,zniosłaś,zniosłeś)> ból, ale następnym razem pamiętaj o balsamie, dobrze?" }
   ]
 }

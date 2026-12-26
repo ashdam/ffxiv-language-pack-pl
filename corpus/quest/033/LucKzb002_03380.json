@@ -5,7 +5,7 @@
     { "gameKey": "quest/033/LucKzb002_03380#TEXT_LUCKZB002_03380_SEQ_00", "hash": "B3097B61EDCF49A5", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Heggie szuka kogoś, kto zaniesie paczkę do Fortu Jobb." },
     { "gameKey": "quest/033/LucKzb002_03380#TEXT_LUCKZB002_03380_TODO_00", "hash": "D6B0925EEBC12AEB", "target": "Zanieś paczkę zapakowaną z miłością Chathwickowi w Forcie Jobb." },
     { "gameKey": "quest/033/LucKzb002_03380#TEXT_LUCKZB002_03380_TODO_01", "hash": "4893BE02B6BBCE59", "target": "Rozdaj strażnikom domowe posiłki." },
-    { "gameKey": "quest/033/LucKzb002_03380#TEXT_LUCKZB002_03380_TODO_02", "hash": "5DED9621FE668060", "target": "Porozmawiaj z Chathwickiem." },
+    { "gameKey": "quest/033/LucKzb002_03380#TEXT_LUCKZB002_03380_TODO_02", "hash": "5DED9621FE668060", "target": "Wróć do Chathwicka." },
     { "gameKey": "quest/033/LucKzb002_03380#TEXT_LUCKZB002_03380_HEGGIE_000_000", "hash": "A19066E66B10A21C", "target": "Witaj, <if(gnum4,grzesznico,grzeszniku)>. Czy <if(gnum4,mogłaby pani,mógłby pan)> wybrać się za mnie do Fortu Jobb? Starej kobiecie trudno już tam dojść." },
     { "gameKey": "quest/033/LucKzb002_03380#TEXT_LUCKZB002_03380_HEGGIE_000_001", "hash": "7B10D0FAE524EA0C", "target": "Służy tam mój syn, Chathwick. Mam dla niego paczkę. Sama bym ją zaniosła, ale nogi już nie te." },
     { "gameKey": "quest/033/LucKzb002_03380#TEXT_LUCKZB002_03380_HEGGIE_000_002", "hash": "27D4221B0DA92F6B", "target": "To nic wystawnego. Mam nadzieję, że Chathwick i jego przyjaciele będą zadowoleni." },
@@ -22,11 +22,11 @@
     { "gameKey": "quest/033/LucKzb002_03380#TEXT_LUCKZB002_03380_JOANRIC_000_022", "hash": "4C4A4BB38DA0C88D", "target": "To od matki Chathwicka?! Lepszej wiadomości nie słyszałem od kilku dni. Znakomicie gotuje. Żal, że nie zdołaliśmy ocalić ich domu. Całe szczęście, że przeżyła cała rodzina." },
     { "gameKey": "quest/033/LucKzb002_03380#TEXT_LUCKZB002_03380_ROALDARD_000_023", "hash": "0DF8D7379321B49E", "target": "Dziękuję. Za posiłek i za pomoc w bitwie. Dobrze <if(gnum4,panią,pana)> pamiętam. Straciliśmy wielu ludzi, ale bez <if(gnum4,pani,pana)> pomocy zginęłoby ich o wiele więcej." },
     { "gameKey": "quest/033/LucKzb002_03380#TEXT_LUCKZB002_03380_BJORN_000_024", "hash": "88894D97FCEC0B10", "target": "A co <if(gnum4,pani,pan)> takiego <italic(1)>jada<italic(0)>? Może wie <if(gnum4,pani,pan)>, czym nakarmić tego tchórza, z którym stoję na warcie..." },
-    { "gameKey": "quest/033/LucKzb002_03380#TEXT_LUCKZB002_03380_GRIMCOGG_000_025", "hash": "A5020BD6794EA041", "target": "<italic(1)>Kanapkę<italic(0)>! Niesamowite!" },
+    { "gameKey": "quest/033/LucKzb002_03380#TEXT_LUCKZB002_03380_GRIMCOGG_000_025", "hash": "A5020BD6794EA041", "target": "<italic(1)>Kanapka<italic(0)>! Niesamowite!" },
     { "gameKey": "quest/033/LucKzb002_03380#TEXT_LUCKZB002_03380_JOANRIC_000_026", "hash": "3716048FAEAEB09E", "target": "Niech Chathwick pozdrowi ode mnie matkę, jeśli można prosić." },
     { "gameKey": "quest/033/LucKzb002_03380#TEXT_LUCKZB002_03380_ROALDARD_000_027", "hash": "24CF38EE8A35E30E", "target": "To wielka dobroć z <if(gnum4,pani,pana)> strony. I ze strony matki Chathwicka. Tyle zachodu dla obcych ludzi... Dziękuję." },
     { "gameKey": "quest/033/LucKzb002_03380#TEXT_LUCKZB002_03380_CHATHWICK_000_030", "hash": "159BFE00D113F12A", "target": "Ucieszyli się? Tak myślałem." },
-    { "gameKey": "quest/033/LucKzb002_03380#TEXT_LUCKZB002_03380_CHATHWICK_000_031", "hash": "129689850D40B2C5", "target": "Głupio mi, że proszę <if(gnum4,panią,pana)> o taką drobnostkę. Ale wielu naszych poległo w tamtej bitwie. Każdy sposób, żeby podnieść resztę na duchu, jest dobry." },
+    { "gameKey": "quest/033/LucKzb002_03380#TEXT_LUCKZB002_03380_CHATHWICK_000_031", "hash": "129689850D40B2C5", "target": "Głupio mi, że poprosiłem <if(gnum4,panią,pana)> o taką drobnostkę. Ale wielu naszych poległo w tamtej bitwie. Każdy sposób, żeby podnieść resztę na duchu, jest dobry." },
     { "gameKey": "quest/033/LucKzb002_03380#TEXT_LUCKZB002_03380_CHATHWICK_000_032", "hash": "B929AFF10E08A212", "target": "Pomyślałem, że jeśli podziwiają <if(gnum4,panią,pana)> choć w połowie tak bardzo jak ja... cóż... \\<kaszle>" },
     { "gameKey": "quest/033/LucKzb002_03380#TEXT_LUCKZB002_03380_CHATHWICK_000_033", "hash": "B2F69FB1E9A9393C", "target": "Tak czy inaczej, dziękuję z całego serca. Odłożyłem dla <if(gnum4,pani,pana)> porcję tego, co najbardziej lubię. Proszę ją przyjąć na znak wdzięczności!" }
   ]

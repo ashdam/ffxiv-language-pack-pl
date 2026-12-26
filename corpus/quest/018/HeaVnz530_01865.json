@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/018/HeaVnz530_01865#TEXT_HEAVNZ530_01865_SEQ_00", "hash": "99361CDCA6131C78", "target": "Mogkul stracił Mogleo z oczu." },
-    { "gameKey": "quest/018/HeaVnz530_01865#TEXT_HEAVNZ530_01865_SEQ_01", "hash": "D38A64436A0C2CDF", "target": "Mogkul ani myśli oddać pałacu Zenith potomstwu Nidhogga. Nie może jednak znaleźć Mogleo, który powinien patrolować okolicę. Wysyła Moggę i Mogoka na ich posterunki, a ciebie prosi o odnalezienie Mogleo, zanim dopadną go smoki." },
-    { "gameKey": "quest/018/HeaVnz530_01865#TEXT_HEAVNZ530_01865_SEQ_02", "hash": "78380FE6C77BF6D2", "target": "Mogleo leży wśród gruzów. Ranił go jeden ze smoków, które wtargnęły do pałacu. Mogleo martwi się o resztę straży. Prosi, żeby jak najszybciej ostrzec Mogkula, że wróg opanował Zenith." },
+    { "gameKey": "quest/018/HeaVnz530_01865#TEXT_HEAVNZ530_01865_SEQ_01", "hash": "D38A64436A0C2CDF", "target": "Mogkul ani myśli oddać pałacu Zenith sługom Nidhogga. Nie może jednak znaleźć Mogleo, który powinien patrolować okolicę. Wysyła Moggę i Mogoka na patrol, a ciebie prosi o odnalezienie Mogleo, zanim dopadną go smoki." },
+    { "gameKey": "quest/018/HeaVnz530_01865#TEXT_HEAVNZ530_01865_SEQ_02", "hash": "78380FE6C77BF6D2", "target": "Mogleo leży na odłamku muru. Wygląda na to, że został ranny w walce z jednym ze smoków. Rany nie wydają się groźne, ale Mogleo martwi się o resztę straży. Prosi, żeby jak najszybciej ostrzec Mogkula, że wróg opanował Zenith." },
     { "gameKey": "quest/018/HeaVnz530_01865#TEXT_HEAVNZ530_01865_SEQ_03", "hash": "67B0F00CC304AA5E", "target": "Mogkul ledwo łapie oddech po walce z dwoma smokami. Nie spodziewał się, że do Zenith wtargnie aż tylu sług Nidhogga. Gdy dowiaduje się o rannym Mogleo, rusza mu na pomoc. Odszukaj Moggę i Mogoka, żeby ostrzec ich przed atakiem." },
     { "gameKey": "quest/018/HeaVnz530_01865#TEXT_HEAVNZ530_01865_TODO_00", "hash": "E4DB8DD992B8D1EF", "target": "Odszukaj Mogleo." },
     { "gameKey": "quest/018/HeaVnz530_01865#TEXT_HEAVNZ530_01865_TODO_01", "hash": "F54E84121B335373", "target": "Zdaj sprawę Mogkulowi." },
@@ -18,7 +18,7 @@
     { "gameKey": "quest/018/HeaVnz530_01865#TEXT_HEAVNZ530_01865_MOGLEO_000_012", "hash": "903F4FFBDDA2C386", "target": "Nic mi nie będzie, kupo... Proszę... powiedz Mogkulowi... jest zbyt niebezpiecznie..." },
     { "gameKey": "quest/018/HeaVnz530_01865#TEXT_HEAVNZ530_01865_MOGLEO_000_023", "hash": "50123D9805C8FEC7", "target": "Tak boli... Proszę... powiedz Mogkulowi..." },
     { "gameKey": "quest/018/HeaVnz530_01865#TEXT_HEAVNZ530_01865_MOGKUL_000_020", "hash": "BA4BDFABB156D823", "target": "\\<dyszy> \\<dyszy> ...Rzuciły się na mnie. Chyba już tego żałują! Tylko co robiły tak głęboko w pałacu Zenith...?" },
-    { "gameKey": "quest/018/HeaVnz530_01865#TEXT_HEAVNZ530_01865_MOGKUL_000_021", "hash": "EDADDDCE8761EFB8", "target": "Co?! Mogleo też napadły smoki, kupopo?! Muszę mu zaraz pomóc!" },
+    { "gameKey": "quest/018/HeaVnz530_01865#TEXT_HEAVNZ530_01865_MOGKUL_000_021", "hash": "EDADDDCE8761EFB8", "target": "Co?! Smoki napadły też na Mogleo, kupopo?! Muszę mu zaraz pomóc!" },
     { "gameKey": "quest/018/HeaVnz530_01865#TEXT_HEAVNZ530_01865_MOGKUL_000_022", "hash": "83E081B1A4F30E81", "target": "Ale co z Moggą i Mogokiem? Smoki mogą się czaić za każdym rogiem... Proszę ich odszukać i ostrzec. W Zenith jest groźniej, niż sądziliśmy. Niedobrze, kupo..." }
   ]
 }

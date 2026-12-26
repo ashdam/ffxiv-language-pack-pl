@@ -4,8 +4,8 @@
   "entries": [
     { "gameKey": "quest/044/AktKmd107_04415#TEXT_AKTKMD107_04415_SEQ_00", "hash": "70D4BC5D12F5D14F", "target": "Alisaie wytęża wzrok, próbując dostrzec coś między drzewami." },
     { "gameKey": "quest/044/AktKmd107_04415#TEXT_AKTKMD107_04415_SEQ_01", "hash": "5E38C00298739F93", "target": "Alisaie dostrzega w dżungli kogoś ściganego przez wielką bestię. Jeszcze nie wiecie, czy to Mehvan, ale trzeba tej osobie pomóc." },
-    { "gameKey": "quest/044/AktKmd107_04415#TEXT_AKTKMD107_04415_SEQ_02", "hash": "74D1A3EB245AEA5F", "target": "Alisaie rzeczywiście widziała Mehvan. Zanim jednak udaje wam się z bliźniętami zabić bestię, potwór chwyta kobietę i ciska ją w ciemną wodę razem z jej dzieckiem. Bez wahania skaczesz za nimi." },
-    { "gameKey": "quest/044/AktKmd107_04415#TEXT_AKTKMD107_04415_SEQ_03", "hash": "C8BBFFED9910895E", "target": "Odnajdujesz Mehvan. Od razu widzisz, że nie żyje. Nie masz czasu jej opłakiwać. Rozglądasz się pod wodą za dzieckiem." },
+    { "gameKey": "quest/044/AktKmd107_04415#TEXT_AKTKMD107_04415_SEQ_02", "hash": "74D1A3EB245AEA5F", "target": "Alisaie rzeczywiście widziała Mehvan. Nim jednak wraz z bliźniętami zdążysz zabić bestię, potwór chwyta kobietę i ciska ją w ciemną wodę razem z jej dzieckiem. Bez wahania skaczesz za nimi." },
+    { "gameKey": "quest/044/AktKmd107_04415#TEXT_AKTKMD107_04415_SEQ_03", "hash": "C8BBFFED9910895E", "target": "Odnajdujesz Mehvan. Od razu widzisz, że nie żyje. Z ciężkim sercem rozglądasz się pod wodą za dzieckiem." },
     { "gameKey": "quest/044/AktKmd107_04415#TEXT_AKTKMD107_04415_SEQ_04", "hash": "7AA89518054C3A39", "target": "Córka Mehvan chyba cudem przeżyła upadek. Musisz szybko wypłynąć z nią na powierzchnię i poprosić Alphinauda o pomoc, zanim mała utonie." },
     { "gameKey": "quest/044/AktKmd107_04415#TEXT_AKTKMD107_04415_SEQ_05", "hash": "11D71A486E2FC997", "target": "Alphinaud próbuje pomóc dziecku magią leczniczą, ale szybko pojmuje, że bez ciepła i odpoczynku mała nie przeżyje. W tej samej chwili osaczają was kolejne bestie. Matsya się boi, ale wie, co musi zrobić. Powierzacie mu dziecko, żeby zabrał je do wioski, a sami szykujecie się do walki." },
     { "gameKey": "quest/044/AktKmd107_04415#TEXT_AKTKMD107_04415_SEQ_06", "hash": "81377103EFF18D96", "target": "Alphinaud szuka choć odrobiny pocieszenia. Qerasaf i Mehvan zmarli jako ludzie, więc ich dusze wrócą do morza eteru. Zrobiliście, co mogliście, i szykujecie się do dalszej drogi." },
@@ -32,7 +32,7 @@
     { "gameKey": "quest/044/AktKmd107_04415#TEXT_AKTKMD107_04415_ALISAIE_000_070", "hash": "8B2C7C0E920AAEAD", "target": "..." },
     { "gameKey": "quest/044/AktKmd107_04415#TEXT_AKTKMD107_04415_ESTINIEN_000_075", "hash": "5474F63A291E52E3", "target": "Idź. Przypilnuję okolicy, aż skończycie." },
     { "gameKey": "quest/044/AktKmd107_04415#TEXT_AKTKMD107_04415_ALPHINAUD_000_080", "hash": "D2E0516FDA0CD927", "target": "Zrobiliśmy, co mogliśmy. Teraz mieszkańcy Palaka's Stand odprawią pogrzeb." },
-    { "gameKey": "quest/044/AktKmd107_04415#TEXT_AKTKMD107_04415_ALPHINAUD_000_081", "hash": "D7D11833B11663E5", "target": "Mehvan i Qerasaf przynajmniej do końca pozostali sobą. Ich dusze zaznają spokoju w morzu eteru." },
+    { "gameKey": "quest/044/AktKmd107_04415#TEXT_AKTKMD107_04415_ALPHINAUD_000_081", "hash": "D7D11833B11663E5", "target": "Mehvan i Qerasaf przynajmniej do końca pozostali sobą, nie przemienili się w bestie. Ich dusze zaznają spokoju w morzu eteru." },
     { "gameKey": "quest/044/AktKmd107_04415#TEXT_AKTKMD107_04415_ALPHINAUD_000_082", "hash": "A0E92F3C20D053F3", "target": "Kto by pomyślał, że kiedyś przyjdzie nam szukać pociechy choćby w tym..." }
   ]
 }

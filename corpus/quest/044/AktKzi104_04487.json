@@ -3,12 +3,12 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_SEQ_00", "hash": "CB0639FD6232FEF2", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Verpaulaine wreszcie może dowieść, że miał rację." },
-    { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_SEQ_01", "hash": "E3009BFA745EC42F", "target": "Verpaulaine już ma ruszyć po ojca, gdy Mussalfret sam się zjawia. Chłopiec przekonuje go, że ze sztucznym słońcem coś się dzieje. Eterolog obawia się, że może ono lada chwila wybuchnąć. Prosi cię o zdobycie rdzeni stworzeń soma, którymi można je schłodzić.<br><br>※Poziom trudności tego zadania dostosowano do twojego aktualnego poziomu." },
+    { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_SEQ_01", "hash": "E3009BFA745EC42F", "target": "Verpaulaine już ma ruszyć po ojca, gdy Mussalfret sam się zjawia. Chłopiec przekonuje go, że ze sztucznym słońcem coś się dzieje. Eterolog obawia się, że może ono lada chwila wybuchnąć. Prosi cię o zdobycie rdzeni som, którymi można je schłodzić.<br><br>※Poziom trudności tego zadania dostosowano do twojego aktualnego poziomu." },
     { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_SEQ_02", "hash": "FEB119736F7DA43B", "target": "Zdobywasz rdzenie, o które prosił Mussalfret. Sztuczne słońce jeszcze nie wybuchło. To chyba dobry znak." },
-    { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_SEQ_03", "hash": "FCE1DF25E1D8F986", "target": "Mussalfret od razu używa rdzeni stworzenia soma, by schłodzić sztuczne słońce. Dzięki tobie i Verpaulaine'owi udaje się zapobiec katastrofie. Przy okazji chłopiec godzi się z ojcem. Zaprasza cię do osady Sharlayan Hamlet, żeby móc jak należy podziękować ci za pomoc." },
+    { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_SEQ_03", "hash": "FCE1DF25E1D8F986", "target": "Mussalfret od razu używa rdzeni som, by przywrócić sztuczne słońce do normalnego stanu. Dzięki tobie i Verpaulaine'owi udaje się zapobiec katastrofie. Przy okazji chłopiec godzi się z ojcem. Zaprasza cię do osady Sharlayan Hamlet, żeby móc jak należy podziękować ci za pomoc." },
     { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_SEQ_04", "hash": "602E535A91F9240C", "target": "Verpaulaine dziękuje ci za pomoc i wręcza zapłatę. Ma nadzieję, że spotkacie się ponownie, gdy sam zostanie badaczem." },
     { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_TODO_00", "hash": "A2B4FC92E172FD3E", "target": "Zabij centralne somy i zdobądź ich rdzenie" },
-    { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_TODO_01", "hash": "4556B8BCFD97507C", "target": "Dostarcz rdzenie stworzeń soma Mussalfretowi" },
+    { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_TODO_01", "hash": "4556B8BCFD97507C", "target": "Dostarcz rdzenie stworzenia soma Mussalfretowi" },
     { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_TODO_02", "hash": "33619DCE2F8403FA", "target": "Porozmawiaj z Verpaulaine'em" },
     { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_VERPAULAINE_000_000", "hash": "5E75EEF4D890D68F", "target": "Chodźmy szybko pokazać to tacie. Najwyższa pora, żeby przyznał mi rację." },
     { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_MUSSALFRET_000_001", "hash": "E56338203C78DA2F", "target": "(-???-)Więc to tutaj się ukrywałeś." },
@@ -25,8 +25,8 @@
     { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_VERPAULAINE_000_009", "hash": "7021961768C4DD8C", "target": "Co masz na myśli? <split(<string(gstr1)>, ,1)> już <if(gnum4,zabiła,zabił)> to stworzenie. Wszystko powinno wrócić do normy." },
     { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_MUSSALFRET_000_010", "hash": "3FC28A816A62404B", "target": "Obawiam się, że nie." },
     { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_MUSSALFRET_100_010", "hash": "6CE8ADC46E8BA147", "target": "Jeśli słońce tak długo pracowało pod takim obciążeniem, może wybuchnąć w każdej chwili." },
-    { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_MUSSALFRET_000_011", "hash": "777B7124DECC567C", "target": "Musimy je natychmiast schłodzić. Tylko że potrzeba nam do tego rdzeni stworzeń soma." },
-    { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_MUSSALFRET_000_012", "hash": "59BA10D623B15B86", "target": "Znajdziesz te konstrukty przy Kuźni Kokkola. Proszę, przynieś mi dwa rdzenie. Liczy się każda chwila." },
+    { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_MUSSALFRET_000_011", "hash": "777B7124DECC567C", "target": "Musimy je natychmiast schłodzić. Niestety potrzebujemy do tego kilku rdzeni som." },
+    { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_MUSSALFRET_000_012", "hash": "59BA10D623B15B86", "target": "Znajdziesz te konstrukty przy Kuźni Kokkola. Proszę, każda chwila jest cenna─przynieś mi dwa rdzenie." },
     { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_MUSSALFRET_000_013", "hash": "63A42BEDA7E5426F", "target": "Zaczniemy przygotowania w wieży Phoibos. Spotkajmy się tam, jak już zdobędziesz rdzenie." },
     { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_MUSSALFRET_000_015", "hash": "E47012954E34B5CB", "target": "My zajmiemy się przygotowaniami. Ty zdobądź rdzenie." },
     { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_VERPAULAINE_000_016", "hash": "256840B6EF632434", "target": "Mama też przyszła nam pomóc! Proszę przynieść rdzenie jak najszybciej." },
@@ -44,9 +44,9 @@
     { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_MUSSALFRET_000_038", "hash": "B816B0FAAA0C126B", "target": "W takim razie... może pomożesz mi wymyślić, jak ulepszyć układ sterowania naszym słońcem?" },
     { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_VERPAULAINE_000_039", "hash": "510D83C18DBFAADB", "target": "Oczywiście! Już mam kilka pomysłów!" },
     { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_VERPAULAINE_000_040", "hash": "C06E2D7C789A3A8F", "target": "<split(<string(gstr1)>, ,1)>, chciałbym porządnie podziękować za pomoc. Czy <if(gnum4,odwiedzi mnie pani,odwiedzi mnie pan)> jeszcze raz w osadzie Sharlayan Hamlet?" },
-    { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_VERPAULAINE_000_050", "hash": "3AD1712155750F01", "target": "Jeszcze raz dziękuję! A to zapłata. Moje kieszonkowe i trochę od rodziców." },
+    { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_VERPAULAINE_000_050", "hash": "3AD1712155750F01", "target": "Jeszcze raz dziękuję! A to zapłata─moje kieszonkowe! Rodzice też trochę dołożyli." },
     { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_VERPAULAINE_000_051", "hash": "CC9216E23C1E365F", "target": "Nawet nie wie <if(gnum4,pani,pan)>, jak bardzo się cieszyłem, że ktoś mnie wysłuchał i potraktował poważnie." },
-    { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_VERPAULAINE_000_052", "hash": "DB586DF2D1722FC6", "target": "Mam nadzieję, że spotkamy się znowu, kiedy będę już badaczem. Zobaczy <if(gnum4,pani,pan)>, jeszcze będzie ze mnie pożytek!" },
+    { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_VERPAULAINE_000_052", "hash": "DB586DF2D1722FC6", "target": "Mam nadzieję, że spotkamy się znowu, kiedy będę już samodzielnym badaczem. Jeszcze będzie <if(gnum4,pani ze mnie dumna,pan ze mnie dumny)>!" },
     { "gameKey": "quest/044/AktKzi104_04487#TEXT_AKTKZI104_04487_VERPAULAINE_000_053", "hash": "54175E13319175D8", "target": "Do zobaczenia, <split(<string(gstr1)>, ,1)>! Proszę na siebie uważać!" }
   ]
 }

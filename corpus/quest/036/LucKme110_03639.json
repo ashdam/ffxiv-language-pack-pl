@@ -15,7 +15,7 @@
     { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_KOGGDWARFB0363_000_025", "hash": "7C7A1C87CDC19A31", "target": "Aaa! <if(gnum4,Intruzka,Intruz)>! Zawiadomić wodza Glagga!" },
     { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_KOGGDWARFC03639_000_026", "hash": "6A7860DE6E902572", "target": "...Hm? Co za dziwny Talos się tu przyplątał." },
     { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_KOGGDWARFC03639_000_027", "hash": "B332BF186652BFD1", "target": "...Hm? Jesteś z naszych? Nie wyglądasz na Gogga. Czyli jesteś... Talosem. Tak, Talosem." },
-    { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_MYSTERYVOICE_000_030", "hash": "1C73346D65EBBF04", "target": "Sądząc po okolicy i po tym zapachu... \\<kaszle> Chyba dotarliśmy do Komina." },
+    { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_MYSTERYVOICE_000_030", "hash": "1C73346D65EBBF04", "target": "Sądząc po okolicy i─\\<kaszle>─smrodzie, dotarliśmy do Komina." },
     { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_KORUTT_000_031", "hash": "6B31C4B20D23D7A4", "target": "O, tam! Widzicie?!" },
     { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_KORUTT_000_032", "hash": "9296A30A211480FD", "target": "Goggowie! Poznaję po tych paskudnych, skołtunionych brodach!" },
     { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_KORUTT_000_033", "hash": "991A042ECE0065A9", "target": "Jak nas zauważą, rzucą się na nas. Lepiej ich uprzedźmy!" },
@@ -47,7 +47,7 @@
     { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_KOGGDWARFC03639_000_075", "hash": "30FA3417ECD73AF0", "target": "...Hm? Co za dziwny Talos się tu przyplątał." },
     { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_KOGGDWARFC03639_000_076", "hash": "18BD51137C486B42", "target": "...Hm? Jesteś z naszych? Nie wyglądasz na Gogga. Czyli jesteś... Talosem. Tak, Talosem." },
     { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_KOGGDWARFC03639_000_077", "hash": "4CD8F5B872447DC2", "target": "\\<ziewa> Od samej roboty bez piwa człowiek... Ech, jak to szło? Nie mam już sił..." },
-    { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_MYSTERYVOICE_000_080", "hash": "FE6E0B731FD9E671", "target": "Wszyscy sobie poszli. Dobrze się spisał<if(gnum4,aś,eś)>." },
+    { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_MYSTERYVOICE_000_080", "hash": "FE6E0B731FD9E671", "target": "Wszystkie krasnoludy sobie poszły. Świetna robota." },
     { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_MYSTERYVOICE_000_081", "hash": "3941B2F0C18FBA91", "target": "Zrobiliśmy, co do nas należało. Zaczekajmy, aż Korutt wróci." },
     { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_KORUTT_000_082", "hash": "407F5A85FAB1EA0D", "target": "Wróciłem!" },
     { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_KORUTT_000_083", "hash": "471B7EB30400A749", "target": "Przyniosłem najczystsze ziarno ziemi, jakie tu jest. Wystarczy czy mam lecieć po więcej?" },
@@ -78,7 +78,7 @@
     { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_GLAGG_000_104", "hash": "E9FB2811B572991D", "target": "\\<chrapie> \\<chrapie>" },
     { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_MYSTERYVOICE_000_105", "hash": "54C1BE972384D52E", "target": "Wybacz, Korutcie, ale i ty musisz ochłonąć." },
     { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_KORUTT_000_106", "hash": "B80A516D31A63C99", "target": "P-przepraszam... Tylko jak słyszę o Goggach, od razu krew mnie zalewa..." },
-    { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_MYSTERYVOICE_000_107", "hash": "FE43A27914E87248", "target": "Nie ma za co przepraszać, przyjacielu. To dla nas tu przyszedłeś. Jesteśmy ci za to wdzięczni." },
+    { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_MYSTERYVOICE_000_107", "hash": "FE43A27914E87248", "target": "Nie musisz przepraszać, przyjacielu. To ze względu na nas tu przyszedłeś. Jesteśmy ci za to wdzięczni." },
     { "gameKey": "quest/036/LucKme110_03639#TEXT_LUCKME110_03639_MYSTERYVOICE_000_108", "hash": "37277E61CD09DD88", "target": "Mamy już to, po co przyszliśmy. Pora wracać. Talos czeka na serce!" }
   ]
 }

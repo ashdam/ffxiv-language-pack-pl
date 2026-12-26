@@ -7,7 +7,7 @@
     { "gameKey": "opening/OpeningGridania#TEXT_OPENINGGRIDANIA_ULTA_000_03", "hash": "B665449457E9B8AF", "target": "Dokąd się wybierasz? Gildia Poszukiwaczy Przygód jest w <italic(1)>drugą<italic(0)> stronę!" },
     { "gameKey": "opening/OpeningGridania#TEXT_OPENINGGRIDANIA_CAPUCINE_000_05", "hash": "B31C9CFB4ECE3556", "target": "Stać! Przybyszom bez wpisu do księgi nie wolno iść dalej. Jeśli chcesz zostać w naszym mieście, musisz przestrzegać naszych zasad. Natychmiast udaj się do Carline Canopy." },
     { "gameKey": "opening/OpeningGridania#TEXT_OPENINGGRIDANIA_ADALHARD_000_10", "hash": "90F179670C851078", "target": "Nie jesteś stąd, prawda? Najpierw porozmawiaj z Matką Miounne. Znajdziesz ją za ladą Gildii Poszukiwaczy Przygód." },
-    { "gameKey": "opening/OpeningGridania#TEXT_OPENINGGRIDANIA_BERTENNANT_000_15", "hash": "B212A32AEA06CE77", "target": "W obrębie murów obowiązują cię nasze prawa. Zapewne jeszcze ich nie znasz." },
+    { "gameKey": "opening/OpeningGridania#TEXT_OPENINGGRIDANIA_BERTENNANT_000_15", "hash": "B212A32AEA06CE77", "target": "W obrębie murów obowiązują cię nasze prawa─a tych zapewne jeszcze nie znasz." },
     { "gameKey": "opening/OpeningGridania#TEXT_OPENINGGRIDANIA_BERTENNANT_000_16", "hash": "391FB982F651AE66", "target": "Słuchaj uważnie, a wskażę ci drogę." },
     { "gameKey": "opening/OpeningGridania#TEXT_OPENINGGRIDANIA_FST_SYSTEM_000_20", "hash": "A866AF5EC1B67B71", "target": "Witaj w Gridanii, tętniącej życiem krainie pośród lasów." },
     { "gameKey": "opening/OpeningGridania#TEXT_OPENINGGRIDANIA_FST_SYSTEM_000_21", "hash": "47C0D9219E727B17", "target": "Instrukcje pokażą ci, jak poruszać postacią i zmieniać położenie kamery." },
@@ -15,6 +15,6 @@
     { "gameKey": "opening/OpeningGridania#TEXT_OPENINGGRIDANIA_FST_SYSTEM_000_23", "hash": "FB5B9558C99269B2", "target": "Wybierz sposób sterowania." },
     { "gameKey": "opening/OpeningGridania#TEXT_OPENINGGRIDANIA_FST_SYSTEM_Q_01", "hash": "F41A52DBB559A369", "target": "Wybierz sposób sterowania." },
     { "gameKey": "opening/OpeningGridania#TEXT_OPENINGGRIDANIA_FST_SYSTEM_A_01", "hash": "D73B946A99DB8A1D", "target": "Mysz/klawiatura." },
-    { "gameKey": "opening/OpeningGridania#TEXT_OPENINGGRIDANIA_FST_SYSTEM_A_02", "hash": "1E0586B63D4042E3", "target": "<if([gnum75>1],Kontroler,Gamepad)>." }
+    { "gameKey": "opening/OpeningGridania#TEXT_OPENINGGRIDANIA_FST_SYSTEM_A_02", "hash": "1E0586B63D4042E3", "target": "<if([gnum75>1],Kontroler,Kontroler)>." }
   ]
 }

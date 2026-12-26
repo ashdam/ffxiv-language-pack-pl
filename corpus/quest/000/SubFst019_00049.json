@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/000/SubFst019_00049#TEXT_SUBFST019_00049_SEQ_00", "hash": "2A88B0A0B93AB8C5", "target": "Duimessand szuka kogoś, kto przekaże wiadomość w jego imieniu." },
-    { "gameKey": "quest/000/SubFst019_00049#TEXT_SUBFST019_00049_SEQ_01", "hash": "00756109F2143BEE", "target": "Zmiana Duimessanda w północnej Gridanii dawno się skończyła, ale Millicent wciąż nie przysłała nikogo na jego miejsce. Odszukaj ją przed Gildią Garbarzy, zanim Duimessand padnie z wyczerpania." },
+    { "gameKey": "quest/000/SubFst019_00049#TEXT_SUBFST019_00049_SEQ_01", "hash": "00756109F2143BEE", "target": "Zmiana Duimessanda w północnej Gridanii dawno się skończyła, ale Millicent wciąż nie przysłała nikogo na jego miejsce. Odszukaj ją przed Gildią Kaletników, zanim Duimessand padnie z wyczerpania." },
     { "gameKey": "quest/000/SubFst019_00049#TEXT_SUBFST019_00049_SEQ_02", "hash": "A551016FA996AF16", "target": "Duimessand uprzedził cię, że Millicent ma wybuchowy charakter. A jednak trudno było przewidzieć, jak się wścieknie na wieść o jego prośbie. Wygląda na to, że jego warta dopiero się zaczyna..." },
     { "gameKey": "quest/000/SubFst019_00049#TEXT_SUBFST019_00049_TODO_00", "hash": "EFF631320AF7BF94", "target": "Porozmawiaj z Millicent" },
     { "gameKey": "quest/000/SubFst019_00049#TEXT_SUBFST019_00049_DUIMESSAND_000_1", "hash": "D46CB6CA62911255", "target": "Hej, <if(gnum4,poszukiwaczko,poszukiwaczu)> przygód! Czy mogę prosić o przekazanie wiadomości?" },
@@ -12,7 +12,7 @@
     { "gameKey": "quest/000/SubFst019_00049#TEXT_SUBFST019_00049_DUIMESSAND_000_4", "hash": "538E9468246C77CA", "target": "Pogadasz z nią za mnie? Tylko ostrożnie, łatwo ją wyprowadzić z równowagi." },
     { "gameKey": "quest/000/SubFst019_00049#TEXT_SUBFST019_00049_MILLICENT_000_10", "hash": "66C8FAD0920EAE78", "target": "O co chodzi? Duimessand chce, żeby ktoś go zmienił?" },
     { "gameKey": "quest/000/SubFst019_00049#TEXT_SUBFST019_00049_MILLICENT_000_11", "hash": "C9280089860F2EA4", "target": "Co za <italic(1)>tupet<italic(0)>! Zasmarkany gówniarz jęczy o zmianę w takiej chwili! Już zapomniał, ilu ludzi nam brakuje po ostatnim ataku Ixal?!" },
-    { "gameKey": "quest/000/SubFst019_00049#TEXT_SUBFST019_00049_MILLICENT_000_12", "hash": "AA2259BAAE9D7B55", "target": "I jeszcze posyła <if(gnum4,jakąś obcą poszukiwaczkę,jakiegoś obcego poszukiwacza)> przygód, żeby za niego jęczeć! Samolubny drań siedzi i rozciera obolałe stopy, a do świętego lasu wpuszcza byle chciwca. Cholerny, do niczego nieprzydatny dureń!" },
+    { "gameKey": "quest/000/SubFst019_00049#TEXT_SUBFST019_00049_MILLICENT_000_12", "hash": "AA2259BAAE9D7B55", "target": "I jeszcze posyła <if(gnum4,jakąś obcą poszukiwaczkę,jakiegoś obcego poszukiwacza)> przygód, żeby za niego jęczeć! Samolubny drań siedzi i rozciera obolałe stopy, a do świętego lasu wpuszcza każdego, kto tu węszy za gilem. Cholerny, bezużyteczny dureń!" },
     { "gameKey": "quest/000/SubFst019_00049#TEXT_SUBFST019_00049_MILLICENT_000_13", "hash": "2D635202E7DA4F21", "target": "Aż się we mnie gotuje! ...Ale czemu ja się na tobie wyżywam? Wydajesz się w porządku, jak na... W każdym razie mamy obowiązek mieć oko na <italic(1)>każdego<italic(0)> obcego, który tędy przechodzi." },
     { "gameKey": "quest/000/SubFst019_00049#TEXT_SUBFST019_00049_MILLICENT_000_14", "hash": "FF9E4B468E881CD8", "target": "Dzięki, że ci się chciało wysłuchać tego mojego durnia. No, leć już i nie pakuj się w kłopoty." }
   ]

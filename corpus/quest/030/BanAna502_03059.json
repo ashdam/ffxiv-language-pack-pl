@@ -2,17 +2,17 @@
   "conversation": "quest/030/BanAna502_03059",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/030/BanAna502_03059#TEXT_BANANA502_03059_SEQ_00", "hash": "FC297B9D64B2C7E6", "target": "Eshana prosi o rozwiązanie problemu z mrówkolwem.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
-    { "gameKey": "quest/030/BanAna502_03059#TEXT_BANANA502_03059_TODO_00", "hash": "E838842FB00D48D5", "target": "Zdetonuj grzmiące ładunki wybuchowe we wskazanym miejscu w Virdjala" },
+    { "gameKey": "quest/030/BanAna502_03059#TEXT_BANANA502_03059_SEQ_00", "hash": "FC297B9D64B2C7E6", "target": "Eshana prosi o rozprawienie się z groźnym mrówkolwem.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
+    { "gameKey": "quest/030/BanAna502_03059#TEXT_BANANA502_03059_TODO_00", "hash": "E838842FB00D48D5", "target": "Zdetonuj grzmiące ładunki wybuchowe we wskazanym miejscu w Virdjali" },
     { "gameKey": "quest/030/BanAna502_03059#TEXT_BANANA502_03059_TODO_01", "hash": "898A5402AB76667C", "target": "Zaczekaj, aż pojawi się mrówkolew łowca, i go pokonaj" },
     { "gameKey": "quest/030/BanAna502_03059#TEXT_BANANA502_03059_TODO_02", "hash": "89B9474067A6FB29", "target": "Zdaj raport Eshanie" },
-    { "gameKey": "quest/030/BanAna502_03059#TEXT_BANANA502_03059_ESHANA_000_000", "hash": "C999B5B63B6623F4", "target": "Mamy problem z mrówkolwem, <split(<string(gstr1)>, ,1)>. Wyjątkowo zajadły okaz zasadził się na podróżnych na drodze do The Peaks. Proszę, pozbądź się go." },
-    { "gameKey": "quest/030/BanAna502_03059#TEXT_BANANA502_03059_ESHANA_100_000", "hash": "35CFC8A3BC2C91A3", "target": "Zakopuje się głęboko i czeka na zdobycz. I to nie byle jaką. Musi być wielka, jak wóz zaprzężony w chocobo." },
-    { "gameKey": "quest/030/BanAna502_03059#TEXT_BANANA502_03059_ESHANA_000_001", "hash": "CB8B3E8414C144A6", "target": "Kroki to dla tej bestii za mało. Za to te ładunki powinny ją wywabić. Dostaliśmy je od przyjaciół z Rhalgr's Reach. Hukną równie mocno, jak wybuchną." },
+    { "gameKey": "quest/030/BanAna502_03059#TEXT_BANANA502_03059_ESHANA_000_000", "hash": "C999B5B63B6623F4", "target": "Mamy kłopot z mrówkolwem, <split(<string(gstr1)>, ,1)>. Wyjątkowo zajadły okaz napada na podróżnych zmierzających do regionu The Peaks. Proszę, pozbądź się go." },
+    { "gameKey": "quest/030/BanAna502_03059#TEXT_BANANA502_03059_ESHANA_100_000", "hash": "35CFC8A3BC2C91A3", "target": "Zakopuje się głęboko i czyha na ofiary. I to na duże─choćby wóz zaprzężony w chocobo." },
+    { "gameKey": "quest/030/BanAna502_03059#TEXT_BANANA502_03059_ESHANA_000_001", "hash": "CB8B3E8414C144A6", "target": "Od odgłosu kroków ta bestia nie wyjdzie na powierzchnię... ale te ładunki powinny ją wywabić. Dostaliśmy je od przyjaciół z Rhalgr's Reach. Huk po nich niesie się daleko." },
     { "gameKey": "quest/030/BanAna502_03059#TEXT_BANANA502_03059_ESHANA_000_002", "hash": "0BB99E2C09CFA037", "target": "Tylko po odpaleniu odsuń się na bezpieczną odległość. Szkoda by było stracić <if(gnum4,tak pomocną poszukiwaczkę,tak pomocnego poszukiwacza)> przygód." },
-    { "gameKey": "quest/030/BanAna502_03059#TEXT_BANANA502_03059_SYSTEM_000_010", "hash": "97CEEFE822BB727F", "target": "Ziemia wybucha fontanną piasku!" },
+    { "gameKey": "quest/030/BanAna502_03059#TEXT_BANANA502_03059_SYSTEM_000_010", "hash": "97CEEFE822BB727F", "target": "Ziemia się rozstępuje, a w powietrze strzela fontanna piasku!" },
     { "gameKey": "quest/030/BanAna502_03059#TEXT_BANANA502_03059_ESHANA_000_020", "hash": "B04C662C8C5CFFC2", "target": "Widzę, że piach masz wszędzie. Udało ci się więc wywabić i zgładzić mrówkolwa? Doskonale, doskonale." },
     { "gameKey": "quest/030/BanAna502_03059#TEXT_BANANA502_03059_ESHANA_000_021", "hash": "0103A0B75D3D1595", "target": "Na razie niewielu gości odwiedza ten region, lecz z czasem to się zmieni. Handel się rozwinie, a wraz z nim wzrośnie ruch na drogach." },
-    { "gameKey": "quest/030/BanAna502_03059#TEXT_BANANA502_03059_ESHANA_000_022", "hash": "92DCB991A53263B6", "target": "Droga do The Peaks jest szczególnie ważna dla naszego handlu. Każdy powinien móc przejechać nią bezpiecznie. Z mrówkolwami i innym robactwem pewnie jeszcze długo będziemy się użerać. Mam nadzieję, że znów nam pomożesz." }
+    { "gameKey": "quest/030/BanAna502_03059#TEXT_BANANA502_03059_ESHANA_000_022", "hash": "92DCB991A53263B6", "target": "Droga do regionu The Peaks jest szczególnie ważna dla naszego dobrobytu. Każdy musi móc przejechać nią bezpiecznie. Z mrówkolwami i innym robactwem pewnie jeszcze długo będziemy się użerać. Mam nadzieję, że znów nam pomożesz." }
   ]
 }

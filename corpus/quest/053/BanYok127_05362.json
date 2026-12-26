@@ -13,7 +13,7 @@
     { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_VUYARGUR_000_002", "hash": "7A74F06D34A49D84", "target": "Kirkahryar jeszcze długo będzie miał wzięcie, więc wciąż będą potrzebne narzędzia do jego wyrobu." },
     { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_VUYARGUR_000_003", "hash": "AEF5563C9AE95518", "target": "Niektóre zużywają się szybciej od innych. Pomożesz nam uzupełnić zapasy? Xarhorkur w Zirgortehu Gościnnym powinna mieć wszystko, czego ci trzeba." },
     { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_XARHORKUR_000_005", "hash": "51B4587343358D7A", "target": "Nie sądziłam, że do wyrobu trunku potrzeba tylu narzędzi. Człowiek codziennie się czegoś uczy! Dobrze, że jesteś." },
-    { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_XARHORKUR_000_006", "hash": "39BE4843C0B7388A", "target": "Zrób proszę stalowe druciaki. Tylko solidne, bo tam szoruje się bez końca!" },
+    { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_XARHORKUR_000_006", "hash": "39BE4843C0B7388A", "target": "Zrób proszę stalowe druciaki. Tylko solidne─tam szoruje się bez końca!" },
     { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_XARHORKUR_000_007", "hash": "568450E4D134CFAA", "target": "Zrób proszę drewniane chochle, żeby można było rozlewać trunek do naczyń. Tyle go rozlewamy, że muszą być solidne!" },
     { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_XARHORKUR_000_008", "hash": "1DC1F209B3D14A9D", "target": "Przygotuj proszę naturalne mydło do mycia naczyń. Trzeba dobrze dobrać składniki, żeby trunek od niego nie zmienił smaku!" },
     { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_XARHORKUR_000_009", "hash": "541EAA98F6C8F5A5", "target": "Tu masz wszystko, czego ci trzeba. Jeśli zabraknie, poproś o więcej." },
@@ -23,8 +23,8 @@
     { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_SYSTEM_000_017", "hash": "80617514AE2F21B1", "target": "Przedmioty zwykłej jakości wykonane w tej misji do niczego się nie przydadzą i nie można ich sprzedać. Najlepiej je wyrzucić." },
     { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_SAKEYOK05362_000_020", "hash": "2A9D2FC3EBFC9FDE", "target": "Hm? Czegoś potrzebujesz?" },
     { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_SAKEYOK05362_000_021", "hash": "F5B190D8E04F4473", "target": "O, świetna robota! Zaraz zrobimy z tego użytek." },
-    { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_SAKEYOK05362_000_022", "hash": "6BFCC74BF738574A", "target": "Na smak kirkahryar wpływa każdy drobiazg, nawet narzędzia, których używamy. Z takimi następna partia wyjdzie jak nigdy!" },
-    { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_VUYARGUR_000_025", "hash": "57E240816FAA89C6", "target": "Mówisz, że nie spodziewasz się po nim aż takiego zapału? Kto by się nie cieszył z tak dobrze zrobionych narzędzi?" },
-    { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_VUYARGUR_000_026", "hash": "EAAE5E2CDBEB1A8E", "target": "Warto zadbać, żeby najczęściej używane narzędzia były pierwszorzędne. Dzięki nim w Domu Kirkahryar powstanie trunek godny Paktu. Obyśmy znów mogli na ciebie liczyć, <split(<string(gstr1)>, ,1)>." }
+    { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_SAKEYOK05362_000_022", "hash": "6BFCC74BF738574A", "target": "Na jakość kirkahryar wpływa każdy szczegół jego wyrobu, nawet narzędzia, których używamy. Z takimi następna partia będzie z pewnością jedną z najsmaczniejszych!" },
+    { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_VUYARGUR_000_025", "hash": "57E240816FAA89C6", "target": "Mówisz, że zaskoczył cię zapał naszego pracownika? Kto by się nie cieszył z tak dobrze wykonanych narzędzi?" },
+    { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_VUYARGUR_000_026", "hash": "EAAE5E2CDBEB1A8E", "target": "Warto zadbać, żeby najczęściej używane narzędzia były pierwszorzędne. Dzięki nim w Domu Kirkahryar powstanie trunek godny naszego świętego obrzędu. Obyśmy znów mogli na ciebie liczyć, <split(<string(gstr1)>, ,1)>." }
   ]
 }

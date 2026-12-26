@@ -5,7 +5,7 @@
     { "gameKey": "quest/037/LucKha002_03760#TEXT_LUCKHA002_03760_FRANCEL_000_000", "hash": "3EC1D79D27EBB3C0", "target": "<split(<string(gstr1)>, ,1)>! Zawsze miło cię widzieć. Co cię dziś sprowadza? Chcesz zobaczyć, jak nam idzie, czy może nam pomóc?" },
     { "gameKey": "quest/037/LucKha002_03760#TEXT_LUCKHA002_03760_FRANCEL_000_001", "hash": "41654D5391A8D68A", "target": "Tak czy inaczej, dziękuję za wszystko. Dzięki ludziom, którzy tak jak ty znają się na rzeczy i chcą pomóc, prace idą szybko. Spójrz tylko, jak ten plac odżył!" },
     { "gameKey": "quest/037/LucKha002_03760#TEXT_LUCKHA002_03760_AUGEBERT_000_002", "hash": "5AA54031CFB592AE", "target": "Hej, Francel. Wszystko sprawdziłem i jest w porządku. Plac chyba mamy z głowy." },
-    { "gameKey": "quest/037/LucKha002_03760#TEXT_LUCKHA002_03760_FRANCEL_000_003", "hash": "B99111AE6CA3EAE0", "target": "Cieszę się, że to słyszę. To wielki krok w odbudowie. Bez mieszkańców Ishgardu i ludzi, którzy przyjechali z innych stron, nie dalibyśmy rady go zrobić." },
+    { "gameKey": "quest/037/LucKha002_03760#TEXT_LUCKHA002_03760_FRANCEL_000_003", "hash": "B99111AE6CA3EAE0", "target": "Cieszę się, że to słyszę. To wielki krok w odbudowie, którego nie zrobilibyśmy bez pomocy mieszkańców Ishgardu i ludzi przybyłych z innych stron." },
     { "gameKey": "quest/037/LucKha002_03760#TEXT_LUCKHA002_03760_AUGEBERT_000_004", "hash": "1BC5152D78E567E6", "target": "Ano. Materiały wreszcie napływają i mamy dość rąk, żeby zrobić z nich użytek. Teraz dopiero się zacznie." },
     { "gameKey": "quest/037/LucKha002_03760#TEXT_LUCKHA002_03760_FRANCEL_000_005", "hash": "DB1DC80CAC0D6E5B", "target": "Tak. Teraz dopiero." },
     { "gameKey": "quest/037/LucKha002_03760#TEXT_LUCKHA002_03760_FRANCEL_000_006", "hash": "80B7A685B653480C", "target": "<split(<string(gstr1)>, ,1)>, Augebert. Chciałbym was o coś poprosić." },
@@ -15,9 +15,9 @@
     { "gameKey": "quest/037/LucKha002_03760#TEXT_LUCKHA002_03760_FRANCEL_000_010", "hash": "B731BF68ADB332CA", "target": "Obawiam się, że inaczej znów zbłądzimy." },
     { "gameKey": "quest/037/LucKha002_03760#TEXT_LUCKHA002_03760_AUGEBERT_000_011", "hash": "A6DB2803CF490EDE", "target": "Heh, cały ty, Francel. Rozluźnij się trochę, chłopcze. Jeszcze znowu dostaniesz gorączki i padniesz jak kiedyś." },
     { "gameKey": "quest/037/LucKha002_03760#TEXT_LUCKHA002_03760_FRANCEL_000_012", "hash": "F4BF737EED621C58", "target": "To mi się od dawna nie zdarza, bardzo ci dziękuję!" },
-    { "gameKey": "quest/037/LucKha002_03760#TEXT_LUCKHA002_03760_FRANCEL_000_013", "hash": "0071789DD24FE5A6", "target": "\\<wzdycha> Po prostu pamiętajcie, o co was proszę. I niech to zostanie między nami. To osobista prośba do was <if(gnum4,dwojga,dwóch)>." },
+    { "gameKey": "quest/037/LucKha002_03760#TEXT_LUCKHA002_03760_FRANCEL_000_013", "hash": "0071789DD24FE5A6", "target": "\\<wzdycha> Po prostu pamiętajcie, o co was proszę. I niech to zostanie między nami. To moja osobista prośba do każdego z was." },
     { "gameKey": "quest/037/LucKha002_03760#TEXT_LUCKHA002_03760_AUGEBERT_000_014", "hash": "F49CF7516317D49C", "target": "Spokojnie, wiesz, że nie roznoszę plotek. No, jeśli to wszystko, wracam do roboty." },
-    { "gameKey": "quest/037/LucKha002_03760#TEXT_LUCKHA002_03760_FRANCEL_000_015", "hash": "A1FA0ABD00233743", "target": "Dobrze. Tylko się nie przepracuj i powiedz to samo reszcie." },
+    { "gameKey": "quest/037/LucKha002_03760#TEXT_LUCKHA002_03760_FRANCEL_000_015", "hash": "A1FA0ABD00233743", "target": "Dobrze. Tylko się nie przepracuj i przekaż tę samą radę pozostałym." },
     { "gameKey": "quest/037/LucKha002_03760#TEXT_LUCKHA002_03760_FRANCEL_000_016", "hash": "D98F4F0A88A46655", "target": "Tak to wygląda, <split(<string(gstr1)>, ,1)>. Na razie zrobimy krótką przerwę, żeby przygotować kolejny etap. Kiedy wszystko będzie gotowe, wywieszę nowe ogłoszenie." },
     { "gameKey": "quest/037/LucKha002_03760#TEXT_LUCKHA002_03760_FRANCEL_000_017", "hash": "7ED6B3C366265886", "target": "Tymczasem odpocznij i odzyskaj siły. Miło było znów cię zobaczyć." }
   ]

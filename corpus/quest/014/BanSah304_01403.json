@@ -2,7 +2,7 @@
   "conversation": "quest/014/BanSah304_01403",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_SEQ_00", "hash": "5EBE873A7E6416D1", "target": "Seww szuka kogoś z brzegu, kto nie boi się bawić ogniem." },
+    { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_SEQ_00", "hash": "5EBE873A7E6416D1", "target": "Seww szuka brzegołaza, który nie boi się bawić ogniem." },
     { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_SEQ_01", "hash": "C6CFDE216A55BA79", "target": "Seww opowiada o skradzionych towarach piętrzących się na nabrzeżu Kryjówki Łupieżców. Daje ci ciężki krzemień i każe je spalić. Udaj się w głąb tarliska i podpal wszystko, co mogłoby się Trójzębom przydać do wojny." },
     { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_SEQ_02", "hash": "2A3C5D660FD7DC01", "target": "Zrabowane towary obróciły się w popiół. Rozwścieczeni strażnicy też są pokonani. Wróć do Wylęgarni Novva i zdaj raport Sewwowi." },
     { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_SEQ_03", "hash": "97745B3E46C6F7BD", "target": "Seww już po zapachu dymu wie, że się udało. Docenia twoją pomoc, ale boi się, że Trójzęby zasmakowały w grabieży. Pewnie jeszcze niejeden kradziony ładunek trafi na nabrzeże Kryjówki Łupieżców..." },
@@ -14,8 +14,8 @@
     { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_SEWW_000_005", "hash": "FB2720271355C046", "target": "Weź krzemień i spal, co zrabowali. Trzymają to w Kryjówce Łupieżców, na nabrzeżu." },
     { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_SEWW_000_006", "hash": "FE3E46F57B1C09C5", "target": "Możliwe, że Trójzęby zastąpią ci drogę. Trzeba jednak zrobić, co się da, żeby utrudnić im przygotowania do wojny!" },
     { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_POP_MESSAGE_000_000", "hash": "929EDEF047C42D72", "target": "Płomienie przyciągają uwagę strażników nabrzeża!" },
-    { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_SEWW_000_010", "hash": "196AF1F4F21B018B", "target": "\\<pociąga nosem> Wciąż jedzie od ciebie dymem, <if(gnum4,brzegołazko,brzegołazie)>. Ładnie się pali olej do lamp, co?" },
-    { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_SEWW_000_011", "hash": "E2F0A5113EB0D8D9", "target": "Psssz... Dobrze się <if(gnum4,spisałaś,spisałeś)> z tymi zapasami. Tylko że Trójzęby chyba zasmakowały w grabieżach. Trzeba będzie rozejrzeć się za kolejnym krzemieniem..." },
+    { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_SEWW_000_010", "hash": "196AF1F4F21B018B", "target": "\\<pociąga nosem> Nadal czuć od ciebie dym, <if(gnum4,brzegołazko,brzegołazie)>. Olej do lamp mocno się pali, co?" },
+    { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_SEWW_000_011", "hash": "E2F0A5113EB0D8D9", "target": "Psssz... Świetnie się <if(gnum4,spisałaś,spisałeś)>, pozbawiając Trójzęby zapasów. Tylko że chyba zasmakowały w grabieżach. Będę się rozglądał za krzemieniem..." },
     { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_BALLOON_000_020", "hash": "3C439F4A58E7070E", "target": "We własnym ogniu cię upieczemy, <if(gnum4,brzegołazko,brzegołazie)>!" }
   ]
 }

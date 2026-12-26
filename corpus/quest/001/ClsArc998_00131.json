@@ -22,7 +22,7 @@
     { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_LUCIANE_000_17", "hash": "BF9C7C4E1E8A3A71", "target": "Nasza rola polega na tym, żeby wykorzystać słabość wroga. Jedna strzała, wypuszczona w porę i dobrze wymierzona, może odwrócić losy bitwy." },
     { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_LUCIANE_000_18", "hash": "67DCBC2715CA94D0", "target": "Dlatego ćwiczymy oko. Trzeba w porę zauważyć, gdzie wróg się odsłania, i pewnie trafić, zanim zdąży się osłonić." },
     { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_LUCIANE_000_19", "hash": "39275439D8E82398", "target": "Napiąć łuk potrafi byle głupiec. Ale żeby dobrze strzelać, trzeba lat ćwiczeń. Przed <if(gnum4,panią,panem)> długa i trudna droga." },
-    { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_LUCIANE_000_20", "hash": "AD082EFC2FDC2AD0", "target": "Czy chce <if(gnum4,pani,pan)> tą drogą pójść?" },
+    { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_LUCIANE_000_20", "hash": "AD082EFC2FDC2AD0", "target": "Czy ma <if(gnum4,pani,pan)> dość determinacji, by przejść tę drogę do końca?" },
     { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_Q1_000_1", "hash": "DA7584A7071D3982", "target": "Czy poświęcisz się łucznictwu?" },
     { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_A1_000_1", "hash": "7C8FD3331FDFB3F8", "target": "Tak" },
     { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_A1_000_2", "hash": "DC848B8A5792D35B", "target": "Nie" },
@@ -33,8 +33,8 @@
     { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_LUCIANE_000_32", "hash": "D44BC9FA55E8187D", "target": "A na dobry początek proszę przyjąć ten krótki łuk." },
     { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_LUCIANE_000_33", "hash": "8A290097291C5BD9", "target": "Proszę się uzbroić w nowy łuk i jeszcze raz do mnie podejść." },
     { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_LUCIANE_000_34", "hash": "DBF1A0CCD49D827A", "target": "Czeka <if(gnum4,panią,pana)> próba, po której zobaczymy, czy jest dla <if(gnum4,pani,pana)> miejsce w gildii." },
-    { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_SYSTEM_000_40", "hash": "464209E4EAAB9224", "target": "Odblokowano nową klasę! Możesz ją wybrać w dowolnej chwili, wyposażając się w broń otrzymaną w tej misji." },
-    { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_SYSTEM_000_41", "hash": "2669F0F8EB740D98", "target": "<colortype(500)><edgecolortype(501)>Zestawy wyposażenia<edgecolortype(0)><colortype(0)> pozwalają zapisać broń i resztę ekwipunku używanego przez daną klasę. Dzięki nim możesz błyskawicznie zmienić klasę bez zakładania każdego przedmiotu z osobna." },
+    { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_SYSTEM_000_40", "hash": "464209E4EAAB9224", "target": "Odblokowano nową klasę! Możesz się na nią przełączyć w dowolnej chwili, zakładając broń otrzymaną w tym zadaniu." },
+    { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_SYSTEM_000_41", "hash": "2669F0F8EB740D98", "target": "<colortype(500)><edgecolortype(501)>Zestawy wyposażenia<edgecolortype(0)><colortype(0)> pozwalają zapisać aktualny ekwipunek. Dzięki nim możesz szybko przełączać klasy bez ręcznej zmiany broni i reszty wyposażenia." },
     { "gameKey": "quest/001/ClsArc998_00131#TEXT_CLSARC998_00131_SYSTEM_000_42", "hash": "C035EF0FB35DEF73", "target": "Przycisk listy zestawów wyposażenia znajdziesz u góry okna <colortype(500)><edgecolortype(501)>Postać<edgecolortype(0)><colortype(0)>." }
   ]
 }

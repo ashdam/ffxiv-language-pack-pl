@@ -7,6 +7,6 @@
     { "gameKey": "quest/026/StmBdy404_02613#TEXT_STMBDY404_02613_RODNEY_000_001", "hash": "C7D1A124E65E26CD", "target": "Kiedy tylko zechce <if(gnum4,pani,pan)> ruszać, proszę dać znać. Pani Krile bardzo chce znów zabrać się do pracy z <if(gnum4,pani,pana)> pomocą!" },
     { "gameKey": "quest/026/StmBdy404_02613#TEXT_STMBDY404_02613_SYSTEM_000_010", "hash": "BCB29CE4DAB9C2AB", "target": "Odblokowano Eureka Hydatos. Tak jak w Anemos, Pagos i Pyros, możesz wyruszyć na wyprawę w pojedynkę albo w drużynie do ośmiu graczy." },
     { "gameKey": "quest/026/StmBdy404_02613#TEXT_STMBDY404_02613_SYSTEM_000_011", "hash": "6958A0E4901AB786", "target": "Aby wyruszyć do Hydatos, porozmawiaj z Rodneyem na nabrzeżu Pier #1 w Kugane." },
-    { "gameKey": "quest/026/StmBdy404_02613#TEXT_STMBDY404_02613_SYSTEM_000_012", "hash": "527CFBFFA7CB4123", "target": "Podczas wypraw do <sheet(ContentFinderCondition,lnum2,43)> obowiązuje synchronizacja poziomu przedmiotów. Poziom wyposażenia powyżej <sheet(ContentFinderCondition,lnum1,20)> zostanie obniżony do tej wartości." }
+    { "gameKey": "quest/026/StmBdy404_02613#TEXT_STMBDY404_02613_SYSTEM_000_012", "hash": "527CFBFFA7CB4123", "target": "Podczas wypraw do <sheet(ContentFinderCondition,lnum2,43)> obowiązuje synchronizacja poziomu przedmiotu. Parametry wyposażenia o poziomie wyższym niż <sheet(ContentFinderCondition,lnum1,20)> zostaną dostosowane do tej wartości." }
   ]
 }

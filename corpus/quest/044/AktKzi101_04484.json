@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_SEQ_00", "hash": "E5092DFC52DF1AE5", "target": "<colortype(508)><edgecolortype(509)>\uE0BE Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Mussalfret jest czymś strasznie zmartwiony." },
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_SEQ_01", "hash": "74650C4DBDB78995", "target": "Mussalfret opowiada, że jego syn Verpaulaine po kłótni uciekł z domu. Prosi, by przekonać chłopca do powrotu. Ruszasz go szukać w pobliskim parku.<br><br>※Poziom trudności tego zadania dostosowano do twojego aktualnego poziomu." },
-    { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_SEQ_02", "hash": "9196D981E44CA040", "target": "Odnajdujesz Verpaulaine'a, ale chłopiec znów ci się wymyka. Nie dajesz za wygraną i ruszasz na ponowne poszukiwania." },
+    { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_SEQ_02", "hash": "9196D981E44CA040", "target": "Odnajdujesz Verpaulaine'a, ale chłopiec znów ci się wymyka. Nie dajesz za wygraną i zaczynasz poszukiwania od nowa." },
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_SEQ_03", "hash": "ABA0E657DEBB4701", "target": "W końcu odnajdujesz Verpaulaine'a. Martwi go, że sztuczne słońce Labyrinthosu świeci inną barwą niż wcześniej. Chłopiec chce sam dowiedzieć się, czemu tak się stało. Chętnie zgadzasz się mu pomóc." },
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_TODO_00", "hash": "D2E58746C4612A34", "target": "Znajdź Verpaulaine'a." },
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_TODO_01", "hash": "97A6AC2088103C24", "target": "Znajdź ponownie Verpaulaine'a." },
@@ -17,12 +17,12 @@
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_MUSSALFRET_000_003", "hash": "B2105B4055746794", "target": "Spędziliśmy niejedną noc bez snu. Czy rzucić pracę i wyprowadzić się z Labyrinthosu? A może powierzyć dziecko komuś znajomemu, kto mieszka w lepszym miejscu?" },
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_MUSSALFRET_000_004", "hash": "EE9EA4E238CB1C6A", "target": "W końcu postanowiliśmy dalej pracować i wychować syna tutaj. Przecież te badania prowadzimy właśnie z myślą o przyszłości naszych dzieci." },
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_MUSSALFRET_000_005", "hash": "BCD82FAD6BAF6408", "target": "Tylko że zaklęcie, które nie pozwala nam zdradzać poufnych informacji, jest zbyt silne dla dzieci." },
-    { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_MUSSALFRET_000_006", "hash": "01A3BFEB878FEBE1", "target": "Nie możemy go puszczać gdzie popadnie, bo kto wie, co by komu opowiedział. Dlatego jak dotąd nigdy nie opuszczał Sharlayan Hamlet." },
+    { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_MUSSALFRET_000_006", "hash": "01A3BFEB878FEBE1", "target": "Oczywiście nie możemy pozwolić mu swobodnie się oddalać─kto wie, co mógłby komuś wyjawić─dlatego dotąd nie opuszczał Sharlayan Hamlet." },
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_MUSSALFRET_000_007", "hash": "E1F879162BEFCC4A", "target": "Ostatnio trochę się pokłóciliśmy. No i uciekł z domu." },
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_MUSSALFRET_000_008", "hash": "88348FC606D3CFC5", "target": "Gdybym za nim pobiegł, pewnie tylko pogorszyłbym sprawę. Porozmawiasz z nim za mnie? Teraz pewnie chętniej wysłucha... eee, każdego, kto nie jest jego rodzicem." },
-    { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_MUSSALFRET_000_009", "hash": "2DCD06D287F4D35F", "target": "Dziękuję! Verpaulaine pewnie jest na placu na wschodzie. Trudno mi uwierzyć, żeby sam zapuścił się dalej." },
+    { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_MUSSALFRET_000_009", "hash": "2DCD06D287F4D35F", "target": "Dziękuję! Verpaulaine─mój syn─jest pewnie na placu na wschodzie. Trudno mi uwierzyć, żeby sam zapuścił się dalej." },
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_MUSSALFRET_000_015", "hash": "03201A0D101E9CF8", "target": "Verpaulaine powinien być na placu na wschodzie. Taką mam nadzieję..." },
-    { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_VERPAULAINE_000_020", "hash": "2359E6A38ED5A5EE", "target": "C-co? Kim <if(gnum4,pani,pan)> jest?" },
+    { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_VERPAULAINE_000_020", "hash": "2359E6A38ED5A5EE", "target": "Co─ Kim <if(gnum4,pani,pan)> jest?" },
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_VERPAULAINE_000_030", "hash": "031AC60D3578E3C1", "target": "<italic(1)>Nie<italic(0)> dam się tak łatwo zabrać do domu!" },
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_VERPAULAINE_000_031", "hash": "005FD20779DC7BA6", "target": "Pewnie <if(gnum4,pani,pan)> też mi nie uwierzy, ale zauważyłem coś dziwnego w Labyrinthos." },
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_Q2_000_000", "hash": "7814C8642A1BF9B6", "target": "Co powiesz?" },
@@ -32,7 +32,7 @@
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_VERPAULAINE_000_033", "hash": "F579B91E7DB0CED0", "target": "Pewnie mało kto to zauważył, ale ja mieszkam tu całe życie. Dla mnie to różnica jak między... no, dniem a nocą!" },
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_VERPAULAINE_000_034", "hash": "4C7D20DB6A93EB15", "target": "Ilekroć o tym mówię, nikt nie bierze mnie na poważnie. Bo jestem za młody! Nawet z tatą się o to pokłóciłem..." },
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_VERPAULAINE_000_035", "hash": "085E8263B5E5B1C0", "target": "Ale Labyrinthos jest w niebezpieczeństwie! Kto wie, co by się stało, gdyby sztuczne słońce się zepsuło..." },
-    { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_VERPAULAINE_000_036", "hash": "D8837BD6B1B68515", "target": "Dlatego jeszcze nie mogę wrócić do domu. Najpierw muszę dojść, co się stało." },
+    { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_VERPAULAINE_000_036", "hash": "D8837BD6B1B68515", "target": "Dlatego jeszcze nie mogę wrócić do domu. Najpierw muszę się dowiedzieć, co się stało." },
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_VERPAULAINE_000_037", "hash": "0C269A83A1F1F784", "target": "Tylko że... trochę się boję iść tam sam. Podobno wszędzie pełno potworów..." },
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_VERPAULAINE_000_038", "hash": "AE01C32AD86D1D34", "target": "Może <if(gnum4,poszłaby pani,poszedłby pan)> ze mną? Mogę zapłacić! Mam trochę kieszonkowego od rodziców." },
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_Q3_000_000", "hash": "F501CC8789E8AF99", "target": "Co powiesz?" },
@@ -40,6 +40,6 @@
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_A3_000_002", "hash": "97E46183F3C6DD82", "target": "Nie musisz mi płacić." },
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_VERPAULAINE_000_039", "hash": "F0B4D5E3D52E1AB3", "target": "A już myślałem, że jest <if(gnum4,pani inna,pan inny)>. Ale też traktuje mnie <if(gnum4,pani,pan)> jak małe dziecko." },
     { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_VERPAULAINE_000_040", "hash": "2FF783DDC60863CF", "target": "To prawdziwa umowa, dobrze? Żeby się liczyła, musi <if(gnum4,pani,pan)> przyjąć zapłatę." },
-    { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_VERPAULAINE_000_041", "hash": "AE0C169DFFDC59D5", "target": "To umowa stoi!" }
+    { "gameKey": "quest/044/AktKzi101_04484#TEXT_AKTKZI101_04484_VERPAULAINE_000_041", "hash": "AE0C169DFFDC59D5", "target": "W takim razie umowa stoi!" }
   ]
 }

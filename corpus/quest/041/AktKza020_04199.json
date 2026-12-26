@@ -15,10 +15,10 @@
     { "gameKey": "quest/041/AktKza020_04199#TEXT_AKTKZA020_04199_NOONEBADGUY_000_007", "hash": "D26F9BBF7238B852", "target": "He, he! Sama się prosiła, żeby ją okraść! Śledziłem ją od portu i niczego nie zauważyła. Wystarczy sprzedać tę blachę i już nigdy nie będę musiał pracować! No, przez kilka tygodni na pewno..." },
     { "gameKey": "quest/041/AktKza020_04199#TEXT_AKTKZA020_04199_NOONEBADGUY_000_008", "hash": "76B40CFF25AA3FB4", "target": "Na co się gapisz? Spadaj! Co, bawisz się w obrońcę uciśnionych?" },
     { "gameKey": "quest/041/AktKza020_04199#TEXT_AKTKZA020_04199_VARPASA_000_009", "hash": "8A2B8F3F0A93DB1A", "target": "Jak poszło?" },
-    { "gameKey": "quest/041/AktKza020_04199#TEXT_AKTKZA020_04199_VARPASA_000_010", "hash": "F60ECF4058B32024", "target": "Moja blacha! Jest, odzyskana! Teraz wreszcie naprawię ten stary piec. A złodziej? Wiesz coś o nim?" },
+    { "gameKey": "quest/041/AktKza020_04199#TEXT_AKTKZA020_04199_VARPASA_000_010", "hash": "F60ECF4058B32024", "target": "Moja blacha! <if(gnum4,Odzyskałaś ją,Odzyskałeś ją)>! Teraz wreszcie naprawię ten stary piec. A co możesz mi powiedzieć o złodzieju?" },
     { "gameKey": "quest/041/AktKza020_04199#TEXT_AKTKZA020_04199_VARPASA_000_011", "hash": "78565AC8169401B0", "target": "Elezen? Rzadko się ich tu widuje. Musiał przypłynąć z daleka." },
     { "gameKey": "quest/041/AktKza020_04199#TEXT_AKTKZA020_04199_VARPASA_000_012", "hash": "FD1323E865FA3949", "target": "Radz-at-Han to wolne miasto, więc ściągają tu ludzie z przeróżnych stron. I uczciwi kupcy, i wszelka hołota." },
     { "gameKey": "quest/041/AktKza020_04199#TEXT_AKTKZA020_04199_VARPASA_000_013", "hash": "93898444B334DC7E", "target": "Pewnie płynął tym samym statkiem co ja. Inaczej skąd miałby wiedzieć, że wiozę coś cennego? Śledził mnie od portu. Muszę odtąd bardziej uważać. Gdyby tylko wszystkim można było ufać tak jak tobie!" },
-    { "gameKey": "quest/041/AktKza020_04199#TEXT_AKTKZA020_04199_VARPASA_000_014", "hash": "1551CD34AC3CBECC", "target": "Prawie się cieszę, że to był zwykły złodziej. Gdyby okradł mnie ktoś z moich ludzi... Nie, wolę o tym nie myśleć. Proszę, to w podziękowaniu za odzyskanie towaru." }
+    { "gameKey": "quest/041/AktKza020_04199#TEXT_AKTKZA020_04199_VARPASA_000_014", "hash": "1551CD34AC3CBECC", "target": "W sumie to się nawet cieszę, że mieliśmy do czynienia ze zwykłą kradzieżą. Gdyby zrobił to ktoś z moich współpracowników... Nie, wolę o tym nie myśleć. Proszę, to w podziękowaniu za złapanie złodzieja i odzyskanie towaru." }
   ]
 }

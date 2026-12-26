@@ -3,10 +3,10 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/030/BanAna604_03067#TEXT_BANANA604_03067_SEQ_00", "hash": "67EA5CB57A8D8C29", "target": "Eshana wygląda, jakby zaraz miała wpaść w panikę.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
-    { "gameKey": "quest/030/BanAna604_03067#TEXT_BANANA604_03067_TODO_00", "hash": "2D87AF83882601D2", "target": "Użyj leczniczej maści ludu Ananta na rannych bojownikach ruchu oporu" },
+    { "gameKey": "quest/030/BanAna604_03067#TEXT_BANANA604_03067_TODO_00", "hash": "2D87AF83882601D2", "target": "Użyj leczniczej maści ludu Ananta na rannych bojownikach Ruchu Oporu" },
     { "gameKey": "quest/030/BanAna604_03067#TEXT_BANANA604_03067_TODO_01", "hash": "B61211AD6C5D1670", "target": "Zdaj raport Eshanie" },
     { "gameKey": "quest/030/BanAna604_03067#TEXT_BANANA604_03067_ESHANA_000_000", "hash": "AEEE13D302F2E384", "target": "<split(<string(gstr1)>, ,1)>, zaatakowano nasz patrol! Jakiś drapieżnik bronił terytorium. Ranni nie przeżyją bez pomocy!" },
-    { "gameKey": "quest/030/BanAna604_03067#TEXT_BANANA604_03067_ESHANA_000_001", "hash": "D01085E2BCF234FD", "target": "Jeden z nich dokulał się do obozu. Mówi, że bestia dopadła ich na szlaku w Virdjala." },
+    { "gameKey": "quest/030/BanAna604_03067#TEXT_BANANA604_03067_ESHANA_000_001", "hash": "D01085E2BCF234FD", "target": "Posłaniec, który dotarł do obozu, ledwie trzymał się na nogach. Mówi, że bestia dopadła ich podczas patrolu w Virdjali." },
     { "gameKey": "quest/030/BanAna604_03067#TEXT_BANANA604_03067_ESHANA_000_002", "hash": "51B61A15CDA67EAE", "target": "Trzeba im pomóc natychmiast, a nie mam kogo posłać. Weź maść i szybko ich odszukaj!" },
     { "gameKey": "quest/030/BanAna604_03067#TEXT_BANANA604_03067_SOLDIERA03067_000_010", "hash": "B4623F6E9733723E", "target": "Na wszystkie piekła, ale boli..." },
     { "gameKey": "quest/030/BanAna604_03067#TEXT_BANANA604_03067_SOLDIERA03067_000_011", "hash": "12836BE542A49B70", "target": "Zaraz, czym ty mnie smarujesz... Och! Ból ustał!" },
@@ -16,9 +16,9 @@
     { "gameKey": "quest/030/BanAna604_03067#TEXT_BANANA604_03067_SOLDIERC03067_000_015", "hash": "23214D1249419E33", "target": "Ach... Na bogów, ten ból..." },
     { "gameKey": "quest/030/BanAna604_03067#TEXT_BANANA604_03067_SOLDIERC03067_000_016", "hash": "3BB773C116325E88", "target": "Au... Au...? Och." },
     { "gameKey": "quest/030/BanAna604_03067#TEXT_BANANA604_03067_SOLDIERC03067_000_017", "hash": "869540482D47001F", "target": "Nie wiem, z czego ta maść, ale już chyba nie krwawię. Lepiej pójdę zdać raport. Dzięki!" },
-    { "gameKey": "quest/030/BanAna604_03067#TEXT_BANANA604_03067_ESHANA_000_020", "hash": "83E35D78F9158FD5", "target": "Dziękuję, <split(<string(gstr1)>, ,1)>. Wszyscy zwiadowcy wrócili." },
+    { "gameKey": "quest/030/BanAna604_03067#TEXT_BANANA604_03067_ESHANA_000_020", "hash": "83E35D78F9158FD5", "target": "Dziękuję, <split(<string(gstr1)>, ,1)>─wszyscy zwiadowcy wrócili cali i zdrowi." },
     { "gameKey": "quest/030/BanAna604_03067#TEXT_BANANA604_03067_ESHANA_000_021", "hash": "13E3831F7C8E15EA", "target": "Ciekawi cię ta maść? To stary lek Ananta. Na jakiś czas łagodzi ból i tamuje krew." },
-    { "gameKey": "quest/030/BanAna604_03067#TEXT_BANANA604_03067_ESHANA_000_022", "hash": "37E5AD66456F3B57", "target": "Świetnie pomaga opatrzyć ranę w terenie. Na dłuższą metę wy, dwunogi, macie ssskuteczniejsze leki od alchemików." },
-    { "gameKey": "quest/030/BanAna604_03067#TEXT_BANANA604_03067_ESHANA_000_023", "hash": "B4A6F77F426F2316", "target": "Spróbujemy jak najlepiej wykorzystać jedne i drugie. Jeszcze raz dziękuję, że tak szybko udało ci się dotrzeć na miejsce." }
+    { "gameKey": "quest/030/BanAna604_03067#TEXT_BANANA604_03067_ESHANA_000_022", "hash": "37E5AD66456F3B57", "target": "W terenie świetnie się nadaje do opatrywania ran. Do dłuższego leczenia lepsze są środki, które warzą wasi alchemicy." },
+    { "gameKey": "quest/030/BanAna604_03067#TEXT_BANANA604_03067_ESHANA_000_023", "hash": "B4A6F77F426F2316", "target": "Nasza straż zamierza korzystać i z jednych, i z drugich. Jessszcze raz dziękuję za szybką pomoc." }
   ]
 }

@@ -6,20 +6,20 @@
     { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_TODO_00", "hash": "ECBBB7D8365FA75A", "target": "Stocz walkę treningową z rekrutką Ananta na Pasiastych Wzgórzach" },
     { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_TODO_01", "hash": "FE68477EED9718B7", "target": "Porozmawiaj z instruktorką Ananta" },
     { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_TODO_02", "hash": "0CF37EDFA9BBC134", "target": "Zdaj raport Eshanie" },
-    { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ESHANA_000_000", "hash": "9D42269561BF6FEC", "target": "Masz chwilę, <split(<string(gstr1)>, ,1)>? Jedna z rekrutek jest aż za bardzo siebie pewna. Dobrze by jej zrobiła walka z kimś o twoim doświadczeniu." },
-    { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ESHANA_000_001", "hash": "AFED1FBBF9A3D43E", "target": "Kapitan Alpa robi, co może, żeby umocnić naszą pozycję na moście. Nie możemy sobie pozwolić na żołnierki, na których nie można polegać." },
-    { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ESHANA_000_002", "hash": "FB09947EDAAB6D8A", "target": "Rekrutka ćwiczy z instruktorką na Pasiastych Wzgórzach. Pokaż mojej siostrze, ile jeszcze musi się nauczyć, <split(<string(gstr1)>, ,1)>." },
-    { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ANANTASOLDIER03053_000_010", "hash": "0AFAD7094CCB5C81", "target": "To... To <if(gnum4,pogromczyni,pogromca)> eikonów! Czego możesz chcieć od kogoś takiego jak ja?" },
+    { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ESHANA_000_000", "hash": "9D42269561BF6FEC", "target": "Masz chwilę, <split(<string(gstr1)>, ,1)>? Jedna z rekrutek jest zbyt pewna siebie. Przydałby się jej sssparing z kimś o twoim doświadczeniu." },
+    { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ESHANA_000_001", "hash": "AFED1FBBF9A3D43E", "target": "Kapitan Alpa robi wszystko, żeby umocnić naszą pozycję na moście. Nie ma u nas miejsca dla żołnierek, na których nie można polegać." },
+    { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ESHANA_000_002", "hash": "FB09947EDAAB6D8A", "target": "Rekrutka ćwiczy z instruktorką na Pasiastych Wzgórzach─pokaż mojej siostrze, ile jeszcze musi się nauczyć, <split(<string(gstr1)>, ,1)>." },
+    { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ANANTASOLDIER03053_000_010", "hash": "0AFAD7094CCB5C81", "target": "To... to <if(gnum4,pogromczyni,pogromca)> eikonów! Czego możesz potrzebować od zwykłej rekrutki?" },
     { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ANANTAKLEADER03053_100_011", "hash": "03CC43DE162FECE3", "target": "Przychodzisz ćwiczyć z naszą upartą siostrą? Dobrze. Ma rękę do włóczni i miecza, tylko pokory jeszcze się nie nauczyła." },
     { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ANANTASOLDIER03053_000_012", "hash": "F6502A15A715B9F0", "target": "Jeśli masz ochotę na sssparing, zaczynajmy!" },
     { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_BALLOON_000_020", "hash": "D013128B90B37307", "target": "Daj z siebie wszystko!" },
     { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_BALLOON_000_021", "hash": "C42B209413C8A0DE", "target": "Ale myślałam...<br>Muszę złapać oddech..." },
     { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ANANTAKLEADER03053_000_025", "hash": "3C1A7D8905547ED7", "target": "Uderzasz z godną podziwu siłą, ale nie lekceważ przeciwnika." },
-    { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ANANTAKLEADER03053_000_026", "hash": "410874C7765603B1", "target": "Dziękuję za tę lekcję pokory, dwunogu. Dla mojej siostry to dobra nauka, a dla mnie przyjemność cię oglądać." },
-    { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ANANTAKLEADER03053_000_027", "hash": "577BCC7F17A79FCC", "target": "Teraz już wie, jak smakuje porażka. Pomogę jej się podnieść. Oby tym razem wyrobiła sobie lepsze nawyki. Eshana będzie zadowolona." },
+    { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ANANTAKLEADER03053_000_026", "hash": "410874C7765603B1", "target": "Dziękuję za tę lekcję pokory, dwunogu. Patrzeć, jak walczysz, było dla mnie przyjemnością, a dla mojej siostry dobrą nauką." },
+    { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ANANTAKLEADER03053_000_027", "hash": "577BCC7F17A79FCC", "target": "Po tej porażce ja pomogę jej wstać─i może tym razem wyrobi sobie lepsze nawyki. Eshana będzie zadowolona." },
     { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ESHANA_000_030", "hash": "D3BB9292FBCD065F", "target": "Jak poszło szkolenie?" },
-    { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ESHANA_000_031", "hash": "64801D64FABA71C6", "target": "Ha! Czyli nie było litości! I dobrze. Oby nauki wystarczyło jej na dłużej niż siniaków." },
+    { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ESHANA_000_031", "hash": "64801D64FABA71C6", "target": "Ha! Czyli nie było litości! I dobrze. Oby zapamiętała tę lekcję na dłużej, niż zostaną jej siniaki." },
     { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ESHANA_000_032", "hash": "5C4FB738DC65F77E", "target": "A jeśli nie, cóż... Mogę wysłać cię na kolejny sssparing!" },
-    { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ANANTAKLEADER03053_000_035", "hash": "906F89A1FDF87B0E", "target": "Wracaj do Eshany. Ja się zajmę moją siostrą po tym pouczającym laniu." }
+    { "gameKey": "quest/030/BanAna404_03053#TEXT_BANANA404_03053_ANANTAKLEADER03053_000_035", "hash": "906F89A1FDF87B0E", "target": "Wracaj do Eshany─ja zajmę się moją siostrą po tym „pouczającym” laniu." }
   ]
 }

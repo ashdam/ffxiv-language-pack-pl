@@ -8,7 +8,7 @@
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_SEQ_03", "hash": "DEED89A2FDD81E18", "target": "Dołączasz do Alisaie, Alphinauda i Matsyi na drodze do Palaka's Stand. W okolicy grasują bestie i chyba nie da się ich ominąć. Bliźnięta trzymają się z Matsyą w cieniu drzew, a ty ruszasz przodem, żeby oczyścić drogę." },
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_SEQ_04", "hash": "79BB784496994091", "target": "Zabijasz jedną z bestii, które zagradzają przejście. Kiedy się rozpływa, słyszysz rozpaczliwy głos człowieka, którym była. Droga wciąż nie jest bezpieczna. Ruszasz dalej, wypatrując kolejnego zagrożenia." },
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_SEQ_05", "hash": "F7C14E340962333D", "target": "Zabijasz jeszcze dwie bestie i torujesz drogę do Palaka's Stand. Na miejscu czeka was wstrząsający widok. Wszędzie leżą zabici i ranni, słychać płacz i rozpaczliwe krzyki." },
-    { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_SEQ_06", "hash": "1B0059BFBEAFDFAB", "target": "Alisaie z trudem bierze się w garść na widok tego, co się stało. Zabiera się do ratowania ocalałych i prosi, żeby im pomóc. Ruszasz w głąb wioski, by zrobić, co się da." },
+    { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_SEQ_06", "hash": "1B0059BFBEAFDFAB", "target": "Alisaie z trudem bierze się w garść na widok tego, co się stało. Zabiera się do ratowania ocalałych i prosi cię o to samo. Ruszasz w głąb wioski, by zrobić, co się da." },
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_SEQ_07", "hash": "E18F91EE2DCAD234", "target": "Ku twojej rozpaczy dla większości mieszkańców, których znajdujesz, jest już za późno. Wracasz do Alphinauda, żeby zastanowić się nad tym, co dalej robić." },
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_SEQ_08", "hash": "B34AFC4AE73B24F2", "target": "Alphinaud opłakuje zabitych i boi się, że wielu mieszkańców przemieniło się w bestie. Jeśli ma rację, tragedia Palaka's Stand to dopiero początek..." },
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_TODO_00", "hash": "AE1A3FB51E3BA3B8", "target": "Porozmawiaj z Y'shtolą" },
@@ -16,7 +16,7 @@
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_TODO_02", "hash": "8603259AB388C79F", "target": "Rozejrzyj się we wskazanym miejscu i pokonaj wrogów, którzy się pojawią" },
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_TODO_03", "hash": "9BC9DC8A65695487", "target": "Rozejrzyj się w drugim wskazanym miejscu i pokonaj wrogów, którzy się pojawią" },
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_TODO_04", "hash": "50CA96CC155B80DD", "target": "Porozmawiaj z Alisaie" },
-    { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_TODO_05", "hash": "D588ABF4AC9D4954", "target": "Pomóż mieszkańcom Palaka's Stand" },
+    { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_TODO_05", "hash": "D588ABF4AC9D4954", "target": "Ratuj mieszkańców Palaka's Stand" },
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_TODO_06", "hash": "BBA28AA454C19962", "target": "Porozmawiaj z Alphinaudem" },
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_DJINABAHA_000_000", "hash": "0AE3D461FC72FAF7", "target": "Czy człowiek naprawdę może tak skończyć przez własną rozpacz...?" },
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_GRAHATIA_000_010", "hash": "15AFD5C8F9A88813", "target": "Mieliśmy spotkać się z resztą przed pałacem Meghaduta, prawda? To zaraz za wyjściem." },
@@ -33,7 +33,7 @@
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_MATSYA_000_043", "hash": "9AFFA92562822575", "target": "Ale jak mówiłem satrapie, straszne bestie zastąpiły mi drogę. Musiałem zawrócić." },
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_ALPHINAUD_000_044", "hash": "28A3AF8E01AC529C", "target": "W takim razie zrobimy tak..." },
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_ALPHINAUD_000_045", "hash": "545D033ACA55914F", "target": "<split(<string(gstr1)>, ,1)>, idź, proszę, przodem i zgładź bestie, które spotkasz po drodze." },
-    { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_ALPHINAUD_000_046", "hash": "20E93DD01F27D5CC", "target": "A my z Alisaie przeprowadzimy Matsyę między drzewami. Ruszymy za tobą, gdy droga będzie wolna." },
+    { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_ALPHINAUD_000_046", "hash": "20E93DD01F27D5CC", "target": "A my z Alisaie przeprowadzimy Matsyę w ukryciu między drzewami. Ruszymy za tobą, gdy droga będzie wolna." },
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_ALPHINAUD_000_047", "hash": "D27F208B555EAF42", "target": "Nie wiadomo, co nas czeka. Rozglądaj się uważnie." },
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_BALLOON_000_050", "hash": "CAF3DB621AB2F3A3", "target": "Grrraaaargh!" },
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_BALLOON_000_051", "hash": "2178AE5F1F5FCB3A", "target": "Uch! Bab... ciii... aaargh..." },
@@ -63,7 +63,7 @@
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_SYSTEM_000_143", "hash": "11B0336BE14C9C4D", "target": "Wołasz, ale mężczyzna nie odpowiada..." },
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_SYSTEM_000_144", "hash": "E5347F511D411FB0", "target": "Dla niego jest już za późno." },
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_ALPHINAUD_000_150", "hash": "6F6A9287C1C56DFB", "target": "Tylko oni przeżyli?" },
-    { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_ALPHINAUD_000_151", "hash": "C8A911FDFCB9F628", "target": "Oby reszta zdołała uciec. Ale jeśli zmienili się w bestie... Na Dwunastu..." },
+    { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_ALPHINAUD_000_151", "hash": "C8A911FDFCB9F628", "target": "Oby pozostali zdołali uciec. Ale jeśli zmienili się w bestie... Na Dwunastu..." },
     { "gameKey": "quest/044/AktKmd104_04412#TEXT_AKTKMD104_04412_ALPHINAUD_000_152", "hash": "A4FDEF8167908629", "target": "Zróbmy, co możemy, żeby nie było więcej ofiar. I choćby nie wiem co, nie traćmy ducha... bo nas też może spotkać ten sam los." }
   ]
 }

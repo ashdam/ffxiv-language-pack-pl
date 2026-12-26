@@ -13,7 +13,7 @@
     { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_POPMESSAGE_100_005", "hash": "50F00C68BEFC0FF1", "target": "Atakują cię!" },
     { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_010", "hash": "76347948FC176634", "target": "I co udało się odkryć?" },
     { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_011", "hash": "564366A2B9392A72", "target": "Ptak proroctwa? Dziękuję, że <if(gnum4,pani go pokonała,pan go pokonał)>. W tej jaskini zbieramy minerały na barwnik." },
-    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_012", "hash": "F8BC92CE79B6301C", "target": "Potrzebujemy go do malowideł na ścianach groty. Przypominają o tym, co grozi tym, którzy ulegają chciwości. W każdą pełnię odnawiamy malowidła, żeby następne pokolenia o tym pamiętały." },
+    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_012", "hash": "F8BC92CE79B6301C", "target": "Bez tych minerałów nie moglibyśmy tworzyć malowideł na ścianach groty─malowideł, które przestrzegają przed zgubnymi skutkami chciwości. W każdą pełnię je odnawiamy, żeby następne pokolenia o tym pamiętały." },
     { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_013", "hash": "66C644B99DA48813", "target": "Dziękuję z całego serca. Mamy wielki dług wobec <if(gnum4,pani,pana)>." }
   ]
 }

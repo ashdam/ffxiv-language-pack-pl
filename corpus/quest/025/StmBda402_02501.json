@@ -3,11 +3,11 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/025/StmBda402_02501#TEXT_STMBDA402_02501_SEQ_00", "hash": "90DD2998F3844688", "target": "Cirina zwykle radzi sobie bez pomocy obcych, ale tym razem chętnie ją przyjmie." },
-    { "gameKey": "quest/025/StmBda402_02501#TEXT_STMBDA402_02501_TODO_00", "hash": "B58CFC123A40D19C", "target": "Pokonaj dholes i zdobądź szepczące korzenie" },
+    { "gameKey": "quest/025/StmBda402_02501#TEXT_STMBDA402_02501_TODO_00", "hash": "B58CFC123A40D19C", "target": "Pokonaj stepowe cyjony i zdobądź szepczące korzenie" },
     { "gameKey": "quest/025/StmBda402_02501#TEXT_STMBDA402_02501_TODO_01", "hash": "26FD30F5CC08DA0E", "target": "Zanieś szepczące korzenie Cirinie" },
     { "gameKey": "quest/025/StmBda402_02501#TEXT_STMBDA402_02501_CIRINA_000_010", "hash": "B9DB6FB06838CC60", "target": "Naprawdę... chce <if(gnum4,pani,pan)> mi pomóc?" },
     { "gameKey": "quest/025/StmBda402_02501#TEXT_STMBDA402_02501_CIRINA_000_011", "hash": "9C1B28205C18DAF7", "target": "Nie wiem, co powiedzieć... Dziękuję, <split(<string(gstr1)>, ,1)>. Dziękuję!" },
-    { "gameKey": "quest/025/StmBda402_02501#TEXT_STMBDA402_02501_CIRINA_000_012", "hash": "C3E0A8B46751D632", "target": "Te ociężałe stworzenia chodzą po równinach na zachód od Reunion. Wystarczy, że każde z nas zbierze po dwa szepczące korzenie." },
+    { "gameKey": "quest/025/StmBda402_02501#TEXT_STMBDA402_02501_CIRINA_000_012", "hash": "C3E0A8B46751D632", "target": "Te ociężałe stworzenia chodzą po równinach na zachód od Reunion. Wystarczy, że każde z nas zbierze dwa szepczące korzenie." },
     { "gameKey": "quest/025/StmBda402_02501#TEXT_STMBDA402_02501_CIRINA_000_013", "hash": "DC62C6B6B2B872DB", "target": "Potem spotkajmy się z powrotem tutaj. Powodzenia!" },
     { "gameKey": "quest/025/StmBda402_02501#TEXT_STMBDA402_02501_CIRINA_000_020", "hash": "C41B3B48EF34B57A", "target": "Witam z powrotem, <split(<string(gstr1)>, ,1)>! Udało się zdobyć szepczące korzenie?" },
     { "gameKey": "quest/025/StmBda402_02501#TEXT_STMBDA402_02501_CIRINA_000_021", "hash": "E6939C48E5F5688D", "target": "Kto z dobrocią przyjmuje obcych, temu szczęście towarzyszy w drodze. Oby nigdy go <if(gnum4,pani,panu)> nie zabrakło." },

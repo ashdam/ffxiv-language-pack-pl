@@ -14,10 +14,10 @@
     { "gameKey": "quest/027/StmBdz408_02731#TEXT_STMBDZ408_02731_POP_MESSAGE_000_010", "hash": "50035CDEC04E7298", "target": "Atakują cię!" },
     { "gameKey": "quest/027/StmBdz408_02731#TEXT_STMBDZ408_02731_VILLAGERT02731_000_020", "hash": "BD8713D0C8E987DC", "target": "Dziękuję za ratunek. Wolę nie myśleć, co by się stało, gdyby <if(gnum4,pani nie przyszła,pan nie przyszedł)>." },
     { "gameKey": "quest/027/StmBdz408_02731#TEXT_STMBDZ408_02731_VILLAGERT02731_000_021", "hash": "4B7AD57E566C3B27", "target": "Ledwie usłyszałem o guźcu, chwyciłem miecz i pobiegłem na pola Shindena. Ale jak zobaczyłem tę bestię, nogi się pode mną ugięły." },
-    { "gameKey": "quest/027/StmBdz408_02731#TEXT_STMBDZ408_02731_VILLAGERT02731_000_022", "hash": "EA03BF51B479B9B4", "target": "Od razu widać, że <if(gnum4,pani umie walczyć,pan umie walczyć)>. Dziękuję za ratunek w samą porę." },
+    { "gameKey": "quest/027/StmBdz408_02731#TEXT_STMBDZ408_02731_VILLAGERT02731_000_022", "hash": "EA03BF51B479B9B4", "target": "Widać, że mam do czynienia z <if(gnum4,wyśmienitą wojowniczką,wyśmienitym wojownikiem)>. Dziękuję za ratunek w samą porę." },
     { "gameKey": "quest/027/StmBdz408_02731#TEXT_STMBDZ408_02731_SHINDEN_000_030", "hash": "0669E1457947D899", "target": "Nic mu nie jest?" },
     { "gameKey": "quest/027/StmBdz408_02731#TEXT_STMBDZ408_02731_SHINDEN_000_031", "hash": "E141ADDC298985AD", "target": "Dziękuję. Przyjaciel już mi wszystko opowiedział." },
-    { "gameKey": "quest/027/StmBdz408_02731#TEXT_STMBDZ408_02731_SHINDEN_000_032", "hash": "ED3527F7EF098640", "target": "Teraz co przyjdzie z lasu, to wejdzie nam w szkodę. Wszystkich we wsi, którzy umieli walczyć, dawno wcielono do armii Imperium. Kto wie, gdzie każą im teraz walczyć." },
+    { "gameKey": "quest/027/StmBdz408_02731#TEXT_STMBDZ408_02731_SHINDEN_000_032", "hash": "ED3527F7EF098640", "target": "Dziś jesteśmy zdani na łaskę przyrody. Wszystkich we wsi, którzy umieli walczyć, dawno wcielono do armii Imperium. Kto wie, gdzie każą im teraz walczyć." },
     { "gameKey": "quest/027/StmBdz408_02731#TEXT_STMBDZ408_02731_SHINDEN_000_033", "hash": "68175F2F66619B3F", "target": "Oby któregoś dnia wrócili do Namai... Ale co ja będę o tym opowiadał komuś obcemu. Jeszcze raz ci dziękuję. Bardzo mi się twoja pomoc przydała." }
   ]
 }

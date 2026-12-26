@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_SEQ_00", "hash": "6E2A3DA5777FF94B", "target": "Samotna dziewczyna potrzebuje kogoś odważnego do pomocy." },
-    { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_TODO_00", "hash": "78D0F62C12AFEBBA", "target": "Rozejrzyj się we wskazanym miejscu i zdobądź róg gazeli, pokonując zabłąkaną gazelę" },
+    { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_TODO_00", "hash": "78D0F62C12AFEBBA", "target": "Rozejrzyj się we wskazanym miejscu, pokonaj zabłąkaną gazelę i zdobądź jej róg" },
     { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_TODO_01", "hash": "22FEF698719B45FA", "target": "Zanieś róg gazeli samotnej dziewczynie" },
-    { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_FLOWERVENDOR02832_000_000", "hash": "B88146CA686353B2", "target": "Po stroju widzę, że chyba szuka <if(gnum4,pani,pan)> przygód. Jeśli ma <if(gnum4,pani,pan)> chwilę, przydałaby mi się pomoc." },
+    { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_FLOWERVENDOR02832_000_000", "hash": "B88146CA686353B2", "target": "Po tym niezwykłym stroju zgaduję, że rozmawiam z <if(gnum4,poszukiwaczką,poszukiwaczem)> przygód. Jeśli ma <if(gnum4,pani,pan)> chwilę, przydałaby mi się pomoc." },
     { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_FLOWERVENDOR02832_000_001", "hash": "52D35A10E7D81272", "target": "Chcę zrobić przyjaciółce talizman. Potrzebuję do tego rogu gazeli, a w Ala Ghiri trudno taki dostać. Sama jej przecież nie upoluję. Ale dla <if(gnum4,pani,pana)> to pewnie drobiazg." },
     { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_FLOWERVENDOR02832_000_002", "hash": "2E1D54518A9A12C6", "target": "Gazeli ze świecą tu szukać. Ale podobno jedna zabłąkała się gdzieś w pobliżu Szczęścia Miriam." },
     { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_FLOWERVENDOR02832_000_003", "hash": "E24B3A2BD2EC2017", "target": "Niewiele mam, ale jeśli uda się zdobyć róg, chętnie za niego zapłacę." },
@@ -13,8 +13,8 @@
     { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_FLOWERVENDOR02832_000_010", "hash": "C45538CB537C15FB", "target": "I co, naprawdę była tam gazela?" },
     { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_FLOWERVENDOR02832_000_011", "hash": "4A5D902049BC0280", "target": "Och, wspaniale! Dziękuję. Na pewno jej się spodoba talizman z takiego pięknego rogu." },
     { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_FLOWERVENDOR02832_000_012", "hash": "D58C44C76C678FDD", "target": "Róg gazeli jest ponoć symbolem siły. A tam, dokąd się wybiera, siła jej się przyda." },
-    { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_FLOWERVENDOR02832_000_013", "hash": "E2009B1213EC4796", "target": "Skoro Ala Ghiri znów jest wolne, chce wyjechać do Ul'dah i założyć tam własny interes." },
+    { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_FLOWERVENDOR02832_000_013", "hash": "E2009B1213EC4796", "target": "Skoro Ala Ghiri wreszcie uwolniono spod władzy Garleańczyków, chce wyjechać do Ul'dah i założyć tam własny interes." },
     { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_FLOWERVENDOR02832_000_014", "hash": "D7FA6683EC803E4C", "target": "Ja bym się na to nie odważyła. Po tym wszystkim, co przeszłyśmy, aż strach ruszać w świat. Gdybym znów wpadła w ręce Garleańczyków, ja... ja..." },
-    { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_FLOWERVENDOR02832_000_015", "hash": "6B3B6B31AA27F6C4", "target": "Ach, nieważne. To ona zawsze była odważniejsza. Poradzi sobie. Ale mnie będzie raźniej, kiedy pomyślę, że ma przy sobie mój talizman." }
+    { "gameKey": "quest/028/StmBdz804_02832#TEXT_STMBDZ804_02832_FLOWERVENDOR02832_000_015", "hash": "6B3B6B31AA27F6C4", "target": "Ach, nieważne. To ona zawsze była odważniejsza. Poradzi sobie. Ale będę spokojniejsza, wiedząc, że ma przy sobie mój talizman." }
   ]
 }

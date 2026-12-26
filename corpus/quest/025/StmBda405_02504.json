@@ -22,14 +22,14 @@
     { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_LYSE_000_027", "hash": "4B9E59687EF7B17C", "target": "Możemy pomóc? Chętnie się dowiemy czegoś o was i waszych zwyczajach." },
     { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_CIRINA_000_028", "hash": "B05555386B2C6B9D", "target": "Jeśli chcecie, to bardzo proszę. Myślę, że reszta się ucieszy." },
     { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_CIRINA_000_029", "hash": "F985552EC1865766", "target": "Hm... Lyse, mogłabyś pójść do Dorbeia?" },
-    { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_CIRINA_000_030", "hash": "65F7BB844DC5B994", "target": "A wy we troje moglibyście mi pomóc w czym innym." },
+    { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_CIRINA_000_030", "hash": "65F7BB844DC5B994", "target": "A wy we troje─możecie mi pomóc w czym innym." },
     { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_CIRINA_000_031", "hash": "0B5404138C2EB433", "target": "Bogowie chcą, żeby na dzisiejszej uczcie podać mięso gulo gulo. Daję wam wnętrzności na przynętę. Upolujecie je dla mnie?" },
     { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_GOSETSU_000_032", "hash": "843EC8E7C3DFC0CD", "target": "Pojmuję, że twój lud szuka rady u bogów, ale żeby nawet jadłospis z nimi ustalać? Twoja babka musi mieć pełne ręce roboty." },
     { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_CIRINA_000_033", "hash": "24F203AF9C5292EE", "target": "Raz ma więcej do roboty, raz mniej. Ale co wieczór wszyscy siadamy razem przy ognisku." },
-    { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_HIEN_000_034", "hash": "7A6821A6BACA2C41", "target": "Na stepie nawet dzieci muszą zapracować na posiłek. Dawaj przynętę, Cirino. Przyniesiemy tyle mięsa, że wszystkim wystarczy!" },
+    { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_HIEN_000_034", "hash": "7A6821A6BACA2C41", "target": "Na stepie nawet niemowlę musi zapracować na posiłek. Dawaj przynętę, Cirino. Przyniesiemy tyle mięsa, że wszystkim wystarczy!" },
     { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_CIRINA_000_040", "hash": "1D183531A56BC39B", "target": "Hien ma przynętę. Udanych łowów, <split(<string(gstr1)>, ,1)>!" },
     { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_GOSETSU_000_045", "hash": "3039875E43571D80", "target": "Ciekawe, czy gulo gulo tak łatwo dadzą się zwabić..." },
-    { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_HIEN_000_050", "hash": "04782FB13CE3621B", "target": "Dobra rada. Te bestie trzymają się z dala od osad Xaela, za to lubią płynącą wodę..." },
+    { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_HIEN_000_050", "hash": "04782FB13CE3621B", "target": "Mała wskazówka. Te bestie trzymają się z dala od Xaela i ich osad, za to lubią płynącą wodę..." },
     { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_HIEN_000_051", "hash": "678E968A9AA9D52D", "target": "Hm. Mam pomysł. Co powiesz na małe zawody, <split(<string(gstr1)>, ,1)>?" },
     { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_HIEN_000_052", "hash": "F793EE85B0A9BC46", "target": "Mam sześć worków wnętrzności, którymi zwabimy gulo gulo. Trzy dla ciebie, trzy dla mnie." },
     { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_HIEN_000_053", "hash": "261ADA8ACE4D95B9", "target": "Wygrywa ten, kto przyniesie więcej mięsa. Co ty na to?" },
@@ -47,7 +47,7 @@
     { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_HIEN_000_082", "hash": "C0BAD44D13673929", "target": "Szybkość to jednak nie wszystko. Ja upolowałem sześć gulo gulo!" },
     { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_GOSETSU_000_083", "hash": "20E28C73C17E07DF", "target": "Zgadza się, panie. A <split(<string(gstr1)>, ,1)>..." },
     { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_GOSETSU_000_084", "hash": "DFF3BFDD6AE32999", "target": "<if(gnum4,Przyniosła,Przyniósł)> mięso aż ośmiu gulo gulo! Wspaniały wynik! Zwycięstwo nie podlega dyskusji." },
-    { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_GOSETSU_000_085", "hash": "C13038FD8C25EEAB", "target": "<if(gnum4,Przyniosła,Przyniósł)> mięso siedmiu gulo gulo! Ledwie o włos cię <if(gnum4,pokonała,pokonał)>, panie, ale zwycięstwo i tak <if(gnum4,należy do niej,należy do niego)>." },
+    { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_GOSETSU_000_085", "hash": "C13038FD8C25EEAB", "target": "<if(gnum4,Przyniosła,Przyniósł)> mięso siedmiu gulo gulo! O włos cię <if(gnum4,pokonała,pokonał)>, panie, ale zwycięstwo i tak <if(gnum4,należy do niej,należy do niego)>." },
     { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_GOSETSU_000_086", "hash": "16ECC7CD043478EC", "target": "<if(gnum4,Upolowała,Upolował)> też sześć gulo gulo! Wygląda na to, że masz <if(gnum4,godną rywalkę,godnego rywala)>, panie." },
     { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_GOSETSU_000_087", "hash": "760F9CFD4D3DC1D4", "target": "<if(gnum4,Upolowała,Upolował)> tylko pięć. Wygrałeś, panie─lecz zaledwie o włos." },
     { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_GOSETSU_000_088", "hash": "4B25BEABAF626B24", "target": "<if(gnum4,Wróciła,Wrócił)> z mięsem czterech. Gratulacje, panie─zwycięstwo jest twoje!" },
@@ -66,6 +66,6 @@
     { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_GOSETSU_000_105", "hash": "9D6265E515DCCDD2", "target": "Jakże hojnie przyjęli naszego pana i nas wszystkich! Najlepiej odwdzięczymy im się zwycięstwem w Naadam." },
     { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_CIRINA_000_110", "hash": "D7373EE92631DA97", "target": "Witam z powrotem, <split(<string(gstr1)>, ,1)>! Jak poszły łowy?" },
     { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_CIRINA_000_111", "hash": "CCFA163B699C36ED", "target": "Ojej, ile tego! Czy naprawdę aż tak zgłodnieliście?" },
-    { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_CIRINA_000_112", "hash": "3CCB2235A6D7EAA6", "target": "W takim razie postaram się stanąć na wysokości zadania!" }
+    { "gameKey": "quest/025/StmBda405_02504#TEXT_STMBDA405_02504_CIRINA_000_112", "hash": "3CCB2235A6D7EAA6", "target": "W takim razie postaram się ugotować coś, co was nie zawiedzie!" }
   ]
 }

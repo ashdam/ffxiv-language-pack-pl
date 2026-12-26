@@ -11,7 +11,7 @@
     { "gameKey": "quest/041/AktKla202_04140#TEXT_AKTKLA202_04140_SYSTEM_300_001", "hash": "A96508288D312A2F", "target": "Możesz teraz realizować dostawy dla Wydziału Astronomii w Studium. Przynoś Jude'owi potrzebne przedmioty, by zyskać jego uznanie i zobaczyć, jak posuwa się budowa gwiezdnego wziernika." },
     { "gameKey": "quest/041/AktKla202_04140#TEXT_AKTKLA202_04140_SYSTEM_310_001", "hash": "6D41E4ED31D0D670", "target": "Za dostawy przedmiotów o wyższej wartości kolekcjonerskiej otrzymasz lepsze nagrody. Porozmawiaj z Jude'em, by otworzyć listę „Dostawy na zamówienie”." },
     { "gameKey": "quest/041/AktKla202_04140#TEXT_AKTKLA202_04140_JUDE_000_001", "hash": "98616FAC2B7C123D", "target": "Dziękuję za zgodę na pomoc. Proszę przynieść tu wsporniki, gdy będą gotowe." },
-    { "gameKey": "quest/041/AktKla202_04140#TEXT_AKTKLA202_04140_JUDE_000_002", "hash": "B32D48212FEEEA77", "target": "Z całego serca dziękuję, <split(<string(gstr1)>, ,1)>! To mi oszczędza tylu kłopotów, że trudno sobie wyobrazić." },
+    { "gameKey": "quest/041/AktKla202_04140#TEXT_AKTKLA202_04140_JUDE_000_002", "hash": "B32D48212FEEEA77", "target": "Z całego serca dziękuję, <split(<string(gstr1)>, ,1)>! Nawet trudno sobie wyobrazić, ilu kłopotów mi to oszczędziło." },
     { "gameKey": "quest/041/AktKla202_04140#TEXT_AKTKLA202_04140_JUDE_000_003", "hash": "E3EF5332DBCE50FE", "target": "Co za kunszt! Ma <if(gnum4,pani,pan)> niezwykły talent. Prawdziwa gwiazda wśród gwiazd!" },
     { "gameKey": "quest/041/AktKla202_04140#TEXT_AKTKLA202_04140_SYSTEM_000_010", "hash": "01B2CA477C137B25", "target": "Po pierwszej udanej dostawie zaczynasz zyskiwać zaufanie Jude'a." },
     { "gameKey": "quest/041/AktKla202_04140#TEXT_AKTKLA202_04140_SYSTEM_000_011", "hash": "B5AE34A0F41B16CD", "target": "Regularnie dostarczaj Jude'owi potrzebne przedmioty, by zyskać uznanie Wydziału Astronomii!" },
@@ -51,7 +51,7 @@
     { "gameKey": "quest/041/AktKla202_04140#TEXT_AKTKLA202_04140_JUDE_000_076", "hash": "6E36CCDF11099120", "target": "Tak czy inaczej, wciąż brakuje nam części do gwiezdnego wziernika." },
     { "gameKey": "quest/041/AktKla202_04140#TEXT_AKTKLA202_04140_JUDE_000_077", "hash": "AB3FF699C953648D", "target": "Mam jeszcze kilka spraw do załatwienia, ale wkrótce się odezwę." },
     { "gameKey": "quest/041/AktKla202_04140#TEXT_AKTKLA202_04140_JUDE_000_078", "hash": "393399963094D24E", "target": "Dzięki <if(gnum4,jej,jego)> wsparciu moje serce, dotąd słabe jak u świstaka, trochę się zahartowało. Teraz jest już twarde jak budyń!" },
-    { "gameKey": "quest/041/AktKla202_04140#TEXT_AKTKLA202_04140_SYSTEM_000_079", "hash": "2CB3D1F02AA9316A", "target": "Jude jest zadowolony z twojej pracy. Uważa cię teraz za <colortype(500)><edgecolortype(501)>Nieco straszną osobę<edgecolortype(0)><colortype(0)>!" },
+    { "gameKey": "quest/041/AktKla202_04140#TEXT_AKTKLA202_04140_SYSTEM_000_079", "hash": "2CB3D1F02AA9316A", "target": "Jude jest zadowolony z twojej pracy. Uważa cię teraz za <colortype(500)><edgecolortype(501)>Osobę budzącą już tylko niewielki lęk<edgecolortype(0)><colortype(0)>!" },
     { "gameKey": "quest/041/AktKla202_04140#TEXT_AKTKLA202_04140_SYSTEM_000_080", "hash": "A48F04DF60924205", "target": "Jude zaproponuje ci kolejne zadanie po osiągnięciu poziomu 83 w klasie stolarza, kaletnika lub tkacza." }
   ]
 }

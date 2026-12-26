@@ -9,11 +9,11 @@
     { "gameKey": "quest/010/GaiUsc709_01021#TEXT_GAIUSC709_01021_TODO_00", "hash": "C9940B151BAD6588", "target": "Porozmawiaj z łowczyniami plemienia U" },
     { "gameKey": "quest/010/GaiUsc709_01021#TEXT_GAIUSC709_01021_TODO_01", "hash": "8411C24ECE4819BC", "target": "Złóż meldunek U'odhowi Nunhowi" },
     { "gameKey": "quest/010/GaiUsc709_01021#TEXT_GAIUSC709_01021_UODHNUN_000_000", "hash": "FA61CC1FA294DD0A", "target": "Słowo nunha to prawo. Kto zamyka uszy na jego słowa, ten uszy straci." },
-    { "gameKey": "quest/010/GaiUsc709_01021#TEXT_GAIUSC709_01021_UODHNUN_000_001", "hash": "24783C5AB2C6D073", "target": "Mógłbym rozkazać swojemu plemieniu, żeby za ciebie walczyło. Tobie by to odpowiadało, owszem. A czy plemię U miałoby z tego jakiś pożytek? O to pytam." },
+    { "gameKey": "quest/010/GaiUsc709_01021#TEXT_GAIUSC709_01021_UODHNUN_000_001", "hash": "24783C5AB2C6D073", "target": "Mógłbym rozkazać swojemu plemieniu, żeby za ciebie walczyło─tobie by to odpowiadało, owszem. A czy plemię U miałoby z tego jakiś pożytek? O to pytam." },
     { "gameKey": "quest/010/GaiUsc709_01021#TEXT_GAIUSC709_01021_UODHNUN_000_002", "hash": "BD735F00A6D9428B", "target": "Ja wiem, ile jesteś <if(gnum4,warta,wart)>, ale dla wielu z moich ludzi jesteś <if(gnum4,obca,obcy)>. Jeśli ci zależy na ich zaufaniu, trzeba na nie zapracować. Pogadaj z łowczyniami i posłuchaj, co mają ci do powiedzenia." },
-    { "gameKey": "quest/010/GaiUsc709_01021#TEXT_GAIUSC709_01021_UZOKUA_000_010", "hash": "72EAEE1F41A746A6", "target": "Odpowiadam tylko przed nunhem. Precz. Nie ma tu dla ciebie miejsca." },
+    { "gameKey": "quest/010/GaiUsc709_01021#TEXT_GAIUSC709_01021_UZOKUA_000_010", "hash": "72EAEE1F41A746A6", "target": "Odpowiadam tylko przed nunhem. Precz─nie ma tu dla ciebie miejsca." },
     { "gameKey": "quest/010/GaiUsc709_01021#TEXT_GAIUSC709_01021_UOZOKUB_000_020", "hash": "283CE9E9442E831E", "target": "Dołączyć do twojej walki? Czemu plemię U ma pomagać komuś obcemu, skoro mamy własne problemy?" },
-    { "gameKey": "quest/010/GaiUsc709_01021#TEXT_GAIUSC709_01021_UZOKUC_000_030", "hash": "78896CC72B601ED3", "target": "Słyszałam, że masz siłę. To czemu <if(gnum4,sama,sam)> nie stoczysz swoich bitew?" },
+    { "gameKey": "quest/010/GaiUsc709_01021#TEXT_GAIUSC709_01021_UZOKUC_000_030", "hash": "78896CC72B601ED3", "target": "Słyszałam o twojej sile. Czemu więc <if(gnum4,sama,sam)> nie stoczysz swoich bitew?" },
     { "gameKey": "quest/010/GaiUsc709_01021#TEXT_GAIUSC709_01021_UZOKUD_000_040", "hash": "A65EF704028F02F1", "target": "To my decydujemy, z <italic(1)>kim<italic(0)> i <italic(1)>kiedy<italic(0)> walczymy. Tak trudno to pojąć komuś z zewnątrz?" },
     { "gameKey": "quest/010/GaiUsc709_01021#TEXT_GAIUSC709_01021_UODHNUN_000_060", "hash": "F3474DFCEAC92436", "target": "Już jesteś? Wybacz, ale zostaw mnie teraz. Jestem nunhem. Najpierw muszę się zatroszczyć o swoich ludzi." }
   ]

@@ -5,15 +5,15 @@
     { "gameKey": "quest/028/StmBdz811_02839#TEXT_STMBDZ811_02839_SEQ_00", "hash": "30E5E4B241D4E61D", "target": "Emory szykuje się do otwarcia nowego interesu." },
     { "gameKey": "quest/028/StmBdz811_02839#TEXT_STMBDZ811_02839_TODO_00", "hash": "8BA028D06F0F7FBE", "target": "Rozejrzyj się we wskazanym miejscu i pokonaj wędrujące szpony skalne, które się pojawią" },
     { "gameKey": "quest/028/StmBdz811_02839#TEXT_STMBDZ811_02839_TODO_01", "hash": "224B98D9D773403E", "target": "Wróć do Emory'ego" },
-    { "gameKey": "quest/028/StmBdz811_02839#TEXT_STMBDZ811_02839_EMORY_000_000", "hash": "77FBFAD758E11F31", "target": "Hej, to o tobie wszyscy mówią! Pomagasz ruchowi oporu, co? Przydałyby mi się tak silne ręce, jeśli masz ochotę." },
+    { "gameKey": "quest/028/StmBdz811_02839#TEXT_STMBDZ811_02839_EMORY_000_000", "hash": "77FBFAD758E11F31", "target": "Hej, to o tobie wszyscy mówią! <if(gnum4,To ty pomogłaś,To ty pomogłeś)> ruchowi oporu, co? Mnie też by się przydała pomoc kogoś tak silnego, jeśli masz ochotę." },
     { "gameKey": "quest/028/StmBdz811_02839#TEXT_STMBDZ811_02839_EMORY_000_001", "hash": "F70CFE053EB3AA21", "target": "Od lat prowadzę tu w Ala Ghiri interes po ojcu. Tym imperialnym draniom niczego nie chciałem sprzedawać. Musiałem się brać za rzeczy, z których nie jestem dumny, ale jakoś dawaliśmy sobie radę." },
     { "gameKey": "quest/028/StmBdz811_02839#TEXT_STMBDZ811_02839_EMORY_000_002", "hash": "22A7A0C4F166FD8E", "target": "Teraz, kiedy ich nie ma, można wreszcie wrócić do uczciwej pracy. I wziąć się za uprawę ziemi, o czym od dawna marzę." },
-    { "gameKey": "quest/028/StmBdz811_02839#TEXT_STMBDZ811_02839_EMORY_000_003", "hash": "F623FA1177167EC2", "target": "Tylko że na ziemi, którą sobie upatrzyłem, aż się roi od potworów. Przegonisz je dla mnie? Zapłacę jak trzeba." },
-    { "gameKey": "quest/028/StmBdz811_02839#TEXT_STMBDZ811_02839_EMORY_000_004", "hash": "0584495EF8A8F20C", "target": "Już ci zaznaczę to miejsce na mapie. Rozejrzyj się po okolicy, od razu je poznasz." },
+    { "gameKey": "quest/028/StmBdz811_02839#TEXT_STMBDZ811_02839_EMORY_000_003", "hash": "F623FA1177167EC2", "target": "Tylko że na ziemi, którą sobie upatrzyłem, aż się roi od szponów skalnych. Przegonisz je dla mnie? Zapłacę jak trzeba." },
+    { "gameKey": "quest/028/StmBdz811_02839#TEXT_STMBDZ811_02839_EMORY_000_004", "hash": "0584495EF8A8F20C", "target": "Już ci zaznaczę to miejsce na mapie. Rozejrzyj się po okolicy ─ od razu je poznasz." },
     { "gameKey": "quest/028/StmBdz811_02839#TEXT_STMBDZ811_02839_EMORY_000_005", "hash": "E3FECC72ACBDD05E", "target": "Paskudne to bestie, ale ktoś taki jak ty na pewno sobie poradzi." },
     { "gameKey": "quest/028/StmBdz811_02839#TEXT_STMBDZ811_02839_EMORY_000_010", "hash": "A4A42BE1B49CE201", "target": "Już po nich? Dobrze ci poszło, <if(gnum4,dziewczyno,chłopcze)>, naprawdę dobrze!" },
     { "gameKey": "quest/028/StmBdz811_02839#TEXT_STMBDZ811_02839_EMORY_000_011", "hash": "9CFD1AB13542E2B3", "target": "Ziemia jest kiepska, ale dam sobie radę. Przygotuję ją pod uprawę, żeby ludzie znów mieli z czego żyć. Tylu straciło domy i bliskich..." },
-    { "gameKey": "quest/028/StmBdz811_02839#TEXT_STMBDZ811_02839_EMORY_000_012", "hash": "70DE1DF1E151FCBD", "target": "Ekhm. Tylko nie myśl sobie za wiele, <if(gnum4,dziewczyno,chłopcze)>. Im więcej ludzi przy uprawie, tym więcej na niej zarobię. Tylko tyle." },
+    { "gameKey": "quest/028/StmBdz811_02839#TEXT_STMBDZ811_02839_EMORY_000_012", "hash": "70DE1DF1E151FCBD", "target": "Ekhm. Tylko mnie źle nie zrozum, <if(gnum4,dziewczyno,chłopcze)>. Im więcej ludzi będzie uprawiać ziemię, tym więcej zarobię. Tylko tyle." },
     { "gameKey": "quest/028/StmBdz811_02839#TEXT_STMBDZ811_02839_EMORY_000_013", "hash": "86F31D230BE963FF", "target": "A jeśli przy okazji komuś będzie się lepiej żyło, to tym bardziej warto się zabrać do roboty, co?" }
   ]
 }

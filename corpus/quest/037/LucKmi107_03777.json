@@ -13,8 +13,8 @@
     { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_SEQ_08", "hash": "245794D1878E195F", "target": "Na Eksedrze Egzarcha z ulgą stwierdza, że osłona, którą wraz z Beq Luggiem otoczył wieżę, wciąż się trzyma. W środku czeka Elidibus, który czerpie moc z nadziei niezliczonych bohaterów przywołanych z innych Odbić. Na twój znak Egzarcha zdejmie osłonę i otworzy ci drogę do ostatecznego starcia. Przygotuj się dobrze." },
     { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_TODO_00", "hash": "7383FCEC88AAEB11", "target": "Porozmawiaj z Y'shtolą w Eulmore" },
     { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_TODO_01", "hash": "028291A01D83AFA3", "target": "Porozmawiaj z Chai-Nuzzem" },
-    { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_TODO_02", "hash": "8772E42EA496A22F", "target": "Wejdź do Heroes' Gauntlet" },
-    { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_TODO_03", "hash": "656235AECD07E9E7", "target": "Wejdź do Heroes' Gauntlet" },
+    { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_TODO_02", "hash": "8772E42EA496A22F", "target": "Wejdź do The Heroes' Gauntlet" },
+    { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_TODO_03", "hash": "656235AECD07E9E7", "target": "Wejdź do The Heroes' Gauntlet" },
     { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_TODO_04", "hash": "7F1F255E93C7B492", "target": "Porozmawiaj z Kryształowym Egzarchą" },
     { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_TODO_05", "hash": "7898A5C185512B23", "target": "Porozmawiaj z nerwowym strażnikiem" },
     { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_TODO_06", "hash": "366204EE944BBF99", "target": "Porozmawiaj z Kryształowym Egzarchą" },
@@ -28,12 +28,12 @@
     { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_CHAINUZZ_000_035", "hash": "3A77C08D45580DC8", "target": "Tak, ostatnio ludzie niemal o niczym innym nie mówią..." },
     { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_DULIACHAI_000_040", "hash": "95E4E5F3F4AB7613", "target": "O, to ty, <split(<string(gstr1)>, ,1)>! Nie bardzo wiem, co się dzieje, ale skoro jesteście tu wszyscy, z pewnością wszystko dobrze się skończy!" },
     { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_WRENDEN_000_045", "hash": "C1663B078FAC4F54", "target": "Wiemy już, co się dzieje. Odbudowa miasta jest w decydującej fazie. Nie możemy sobie pozwolić na utratę ludzi zdolnych do pracy." },
-    { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_YSHTOLA_000_050", "hash": "7F806B3CB5BF2F95", "target": "Widzę, że zdążyli się już bez nas zebrać. Jakie to modne, zjawić się na końcu." },
+    { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_YSHTOLA_000_050", "hash": "7F806B3CB5BF2F95", "target": "Widzę, że zdążyli się już bez nas zebrać. Cóż, podobno wypada się trochę spóźnić." },
     { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_YSHTOLA_000_051", "hash": "9C3E0473EE72FF62", "target": "Chodź. Musimy im powiedzieć, co się stało." },
     { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_YSHTOLA_000_060", "hash": "55CF19CE4F8A12E9", "target": "Pierwszy raz widzę pana Chai w roli burmistrza. A stojący za nim mężczyzna to zapewne Wrenden, jego doradca." },
     { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_Q1_000_070", "hash": "7BC4F6AF226CF9BC", "target": "Co zrobisz?" },
     { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_A1_000_071", "hash": "CCB58F07CCF5FF9A", "target": "Porozmawiać." },
-    { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_A1_000_072", "hash": "5FBC099644576D52", "target": "Utworzyć drużynę i wejść do Heroes' Gauntlet" },
+    { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_A1_000_072", "hash": "5FBC099644576D52", "target": "Utworzyć drużynę i wejść do The Heroes' Gauntlet" },
     { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_A1_000_073", "hash": "0A3F35BC9F6AC6CC", "target": "Nic." },
     { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_ALPHINAUD_000_075", "hash": "DEDAF7823E06AC80", "target": "Najpierw polecimy w stronę zachodniej granicy Amh Araeng, a stamtąd obierzemy kurs na Crystarium." },
     { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_ALPHINAUD_000_076", "hash": "FD1D24508DC883D1", "target": "Dzięki temu w razie potrzeby możemy wylądować i się bronić. Ci wrogowie pojawiają się znikąd, więc musimy być gotowi na wszystko." },
@@ -100,6 +100,6 @@
     { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_MYSTERYVOICE_000_200", "hash": "D39B9A370AD4A47D", "target": "Osłona się trzyma. Doskonale. Elidibus wciąż musi być w wieży." },
     { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_MYSTERYVOICE_000_201", "hash": "E59E19433262A42E", "target": "Elidibus chce jednego: zabić cię. Przywołał w tym celu bohaterów z innych Odbić. Ich nadzieja daje mu moc, a ich ataki zajmują twoich towarzyszy. Nie pójdzie ci tak łatwo jak na dnie morza. Tym razem on ma przewagę." },
     { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_MYSTERYVOICE_000_202", "hash": "FDBBCA388283A3EC", "target": "Przygotuj się jak najlepiej, <if(gnum4,przyjaciółko,przyjacielu)>. Zdejmę osłonę dopiero na twój znak." },
-    { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_SYSTEM_000_203", "hash": "97521C584E8C8EEA", "target": "Możesz teraz wejść do Heroes' Gauntlet z drużyną awatarów NPC. Wybierz <colortype(500)><edgecolortype(501)>Trust<edgecolortype(0)><colortype(0)> w zakładce <colortype(500)><edgecolortype(501)>Duty<edgecolortype(0)><colortype(0)> w menu głównym." }
+    { "gameKey": "quest/037/LucKmi107_03777#TEXT_LUCKMI107_03777_SYSTEM_000_203", "hash": "97521C584E8C8EEA", "target": "Możesz teraz wejść do The Heroes' Gauntlet z drużyną awatarów NPC. Wybierz <colortype(500)><edgecolortype(501)>Trust<edgecolortype(0)><colortype(0)> w zakładce <colortype(500)><edgecolortype(501)>Aktywność<edgecolortype(0)><colortype(0)> w menu głównym." }
   ]
 }

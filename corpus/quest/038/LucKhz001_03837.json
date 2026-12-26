@@ -9,7 +9,7 @@
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_000", "hash": "93C253CEFBC9BEDB", "target": "O, <if(gnum4,bohaterko,bohaterze)>! Dobrze, że jesteś. Chcę cię o coś zapytać." },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_001", "hash": "1E6833D22E202867", "target": "Wiesz już, że jestem potomkinią Ratatoskr. Tak jak ona chcę, żeby na niebie rozbrzmiewały piękne pieśni." },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_002", "hash": "DEAB8FDA659D137D", "target": "Ale najpierw muszę poznać historię tak dobrze, jakbym sama tam była! Dlatego chcę porozmawiać z kimś, kto zakończył Wojnę Smoczej Pieśni. Wiesz, gdzie szukać tej sławnej osoby?" },
-    { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_003", "hash": "9B26526A4533602B", "target": "Co? To ty? A ja cały czas myślałam, że masz na imię „<if(gnum4,Bohaterka,Bohater)>”!" },
+    { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_003", "hash": "9B26526A4533602B", "target": "...Co? To ty? A ja cały czas myślałam, że masz na imię „<if(gnum4,Bohaterka,Bohater)>”!" },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_004", "hash": "1C47175D808EAE03", "target": "To tym łatwiej! Pokażesz mi najważniejsze miejsca, gdzie toczyła się wojna, i opowiesz, co się tam działo!" },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_005", "hash": "780A5636322C6600", "target": "Francel pozwolił mi zwiedzać resztę miasta, jeśli ktoś będzie ze mną, więc nie ma się czym martwić." },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_006", "hash": "EC63E272157C5E2C", "target": "To ruszajmy! Najpierw do gmachu Skarbca!" },
@@ -36,14 +36,14 @@
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_051", "hash": "B68363EA30EF72EB", "target": "Dzięki, że mnie <if(gnum4,oprowadziłaś,oprowadziłeś)>. Teraz dużo lepiej rozumiem, o co w tej wojnie chodziło." },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_052", "hash": "CF1B1BAE4AA7BFF4", "target": "Ale to dopiero początek. Żeby śpiewać tak pięknie jak Ratatoskr, muszę jeszcze dużo się dowiedzieć o ludziach i ich zwyczajach." },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_HAUTDLONG_000_053", "hash": "7719ADBED1DCBD83", "target": "(-???-)M-mógłbym pani w tym pomóc!" },
-    { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_054", "hash": "118AA04080A1FE9F", "target": "Znam ten zapach... To ty za nami chodziłeś! Jeśli chcesz nam coś zrobić, wiedz, że mam tu <italic(1)><if(gnum4,bohaterkę,bohatera)><italic(0)> do obrony!" },
+    { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_054", "hash": "118AA04080A1FE9F", "target": "Znam ten zapach... To ty za nami chodziłeś! Jeśli chcesz nam coś zrobić, wiedz, że mam tu <italic(1)><if(gnum4,bohaterkę,bohatera)><italic(0)> do pomocy!" },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_HAUTDLONG_000_055", "hash": "88C6B57CB00D84CF", "target": "(-???-)Nie, nie! N-nigdy bym pani nic nie zrobił!" },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_HAUTDLONG_100_055", "hash": "877A7D34B77064B4", "target": "Nazywam się Hautdilong. Odkąd przeczytałem wspomnienia lorda Edmonta, marzę o tym, żeby zaprzyjaźnić się ze smokiem." },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_HAUTDLONG_000_056", "hash": "18C778EB84F0EBFC", "target": "Tylko nie wiedziałem, jak się do tego zabrać. Zobaczyłem panią z <if(gnum4,wybawicielką,wybawicielem)> Ishgardu i jakoś tak poszedłem za wami." },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_HAUTDLONG_000_057", "hash": "B77CE39584E50275", "target": "Bardzo chciałbym zostać pisarzem i opisać, jak ludzie i smoki zaczynają żyć w pokoju. Pozwoli mi pani pomóc?" },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_058", "hash": "AFE4240A7414613E", "target": "No proszę, to dobry pomysł! Bardzo mi się podoba. Czemu miałabym odmówić?" },
-    { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_059", "hash": "5938ABDBE3CC811A", "target": "Ty mi opowiesz o ludziach, a ja tobie o smokach. I jak mi dobrze pomożesz, to nawet o tobie zaśpiewam!" },
+    { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_059", "hash": "5938ABDBE3CC811A", "target": "Ty mi opowiesz o ludziach, a ja tobie o smokach. A jeśli mi dobrze pomożesz, wspomnę o tobie w moich pieśniach!" },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_HAUTDLONG_000_060", "hash": "558B5E235E901EE5", "target": "D-dziękuję!" },
-    { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_061", "hash": "C732FB8560F9A57C", "target": "Ale się niespodziewanie miło skończyła ta wycieczka! Zostanę tu z naszym nowym przyjacielem. A ty wróć kiedyś, żeby opowiedzieć mi coś jeszcze!" }
+    { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_061", "hash": "C732FB8560F9A57C", "target": "Ale miła niespodzianka! Zostanę tu, żeby jeszcze porozmawiać z naszym nowym przyjacielem. A ty wróć kiedyś, żeby opowiedzieć mi coś jeszcze!" }
   ]
 }

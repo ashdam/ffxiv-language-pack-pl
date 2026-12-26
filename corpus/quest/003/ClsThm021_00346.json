@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/003/ClsThm021_00346#TEXT_CLSTHM021_00346_SEQ_00", "hash": "ECBFACEE111EBF28", "target": "Mistrz gildii Cocobuki chce sprawdzić, czy masz zadatki na taumaturga." },
-    { "gameKey": "quest/003/ClsThm021_00346#TEXT_CLSTHM021_00346_SEQ_01", "hash": "59DB3378045ABD65", "target": "Cocobuki chce sprawdzić, czy masz dość wrodzonej mocy, by władać taumaturgią. Użyj zaklęć i pokonaj trzy ogromne szerszenie, trzy świstaki gwiezdne i trzy kłapiące ryjówki." },
+    { "gameKey": "quest/003/ClsThm021_00346#TEXT_CLSTHM021_00346_SEQ_01", "hash": "59DB3378045ABD65", "target": "Cocobuki wyznacza ci próbę, by sprawdzić, jak wielką moc taumaturgiczną potrafisz skupić. Użyj zaklęć i pokonaj trzy ogromne szerszenie, trzy świstaki gwiezdne i trzy kłapiące ryjówki." },
     { "gameKey": "quest/003/ClsThm021_00346#TEXT_CLSTHM021_00346_SEQ_02", "hash": "B475B058733BB144", "target": "<if(gnum4,Pokonałaś,Pokonałeś)> wskazane stworzenia. Wróć do Gildii Taumaturgów i porozmawiaj z Cocobukim." },
     { "gameKey": "quest/003/ClsThm021_00346#TEXT_CLSTHM021_00346_SEQ_03", "hash": "221CA82B2429D9F4", "target": "Cocobuki przyjmuje cię do Gildii Taumaturgów. Ćwicz dalej i ucz się czerpać coraz więcej mocy, by zapuścić się głębiej w otchłań tajemnic taumaturgii.<br><br>※ Kolejne zadanie klasy taumaturga będzie dostępne u Cocobukiego po osiągnięciu poz. 5." },
     { "gameKey": "quest/003/ClsThm021_00346#TEXT_CLSTHM021_00346_TODO_00", "hash": "3D66A2C2DD4D68A8", "target": "Zabij świstaki gwiezdne jako taumaturg" },

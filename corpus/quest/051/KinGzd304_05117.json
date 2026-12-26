@@ -20,10 +20,10 @@
     { "gameKey": "quest/051/KinGzd304_05117#TEXT_KINGZD304_05117_GOTOLLJA_000_020", "hash": "991D0857C4D5607D", "target": "Jak poszło? Zadziałały nasze bomby dymne?" },
     { "gameKey": "quest/051/KinGzd304_05117#TEXT_KINGZD304_05117_SHIIDILJA_000_021", "hash": "50F2E2E61C09B3E5", "target": "Całe szczęście! Już nie trzeba będzie stawać do walki z wivre." },
     { "gameKey": "quest/051/KinGzd304_05117#TEXT_KINGZD304_05117_GOTOLLJA_000_022", "hash": "327E8EFA3791CD2E", "target": "Podpatrzyłem takie bomby u ludu Kobold za morzem. Wierz mi, nieraz ratowały mi skórę." },
-    { "gameKey": "quest/051/KinGzd304_05117#TEXT_KINGZD304_05117_GOTOLLJA_000_023", "hash": "C425905CA9A91570", "target": "Nie przyszłoby mi wtedy do głowy, że przydadzą się kiedyś tutaj. He! I dobrze, że się przydały." },
+    { "gameKey": "quest/051/KinGzd304_05117#TEXT_KINGZD304_05117_GOTOLLJA_000_023", "hash": "C425905CA9A91570", "target": "Nigdy bym nie pomyślał, że przydadzą się kiedyś w domu. He! Ale cieszę się, że tak wyszło." },
     { "gameKey": "quest/051/KinGzd304_05117#TEXT_KINGZD304_05117_BAKOOLJA_000_024", "hash": "0AC360277C6DB91C", "target": "Czyli bomby zadziałały? Chętnie byśmy też kilka dostali." },
     { "gameKey": "quest/051/KinGzd304_05117#TEXT_KINGZD304_05117_GOTOLLJA_000_025", "hash": "F3B01F96EB0DFD29", "target": "A po co hodowcy coś do odpędzania wivre?" },
-    { "gameKey": "quest/051/KinGzd304_05117#TEXT_KINGZD304_05117_BAKOOLJA_000_026", "hash": "675F87DBEDDADFFA", "target": "Mówię o wszystkich z Mamook. Niejednemu wivre zagrodziły drogę, a przecież mało kto umie walczyć. Ludzie odetchną, jeśli dasz im trochę tych bomb. Świetnie to wymyśliłeś." },
+    { "gameKey": "quest/051/KinGzd304_05117#TEXT_KINGZD304_05117_BAKOOLJA_000_026", "hash": "675F87DBEDDADFFA", "target": "Mówię o wszystkich z Mamook. Niejednego już zaatakowały wivre, a przecież mało kto umie walczyć. Ludzie odetchną, jeśli dasz im trochę tych bomb. Świetnie to wymyśliłeś." },
     { "gameKey": "quest/051/KinGzd304_05117#TEXT_KINGZD304_05117_GOTOLLJA_000_027", "hash": "50065BE28ADBD473", "target": "To tylko bomba dymna... Też mi wynalazek." },
     { "gameKey": "quest/051/KinGzd304_05117#TEXT_KINGZD304_05117_SHIIDILJA_000_028", "hash": "0437FD123A1B0634", "target": "Tak mówisz, ale nikt z <italic(1)>nas<italic(0)> by tego nie wymyślił, a co dopiero zrobił. Widzisz, ile możemy zyskać dzięki temu, czego się nauczyłeś?" },
     { "gameKey": "quest/051/KinGzd304_05117#TEXT_KINGZD304_05117_GOTOLLJA_000_029", "hash": "90F9CB4F7C95873B", "target": "Nigdy tak o tym nie myślałem. Zawsze uważałem, że z najemnika, który nie może walczyć, nie ma żadnego pożytku." },
@@ -32,8 +32,8 @@
     { "gameKey": "quest/051/KinGzd304_05117#TEXT_KINGZD304_05117_GOTOLLJA_000_032", "hash": "DE57C8ABE7E164E2", "target": "Shiidil Ja, bierzmy się do roboty. Zrobimy tyle bomb, żeby dla wszystkich wystarczyło!" },
     { "gameKey": "quest/051/KinGzd304_05117#TEXT_KINGZD304_05117_SHIIDILJA_000_033", "hash": "19B372E87974C918", "target": "O tak! Zróbmy, co w naszej mocy, żeby w Mamook wszystkim żyło się lepiej." },
     { "gameKey": "quest/051/KinGzd304_05117#TEXT_KINGZD304_05117_GOTOLLJA_000_034", "hash": "70EAE4C6C95095EC", "target": "Tak zrobimy." },
-    { "gameKey": "quest/051/KinGzd304_05117#TEXT_KINGZD304_05117_GOTOLLJA_000_035", "hash": "748C9FDE06066D34", "target": "Dzięki, że nas nie opuszczasz w potrzebie. Jesteś <if(gnum4,prawdziwą przyjaciółką,prawdziwym przyjacielem)> mieszkańców Mamook." },
+    { "gameKey": "quest/051/KinGzd304_05117#TEXT_KINGZD304_05117_GOTOLLJA_000_035", "hash": "748C9FDE06066D34", "target": "Dzięki, że mogliśmy na ciebie liczyć. Jesteś <if(gnum4,prawdziwą przyjaciółką,prawdziwym przyjacielem)> Mamook i jego mieszkańców." },
     { "gameKey": "quest/051/KinGzd304_05117#TEXT_KINGZD304_05117_GOTOLLJA_000_040", "hash": "DA179FB8AC8AD8C4", "target": "Musimy już lecieć. Bomby same się nie zrobią. Trzymaj się... Obyśmy się jeszcze spotkali." },
-    { "gameKey": "quest/051/KinGzd304_05117#TEXT_KINGZD304_05117_SHIIDILJA_000_050", "hash": "590ADB098F17A918", "target": "Dla Bakool Ja i pozostałych znajdzie się jeszcze kilka bomb. Wrócę po nie do domu. Mam nadzieję, że się jeszcze spotkamy. Nie zapomnę, ile <if(gnum4,pani zrobiła,pan zrobił)> dla nas." }
+    { "gameKey": "quest/051/KinGzd304_05117#TEXT_KINGZD304_05117_SHIIDILJA_000_050", "hash": "590ADB098F17A918", "target": "Dla Bakool Ja i pozostałych znajdzie się jeszcze kilka bomb. Wrócę po nie do domu─mam nadzieję, że się jeszcze spotkamy. Nigdy nie zapomnę, ile <if(gnum4,pani zrobiła,pan zrobił)> dla nas." }
   ]
 }

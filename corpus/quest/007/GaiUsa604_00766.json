@@ -3,13 +3,13 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/007/GaiUsa604_00766#TEXT_GAIUSA604_00766_SEQ_00", "hash": "340384AF0EF37431", "target": "Balan, jeden z Leśnych Płaczków w Quarrymill, chce wyrównać rachunki z kłusownikami. Przyda mu się pomoc." },
-    { "gameKey": "quest/007/GaiUsa604_00766#TEXT_GAIUSA604_00766_SEQ_01", "hash": "4AC556C350331945", "target": "Wnyki kłusowników w okolicznych lasach zagrażają zwierzętom i niczego niepodejrzewającym podróżnym. Rozbrój żelazne wnyki i rozpraw się z napotkanymi kłusownikami." },
+    { "gameKey": "quest/007/GaiUsa604_00766#TEXT_GAIUSA604_00766_SEQ_01", "hash": "4AC556C350331945", "target": "Pułapki kłusowników w okolicznych lasach zagrażają zwierzętom i niczego niepodejrzewającym podróżnym. Rozbrój żelazne potrzaski i rozpraw się z napotkanymi kłusownikami." },
     { "gameKey": "quest/007/GaiUsa604_00766#TEXT_GAIUSA604_00766_SEQ_02", "hash": "355CD78AED85D11B", "target": "Pułapki rozbrojone, kłusownicy pokonani. Daj znać Balanowi." },
     { "gameKey": "quest/007/GaiUsa604_00766#TEXT_GAIUSA604_00766_SEQ_03", "hash": "B1D4C53A45F81BE3", "target": "Kłusownicy zastawiają ostatnio więcej pułapek, a do tego coraz groźniejszych. Balan jest pewien, że stoi za tym przywódca bandy, samozwańczy król Coeurlclaw." },
     { "gameKey": "quest/007/GaiUsa604_00766#TEXT_GAIUSA604_00766_TODO_00", "hash": "D778694AED930386", "target": "Rozbrój żelazne potrzaski" },
     { "gameKey": "quest/007/GaiUsa604_00766#TEXT_GAIUSA604_00766_TODO_01", "hash": "C6AED7A94947FA80", "target": "Wróć do Balana" },
-    { "gameKey": "quest/007/GaiUsa604_00766#TEXT_GaiUsa604_00766_BALAN_000_000", "hash": "CA03ECB6FA59298F", "target": "Witaj, <if(gnum4,poszukiwaczko,poszukiwaczu)> przygód. Może obiło ci się o uszy, że po lasach grasuje banda kłusowników. Wszędzie zastawiają wnyki i nic ich nie obchodzi, czy wpadnie w nie drobne zwierzę, czy ktoś, kto akurat tędy przechodzi." },
-    { "gameKey": "quest/007/GaiUsa604_00766#TEXT_GaiUsa604_00766_BALAN_000_001", "hash": "3ABD86EDD0E9AAE7", "target": "Nie wolno mi opuścić posterunku. Rozejrzyj się po okolicy i rozbrój wszystkie wnyki, jakie znajdziesz. Tylko uważaj, kłusownicy mogą się czaić w pobliżu i czekać na zdobycz." },
+    { "gameKey": "quest/007/GaiUsa604_00766#TEXT_GaiUsa604_00766_BALAN_000_000", "hash": "CA03ECB6FA59298F", "target": "Witaj, <if(gnum4,poszukiwaczko,poszukiwaczu)> przygód. Może obiło ci się o uszy, że po lasach grasuje banda kłusowników. Wszędzie zastawiają pułapki i nic ich nie obchodzą niewinne ofiary ─ drobne zwierzęta czy zwykli podróżni ─ które wpadają w ich potrzaski." },
+    { "gameKey": "quest/007/GaiUsa604_00766#TEXT_GaiUsa604_00766_BALAN_000_001", "hash": "3ABD86EDD0E9AAE7", "target": "Nie wolno mi opuścić posterunku. Rozejrzyj się po okolicy i rozbrój wszystkie potrzaski, jakie znajdziesz. Tylko uważaj ─ kłusownicy mogą się czaić w pobliżu i czekać na zdobycz." },
     { "gameKey": "quest/007/GaiUsa604_00766#TEXT_GaiUsa604_00766_BALAN_000_010", "hash": "24077CDF74643CE2", "target": "Dobra robota. Ale póki dowodzi nimi samozwańczy „król Coeurlclaw”, raczej się nie poddadzą. Teraz musimy mieć się na baczności jak nigdy dotąd." },
     { "gameKey": "quest/007/GaiUsa604_00766#TEXT_GaiUsa604_00766_POP_MESSAGE_000", "hash": "12160843DF567417", "target": "Z cienia wyskakuje przyczajona postać!" }
   ]

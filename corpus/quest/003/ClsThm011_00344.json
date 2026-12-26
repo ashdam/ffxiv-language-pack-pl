@@ -32,7 +32,7 @@
     { "gameKey": "quest/003/ClsThm011_00344#TEXT_CLSTHM011_00344_COCOBUKI_000_43", "hash": "09A6285FF29BF431", "target": "Myślisz, że to koniec inicjacji? <if(gnum4,Moja droga uczennico,Mój drogi uczniu)>, dopiero zaczynamy. Ujmij nową broń w dłonie, a wyślę cię na pierwszą próbę..." },
     { "gameKey": "quest/003/ClsThm011_00344#TEXT_CLSTHM011_00344_COCOBUKI_000_50", "hash": "37941E2A80EC878A", "target": "Moje słowa cię przestraszyły? Mamy czas. Wróć, gdy pragnienie potęgi okaże się silniejsze od tego próżnego strachu." },
     { "gameKey": "quest/003/ClsThm011_00344#TEXT_CLSTHM011_00344_SYSTEM_000_60", "hash": "8AC90BADE357801C", "target": "Odblokowano nową klasę! Możesz ją wybrać w dowolnej chwili, wyposażając się w broń otrzymaną w tej misji." },
-    { "gameKey": "quest/003/ClsThm011_00344#TEXT_CLSTHM011_00344_SYSTEM_000_61", "hash": "F45EE8E332FBC7FA", "target": "Korzystaj z funkcji <colortype(500)><edgecolortype(501)>Zestawy wyposażenia<edgecolortype(0)><colortype(0)>, by zapisać używany ekwipunek. Dzięki zestawom błyskawicznie zmienisz klasę i od razu założysz odpowiednią broń i pancerz." },
-    { "gameKey": "quest/003/ClsThm011_00344#TEXT_CLSTHM011_00344_SYSTEM_000_62", "hash": "0ED1B3FC1F0471F4", "target": "Przycisk Zestawy wyposażenia znajdziesz u góry okna <colortype(500)><edgecolortype(501)>Postać<edgecolortype(0)><colortype(0)>." }
+    { "gameKey": "quest/003/ClsThm011_00344#TEXT_CLSTHM011_00344_SYSTEM_000_61", "hash": "F45EE8E332FBC7FA", "target": "<colortype(500)><edgecolortype(501)>Zestawy wyposażenia<edgecolortype(0)><colortype(0)> pozwalają zapisać używany ekwipunek. Dzięki nim szybko zmienisz klasę bez ręcznego zakładania broni i pozostałego wyposażenia." },
+    { "gameKey": "quest/003/ClsThm011_00344#TEXT_CLSTHM011_00344_SYSTEM_000_62", "hash": "0ED1B3FC1F0471F4", "target": "U góry okna <colortype(500)><edgecolortype(501)>Postać<edgecolortype(0)><colortype(0)> znajdziesz przycisk „Lista zestawów wyposażenia”." }
   ]
 }

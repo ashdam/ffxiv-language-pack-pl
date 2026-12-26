@@ -3,17 +3,17 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_SEQ_00", "hash": "D80D3A97C609BAEF", "target": "Tansui mierzy cię wzrokiem od stóp do głów. Z jego twarzy nic nie wyczytasz." },
-    { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_TODO_00", "hash": "BE2DB7A09AC6B179", "target": "Odszukaj Tansuiego" },
+    { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_TODO_00", "hash": "BE2DB7A09AC6B179", "target": "Odszukaj Tansui" },
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_TODO_01", "hash": "71036CC8A6B076D4", "target": "Porozmawiaj z Gosetsu" },
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_TODO_02", "hash": "198B55290592A896", "target": "Odszukaj Sorobana" },
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_LYSE_000_000", "hash": "041CA534D2752B1E", "target": "Uff... Ciuchy już prawie wyschły, ale jeszcze lepią się do skóry. I tak było warto!" },
-    { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_ALISAIE_000_005", "hash": "B0883AC8C076F470", "target": "Zastanawiam się... Piraci z Limsa Lominsa ponoć krzyczą „arrr”. Ale na drugim końcu świata chyba wołają inaczej? Może „errr” albo „urrr”? „Arururu”?" },
+    { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_ALISAIE_000_005", "hash": "B0883AC8C076F470", "target": "Ciekawe─piraci z Limsy Lominsy ponoć krzyczą „arrr”. Ale na drugim końcu świata chyba wołają inaczej? Może „errr” albo „urrr”? „Arururu”?" },
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_GOSETSU_000_010", "hash": "8E58523BC777AAE0", "target": "Doma podchodzi do Konfederacji z ostrożną przychylnością. Owszem, piraci, lecz mają swój kodeks i dbają, by na wodach Ruby Sea panował jaki taki porządek." },
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_SOROBAN_000_015", "hash": "F2FC418C93E48F2A", "target": "Zgadza się, mamy do omówienia interes." },
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_TANSUI_000_020", "hash": "EB128BDE06AAD05A", "target": "Chcecie zapłacić Rubinową Dziesięcinę, tak? Może tymi waszymi... gilami? Niech będzie. Obce waluty są ostatnio w cenie." },
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_SOROBAN_000_021", "hash": "697CEECF8C656A29", "target": "Ja zapłacę za ich przeprawę na Othard." },
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_SOROBAN_000_022", "hash": "C77BC6A43C7497F7", "target": "Tyle wystarczy?" },
-    { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_TANSUI_000_023", "hash": "043AD2B2F6B16A69", "target": "...Morze ostatnio mocno się burzy. Nie zaręczę, że dotrzecie cało. No, chyba że zapłacisz trzy razy tyle." },
+    { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_TANSUI_000_023", "hash": "043AD2B2F6B16A69", "target": "...Morze ostatnio mocno się burzy. Nie zaręczę, że dotrzecie cało─chyba że zapłacisz trzy razy tyle." },
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_SOROBAN_000_024", "hash": "3A38AE7E9E6F51C4", "target": "T-Ty mnie za głupca masz? Przecież każdy wie, ile się płaci!" },
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_TANSUI_000_025", "hash": "7085C6CBFB0A8B6A", "target": "Takie czasy, niestety. Skoro przypłynąłeś z Kugane, chyba nie muszę ci tłumaczyć." },
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_TANSUI_000_026", "hash": "451EF426DD108CF0", "target": "Wiszą nad nami chmury wojny. Kto ma rozum, omija te wody z daleka i nie płaci nam dziesięciny. Komu go brak, już ostrzy nóż." },
@@ -21,7 +21,7 @@
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_TESHITAPIRATE_000_028", "hash": "4766187064680FED", "target": "Panie! Panie! Niech pan szybko przyjdzie. Te dranie znowu swoje!" },
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_TESHITAPIRATE_000_029", "hash": "AD6D659835E99EB0", "target": "Próbowałem przemówić im do rozsądku, ale nawet nie chcieli słuchać." },
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_TANSUI_000_030", "hash": "EBC7F9742A641B0F", "target": "\\<wzdycha> Dobrze. Zaraz tam będę." },
-    { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_TANSUI_000_031", "hash": "C468823CF382F140", "target": "...Hm. Mam propozycję. Z tymi twoimi towarzyszami chyba warto trzymać. Nie chcę, żeby nazywali mnie kotem, co się na kobanach nie poznał. Uznaję dziesięcinę za zapłaconą. Liczę na to, że w przyszłości coś nam z tego przyjdzie." },
+    { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_TANSUI_000_031", "hash": "C468823CF382F140", "target": "...Hm. Mam propozycję. Z tymi twoimi towarzyszami chyba warto trzymać. Nie chcę, żeby nazywali mnie kotem, co się na kobanach nie poznał. Uznaję dziesięcinę za zapłaconą─za to, czego się po nich spodziewam, a nie za to, co już zrobili." },
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_ALISAIE_000_032", "hash": "A629119A37A578D7", "target": "Nie wiem, co o nim myśleć, ale przynajmniej z dziesięciną mamy spokój. Na razie." },
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_LYSE_000_033", "hash": "62F2D5FDD6977277", "target": "O czym on tak gadał z tamtym piratem? Może pójdziemy zobaczyć?" },
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_LYSE_000_040", "hash": "A62D1DF28C0C0E5A", "target": "Tam stoi Tansui, prawda?" },
@@ -39,6 +39,6 @@
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_SOROBAN_000_100", "hash": "23275FCC0B15CD3B", "target": "Och, przyjaciele! Najmocniej przepraszam! ...Pewnie się domyślacie, że nie chciałem, by moi Czerwoni bracia zobaczyli mnie z wami. Stosunki między nami są... skomplikowane." },
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_SOROBAN_000_101", "hash": "FDFA6D322AA026DF", "target": "Tylko proszę, nie myślcie, że skoro Czerwoni są po czyjejś stronie, to wszyscy Kojin też." },
     { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_SOROBAN_000_102", "hash": "FE7DE4A50DD437DD", "target": "Wy... naprawdę rozumiecie? Chwała kami! Ci bez skorup zbyt często sądzą wszystkich Kojin po tym, co zrobi jeden z nich." },
-    { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_SOROBAN_000_103", "hash": "65495E23D861AE9A", "target": "No dobrze. Skoro z Tansuim sprawa załatwiona, możemy spokojnie przepłynąć Ruby Sea!" }
+    { "gameKey": "quest/024/StmBda302_02478#TEXT_STMBDA302_02478_SOROBAN_000_103", "hash": "65495E23D861AE9A", "target": "No dobrze. Skoro z Tansui sprawa załatwiona, możemy spokojnie przepłynąć Ruby Sea!" }
   ]
 }

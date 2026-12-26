@@ -14,7 +14,7 @@
     { "gameKey": "quest/008/GaiUsb512_00881#TEXT_GAIUSB512_00881_ILCUM_000_001", "hash": "7CABE1C6A03A93F4", "target": "Od pracy na cmentarzu w takim upale szybko uchodzą siły. Może przyrządzić im coś na pokrzepienie?" },
     { "gameKey": "quest/008/GaiUsb512_00881#TEXT_GAIUSB512_00881_ILCUM_000_002", "hash": "60C1D0FF263CD919", "target": "Już wiem! Aqua del Sol postawi ich na nogi!" },
     { "gameKey": "quest/008/GaiUsb512_00881#TEXT_GAIUSB512_00881_ILCUM_000_003", "hash": "0DFEB85698D9A307", "target": "Potrzebuję świeżego brazo del sol. Sama nie dałabym rady dzikiemu sabotender del sol, ale <if(gnum4,pani sobie poradzi,pan sobie poradzi)>, więc..." },
-    { "gameKey": "quest/008/GaiUsb512_00881#TEXT_GAIUSB512_00881_ILCUM_000_004", "hash": "E602963ACAF34D27", "target": "Wystarczy pójść do źródła na wschód od obozu Camp Drybone. Często je tam widują. Z jednego ramienia zrobiłabym dość Aqua del Sol dla wszystkich!" },
+    { "gameKey": "quest/008/GaiUsb512_00881#TEXT_GAIUSB512_00881_ILCUM_000_004", "hash": "E602963ACAF34D27", "target": "Wystarczy pójść do źródła na wschód od Camp Drybone. Często je tam widują. Z jednego ramienia zrobiłabym dość Aqua del Sol dla wszystkich!" },
     { "gameKey": "quest/008/GaiUsb512_00881#TEXT_GAIUSB512_00881_ILCUM_000_020", "hash": "FBB467D2C6D6B4C8", "target": "Uda się <if(gnum4,pani,panu)> znaleźć dla mnie brazo del sol, <split(<string(gstr1)>, ,1)>?" },
     { "gameKey": "quest/008/GaiUsb512_00881#TEXT_GAIUSB512_00881_ILCUM_000_021", "hash": "6AAF3F0C48ED825B", "target": "Tak szybko? Nie spodziewałam się. Bardzo dziękuję!" },
     { "gameKey": "quest/008/GaiUsb512_00881#TEXT_GAIUSB512_00881_ILCUM_000_022", "hash": "DF5DF10FEB816E02", "target": "Przyrządzenie zajmie chwilkę. Proszę tylko zaczekać..." },

@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/026/StmBdz119_02669#TEXT_STMBDZ119_02669_SEQ_00", "hash": "B1F14063E01D1CB5", "target": "Kelnerka herbaciarni w Kugane ma już dość słuchania pijaka, który w kółko powtarza tę samą historię." },
-    { "gameKey": "quest/026/StmBdz119_02669#TEXT_STMBDZ119_02669_TODO_00", "hash": "9DEE8BC9D2BBEC39", "target": "Porozmawiaj z najemnym pracownikiem herbaciarni" },
-    { "gameKey": "quest/026/StmBdz119_02669#TEXT_STMBDZ119_02669_TODO_01", "hash": "A35C2307EBD01364", "target": "Wylej wiadro zimnej wody ze studni na fenomenalnie pijanego jegomościa" },
+    { "gameKey": "quest/026/StmBdz119_02669#TEXT_STMBDZ119_02669_TODO_00", "hash": "9DEE8BC9D2BBEC39", "target": "Porozmawiaj z pomocnikiem z herbaciarni" },
+    { "gameKey": "quest/026/StmBdz119_02669#TEXT_STMBDZ119_02669_TODO_01", "hash": "A35C2307EBD01364", "target": "Wylej wiadro zimnej wody ze studni na głowę pijanego jegomościa" },
     { "gameKey": "quest/026/StmBdz119_02669#TEXT_STMBDZ119_02669_TODO_02", "hash": "04F4317ABAF48180", "target": "Porozmawiaj z kelnerką herbaciarni" },
     { "gameKey": "quest/026/StmBdz119_02669#TEXT_STMBDZ119_02669_TEAHOUSE02669_000_000", "hash": "A2DED8EF48FB55B9", "target": "Dość! Już nie mogę tego słuchać. Ile razy jeszcze będzie pan opowiadał to samo?!" },
     { "gameKey": "quest/026/StmBdz119_02669#TEXT_STMBDZ119_02669_DRANKER02669_000_001", "hash": "8E24A261E0AA444F", "target": "Zamknij buzię i nadstaw uszu, dziewucho! To jeszt posząg Zuiko z klanu Buhen! Największy wódz, jakiego widziało Hingashi! To on założył Suenokuni!" },
@@ -19,7 +19,7 @@
     { "gameKey": "quest/026/StmBdz119_02669#TEXT_STMBDZ119_02669_DRANKER02669_000_021", "hash": "735CF83D39C25B22", "target": "Przez to chlanie tak skończyłem. Nikomu nie chciałem przeszkadzać. Pszepraaszam. Naprawdę bardzo pszepraaszam." },
     { "gameKey": "quest/026/StmBdz119_02669#TEXT_STMBDZ119_02669_TEAHOUSE02669_000_022", "hash": "6883FBE1AC540D6C", "target": "Śmiało, proszę mu chlusnąć zimną wodą prosto na łeb!" },
     { "gameKey": "quest/026/StmBdz119_02669#TEXT_STMBDZ119_02669_TEAHOUSE02669_000_030", "hash": "C598DD3BED110C8B", "target": "Dziękuję za pomoc. Głupio mi to przyznać, ale choć Herbaciarnia Umineko to jeden z najlepszych lokali w mieście, obok jest gospoda. Pijacy zaglądają do nas częściej, niż byśmy chcieli." },
-    { "gameKey": "quest/026/StmBdz119_02669#TEXT_STMBDZ119_02669_TEAHOUSE02669_000_031", "hash": "F1F3EFD9ADCA15D7", "target": "Z drugiej strony niektórzy po alkoholu robią się szczodrzy. Zamawiają każdą herbatę i każdy słodycz, jaki im polecimy. I na cenę nawet nie spojrzą." },
+    { "gameKey": "quest/026/StmBdz119_02669#TEXT_STMBDZ119_02669_TEAHOUSE02669_000_031", "hash": "F1F3EFD9ADCA15D7", "target": "Z drugiej strony po alkoholu niektórzy robią się bardzo hojni. Zamawiają wszystko, co im polecimy, od herbaty po słodycze. I nawet nie patrzą na cenę." },
     { "gameKey": "quest/026/StmBdz119_02669#TEXT_STMBDZ119_02669_TEAHOUSE02669_000_032", "hash": "B4E1145F66EDEE49", "target": "Za to też lubię to miasto. Mam nadzieję, że i <if(gnum4,pani,pan)> je z czasem polubi. Dobrego dnia!" }
   ]
 }

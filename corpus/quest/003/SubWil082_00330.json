@@ -13,16 +13,16 @@
     { "gameKey": "quest/003/SubWil082_00330#TEXT_SUBWIL082_00330_FUFULUPA_002", "hash": "BD7D75A218B2740E", "target": "Boję się, że po drodze coś się przytrafiło kurierce, melduję!" },
     { "gameKey": "quest/003/SubWil082_00330#TEXT_SUBWIL082_00330_FUFULUPA_003", "hash": "BECFFB0D764EA488", "target": "Musiała już dotrzeć do środkowego Thanalanu. Inaczej patrole Mosiężnych Ostrzy między Horizon a Rozdrożem Skorpiona by ją zauważyły. Ale gdyby dotarła do Black Brush Station, list już byłby u kapitana. Stamtąd do Lost Hope jest rzut kamieniem..." },
     { "gameKey": "quest/003/SubWil082_00330#TEXT_SUBWIL082_00330_FUFULUPA_004", "hash": "960A9F195AE33DDF", "target": "Proszę jej szukać przy drodze do Black Brush Station w środkowym Thanalanie. Może wciąż jest gdzieś po drodze." },
-    { "gameKey": "quest/003/SubWil082_00330#TEXT_SUBWIL082_00330_SESELI_010", "hash": "68DB4C316BDC268C", "target": "Hm? List? A tak, mam przy sobie przesyłkę od Fufulupy." },
+    { "gameKey": "quest/003/SubWil082_00330#TEXT_SUBWIL082_00330_SESELI_010", "hash": "68DB4C316BDC268C", "target": "Hm? List? Ach, tak, mam przy sobie przesyłkę od Fufulupy." },
     { "gameKey": "quest/003/SubWil082_00330#TEXT_SUBWIL082_00330_SESELI_011", "hash": "30152FC2810E653E", "target": "Tyle że szybko go nie dostarczę. Najpierw muszę opatrzyć nogę chocobo. Jak się zaniedba choćby małe skaleczenie, gotowe zaropieć." },
     { "gameKey": "quest/003/SubWil082_00330#TEXT_SUBWIL082_00330_SESELI_012", "hash": "DAD570C56109B489", "target": "Fufulupa cię przysłał, prawda? Jeśli to pilne, może zaniesiesz list za mnie?" },
     { "gameKey": "quest/003/SubWil082_00330#TEXT_SUBWIL082_00330_SESELI_013", "hash": "7DA1EDC9AA57A1D7", "target": "Lost Hope jest kawałek za Black Brush Station, na północny wschód. Wypatruj namiotów nad rzeką." },
     { "gameKey": "quest/003/SubWil082_00330#TEXT_SUBWIL082_00330_LEOFRIC_020", "hash": "7DFD5A67D5FCE70E", "target": "Przejazdem czy zostajesz na dłużej?" },
-    { "gameKey": "quest/003/SubWil082_00330#TEXT_SUBWIL082_00330_LEOFRIC_021", "hash": "0F1669F103C081A3", "target": "...Fufulupa wysłał cię taki kawał drogi przez spóźniony list? \\<wzdycha> Chłopak wciąż bierze wszystko o wiele za serio." },
+    { "gameKey": "quest/003/SubWil082_00330#TEXT_SUBWIL082_00330_LEOFRIC_021", "hash": "0F1669F103C081A3", "target": "...Fufulupa wysłał cię taki kawał drogi przez spóźniony list? \\<wzdycha> Chłopak wciąż bierze wszystko zbyt serio." },
     { "gameKey": "quest/003/SubWil082_00330#TEXT_SUBWIL082_00330_LEOFRIC_022", "hash": "0CA3DEC1530B6016", "target": "Zdegradowali mnie, a on dalej mówi do mnie „kapitanie”. Chyba nie wie, co to znaczy, kiedy człowieka zsyłają do Lost Hope." },
     { "gameKey": "quest/003/SubWil082_00330#TEXT_SUBWIL082_00330_LEOFRIC_023", "hash": "7A1E50E220F0D33A", "target": "Mosiężne Ostrza mają tę osadę głęboko w dupie. Tak samo jak reszta Ul'dah." },
     { "gameKey": "quest/003/SubWil082_00330#TEXT_SUBWIL082_00330_LEOFRIC_024", "hash": "8274DDCA3EC2470D", "target": "O nas wszystkich już zapomniano, <if(gnum4,poszukiwaczko przygód,poszukiwaczu przygód)>. O uchodźcach i o tych, którzy ich bronią. O tobie też zapomną, jeśli ktoś cię z nami zobaczy." },
     { "gameKey": "quest/003/SubWil082_00330#TEXT_SUBWIL082_00330_LEOFRIC_025", "hash": "E44818E7FD53A14F", "target": "Dzięki za list. A teraz, dla własnego dobra, odejdź." },
-    { "gameKey": "quest/003/SubWil082_00330#TEXT_SUBWIL082_00330_TALK_SCENE00006_000", "hash": "F0138C51F544BB9B", "target": "Idź na północny wschód, za Black Brush Station. Wypatruj namiotów. Jeśli przejdziesz przez rzekę, to znaczy, że za daleko." }
+    { "gameKey": "quest/003/SubWil082_00330#TEXT_SUBWIL082_00330_TALK_SCENE00006_000", "hash": "F0138C51F544BB9B", "target": "Idź na północny wschód, za Black Brush Station. Wypatruj namiotów. Jeśli przejdziesz przez rzekę, to znaczy, że za daleko się zapędzasz." }
   ]
 }

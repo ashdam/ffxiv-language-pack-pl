@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/000/ClsCnj004_00093#TEXT_CLSCNJ004_00093_SEQ_00", "hash": "DA2F4E58BD5FE06A", "target": "Brat E<-->Sumi<-->Yan prosi cię o pomoc w nauce Sylphie." },
-    { "gameKey": "quest/000/ClsCnj004_00093#TEXT_CLSCNJ004_00093_SEQ_01", "hash": "247902ED36B52C7C", "target": "Brat E<-->Sumi<-->Yan prosi, żeby powtórzyć próby ziemi, wiatru i wody przy Sylphie. Ma nadzieję, że młoda zaklinaczka dzięki temu lepiej zrozumie siły natury. Najpierw udaj się na Łąki Bentbranch w Central Shroud i oczyść skażoną glebę." },
+    { "gameKey": "quest/000/ClsCnj004_00093#TEXT_CLSCNJ004_00093_SEQ_01", "hash": "247902ED36B52C7C", "target": "Brat E<-->Sumi<-->Yan prosi, żeby powtórzyć próby ziemi, wiatru i wody w towarzystwie Sylphie. Ma nadzieję, że młoda zaklinaczka dzięki temu lepiej zrozumie siły natury. Najpierw udaj się na Łąki Bentbranch w Central Shroud i oczyść skażoną glebę." },
     { "gameKey": "quest/000/ClsCnj004_00093#TEXT_CLSCNJ004_00093_SEQ_02", "hash": "8A1C4107FB58A9D5", "target": "Gleba jest już czysta. Porozmawiaj z Sylphie i sprawdź, czego się nauczyła." },
     { "gameKey": "quest/000/ClsCnj004_00093#TEXT_CLSCNJ004_00093_SEQ_03", "hash": "DAE5E221BCA1D0A3", "target": "Pokaż Sylphie potęgę wiatru, rozpraszając skupisko skażonego powietrza w Bannock." },
     { "gameKey": "quest/000/ClsCnj004_00093#TEXT_CLSCNJ004_00093_SEQ_04", "hash": "67688B0AED3454A7", "target": "Udało ci się rozproszyć skażone powietrze. Porozmawiaj z Sylphie i sprawdź, czego się nauczyła." },
@@ -32,7 +32,7 @@
     { "gameKey": "quest/000/ClsCnj004_00093#TEXT_CLSCNJ004_00093_SYLPHIE_000_23", "hash": "E29A5EDF7282C3AD", "target": "Jak już <if(gnum4,będziesz gotowa,będziesz gotów)>, skażona gleba jest tam. Będę uważnie patrzeć." },
     { "gameKey": "quest/000/ClsCnj004_00093#TEXT_CLSCNJ004_00093_SYLPHIE_000_31", "hash": "B09430F62BBC3698", "target": "Aaa!" },
     { "gameKey": "quest/000/ClsCnj004_00093#TEXT_CLSCNJ004_00093_SYLPHIE_000_32", "hash": "A2F01DB1961E5B74", "target": "Nie bałam się! Tylko... trochę mnie to zaskoczyło, nic więcej!" },
-    { "gameKey": "quest/000/ClsCnj004_00093#TEXT_CLSCNJ004_00093_SYLPHIE_000_33", "hash": "9E877E7085E792AA", "target": "Jakby spod ziemi prysnęło coś zrobionego z samej wściekłości. Nigdy czegoś takiego nie czu..." },
+    { "gameKey": "quest/000/ClsCnj004_00093#TEXT_CLSCNJ004_00093_SYLPHIE_000_33", "hash": "9E877E7085E792AA", "target": "Jakby z ziemi wyłoniła się bryła czystego gniewu. Nigdy czegoś takiego nie czu─" },
     { "gameKey": "quest/000/ClsCnj004_00093#TEXT_CLSCNJ004_00093_SYLPHIE_000_34", "hash": "8709FF7E80402DD8", "target": "To znaczy, nieważne. Teraz musimy iść do Bannock. Miejmy to za sobą." },
     { "gameKey": "quest/000/ClsCnj004_00093#TEXT_CLSCNJ004_00093_SYLPHIE_000_41", "hash": "ACA0F3C63D9B79CB", "target": "Chyba tutaj. Będę patrzeć, więc... rób, co tam trzeba." },
     { "gameKey": "quest/000/ClsCnj004_00093#TEXT_CLSCNJ004_00093_SYLPHIE_000_51", "hash": "B249A9600DB08B3A", "target": "Bogowie!" },

@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/004/SubGsc101_00436#TEXT_SUBGSC101_00436_SEQ_00", "hash": "552810D9D4D4103C", "target": "Jeśli lubisz szybką jazdę i zaciętą rywalizację, Manderville Gold Saucer ma coś dla ciebie." },
-    { "gameKey": "quest/004/SubGsc101_00436#TEXT_SUBGSC101_00436_SEQ_01", "hash": "AE49063A4349BC21", "target": "Manderville Gold Saucer zaprasza cię na oficjalne wyścigi chocobo. Żeby wystartować, najpierw potrzebujesz ptaka wyszkolonego do wyścigów. Udaj się na Łąki Bentbranch w Gridanii, do stadniny Moogle's Gift Mounts, i porozmawiaj z Katering." },
+    { "gameKey": "quest/004/SubGsc101_00436#TEXT_SUBGSC101_00436_SEQ_01", "hash": "AE49063A4349BC21", "target": "Manderville Gold Saucer zaprasza cię na oficjalne wyścigi chocobo. Żeby wystartować, najpierw potrzebujesz ptaka wyszkolonego do wyścigów. Udaj się do Bentbranch Meadows w Gridanii, do stadniny Moogle's Gift Mounts, i porozmawiaj z Katering." },
     { "gameKey": "quest/004/SubGsc101_00436#TEXT_SUBGSC101_00436_SEQ_02", "hash": "72AC746C116D0165", "target": "Katering pomaga ci wybrać młodego chocobo na wyścigi. Daje ci dokument, z którym zarejestrujesz ptaka w Gold Saucer. Jeszcze krok i pierwszy start przed tobą..." },
     { "gameKey": "quest/004/SubGsc101_00436#TEXT_SUBGSC101_00436_TODO_00", "hash": "3F08C7D743FBFA06", "target": "Porozmawiaj z Katering w Bentbranch Meadows" },
     { "gameKey": "quest/004/SubGsc101_00436#TEXT_SUBGSC101_00436_CHOCOBORACE00436_000_000", "hash": "88B4CABA5DEC61DC", "target": "Nie nudzi cię to wieczne dreptanie, krok za krokiem, w ślimaczym tempie? Wyobraź sobie, że na grzbiecie chocobo mijasz metę, a wiatr rozwiewa ci włosy. Ten dreszcz przed finiszem, ta radość z wygranej! Chyba brzmi lepiej, prawda?" },
@@ -12,12 +12,12 @@
     { "gameKey": "quest/004/SubGsc101_00436#TEXT_SUBGSC101_00436_CHOCOBORACE00436_000_003", "hash": "7525F2C7D633C925", "target": "Chcesz wystawić swojego chocobo? Nic z tego. Na tor wpuszczamy tylko ptaki specjalnie szkolone do wyścigów." },
     { "gameKey": "quest/004/SubGsc101_00436#TEXT_SUBGSC101_00436_CHOCOBORACE00436_000_004", "hash": "39CD728F84DCB2FF", "target": "Spokojnie, mamy sporo młodych ptaków, które czekają na swoich dżokejów." },
     { "gameKey": "quest/004/SubGsc101_00436#TEXT_SUBGSC101_00436_CHOCOBORACE00436_100_004", "hash": "B22C886CC05E0805", "target": "Manderville Gold Saucer podaruje chocobo wyścigowego każdemu, kto zechce spróbować swoich sił na torze." },
-    { "gameKey": "quest/004/SubGsc101_00436#TEXT_SUBGSC101_00436_CHOCOBORACE00436_000_005", "hash": "8D7A0DEF04D27F24", "target": "Wystarczy zajrzeć do stadniny Moogle's Gift Mounts na Łąkach Bentbranch. Tam młode chocobo uczą się podstaw wyścigów." },
+    { "gameKey": "quest/004/SubGsc101_00436#TEXT_SUBGSC101_00436_CHOCOBORACE00436_000_005", "hash": "8D7A0DEF04D27F24", "target": "Wystarczy zajrzeć do stadniny Moogle's Gift Mounts w Bentbranch Meadows. Tam młode chocobo uczą się podstaw wyścigów." },
     { "gameKey": "quest/004/SubGsc101_00436#TEXT_SUBGSC101_00436_CHOCOBORACE00436_000_006", "hash": "BA60024C432AF4FD", "target": "Porozmawiaj z trenerką Katering. Dobierze ci odpowiedniego ptaka." },
     { "gameKey": "quest/004/SubGsc101_00436#TEXT_SUBGSC101_00436_CHOCOBORACE00436_000_007", "hash": "DF1D94D05EF8E5F9", "target": "Jeśli chcesz wystartować, zajrzyj do Katering w stadninie Moogle's Gift Mounts, w Central Shroud. Dobierze ci młodego chocobo." },
     { "gameKey": "quest/004/SubGsc101_00436#TEXT_SUBGSC101_00436_KATERING_000_010", "hash": "0A2991A32FA644A7", "target": "Też chcesz się ścigać? Witaj, witaj!" },
     { "gameKey": "quest/004/SubGsc101_00436#TEXT_SUBGSC101_00436_KATERING_000_011", "hash": "575E5A8DADAECD0A", "target": "Jak już wybierzesz ptaka, przygotuję ci formularz rejestracji. Zanieś go do stanowiska wyścigów w Gold Saucer." },
     { "gameKey": "quest/004/SubGsc101_00436#TEXT_SUBGSC101_00436_KATERING_000_012", "hash": "37671CFC933D2CEE", "target": "Spokojnie, wszystkie nasze chocobo są z dobrej hodowli. Na razie jeszcze młode i bez doświadczenia, ale daj im szansę, a zdobędziesz z nimi mistrzostwo!" },
-    { "gameKey": "quest/004/SubGsc101_00436#TEXT_SUBGSC101_00436_SYSTEM_000_020", "hash": "BB841CDE94028392", "target": "Dodatkowe formularze rejestracji młodych chocobo („Fledgling Chocobo Registration”) można w każdej chwili kupić u handlarki chocobo." }
+    { "gameKey": "quest/004/SubGsc101_00436#TEXT_SUBGSC101_00436_SYSTEM_000_020", "hash": "BB841CDE94028392", "target": "Dodatkowe świadectwa rejestracji młodych chocobo można w każdej chwili kupić u handlarki chocobo." }
   ]
 }

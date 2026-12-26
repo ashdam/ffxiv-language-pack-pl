@@ -3,10 +3,10 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_SEQ_00", "hash": "CF7A8E1D68E35081", "target": "Łowczyni ze łzami w oczach wpatruje się w wodę u stóp wodospadu." },
-    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_SEQ_01", "hash": "0ECD19BBB2AFBE0A", "target": "Roztrzęsiona łowczyni prosi, żeby odszukać jej ulubiony łuk. Wypadł jej z rąk prosto do wody w miejscu zwanym Sto Mąk. Nie mógł daleko odpłynąć. Czas wejść do wody i się rozejrzeć." },
+    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_SEQ_01", "hash": "0ECD19BBB2AFBE0A", "target": "Roztrzęsiona łowczyni prosi, żeby odszukać jej ulubiony łuk. Wpadł do wody w miejscu zwanym Sto Mąk i nie mógł daleko odpłynąć. Wejdź do wody i rozejrzyj się za nim." },
     { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_SEQ_02", "hash": "8078619CB13BA58C", "target": "Znajdujesz łuk kawałek w dół rzeki. Oddaj go łowczyni, żeby mogła się bronić." },
     { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_SEQ_03", "hash": "893D505A0AA4B3C6", "target": "Łowczyni cieszy się z odzyskanego łuku, ale z uszkodzoną cięciwą strzelać się nie da. Wróci do Tailfeather, żeby go naprawić." },
-    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_TODO_00", "hash": "893A8EE9947A9BEB", "target": "Odnajdź zgubiony łuk" },
+    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_TODO_00", "hash": "893A8EE9947A9BEB", "target": "Odnajdź zgubiony drewniany łuk myśliwski" },
     { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_TODO_01", "hash": "9D1C9F09C38EB606", "target": "Oddaj łuk łowczyni" },
     { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_BAREHANDSHUNTER01784_000_000", "hash": "C9AC21C9F123303B", "target": "...Aa! Nie skradaj się tak! Wybacz... Wciąż jestem roztrzęsiona. Bandersnatch tak mnie przestraszył swoim rykiem, że upuściłam do rzeki ulubiony łuk." },
     { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_BAREHANDSHUNTER01784_000_001", "hash": "B2EC3D3870432436", "target": "Chętnie sama bym go poszukała, ale bez broni boję się stąd ruszyć. Tyle się tu kręci niebezpiecznych stworzeń... Słuchaj, wyglądasz na kogoś, kto da sobie radę. Może poszukasz za mnie?" },
@@ -14,6 +14,6 @@
     { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_BAREHANDSHUNTER01784_000_010", "hash": "36BF98AF438514C4", "target": "Musi gdzieś tu być... Łuki nie znikają ot tak! Pewnie nie odpłynął daleko w dół rzeki. Liczę, że go znajdziesz!" },
     { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_BAREHANDSHUNTER01784_000_020", "hash": "E6F900C1F6877871", "target": "Łuk powinien być gdzieś w tej okolicy... Ja zaczekam tutaj!" },
     { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_BAREHANDSHUNTER01784_000_021", "hash": "8DF21BCE01CC2866", "target": "\\<wciąga powietrze> Mój łuk! Och, bardzo ci dziękuję! Wreszcie mogę wracać na łowy!" },
-    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_BAREHANDSHUNTER01784_000_022", "hash": "2DA44D5B1690788A", "target": "O nie, cięciwa się uszkodziła... Muszę zanieść łuk do łuczarza w Tailfeather." }
+    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_BAREHANDSHUNTER01784_000_022", "hash": "2DA44D5B1690788A", "target": "O nie, cięciwa się rozciągnęła... Muszę zanieść łuk do łuczarza w Tailfeather." }
   ]
 }
