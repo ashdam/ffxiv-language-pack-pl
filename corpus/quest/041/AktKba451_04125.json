@@ -71,7 +71,7 @@
     { "gameKey": "quest/041/AktKba451_04125#TEXT_AKTKBA451_04125_DOMANRESIDENTOFFICER_000_200", "hash": "3A1595B2AB25F12C", "target": "<if(gnum4,Pani,Panie)> <split(<string(gstr1)>, ,1)>, jak miło znów się spotkać! Jakie wieści z Domy?" },
     { "gameKey": "quest/041/AktKba451_04125#TEXT_AKTKBA451_04125_DOMANRESIDENTOFFICER_000_201", "hash": "BA1C155BA23C8CEE", "target": "Bluźniercza bestia nie żyje!? Co za wspaniała nowina! Muszę zaraz powiadomić pozostałych delegatów." },
     { "gameKey": "quest/041/AktKba451_04125#TEXT_AKTKBA451_04125_DOMANRESIDENTOFFICER_000_202", "hash": "BEE8736E1AF8D412", "target": "Jeszcze raz dziękuję, że <if(gnum4,odpowiedziała pani,odpowiedział pan)> na nasze wezwanie. Gdyby znowu coś nam zagroziło, obyśmy mogli liczyć na <if(gnum4,pani,pana)> pomoc." },
-    { "gameKey": "quest/041/AktKba451_04125#TEXT_AKTKBA451_04125_SYSTEM_100_205", "hash": "DFB61FFBAD557614", "target": "Możesz już farbować wyposażenie przeznaczone dla jobów fizycznego DPS dystansowego na 90. poziomie." },
-    { "gameKey": "quest/041/AktKba451_04125#TEXT_AKTKBA451_04125_SYSTEM_100_206", "hash": "E0A1C2926E755E7C", "target": "Wyposażenie dla poszczególnych jobów zdobędziesz po spełnieniu określonych warunków w głównych misjach Endwalker." }
+    { "gameKey": "quest/041/AktKba451_04125#TEXT_AKTKBA451_04125_SYSTEM_100_205", "hash": "DFB61FFBAD557614", "target": "Możesz już farbować wyposażenie przeznaczone dla profesji fizycznego DPS dystansowego na 90. poziomie." },
+    { "gameKey": "quest/041/AktKba451_04125#TEXT_AKTKBA451_04125_SYSTEM_100_206", "hash": "E0A1C2926E755E7C", "target": "Wyposażenie dla poszczególnych profesji zdobędziesz po spełnieniu określonych warunków w głównych misjach Endwalker." }
   ]
 }

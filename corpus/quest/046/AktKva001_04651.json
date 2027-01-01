@@ -2,7 +2,7 @@
   "conversation": "quest/046/AktKva001_04651",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/046/AktKva001_04651#TEXT_AKTKVA001_04651_SYSTEM_100_000", "hash": "1B90F4C9B00426A0", "target": "Aby podjąć to zadanie, musisz grać jako Uczeń Wojny lub Uczeń Magii na poziomie co najmniej 90. Ograniczone joby nie mogą wziąć udziału." },
+    { "gameKey": "quest/046/AktKva001_04651#TEXT_AKTKVA001_04651_SYSTEM_100_000", "hash": "1B90F4C9B00426A0", "target": "Aby podjąć to zadanie, musisz grać jako Uczeń Wojny lub Uczeń Magii na poziomie co najmniej 90. Ograniczone profesje nie mogą wziąć udziału." },
     { "gameKey": "quest/046/AktKva001_04651#TEXT_AKTKVA001_04651_OSMON_000_001", "hash": "E49D53C88CFBA38A", "target": "Dzień dobry, w czym mogę pomóóóc... Zaraz, czy to <if(gnum4,pani,pan)> jest <string(gstr1)>?" },
     { "gameKey": "quest/046/AktKva001_04651#TEXT_AKTKVA001_04651_OSMON_000_002", "hash": "415158F49175C517", "target": "Ha! Wiedziałem, że skądś znam tę bohaterską twarz!" },
     { "gameKey": "quest/046/AktKva001_04651#TEXT_AKTKVA001_04651_OSMON_000_003", "hash": "9387FAA4EB024083", "target": "Co za przyjemność <if(gnum4,panią,pana)> poznać! Jestem Osmon." },

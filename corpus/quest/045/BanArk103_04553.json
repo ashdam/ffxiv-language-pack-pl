@@ -2,7 +2,7 @@
   "conversation": "quest/045/BanArk103_04553",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/045/BanArk103_04553#TEXT_BANARK103_04553_SEQ_00", "hash": "3969D744CA96B497", "target": "Maru z żalem wpatruje się w pustą skrzynię.<br><br>※Poziom trudności tego zadania został dostosowany do twojego aktualnego poziomu. Możesz je kontynuować tylko w klasie lub jobie, w których je przyjęto." },
+    { "gameKey": "quest/045/BanArk103_04553#TEXT_BANARK103_04553_SEQ_00", "hash": "3969D744CA96B497", "target": "Maru z żalem wpatruje się w pustą skrzynię.<br><br>※Poziom trudności tego zadania został dostosowany do twojego aktualnego poziomu. Możesz je kontynuować tylko w tej samej klasie lub profesji co w chwili przyjęcia." },
     { "gameKey": "quest/045/BanArk103_04553#TEXT_BANARK103_04553_TODO_00", "hash": "57C8E9D5771B2E5E", "target": "Rozejrzyj się we wskazanym miejscu i pokonaj manjusaki, które się pojawią" },
     { "gameKey": "quest/045/BanArk103_04553#TEXT_BANARK103_04553_TODO_01", "hash": "23B2A44383EEF07A", "target": "Dostarcz wiązkę grubych pnączy manjusaka Maru" },
     { "gameKey": "quest/045/BanArk103_04553#TEXT_BANARK103_04553_MARU_000_001", "hash": "7602E6F4811024C6", "target": "Posłuchaj, <split(<string(gstr1)>, ,1)>─dobry woźnica jest gotów ruszyć w każdej chwili. Dlatego regularnie sprawdza, czy z wozem wszystko w porządku." },

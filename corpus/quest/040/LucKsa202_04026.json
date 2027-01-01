@@ -34,7 +34,7 @@
     { "gameKey": "quest/040/LucKsa202_04026#TEXT_LUCKSA202_04026_MIKOTO_000_040", "hash": "4BA8237240B35A0B", "target": "Wszystko wydaje się w porządku. Czy <if(gnum4,jest pani gotowa,jest pan gotów)>, <split(<string(gstr1)>, ,1)>?" },
     { "gameKey": "quest/040/LucKsa202_04026#TEXT_LUCKSA202_04026_SYSTEM_100_040", "hash": "CA5DA0DAE80BBDCB", "target": "Po rozmowie z Mikoto rozpocznie się seria przerywników filmowych." },
     { "gameKey": "quest/040/LucKsa202_04026#TEXT_LUCKSA202_04026_SYSTEM_100_041", "hash": "2A30BDBEC920ABEA", "target": "Zarezerwuj sobie dość czasu, aby obejrzeć je w całości." },
-    { "gameKey": "quest/040/LucKsa202_04026#TEXT_LUCKSA202_04026_SYSTEM_100_042", "hash": "9D3F4D6D02981B15", "target": "Aby kontynuować, wybierz klasę lub job Uczniów Wojny lub Magii na co najmniej 80. poziomie." },
+    { "gameKey": "quest/040/LucKsa202_04026#TEXT_LUCKSA202_04026_SYSTEM_100_042", "hash": "9D3F4D6D02981B15", "target": "Aby kontynuować, wybierz klasę lub profesję Uczniów Wojny lub Magii na co najmniej 80. poziomie." },
     { "gameKey": "quest/040/LucKsa202_04026#TEXT_LUCKSA202_04026_Q1_000_000", "hash": "026983D691BCE4BD", "target": "Co powiesz?" },
     { "gameKey": "quest/040/LucKsa202_04026#TEXT_LUCKSA202_04026_A1_000_000", "hash": "88F5DE3721A73D2C", "target": "Jeszcze chwilka. Tyle co dwa machnięcia ogonem Hrothgara." },
     { "gameKey": "quest/040/LucKsa202_04026#TEXT_LUCKSA202_04026_A2_000_000", "hash": "FB41999AAEDDECEC", "target": "Pytasz, czy <italic(1)>ja<italic(0)> mogę ruszać? To ja na was czekam!" },

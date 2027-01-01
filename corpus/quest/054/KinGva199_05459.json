@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/054/KinGva199_05459#TEXT_KINGVA199_05459_SYSTEM_100_000", "hash": "FA4C847EDD53344B", "target": "Aby podjąć to zadanie, musisz spełnić następujące warunki:" },
     { "gameKey": "quest/054/KinGva199_05459#TEXT_KINGVA199_05459_SYSTEM_110_000", "hash": "BD2D633A4A6A9028", "target": "1. Licencja na FINAL FANTASY XIV: Dawntrail musi być przypisana do twojego konta usługi.<br>2. Musisz ukończyć zadanie „Lektura, która rzuca czar”." },
-    { "gameKey": "quest/054/KinGva199_05459#TEXT_KINGVA199_05459_SYSTEM_120_000", "hash": "DE1EDE536721A878", "target": "3. Musisz grać jako Uczeń Wojny lub Uczeń Magii na co najmniej 100. poziomie. Ograniczone joby są niedozwolone." },
+    { "gameKey": "quest/054/KinGva199_05459#TEXT_KINGVA199_05459_SYSTEM_120_000", "hash": "DE1EDE536721A878", "target": "3. Musisz grać jako Uczeń Wojny lub Uczeń Magii na co najmniej 100. poziomie. Ograniczone profesje są niedozwolone." },
     { "gameKey": "quest/054/KinGva199_05459#TEXT_KINGVA199_05459_SHORTHANDDOLL_000_000", "hash": "494424690BDC8697", "target": "WiTaM, <if(gnum4,PoSzUkIwAcZkO pRzYgÓd,PoSzUkIwAcZu PrZyGóD)>! DzIęKuJę <if(gnum4,PaNi,PaNu)> Za PoMoC w TyCh NiEtYpOwYcH zLeCeNiAcH. nAzYwAm SiĘ mEmOlIvIa I zApIsUjĘ pRzEbIeG <if(gnum4,PaNi,PaNa)> WyPrAw." },
     { "gameKey": "quest/054/KinGva199_05459#TEXT_KINGVA199_05459_SHORTHANDDOLL_000_001", "hash": "D1098A32EBDF1564", "target": "CzY mA <if(gnum4,PaNi,PaN)> JaKąŚ hIsToRiĘ dO oPoWiEdZeNiA?" },
     { "gameKey": "quest/054/KinGva199_05459#TEXT_KINGVA199_05459_SHORTHANDDOLL_000_002", "hash": "32DEC8AED8EFE73D", "target": "ZaPiSuJę KaŻdE <if(gnum4,PaNi,PaNa)> SłOwO... PoMiJaM zBęDnE sZcZeGóŁy." },

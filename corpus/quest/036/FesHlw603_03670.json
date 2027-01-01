@@ -20,7 +20,7 @@
     { "gameKey": "quest/036/FesHlw603_03670#TEXT_FESHLW603_03670_WITCH03670_000_024", "hash": "9A3663AD04B73410", "target": "Nasza posiadłość niewiele ma wspólnego z miejscami z <if(gnum4,pani,pana)> szarego, przewidywalnego świata. Och, oczywiście też mamy tu zasady. Tyle że jest ich mniej, a za ich złamanie płaci się znacznie drożej..." },
     { "gameKey": "quest/036/FesHlw603_03670#TEXT_FESHLW603_03670_WITCH03670_000_025", "hash": "A5F62ACEAF714666", "target": "Powodzenia, <if(gnum4,moja droga,mój drogi)>!" },
     { "gameKey": "quest/036/FesHlw603_03670#TEXT_FESHLW603_03670_SYSTEM_000_026", "hash": "9F73D746FB5705AD", "target": "Odblokowano sezonową instancję Haunted Manor. Aby wejść do posiadłości, porozmawiaj z arlekinem przewodnikiem w Amfiteatrze Mih Khetto lub w Żołędziowym Sadzie." },
-    { "gameKey": "quest/036/FesHlw603_03670#TEXT_FESHLW603_03670_SYSTEM_000_027", "hash": "1D110E064CE01E04", "target": "Haunted Manor to instancja dla czteroosobowej drużyny. Nie obowiązują żadne ograniczenia dotyczące klasy, jobu ani poziomu." },
+    { "gameKey": "quest/036/FesHlw603_03670#TEXT_FESHLW603_03670_SYSTEM_000_027", "hash": "1D110E064CE01E04", "target": "Haunted Manor to instancja dla czteroosobowej drużyny. Nie obowiązują żadne ograniczenia dotyczące klasy, profesji ani poziomu." },
     { "gameKey": "quest/036/FesHlw603_03670#TEXT_FESHLW603_03670_SYSTEM_000_028", "hash": "826258B454FCCA21", "target": "Jeśli drużyna zgłosi się w mniej niż cztery osoby, system automatycznie dobierze brakujących graczy." }
   ]
 }

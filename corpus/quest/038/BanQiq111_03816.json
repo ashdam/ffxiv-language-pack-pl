@@ -2,7 +2,7 @@
   "conversation": "quest/038/BanQiq111_03816",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/038/BanQiq111_03816#TEXT_BANQIQ111_03816_SEQ_00", "hash": "0D377B5E1F3A73B2", "target": "Qhoterl Pasol chce ożywić bure tkaniny.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tym samym jobem co w chwili jego przyjęcia." },
+    { "gameKey": "quest/038/BanQiq111_03816#TEXT_BANQIQ111_03816_SEQ_00", "hash": "0D377B5E1F3A73B2", "target": "Qhoterl Pasol chce ożywić bure tkaniny.<br><br>※Poziom trudności tego zadania został dostosowany do twojego obecnego poziomu. Możesz je kontynuować wyłącznie tą samą klasą lub tą samą profesją co w chwili jego przyjęcia." },
     { "gameKey": "quest/038/BanQiq111_03816#TEXT_BANQIQ111_03816_SEQ_01", "hash": "314AF39AB9F86BF1", "target": "Zanieść Qhoterl Pasol składniki." },
     { "gameKey": "quest/038/BanQiq111_03816#TEXT_BANQIQ111_03816_TODO_00", "hash": "3AF69C52FDE5CEC8", "target": "<if([lnum4==16],<if([lnum1<lnum2],Wydobądź wyborny fioletowy pigment w Ślepym Lesie Yx'Maja,Zanieś wyborny fioletowy pigment Qhoterl Pasol)>,<if([lnum4==17],<if([lnum1<lnum2],Zbierz wyborną kurkumę w Ślepym Lesie Yx'Maja,Zanieś wyborną kurkumę Qhoterl Pasol)>,<if([lnum4==18],<if([lnum1<lnum2],Złów okazałego spiralnika w Południowym Żalu Mjrl,Zanieś okazałego spiralnika Qhoterl Pasol)>,)>)>)>." },
     { "gameKey": "quest/038/BanQiq111_03816#TEXT_BANQIQ111_03816_QHOTERLPASOL_000_000", "hash": "748EBCC3CF1F78FE", "target": "My, Qitari, umiemy tkać. Od pokoleń szyjemy z naszych tkanin ubrania i torby, a potem zdobimy je barwnymi wzorami." },
