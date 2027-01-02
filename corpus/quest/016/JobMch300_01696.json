@@ -74,8 +74,8 @@
     { "gameKey": "quest/016/JobMch300_01696#TEXT_JOBMCH300_01696_ROSTNSTHAL_000_078", "hash": "EB4AD2613A0871AB", "target": "... Nie jesteś z tych stron, co?" },
     { "gameKey": "quest/016/JobMch300_01696#TEXT_JOBMCH300_01696_ROSTNSTHAL_000_079", "hash": "2BA663734F802395", "target": "Dobra, Stephanivien. Dam twojemu szczeniakowi jedną pieprzoną szansę─jedną lekcję, żeby zobaczyć, co <if(gnum4,w niej,w nim)> siedzi." },
     { "gameKey": "quest/016/JobMch300_01696#TEXT_JOBMCH300_01696_STEPHANIVIEN_000_080", "hash": "62FC75CC4ED7381D", "target": "Los Skysteel Manufactory, ba, cała przyszłość mechaniki zależy od twoich paluchów jak kiełbasy! Chwyć za broń i celuj w gwiazdy!" },
-    { "gameKey": "quest/016/JobMch300_01696#TEXT_JOBMCH300_01696_SYSTEM_000_090", "hash": "6ED16666D47B9304", "target": "Odblokowano nowy job! Możesz go wybrać w dowolnej chwili, wyposażając się w broń otrzymaną za tę misję." },
-    { "gameKey": "quest/016/JobMch300_01696#TEXT_JOBMCH300_01696_SYSTEM_000_091", "hash": "8001656C54F70FD0", "target": "Zapisz noszony sprzęt w <colortype(500)><edgecolortype(501)>zestawie wyposażenia<edgecolortype(0)><colortype(0)>. Dzięki zestawom błyskawicznie zmienisz job bez ręcznego zakładania broni i reszty ekwipunku." },
+    { "gameKey": "quest/016/JobMch300_01696#TEXT_JOBMCH300_01696_SYSTEM_000_090", "hash": "6ED16666D47B9304", "target": "Odblokowano nową profesję! Możesz ją wybrać w dowolnej chwili, wyposażając się w broń otrzymaną za tę misję." },
+    { "gameKey": "quest/016/JobMch300_01696#TEXT_JOBMCH300_01696_SYSTEM_000_091", "hash": "8001656C54F70FD0", "target": "Zapisz noszony sprzęt w <colortype(500)><edgecolortype(501)>zestawie wyposażenia<edgecolortype(0)><colortype(0)>. Dzięki zestawom błyskawicznie zmienisz profesję bez ręcznego zakładania broni i reszty ekwipunku." },
     { "gameKey": "quest/016/JobMch300_01696#TEXT_JOBMCH300_01696_SYSTEM_000_092", "hash": "0F385A10830583F0", "target": "Przycisk „Zestaw wyposażenia” znajduje się u góry okna <colortype(500)><edgecolortype(501)>Postać<edgecolortype(0)><colortype(0)>." }
   ]
 }

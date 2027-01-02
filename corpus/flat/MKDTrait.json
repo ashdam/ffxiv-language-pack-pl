@@ -19,7 +19,7 @@
     { "gameKey": "MKDTrait#8.3", "hash": "726D1C0E64815E94", "target": "Ulepszenie Iainuki" },
     { "gameKey": "MKDTrait#8.4", "hash": "7151BE1F46F8BEFD", "target": "Zwiększa moc <colortype(500)><edgecolortype(501)>Iainuki<edgecolortype(0)><colortype(0)> do 500 i szansę na natychmiastowe zabicie celu do 10%." },
     { "gameKey": "MKDTrait#9.3", "hash": "F2224E9995519A74", "target": "Ulepszone śpiewy" },
-    { "gameKey": "MKDTrait#9.4", "hash": "E1A11D3ED589767C", "target": "Zwiększa skuteczność pieśni wraz z poziomem jobu Phantom Bard." },
+    { "gameKey": "MKDTrait#9.4", "hash": "E1A11D3ED589767C", "target": "Zwiększa skuteczność pieśni wraz z poziomem profesji Phantom Bard." },
     { "gameKey": "MKDTrait#10.3", "hash": "4C5C99385AED3F10", "target": "Otwieranie zamków" },
     { "gameKey": "MKDTrait#10.4", "hash": "11E92DF83A6931A8", "target": "Pozwala otwierać zamknięte drzwi w lochach." },
     { "gameKey": "MKDTrait#11.3", "hash": "0488EF9A904FDFF5", "target": "Ulepszenie Phantom Fire" },
@@ -39,6 +39,6 @@
     { "gameKey": "MKDTrait#18.3", "hash": "413D4D819F069D96", "target": "Dualcast" },
     { "gameKey": "MKDTrait#18.4", "hash": "9A87DADFA8E20C08", "target": "Zapewnia efekt <colortype(506)><edgecolortype(507)>Podwójnej inkantacji<edgecolortype(0)><colortype(0)> po rzuceniu dowolnego zaklęcia z czasem rzucania. Podczas działania <colortype(506)><edgecolortype(507)>Podwójnej inkantacji<edgecolortype(0)><colortype(0)> następne zaklęcie rzucisz natychmiast. Efekt kończy się po wykonaniu dowolnej akcji innej niż zdolność. Ataki automatyczne go nie przerywają.<br><colortype(504)><edgecolortype(505)>Czas działania: <edgecolortype(0)><colortype(0)>15 s" },
     { "gameKey": "MKDTrait#19.3", "hash": "F0BEB50635C27224", "target": "Elastyczność" },
-    { "gameKey": "MKDTrait#19.4", "hash": "9F1F491756D04A58", "target": "Pozwala zmieniać joby widmowe również wtedy, gdy jest to zwykle zabronione, a także podczas walki." }
+    { "gameKey": "MKDTrait#19.4", "hash": "9F1F491756D04A58", "target": "Pozwala zmieniać profesje widmowe również wtedy, gdy jest to zwykle zabronione, a także podczas walki." }
   ]
 }

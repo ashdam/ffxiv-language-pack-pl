@@ -222,9 +222,9 @@
     { "gameKey": "quest/044/AktKmg101_04450#TEXT_AKTKMG101_04450_TATARU_000_323", "hash": "17422C7077B4F096", "target": "I obiecuję, że pierwsza wybiegnę na powitanie, kiedy <if(gnum4,pani,pan)> wróci." },
     { "gameKey": "quest/044/AktKmg101_04450#TEXT_AKTKMG101_04450_TATARU_000_330", "hash": "FFAC288E514AE428", "target": "Przed odlotem proszę odebrać strój z rąk Varsarudh. Uszyliśmy go <italic(1)>po mistrzowsku<italic(0)>, specjalnie dla <if(gnum4,pani,pana)>." },
     { "gameKey": "quest/044/AktKmg101_04450#TEXT_AKTKMG101_04450_VARSARUDH_000_340", "hash": "48EE81373CD0B43C", "target": "Oprócz nowego stroju mamy broń i ubrania na każdą okazję. Proszę śmiało się rozejrzeć." },
-    { "gameKey": "quest/044/AktKmg101_04450#TEXT_AKTKMG101_04450_SYSTEM_000_341", "hash": "632C395FEC363B3A", "target": "U Varsarudh możesz teraz odebrać wyposażenie dla swojego joba." },
+    { "gameKey": "quest/044/AktKmg101_04450#TEXT_AKTKMG101_04450_SYSTEM_000_341", "hash": "632C395FEC363B3A", "target": "U Varsarudh możesz teraz odebrać wyposażenie dla swojej profesji." },
     { "gameKey": "quest/044/AktKmg101_04450#TEXT_AKTKMG101_04450_SYSTEM_000_342", "hash": "FCA37DE2804D3D39", "target": "Tę broń i wyposażenie można założyć już na poziomie 89. Ich statystyki podlegają wtedy synchronizacji poziomu przedmiotu." },
-    { "gameKey": "quest/044/AktKmg101_04450#TEXT_AKTKMG101_04450_SYSTEM_000_343", "hash": "F02C584F6C508793", "target": "Kiedy osiągniesz poziom 90 odpowiednim jobem, ograniczenie statystyk zniknie." },
-    { "gameKey": "quest/044/AktKmg101_04450#TEXT_AKTKMG101_04450_SYSTEM_000_344", "hash": "68858D513678CD7B", "target": "Wyposażenie możesz też farbować po ukończeniu zadań roli dla danego joba." }
+    { "gameKey": "quest/044/AktKmg101_04450#TEXT_AKTKMG101_04450_SYSTEM_000_343", "hash": "F02C584F6C508793", "target": "Kiedy osiągniesz poziom 90 w odpowiedniej profesji, ograniczenie statystyk zniknie." },
+    { "gameKey": "quest/044/AktKmg101_04450#TEXT_AKTKMG101_04450_SYSTEM_000_344", "hash": "68858D513678CD7B", "target": "Wyposażenie możesz też farbować po ukończeniu zadań roli dla danej profesji." }
   ]
 }

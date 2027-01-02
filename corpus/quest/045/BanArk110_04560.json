@@ -2,7 +2,7 @@
   "conversation": "quest/045/BanArk110_04560",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/045/BanArk110_04560#TEXT_BANARK110_04560_SEQ_00", "hash": "A89982A08A96D729", "target": "Maru ma nadzieję, że pomożesz mu zdobyć ukwiały.<br><br>※Poziom trudności tego zadania został dostosowany do twojego aktualnego poziomu. Możesz je kontynuować tylko w klasie lub jobie, w których je przyjęto." },
+    { "gameKey": "quest/045/BanArk110_04560#TEXT_BANARK110_04560_SEQ_00", "hash": "A89982A08A96D729", "target": "Maru ma nadzieję, że pomożesz mu zdobyć ukwiały.<br><br>※Poziom trudności tego zadania został dostosowany do twojego aktualnego poziomu. Możesz je kontynuować tylko w tej samej klasie lub profesji co w chwili przyjęcia." },
     { "gameKey": "quest/045/BanArk110_04560#TEXT_BANARK110_04560_TODO_00", "hash": "DB88366937D5A009", "target": "Zbierz czerwonokwiatowe ukwiały" },
     { "gameKey": "quest/045/BanArk110_04560#TEXT_BANARK110_04560_TODO_01", "hash": "CAECB6DEB1824B10", "target": "Zanieś Maru czerwonokwiatowe ukwiały" },
     { "gameKey": "quest/045/BanArk110_04560#TEXT_BANARK110_04560_MARU_000_000", "hash": "FBCCA5ED875EDFCA", "target": "<split(<string(gstr1)>, ,1)>, nazbierasz mi czerwonokwiatowych ukwiałów? Chcę wypróbować pewien przepis..." },
