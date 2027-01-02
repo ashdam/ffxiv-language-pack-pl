@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/006/ManSea006_00689#TEXT_MANSEA006_00689_SEQ_00", "hash": "FE949A099FBFD2ED", "target": "Ghimthota ma dla ciebie ważne zadanie." },
-    { "gameKey": "quest/006/ManSea006_00689#TEXT_MANSEA006_00689_SEQ_01", "hash": "8E745DAF3B17B126", "target": "W rzeczach Ahtzapfyna, pirata, który chciał wysadzić <italic(1)>Victory<italic(0)>, znaleziono zaszyfrowany list. Nikt ze straży nie potrafi odczytać dziwnych znaków. Ghimthota zamierza więc skorzystać z pomocy Baderona i jego osobliwych znajomych. Zanieś list gospodarzowi tawerny Drowning Wench." },
+    { "gameKey": "quest/006/ManSea006_00689#TEXT_MANSEA006_00689_SEQ_01", "hash": "8E745DAF3B17B126", "target": "W rzeczach Ahtzapfyna, pirata, który chciał wysadzić <italic(1)>Victory<italic(0)>, znaleziono zaszyfrowany list. Nikt ze straży nie potrafi odczytać dziwnych znaków. Ghimthota zamierza więc skorzystać z pomocy Baderona i jego osobliwych znajomych. Zanieś list gospodarzowi tawerny Tonąca Dziewka." },
     { "gameKey": "quest/006/ManSea006_00689#TEXT_MANSEA006_00689_SEQ_02", "hash": "631A726029419631", "target": "Kiedy Baderon czyta list, wyraźnie się niepokoi i każe ci szykować się na najgorsze. Zbierz się na odwagę i porozmawiaj z nim ponownie." },
     { "gameKey": "quest/006/ManSea006_00689#TEXT_MANSEA006_00689_TODO_00", "hash": "22FC4282D00F2DDE", "target": "Dostarcz tajemny list Baderonowi w Limsie Lominsie" },
     { "gameKey": "quest/006/ManSea006_00689#TEXT_MANSEA006_00689_GHIMTHOTA_000_1", "hash": "7C33307135CA69FC", "target": "<split(<string(gstr1)>, ,1)>. Po tym, czego <if(gnum4,dokonałaś,dokonałeś)>, wiem, że mogę ci powierzyć tę sprawę." },
@@ -11,7 +11,7 @@
     { "gameKey": "quest/006/ManSea006_00689#TEXT_MANSEA006_00689_GHIMTHOTA_000_3", "hash": "FCDA81F6A4C9F510", "target": "List napisano niezwykłym pismem. Podejrzewamy, że to jakiś szyfr." },
     { "gameKey": "quest/006/ManSea006_00689#TEXT_MANSEA006_00689_GHIMTHOTA_000_4", "hash": "665DEE19F3DA526A", "target": "Skoro wróg Limsy Lominsy zadał sobie trud, żeby zaszyfrować list, jego treść może być ważna dla Maelstromu. Niestety nikt z nas nie potrafi go odczytać." },
     { "gameKey": "quest/006/ManSea006_00689#TEXT_MANSEA006_00689_GHIMTHOTA_000_5", "hash": "4B40D46C56614E73", "target": "Podobno w takich sprawach Żółte Kurtki zwracają się do Baderona. On ma odpowiednie... znajomości." },
-    { "gameKey": "quest/006/ManSea006_00689#TEXT_MANSEA006_00689_GHIMTHOTA_000_6", "hash": "01696166122E86F9", "target": "Zanieś list gospodarzowi tawerny Drowning Wench. Ma trafić prosto do jego rąk, rozumiesz?" },
+    { "gameKey": "quest/006/ManSea006_00689#TEXT_MANSEA006_00689_GHIMTHOTA_000_6", "hash": "01696166122E86F9", "target": "Zanieś list gospodarzowi tawerny Tonąca Dziewka. Ma trafić prosto do jego rąk, rozumiesz?" },
     { "gameKey": "quest/006/ManSea006_00689#TEXT_MANSEA006_00689_BADERON_000_20", "hash": "351F53EE9A3D7EC5", "target": "Ahoj, <split(<string(gstr1)>, ,1)>! Słyszałem, że <if(gnum4,nieźle się spisałaś,nieźle się spisałeś)> w stoczni!" },
     { "gameKey": "quest/006/ManSea006_00689#TEXT_MANSEA006_00689_BADERON_000_21", "hash": "63340E8D15721E97", "target": "Ahtbyrm wszystko mi opowiedział. Biedaczysko wciąż nie doszedł do siebie po tym, co wyprawił jego stary. Ale przynajmniej dzięki tobie <italic(1)>Victory<italic(0)> nie poszła na dno, nim zdążyła wypłynąć." },
     { "gameKey": "quest/006/ManSea006_00689#TEXT_MANSEA006_00689_BADERON_000_22", "hash": "CAF4D967EAB42A41", "target": "Za to ci dziękuję!" },

@@ -10,7 +10,7 @@
     { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_YUBLI_000_002", "hash": "BD93F037801B6BAF", "target": "Ale <if(gnum4,nasza specjalna doradczyni sobie poradzi,nasz specjalny doradca sobie poradzi)>! Proszę wziąć te przyrządy. Można nimi wyciągnąć nektar, nie uszkadzając rośliny. Proszę się rozejrzeć koło wodospadu Xodune. Tam kwitną te kwiaty." },
     { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_YUBLI_000_010", "hash": "D958379B1AACF532", "target": "Czy udało się <if(gnum4,pani,panu)> zebrać dość nektaru?" },
     { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_YUBLI_000_020", "hash": "44EF82C3776FB0AD", "target": "Poznaję ten zapach! Znakomita robota, <split(<string(gstr1)>, ,1)>." },
-    { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_YUBLI_000_021", "hash": "4F977DA947E51C0A", "target": "Przepis na to kadzidło podali nam Hanuhanu. Podobno najlepiej działa na potwory, które żyją w Kozama'uka." },
+    { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_YUBLI_000_021", "hash": "4F977DA947E51C0A", "target": "Przepis na to kadzidło podali nam Hanuhanu. Podobno najlepiej działa na potwory, które żyją w Kozama'uce." },
     { "gameKey": "quest/052/BanPel113_05211#TEXT_BANPEL113_05211_YUBLI_000_022", "hash": "2F447052B6FA8B7E", "target": "Odkąd używamy tego kadzidła, jest mniej napaści potworów, goście są zadowoleni, a przewodnicy rzadziej muszą ich bronić. Tylko że szybko schodzi, więc dam znać, kiedy znów go zabraknie!" }
   ]
 }

@@ -2,11 +2,11 @@
   "conversation": "quest/006/SubWil115_00624",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_SEQ_00", "hash": "576EADF4629AC291", "target": "Tutusi z Camp Drybone szuka kogoś, kto zdobędzie polędwicę myotragusa." },
+    { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_SEQ_00", "hash": "576EADF4629AC291", "target": "Tutusi z Obozu Suchej Kości szuka kogoś, kto zdobędzie polędwicę myotragusa." },
     { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_SEQ_01", "hash": "A9E2BB3AB50D4B51", "target": "Tutusi i siostra Zozoru chcą spełnić życzenie ciężko rannego mężczyzny. Poprosił o steki z myotragusa, być może na ostatni posiłek. Upoluj kozy myotragus i zdobądź pięć kawałków polędwicy." },
-    { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_SEQ_02", "hash": "77D2FEA24C8197FD", "target": "Masz już pięć kawałków polędwicy myotragusa. Zanieś je siostrze Zozoru w gospodzie w Camp Drybone." },
+    { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_SEQ_02", "hash": "77D2FEA24C8197FD", "target": "Masz już pięć kawałków polędwicy myotragusa. Zanieś je siostrze Zozoru w gospodzie w Obozie Suchej Kości." },
     { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_SEQ_03", "hash": "0DF2D6375DD0467D", "target": "Mężczyzna, który prosił o steki, zmarł od ran, zanim udało się spełnić jego życzenie. Wróć do Tutusi z tą wiadomością." },
-    { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_SEQ_04", "hash": "F0F9679106FBBF70", "target": "Tutusi mówi, żeby nie brać sobie do serca tego, że nie udało się spełnić życzenia umierającego. W Camp Drybone śmierć to dla kupców chleb powszedni. Na żałobę nie ma czasu." },
+    { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_SEQ_04", "hash": "F0F9679106FBBF70", "target": "Tutusi mówi, żeby nie brać sobie do serca tego, że nie udało się spełnić życzenia umierającego. W Obozie Suchej Kości śmierć to dla kupców chleb powszedni. Na żałobę nie ma czasu." },
     { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_TODO_00", "hash": "4ED175750AF39387", "target": "Zdobądź polędwicę kóz myotragus" },
     { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_TODO_01", "hash": "A1DEB5AC6E3A2F5F", "target": "Dostarcz polędwicę myotragusa siostrze Zozoru" },
     { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_TODO_02", "hash": "03685651B40A863F", "target": "Wróć do Tutusi" },
@@ -19,7 +19,7 @@
     { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_ZOZORU_000_12", "hash": "83CEE3A8891F2546", "target": "...Obawiam się, że za późno. Mężczyzna, dla którego były te steki, przed chwilą skonał." },
     { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_ZOZORU_000_13", "hash": "88E981DA46ADD993", "target": "Proszę się nie martwić. Teraz ucztuje u boku Thala. A Thal widzi, ile serca <if(gnum4,włożyła pani,włożył pan)> w spełnienie jego prośby." },
     { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_TUTUSI_000_20", "hash": "E5E8FDE60D4EF9E0", "target": "Nie żyje? \\<wzdycha> Proszę się nie obwiniać. Liczy się to, że <if(gnum4,chciała mu pani,chciał mu pan)> pomóc. Bogowie widzą takie rzeczy." },
-    { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_TUTUSI_000_21", "hash": "C0C9C5E0B4843278", "target": "Za Camp Drybone jest cmentarz. Ludzie zwożą tu zmarłych i umierających. Nieraz po prostu ich zostawiają, żeby nie wydawać pieniędzy na pogrzeb." },
+    { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_TUTUSI_000_21", "hash": "C0C9C5E0B4843278", "target": "Za Obóz Suchej Kości jest cmentarz. Ludzie zwożą tu zmarłych i umierających. Nieraz po prostu ich zostawiają, żeby nie wydawać pieniędzy na pogrzeb." },
     { "gameKey": "quest/006/SubWil115_00624#TEXT_SUBWIL115_00624_TUTUSI_000_22", "hash": "5D6CCC31BD72A8B8", "target": "Do niego przynajmniej zdążyła przyjechać rodzina. Miał szczęście. Thal go wezwał, a my musimy żyć dalej. Ktoś musi załatwić miejsce na cmentarzu, wykopać grób, zabalsamować ciało, postawić nagrobek. Za wszystko w życiu się płaci. Nawet za śmierć." }
   ]
 }

@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/000/ClsCnj001_00048#TEXT_CLSCNJ001_00048_SEQ_00", "hash": "8BB0BA95F75BA6FA", "target": "Brat E<-->Sumi<-->Yan chce przybliżyć ci tajniki żywiołu ziemi." },
-    { "gameKey": "quest/000/ClsCnj001_00048#TEXT_CLSCNJ001_00048_SEQ_01", "hash": "9E9C300E5C6F7C70", "target": "Na naukę o żywiole ziemi brat E<-->Sumi<-->Yan wysyła cię do Słuchacza Nolanela. Znajdziesz go przy Błogosławionym Pąku w North Shroud." },
+    { "gameKey": "quest/000/ClsCnj001_00048#TEXT_CLSCNJ001_00048_SEQ_01", "hash": "9E9C300E5C6F7C70", "target": "Na naukę o żywiole ziemi brat E<-->Sumi<-->Yan wysyła cię do Słuchacza Nolanela. Znajdziesz go przy Błogosławionym Pąku w Północnym Całunie." },
     { "gameKey": "quest/000/ClsCnj001_00048#TEXT_CLSCNJ001_00048_SEQ_02", "hash": "5AC7DA7DF241ED0A", "target": "Nolanel wyznacza ci zadanie, które pogłębi twoje zrozumienie żywiołu ziemi. Zbadaj skażoną glebę na polu za Stajniami Mowy Drzew." },
     { "gameKey": "quest/000/ClsCnj001_00048#TEXT_CLSCNJ001_00048_SEQ_03", "hash": "3B8883EA63B9A12D", "target": "Pokonujesz skażonego żywiołaka ziemi, który wyłonił się ze skażonej gleby. Wróć do Błogosławionego Pąka i zdaj relację Nolanelowi." },
     { "gameKey": "quest/000/ClsCnj001_00048#TEXT_CLSCNJ001_00048_SEQ_04", "hash": "4AD74779F04F8564", "target": "Lekcja o żywiole ziemi dobiegła końca. Z nową wiedzą wróć do Gildii Zaklinaczy, gdzie czeka brat E<-->Sumi<-->Yan." },
@@ -15,7 +15,7 @@
     { "gameKey": "quest/000/ClsCnj001_00048#TEXT_CLSCNJ001_00048_ESUMIYAN_000_1", "hash": "3DFA4F5A930531F8", "target": "Dobrze znów widzieć <if(gnum4,panią,pana)>, <split(<string(gstr1)>, ,1)>. Czuję wokół spokój. To znak, że już potrafi <if(gnum4,pani,pan)> czerpać z energii stworzenia." },
     { "gameKey": "quest/000/ClsCnj001_00048#TEXT_CLSCNJ001_00048_ESUMIYAN_000_2", "hash": "F4CEDDFA0C56BCBF", "target": "To dobrze. Stąd bierze się cała nasza moc. Ale ta energia ma wiele składników. Czerpanie z niej bez poznania każdego z osobna to dopiero początek nauki zaklinania." },
     { "gameKey": "quest/000/ClsCnj001_00048#TEXT_CLSCNJ001_00048_ESUMIYAN_000_3", "hash": "51829212E5D87E53", "target": "W ramach dalszej nauki chciałbym przybliżyć <if(gnum4,pani,panu)> żywioł ziemi." },
-    { "gameKey": "quest/000/ClsCnj001_00048#TEXT_CLSCNJ001_00048_ESUMIYAN_000_4", "hash": "33B51494C33CD042", "target": "Proszę udać się do Błogosławionego Pąka w North Shroud i zaczerpnąć mądrości Słuchacza Nolanela." },
+    { "gameKey": "quest/000/ClsCnj001_00048#TEXT_CLSCNJ001_00048_ESUMIYAN_000_4", "hash": "33B51494C33CD042", "target": "Proszę udać się do Błogosławionego Pąka w Północnym Całunie i zaczerpnąć mądrości Słuchacza Nolanela." },
     { "gameKey": "quest/000/ClsCnj001_00048#TEXT_CLSCNJ001_00048_ESUMIYAN_000_5", "hash": "418A281029AC5F62", "target": "Mało który zaklinacz jest tak blisko z żywiołakami skał i gleby jak on. Do tego znakomicie uczy." },
     { "gameKey": "quest/000/ClsCnj001_00048#TEXT_CLSCNJ001_00048_ESUMIYAN_000_6", "hash": "4AC9336E449B69AF", "target": "Może <if(gnum4,pani,pan)> liczyć na bardzo pouczającą lekcję o ziemi." },
     { "gameKey": "quest/000/ClsCnj001_00048#TEXT_CLSCNJ001_00048_NOLANEL_000_21", "hash": "B9B9249994CFBAD6", "target": "Słuchacz Nolanel? To ja. W czym mogę pomóc?" },

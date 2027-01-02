@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/049/KinGmd111_04922#TEXT_KINGMD111_04922_SEQ_00", "hash": "C321BFC8C43D9B4C", "target": "Wuk Lamat chce załatwić ważną sprawę, zanim ruszy zbadać kopułę." },
-    { "gameKey": "quest/049/KinGmd111_04922#TEXT_KINGMD111_04922_TODO_00", "hash": "DE4BECEA3FBE13DA", "target": "Poszukaj zrozpaczonych mieszkańców w dzielnicy Resplendent Quarter" },
+    { "gameKey": "quest/049/KinGmd111_04922#TEXT_KINGMD111_04922_TODO_00", "hash": "DE4BECEA3FBE13DA", "target": "Poszukaj zrozpaczonych mieszkańców w dzielnicy Olśniewająca Dzielnica" },
     { "gameKey": "quest/049/KinGmd111_04922#TEXT_KINGMD111_04922_TODO_01", "hash": "0D666450EE441981", "target": "Poszukaj kolejnych zrozpaczonych mieszkańców" },
     { "gameKey": "quest/049/KinGmd111_04922#TEXT_KINGMD111_04922_TODO_02", "hash": "4A1F5213C321DDA1", "target": "Porozmawiaj z Wuk Lamat" },
     { "gameKey": "quest/049/KinGmd111_04922#TEXT_KINGMD111_04922_TODO_03", "hash": "E0342911B756FE4C", "target": "Porozmawiaj z G'rahą Tią" },
@@ -26,7 +26,7 @@
     { "gameKey": "quest/049/KinGmd111_04922#TEXT_KINGMD111_04922_ALISAIE_000_057", "hash": "DCD211E863C7352F", "target": "Dołączysz do nas, <split(<string(gstr1)>, ,1)>?" },
     { "gameKey": "quest/049/KinGmd111_04922#TEXT_KINGMD111_04922_KRILE_000_058", "hash": "8B73F74B278DBFE6", "target": "W takim razie w tym czasie Erenville i ja zajmiemy się zapasami na wyprawę." },
     { "gameKey": "quest/049/KinGmd111_04922#TEXT_KINGMD111_04922_WUKLAMAT_000_059", "hash": "D9E74BBE9857221D", "target": "Dzięki... Poproszę Straż Krajową, żeby rozgłosiła, gdzie będziemy przemawiać. Jak inaczej ludzie mają zdecydować, czy chcą przyjść?" },
-    { "gameKey": "quest/049/KinGmd111_04922#TEXT_KINGMD111_04922_ALPHINAUD_100_059", "hash": "DB32C841568CA56B", "target": "Zajmiesz się dzielnicami Resplendent Quarter i Bayside Bevy? Alisaie i ja podzielimy się resztą miasta." },
+    { "gameKey": "quest/049/KinGmd111_04922#TEXT_KINGMD111_04922_ALPHINAUD_100_059", "hash": "DB32C841568CA56B", "target": "Zajmiesz się dzielnicami Olśniewająca Dzielnica i Nadmorska Przystań? Alisaie i ja podzielimy się resztą miasta." },
     { "gameKey": "quest/049/KinGmd111_04922#TEXT_KINGMD111_04922_YSHTOLA_000_060", "hash": "3C84F5D17AB47291", "target": "Muszę później obejrzeć jednego z tych mechanicznych żołnierzy." },
     { "gameKey": "quest/049/KinGmd111_04922#TEXT_KINGMD111_04922_GRAHATIA_000_065", "hash": "611B1E590EC1D4D3", "target": "Chciałbym dać znać Thancredowi i Uriangerowi. Tylko nie wiem, czy są jeszcze w Turalu." },
     { "gameKey": "quest/049/KinGmd111_04922#TEXT_KINGMD111_04922_HOARDINGESIDENT04922_000_080", "hash": "4A1725A02C20538B", "target": "Muszę się zaopatrzyć w jedzenie i leki. Ile tylko się da. Co jeszcze? O niczym nie mogę zapomnieć..." },

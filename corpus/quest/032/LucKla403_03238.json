@@ -11,7 +11,7 @@
     { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_TODO_00", "hash": "9A2D02EE8E3EFACC", "target": "Porozmawiaj z Qeshi-Rae na Piargach." },
     { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_TODO_01", "hash": "FEFACB33E6752D19", "target": "<if([lnum1<lnum2],Zbierz czarny piasek eteryczny na Piargach,Dostarcz Qeshi-Rae czarny piasek eteryczny)>" },
     { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_TODO_02", "hash": "646E0DE8BBD92463", "target": "Użyj środka rozpraszającego iluzje we wskazanym miejscu." },
-    { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_TODO_03", "hash": "598961FB32CF2608", "target": "Porozmawiaj z Qeshi-Rae w Crystalline Mean." },
+    { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_TODO_03", "hash": "598961FB32CF2608", "target": "Porozmawiaj z Qeshi-Rae w Kryształowej Równowadze." },
     { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_SYSTEM_000_900", "hash": "7A7594AB1793A165", "target": "Aby podjąć to zadanie, ukończ najpierw misję główną „Widok z góry”." },
     { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_QESHIRAE_000_000", "hash": "7533012668637AA0", "target": "O, jesteś! No to możemy ruszać!" },
     { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_YALANA_000_001", "hash": "0384B3E152985146", "target": "Szefowo... Wypada najpierw powiedzieć, dokąd i po co się wybieramy." },
@@ -86,10 +86,10 @@
     { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_QESHIRAE_000_085", "hash": "9F8F3E459354F254", "target": "No cóż, <split(<string(gstr1)>, ,1)>, pod twoim dowództwem Drużyna Poszukiwaczy Samiela wykonała zadanie. Aż mi żal, ale pora ją rozwiązać." },
     { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_QESHIRAE_000_086", "hash": "EA98334297362E5B", "target": "Pewnie zaraz zajmiesz się milionem innych spraw, ale mam nadzieję, że o nas nie zapomnisz. Jak zobaczysz w drodze coś ciekawego, daj mi znać. Już ja się wymknę i sprawdzę!" },
     { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_SYSTEM_000_090", "hash": "5CACB397AC85CA5B", "target": "Qeshi-Rae jest zachwycona twoją pracą. Uważa cię teraz za <colortype(500)><edgecolortype(501)><if(gnum4,Honorową dowódczynię Drużyny Poszukiwaczy Samiela,Honorowego dowódcę Drużyny Poszukiwaczy Samiela)><edgecolortype(0)><colortype(0)>!" },
-    { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_SYSTEM_000_095", "hash": "B2D26325E2E86B30", "target": "Może komuś jeszcze w Crystalline Mean przyda się pomoc <if(gnum4,tak zdolnej rzemieślniczki,tak zdolnego rzemieślnika)>. Popytaj wśród pozostałych sekcji." },
+    { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_SYSTEM_000_095", "hash": "B2D26325E2E86B30", "target": "Może komuś jeszcze w Kryształowej Równowadze przyda się pomoc <if(gnum4,tak zdolnej rzemieślniczki,tak zdolnego rzemieślnika)>. Popytaj wśród pozostałych sekcji." },
     { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_SYSTEM_000_100", "hash": "C96B11ACB88976BF", "target": "Wszystkie dostępne dostawy masz już za sobą. Katliss chciałaby z tobą porozmawiać, kiedy znajdziesz chwilę." },
-    { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_SYSTEM_000_101", "hash": "9B1DAD0C3FA84904", "target": "Wróć do Crystalline Mean po ukończeniu misji głównej „Shadowbringers”." },
+    { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_SYSTEM_000_101", "hash": "9B1DAD0C3FA84904", "target": "Wróć do Kryształowej Równowagi po ukończeniu misji głównej „Shadowbringers”." },
     { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_SYSTEM_000_105", "hash": "181B7E473E7C664D", "target": "Wszystkie dostępne dostawy masz już za sobą. Katliss chciałaby z tobą porozmawiać, kiedy znajdziesz chwilę." },
-    { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_SYSTEM_000_106", "hash": "8FAE342F70DFDD3D", "target": "Znajdziesz ją przy głównej recepcji w Crystalline Mean." }
+    { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_SYSTEM_000_106", "hash": "8FAE342F70DFDD3D", "target": "Znajdziesz ją przy głównej recepcji w Kryształowej Równowadze." }
   ]
 }

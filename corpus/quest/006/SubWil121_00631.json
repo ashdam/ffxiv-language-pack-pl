@@ -2,10 +2,10 @@
   "conversation": "quest/006/SubWil121_00631",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/006/SubWil121_00631#TEXT_SUBWIL121_00631_SEQ_00", "hash": "D824C857C3FBE23A", "target": "Caitlyn w Camp Drybone szuka kogoś, kto dostarczy mięso." },
+    { "gameKey": "quest/006/SubWil121_00631#TEXT_SUBWIL121_00631_SEQ_00", "hash": "D824C857C3FBE23A", "target": "Caitlyn w Obozie Suchej Kości szuka kogoś, kto dostarczy mięso." },
     { "gameKey": "quest/006/SubWil121_00631#TEXT_SUBWIL121_00631_SEQ_01", "hash": "5CF16B6B429617E4", "target": "Caitlyn prosi, żeby zdobyć pięć kawałków mięsa tuko<-->tuko i zanieść je Benegerowi, bratu jej zmarłego narzeczonego. Znajdziesz go na Złotym Bazarze." },
     { "gameKey": "quest/006/SubWil121_00631#TEXT_SUBWIL121_00631_SEQ_02", "hash": "4D7918B7AB05CF9A", "target": "Masz już pięć kawałków mięsa tukotuko. Dostarcz je Benegerowi na Złotym Bazarze." },
-    { "gameKey": "quest/006/SubWil121_00631#TEXT_SUBWIL121_00631_SEQ_03", "hash": "4915BBD8E402DBCF", "target": "Beneger cieszy się z dostawy. Niedługo zjawią się głodni górnicy i będzie miał im co podać. Martwi go jednak, że Caitlyn wciąż tkwi w Camp Drybone, bo chce wytępić wszystkie kundle. Sam wciąż żałuje brata, ale chciałby, żeby Caitlyn wreszcie znalazła dla siebie coś poza zemstą." },
+    { "gameKey": "quest/006/SubWil121_00631#TEXT_SUBWIL121_00631_SEQ_03", "hash": "4915BBD8E402DBCF", "target": "Beneger cieszy się z dostawy. Niedługo zjawią się głodni górnicy i będzie miał im co podać. Martwi go jednak, że Caitlyn wciąż tkwi w Obozie Suchej Kości, bo chce wytępić wszystkie kundle. Sam wciąż żałuje brata, ale chciałby, żeby Caitlyn wreszcie znalazła dla siebie coś poza zemstą." },
     { "gameKey": "quest/006/SubWil121_00631#TEXT_SUBWIL121_00631_TODO_00", "hash": "6539DB75E991C015", "target": "Zdobądź kawałki mięsa tukotuko" },
     { "gameKey": "quest/006/SubWil121_00631#TEXT_SUBWIL121_00631_TODO_01", "hash": "38B35DEC57E7DACE", "target": "Dostarcz mięso tukotuko Benegerowi" },
     { "gameKey": "quest/006/SubWil121_00631#TEXT_SUBWIL121_00631_CAITLYN_000_1", "hash": "9F9710AB2074734E", "target": "O, to <if(gnum4,pani,pan)>! W samą porę. Spokojnie, tym razem nie poproszę o zabijanie kundli w odwecie za śmierć mojego narzeczonego." },
@@ -15,7 +15,7 @@
     { "gameKey": "quest/006/SubWil121_00631#TEXT_SUBWIL121_00631_BENEGER_000_10", "hash": "635B407607BF411C", "target": "Gdzie to przeklęte mięso tukotuko, o które prosiłem Caitlyn? Klienci zaraz się zjawią." },
     { "gameKey": "quest/006/SubWil121_00631#TEXT_SUBWIL121_00631_BENEGER_000_11", "hash": "741071F81E567E2A", "target": "Caitlyn <if(gnum4,panią,pana)> przysyła? Doskonale! Tyle mięsa tukotuko w zupełności wystarczy." },
     { "gameKey": "quest/006/SubWil121_00631#TEXT_SUBWIL121_00631_BENEGER_000_12", "hash": "064FB704481192F4", "target": "Na Złotym Bazarze zatrzymało się paru górników. Szukają w okolicy złóż mythrilu. Dla nich liczy się, żeby się nażreć, więc urządzę im ucztę z tego byle jakiego mięsa." },
-    { "gameKey": "quest/006/SubWil121_00631#TEXT_SUBWIL121_00631_BENEGER_000_13", "hash": "CF2C181B3C473F5D", "target": "Tylko <italic(1)>proszę<italic(0)> mi nie mówić, że Caitlyn dalej tkwi w tym samym miejscu w Drybone i posyła ludzi na kundle." },
+    { "gameKey": "quest/006/SubWil121_00631#TEXT_SUBWIL121_00631_BENEGER_000_13", "hash": "CF2C181B3C473F5D", "target": "Tylko <italic(1)>proszę<italic(0)> mi nie mówić, że Caitlyn dalej tkwi w tym samym miejscu w Suchej Kości i posyła ludzi na kundle." },
     { "gameKey": "quest/006/SubWil121_00631#TEXT_SUBWIL121_00631_BENEGER_000_14", "hash": "F9A4FEB2DDA0B8FC", "target": "\\<wzdycha> Mówiłem jej, że choćby nazbierała górę skór i łbów kundli, mojego brata to nie wskrzesi. Ja jakoś ułożyłem sobie życie po jego śmierci. Najwyższa pora, żeby ona też spróbowała." }
   ]
 }

@@ -13,10 +13,10 @@
     { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_THANCRED_000_000", "hash": "371C114E4258C1B1", "target": "Niechętnie to przyznaję, ale... marchewki całkiem mi smakowały." },
     { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_URIANGER_000_005", "hash": "556F7788B37EB74D", "target": "Hmm..." },
     { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_YSHTOLA_000_010", "hash": "50E2F512BF3EFE2F", "target": "Lud Loporrit pewnie aż podskoczyłby z radości na myśl o kolejnej pogawędce o marchewkach. Ale może pora zobaczyć coś więcej?" },
-    { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_COOKINGWAY_000_015", "hash": "FA7897F7675EE919", "target": "Masz ochotę na dokładkę? Możesz się najeść do woli, jak już obejrzysz resztę Bestways Burrow." },
+    { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_COOKINGWAY_000_015", "hash": "FA7897F7675EE919", "target": "Masz ochotę na dokładkę? Możesz się najeść do woli, jak już obejrzysz resztę Nora Bestways." },
     { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_LIVINGWAY_000_020", "hash": "F083B5B492248876", "target": "Chyba dość już tych marchewek. Zobaczmy, co jeszcze wam się przyda, dobrze?" },
     { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_LIVINGWAY_000_021", "hash": "D0454C784B8B0F2B", "target": "Zobaczycie, nasze ubrania zrobią na was wrażenie. Tędy!" },
-    { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_THANCRED_000_030", "hash": "3325B7D3C3AD4FD9", "target": "To nie wygląda na Sunsilk Tapestries, ale może nas jeszcze zaskoczą." },
+    { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_THANCRED_000_030", "hash": "3325B7D3C3AD4FD9", "target": "To nie wygląda na Jedwabie Słońca, ale może nas jeszcze zaskoczą." },
     { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_URIANGER_000_035", "hash": "CF91A32BFD21B4FA", "target": "Szaty z niebios, utkane dawnym, zapomnianym sposobem. Strój godny tych, co kroczą w cieniu i strzegą tajemnej wiedzy..." },
     { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_YSHTOLA_000_040", "hash": "38167D66875CB16F", "target": "Myślicie, że ich ubrania będą tak samo nieprzyzwoicie wielkie jak marchewki?" },
     { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_LIVINGWAY_000_050", "hash": "286247B3C4FC53D3", "target": "Jesteśmy na miejscu─to nasza pracownia odzieży." },
@@ -99,7 +99,7 @@
     { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_LIVINGWAY_000_186", "hash": "CED18DB53A1469E2", "target": "Hydaelyn stworzyła nas z miłości do Etheirys. Od początku mieliśmy ratować ludzi z tej jednej planety." },
     { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_LIVINGWAY_000_187", "hash": "3EF6FCC3E8D29E8C", "target": "Przecież lepiej skupić się na ratowaniu jednego świata, niż rozdzielić siły między czternaście i ryzykować, że nie ocalimy żadnego. Prawda?" },
     { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_THANCRED_000_188", "hash": "62160B43797B90ED", "target": "...Chyba masz rację." },
-    { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_YSHTOLA_000_189", "hash": "6FDD23DB8D956C72", "target": "Livingway, możemy sami rozejrzeć się po Bestways Burrow? Dałaś nam dużo do myślenia." },
+    { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_YSHTOLA_000_189", "hash": "6FDD23DB8D956C72", "target": "Livingway, możemy sami rozejrzeć się po Nora Bestways? Dałaś nam dużo do myślenia." },
     { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_LIVINGWAY_000_190", "hash": "8CEB0C093E87A1D7", "target": "Ależ oczywiście." },
     { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_YSHTOLA_000_191", "hash": "C5E4F544A7E26F28", "target": "Dziękuję. Do zobaczenia później." },
     { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_URIANGER_000_192", "hash": "2681308473DF5956", "target": "Jeśli pozwolisz, rad bym ci jeszcze przez chwilę towarzyszył." },
@@ -123,6 +123,6 @@
     { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_GROWINGWAY_000_220", "hash": "04865C204BE22EA7", "target": "O rety, ale wstyd. Obiecuję, że odtąd będę uważniejszy." },
     { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_GROWINGWAY_000_221", "hash": "03C8A9F492CB2CA2", "target": "Ponieważ część mieszkalna jest teraz zamknięta, przestawiłem teleporter tak, by łączył oba piętra. Może się na razie przyda." },
     { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_GROWINGWAY_000_222", "hash": "EA60258524012BE4", "target": "\\<wzdycha> Jaka szkoda, że nie udało się tam zajrzeć. Na pewno by się <if(gnum4,pani,panu)> spodobało." },
-    { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_SYSTEM_000_223", "hash": "FAAA5B715CEA7C1D", "target": "Możesz już korzystać z teleportera, żeby przemieszczać się między piętrami w Bestways Burrow." }
+    { "gameKey": "quest/044/AktKmc105_04403#TEXT_AKTKMC105_04403_SYSTEM_000_223", "hash": "FAAA5B715CEA7C1D", "target": "Możesz już korzystać z teleportera, żeby przemieszczać się między piętrami w Norze Bestways." }
   ]
 }

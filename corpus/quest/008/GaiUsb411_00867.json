@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/008/GaiUsb411_00867#TEXT_GAIUSB411_00867_SEQ_00", "hash": "A39F5472CA96B700", "target": "Uzdrowicielka A'rhunlika jak zwykle wita cię uśmiechem i zaraz znajduje ci zajęcie. Komu by to przeszkadzało, skoro sprawa słuszna, a uśmiech tak piękny?" },
-    { "gameKey": "quest/008/GaiUsb411_00867#TEXT_GAIUSB411_00867_SEQ_01", "hash": "0963527EC19F1E04", "target": "A'rhunlika przygotowała grzane wino z ziołami. Pachnie słońcem Wineport, trzeba je tylko podgrzać. Zanieś butelki do gorącego źródła i zanurz je w wodzie." },
+    { "gameKey": "quest/008/GaiUsb411_00867#TEXT_GAIUSB411_00867_SEQ_01", "hash": "0963527EC19F1E04", "target": "A'rhunlika przygotowała grzane wino z ziołami. Pachnie słońcem Port Wina, trzeba je tylko podgrzać. Zanieś butelki do gorącego źródła i zanurz je w wodzie." },
     { "gameKey": "quest/008/GaiUsb411_00867#TEXT_GAIUSB411_00867_SEQ_02", "hash": "A882A1E8BAD7B251", "target": "Nad butelkami unosi się para i upojna woń. Wino na pewno jest już ciepłe. Wyjmij je z wody." },
     { "gameKey": "quest/008/GaiUsb411_00867#TEXT_GAIUSB411_00867_SEQ_03", "hash": "DBCF122CFABAD12B", "target": "Masz w ręku prawdziwe lekarstwo. Wino gorące jak piaski południa i głębokie w smaku jak północne morze. Zanieś je rannym, którymi opiekuje się A'rhunlika." },
     { "gameKey": "quest/008/GaiUsb411_00867#TEXT_GAIUSB411_00867_SEQ_04", "hash": "2D51DB29AA508B32", "target": "Ranni dostali już ciepłe wino. Wróć do A'rhunliki." },
@@ -13,7 +13,7 @@
     { "gameKey": "quest/008/GaiUsb411_00867#TEXT_GAIUSB411_00867_TODO_02", "hash": "6E9BEC9B5F30A1F5", "target": "Podaj ciepłe wino żołnierzom wracającym do zdrowia" },
     { "gameKey": "quest/008/GaiUsb411_00867#TEXT_GAIUSB411_00867_TODO_03", "hash": "604C860694566795", "target": "Powiedz A'rhunlice, że ranni dostali wino" },
     { "gameKey": "quest/008/GaiUsb411_00867#TEXT_GAIUSB411_00867_TODO_23", "hash": "C121AB80660498C1", "target": " " },
-    { "gameKey": "quest/008/GaiUsb411_00867#TEXT_GAIUSB411_00867_ARHUNLIKA_000_000", "hash": "F48BE155C964013B", "target": "Rannym żołnierzom podajemy grzane wino z Wineport. Przywraca równowagę soków w ciele i dodaje sił tym, których osłabiła gorączka." },
+    { "gameKey": "quest/008/GaiUsb411_00867#TEXT_GAIUSB411_00867_ARHUNLIKA_000_000", "hash": "F48BE155C964013B", "target": "Rannym żołnierzom podajemy grzane wino z Portu Wina. Przywraca równowagę soków w ciele i dodaje sił tym, których osłabiła gorączka." },
     { "gameKey": "quest/008/GaiUsb411_00867#TEXT_GAIUSB411_00867_ARHUNLIKA_000_001", "hash": "AC3FC5BC234595DD", "target": "A może zechce <if(gnum4,pani,pan)> się do czegoś przydać? Przygotowałam grzane wino, trzeba je tylko podgrzać. Proszę zanurzyć te butelki w tamtym gorącym źródle i podać wino tym, którzy go najbardziej potrzebują." },
     { "gameKey": "quest/008/GaiUsb411_00867#TEXT_GAIUSB411_00867_TODO_000_020", "hash": "177DE7C0B77F0D5E", "target": "Użyj butelki wina, aby otrzymać 4 porcje ciepłego wina" },
     { "gameKey": "quest/008/GaiUsb411_00867#TEXT_GAIUSB411_00867_IMUMU_000_030", "hash": "2B42C26170E464AA", "target": "Cholera... Już ledwie pamiętam, jak to jest, kiedy nic nie boli. Mam wrażenie, że leżę tu od zawsze." },

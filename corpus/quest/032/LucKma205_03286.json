@@ -28,7 +28,7 @@
     { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_ALPHINAUD_000_010", "hash": "8BC94766AB0D1293", "target": "Mówi się, że za dobry uczynek nie oczekuje się nagrody. A tu Tristol odwdzięczył się czymś równie niespodziewanym, co przydatnym." },
     { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_ALPHINAUD_000_011", "hash": "C95938B0D0133C0B", "target": "Musimy skorzystać z jego rady, zanim znajdą nowego malarza. Na szczęście umiem się trochę posługiwać pędzlem. Prawdziwemu artyście nie dorównam, ale chyba potrafię go udawać." },
     { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_ALPHINAUD_000_012", "hash": "71233DD7E6CFB877", "target": "A co z tobą... Hm. Jeśli nie masz nic przeciwko temu, żeby zostać w cieniu, może <if(gnum4,udawałabyś moją pomocnicę,udawałbyś mojego pomocnika)>?" },
-    { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_ALPHINAUD_000_013", "hash": "DF7425AA2140929B", "target": "A zatem umówione! Wracamy do Gatetown i czekamy, aż zjawią się te podłe kuglarki." },
+    { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_ALPHINAUD_000_013", "hash": "DF7425AA2140929B", "target": "A zatem umówione! Wracamy do Miasta Bram i czekamy, aż zjawią się te podłe kuglarki." },
     { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_ALPHINAUD_000_020", "hash": "B838B0AAC7737392", "target": "Teraz czekamy. Tu będzie w sam raz." },
     { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_ALPHINAUD_000_030", "hash": "5EB6AB2159E9C62D", "target": "Nadchodzą..." },
     { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_CLOWNOFRED_000_031", "hash": "1AAAEEDC95A1E0C5", "target": "Uszu nadstawcie, panie i panowie! Dziś szczęście nam sprzyja, zaraz wam opowiem!" },
@@ -45,7 +45,7 @@
     { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_ALPHINAUD_000_042", "hash": "9067A886CC42FB24", "target": "To <if(gnum4,moja pomocnica,mój pomocnik)>. Bez <if(gnum4,niej,niego)> moja sztuka nie mogłaby rozkwitać. Albo <if(gnum4,ona,on)> idzie ze mną, albo nie idę wcale!" },
     { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_CLOWNOFBLUE_000_043", "hash": "AB1448385D26C333", "target": "Czyli pasożyt. Niech wasz nowy pracodawca zdecyduje, co z <if(gnum4,nią,nim)> zrobić ─ nam to obojętne." },
     { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_CLOWNOFRED_000_044", "hash": "E69BC4AEB16008AB", "target": "Wolnego miejsca już nie mamy, więc do Eulmore powracamy!" },
-    { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_GATETOWNPEOPLE03286_000_045", "hash": "8A7DAD85AD421A47", "target": "(-Mieszkańcy Gatetown-)..." },
+    { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_GATETOWNPEOPLE03286_000_045", "hash": "8A7DAD85AD421A47", "target": "(-Mieszkańcy Miasto Bram-)..." },
     { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_CLOWNOFBLUE_000_046", "hash": "BBAB16B9C329F3DA", "target": "Och, rany! Meol! Jeszcze chwila i byśmy wyszły bez pożegnalnego daru!" },
     { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_CLOWNOFRED_000_047", "hash": "43E2AB8157CB1854", "target": "Opróżnimy worki bez zwłoki i do domu skierujemy kroki!" },
     { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_Q0_000_048", "hash": "B09E7D6D1FCE128A", "target": "Kontynuować główny wątek fabularny?" },
@@ -102,6 +102,6 @@
     { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_CORNENN_000_180", "hash": "E6A96BFB3FEBDF93", "target": "Chcecie się przedstawić państwu Chai? Już tłumaczę, jak zbudowane jest miasto. Miasto ma trzy poziomy, jeden nad drugim..." },
     { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_CORNENN_000_181", "hash": "AC9B56D441D9D61B", "target": "Ten poziom to Buttress. Nad nami jest Understory, gdzie stacjonuje wojsko. A jeszcze <italic(1)>wyżej<italic(0)> jest Canopy. Tam spędzają czas wolni obywatele Eulmore." },
     { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_CORNENN_000_182", "hash": "3BC4030088295224", "target": "Nowych patronów szukajcie na samej górze. Wejdźcie po schodach i poszukajcie Salonu Wielkiej Damy. Pewnie tam są." },
-    { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_CORNENN_000_190", "hash": "5132B655405571FE", "target": "Przecież mówiłem: schodami na poziom Canopy! Państwo Chai powinni być w Salonie Wielkiej Damy." }
+    { "gameKey": "quest/032/LucKma205_03286#TEXT_LUCKMA205_03286_CORNENN_000_190", "hash": "5132B655405571FE", "target": "Przecież mówiłem: schodami na poziom Koron Drzew! Państwo Chai powinni być w Salonie Wielkiej Damy." }
   ]
 }

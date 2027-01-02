@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/037/LucKmh103_03763#TEXT_LUCKMH103_03763_SEQ_00", "hash": "E6CD6F4E2AADEE8E", "target": "Alphinaud z zapałem zgłasza się do pomocy kapitan Lynie." },
     { "gameKey": "quest/037/LucKmh103_03763#TEXT_LUCKMH103_03763_TODO_00", "hash": "1416E16959B3A472", "target": "Porozmawiaj z Lyną" },
-    { "gameKey": "quest/037/LucKmh103_03763#TEXT_LUCKMH103_03763_TODO_01", "hash": "9EA68279194053BA", "target": "Porozmawiaj z Lyną w Fort Jobb w Lakeland" },
+    { "gameKey": "quest/037/LucKmh103_03763#TEXT_LUCKMH103_03763_TODO_01", "hash": "9EA68279194053BA", "target": "Porozmawiaj z Lyną w Forcie Jobb w Lakelandzie" },
     { "gameKey": "quest/037/LucKmh103_03763#TEXT_LUCKMH103_03763_TODO_02", "hash": "E61CA4C5B27CEF4D", "target": "Porozmawiaj ze zwiadowcą z Crystarium" },
     { "gameKey": "quest/037/LucKmh103_03763#TEXT_LUCKMH103_03763_TODO_03", "hash": "EE47CAA6DE014531", "target": "Porozmawiaj z Lyną" },
     { "gameKey": "quest/037/LucKmh103_03763#TEXT_LUCKMH103_03763_MYSTERYVOICE_000_000", "hash": "34438297D1DC27AC", "target": "Może mi się wydaje, ale Lyna jest ostatnio dla mnie dość... oschła. Chyba nie gniewa się jeszcze o tamten kawałek łososia?" },
@@ -14,7 +14,7 @@
     { "gameKey": "quest/037/LucKmh103_03763#TEXT_LUCKMH103_03763_ALPHINAUD_000_010", "hash": "BD9159E6713CFCD1", "target": "Nie powiem, lubię ślęczeć nad księgami, ale dobrze mi zrobi odrobina świeżego powietrza." },
     { "gameKey": "quest/037/LucKmh103_03763#TEXT_LUCKMH103_03763_ALPHINAUD_000_011", "hash": "2C2761A7CA758A74", "target": "No dobrze ─ chodźmy porozmawiać z Lyną." },
     { "gameKey": "quest/037/LucKmh103_03763#TEXT_LUCKMH103_03763_ALPHINAUD_000_015", "hash": "3EA0A8734614CE63", "target": "Pospieszmy się. Lyna chyba nie lubi, gdy ktoś każe jej czekać." },
-    { "gameKey": "quest/037/LucKmh103_03763#TEXT_LUCKMH103_03763_LYNA_000_020", "hash": "A4C0F9F112CDA523", "target": "Czas nagli, więc krótko. W Lakeland widziano pożeracza grzechów. Proszę o pomoc w jego zgładzeniu." },
+    { "gameKey": "quest/037/LucKmh103_03763#TEXT_LUCKMH103_03763_LYNA_000_020", "hash": "A4C0F9F112CDA523", "target": "Czas nagli, więc krótko. W Lakelandzie widziano pożeracza grzechów. Proszę o pomoc w jego zgładzeniu." },
     { "gameKey": "quest/037/LucKmh103_03763#TEXT_LUCKMH103_03763_ALPHINAUD_000_021", "hash": "366247F246C4C7E0", "target": "Pożeracza grzechów? Słyszałem, że nie wszystkie zniknęły po powrocie nocy, ale... może wezwijmy resztę?" },
     { "gameKey": "quest/037/LucKmh103_03763#TEXT_LUCKMH103_03763_LYNA_000_022", "hash": "5B307A43849226A9", "target": "Nie trzeba. Jeśli to jeden pożeracz grzechów, strażnicy powinni dać sobie z nim radę bez trudu." },
     { "gameKey": "quest/037/LucKmh103_03763#TEXT_LUCKMH103_03763_LYNA_000_023", "hash": "D1FF35609889E44D", "target": "Mimo to walka u boku <if(gnum4,Wojowniczki,Wojownika)> Ciemności byłaby dla nich cennym doświadczeniem." },

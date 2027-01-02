@@ -12,7 +12,7 @@
     { "gameKey": "quest/030/StmBdy004_03077#TEXT_STMBDY004_03077_TODO_00", "hash": "575236AE00BBB6D2", "target": "Porozmawiaj z Philiotem przy Kanale Przesyłu Materii VI<-->VII w Azys Lla" },
     { "gameKey": "quest/030/StmBdy004_03077#TEXT_STMBDY004_03077_TODO_01", "hash": "6EC6798E24D71C46", "target": "Wejdź do Fraktalnego Kontinuum (Trudny)" },
     { "gameKey": "quest/030/StmBdy004_03077#TEXT_STMBDY004_03077_TODO_02", "hash": "35B7E5DE7DB57F2C", "target": "Porozmawiaj z Philiotem przy Kanale Przesyłu Materii VI<-->VII" },
-    { "gameKey": "quest/030/StmBdy004_03077#TEXT_STMBDY004_03077_TODO_03", "hash": "A2E35A0650332F08", "target": "Porozmawiaj z Philiotem w Ehcatl w North Shroud" },
+    { "gameKey": "quest/030/StmBdy004_03077#TEXT_STMBDY004_03077_TODO_03", "hash": "A2E35A0650332F08", "target": "Porozmawiaj z Philiotem w Ehcatl w Północnym Całunie" },
     { "gameKey": "quest/030/StmBdy004_03077#TEXT_STMBDY004_03077_TODO_04", "hash": "0B7FD97DE2B478E8", "target": "Porozmawiaj z Philiotem" },
     { "gameKey": "quest/030/StmBdy004_03077#TEXT_STMBDY004_03077_PHILIOT_000_001", "hash": "B2B3B04066EE86DE", "target": "Przepraszam, czy to <if(gnum4,pani,pan)> jest <split(<string(gstr1)>, ,1)>?" },
     { "gameKey": "quest/030/StmBdy004_03077#TEXT_STMBDY004_03077_PHILIOT_000_002", "hash": "BA23A83C7F145407", "target": "Nazywam się Philiot. Od niedawna pracuję w Kuźniach Garlonda. Miło mi." },

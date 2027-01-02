@@ -6,7 +6,7 @@
     { "gameKey": "quest/042/AktKzg008_04283#TEXT_AKTKZG008_04283_TODO_00", "hash": "35F4526BA1D5C46A", "target": "Sprawdź, czy w gniazdach daidalionów są jaja" },
     { "gameKey": "quest/042/AktKzg008_04283#TEXT_AKTKZG008_04283_TODO_01", "hash": "A5B62E20CD42D15A", "target": "Zanieś jajo stworzenia daidalion Kalliasowi" },
     { "gameKey": "quest/042/AktKzg008_04283#TEXT_AKTKZG008_04283_KALLIAS_000_000", "hash": "60416830D3D24401", "target": "Ojej... Jak ja mam ze wszystkim zdążyć?" },
-    { "gameKey": "quest/042/AktKzg008_04283#TEXT_AKTKZG008_04283_KALLIAS_000_001", "hash": "3C05D9965F3006D4", "target": "O! <if(gnum4,Ochotniczka,Ochotnik)>! Masz ochotę zaskarbić sobie wdzięczność najzdolniejszego badacza w Elpis? Trzeba zebrać trochę jaj. Nic trudnego!" },
+    { "gameKey": "quest/042/AktKzg008_04283#TEXT_AKTKZG008_04283_KALLIAS_000_001", "hash": "3C05D9965F3006D4", "target": "O! <if(gnum4,Ochotniczka,Ochotnik)>! Masz ochotę zaskarbić sobie wdzięczność najzdolniejszego badacza w Elpisie? Trzeba zebrać trochę jaj. Nic trudnego!" },
     { "gameKey": "quest/042/AktKzg008_04283#TEXT_AKTKZG008_04283_Q1_000_000", "hash": "A09C9B0505951042", "target": "Co powiesz?" },
     { "gameKey": "quest/042/AktKzg008_04283#TEXT_AKTKZG008_04283_A1_000_001", "hash": "7FD50E5FA0CE1C46", "target": "Zbieranie jaj? Właśnie po to tu <if(gnum4,przybyłam,przybyłem)>!" },
     { "gameKey": "quest/042/AktKzg008_04283#TEXT_AKTKZG008_04283_A1_000_002", "hash": "C7B4425408EA18E9", "target": "Skoro to takie proste, czemu sam tego nie zrobisz?" },

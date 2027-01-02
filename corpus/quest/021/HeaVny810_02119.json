@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/021/HeaVny810_02119#TEXT_HEAVNY810_02119_SEQ_00", "hash": "4CD72D65FADF8272", "target": "Aytienne przygląda ci się od stóp do głów z szerokim uśmiechem." },
-    { "gameKey": "quest/021/HeaVny810_02119#TEXT_HEAVNY810_02119_SEQ_01", "hash": "EC62AE36E760576D", "target": "Aytienne od razu poznaje, że masz za sobą niejedną walkę. Pyta, czy zechcesz polować w Ishgardzie razem z nim i resztą klanu Centurio. Jeśli chcesz spróbować, poszukaj Ardolaina za barem w gospodzie The Forgotten Knight. On wyjaśni ci zasady." },
+    { "gameKey": "quest/021/HeaVny810_02119#TEXT_HEAVNY810_02119_SEQ_01", "hash": "EC62AE36E760576D", "target": "Aytienne od razu poznaje, że masz za sobą niejedną walkę. Pyta, czy zechcesz polować w Ishgardzie razem z nim i resztą klanu Centurio. Jeśli chcesz spróbować, poszukaj Ardolaina za barem w gospodzie Zapomniany Rycerz. On wyjaśni ci zasady." },
     { "gameKey": "quest/021/HeaVny810_02119#TEXT_HEAVNY810_02119_SEQ_02", "hash": "E1D452DF2B9A9F61", "target": "Ardolain objaśnia ci zasady polowań i wpisuje cię do klanu Centurio na próbę. Radzi zajrzeć na tablicę polowań klanu. Wisi na zewnątrz, przy górnym wejściu do gospody. Klan wywiesza na niej najnowsze zlecenia." },
     { "gameKey": "quest/021/HeaVny810_02119#TEXT_HEAVNY810_02119_SEQ_03", "hash": "3FC7F8BA99771321", "target": "Na tablicy polowań klanu wiszą zlecenia. Po przyjęciu do klanu Centurio na próbę możesz podejmować zlecenia pierwszego poziomu i odbierać za nie nagrody. Ardolain w gospodzie The Forgotten Knight udzieli ci informacji o polowaniach i wymieni Centurio Seals na wyjątkowe przedmioty. Jeśli nie masz pytań, wybierz zlecenie i zgładź wskazane potwory, by wśród zakrwawionych śniegów Ishgardu choć na chwilę zapanował spokój." },
     { "gameKey": "quest/021/HeaVny810_02119#TEXT_HEAVNY810_02119_TODO_00", "hash": "EA538A4C209DC044", "target": "Porozmawiaj z Ardolainem" },
@@ -24,6 +24,6 @@
     { "gameKey": "quest/021/HeaVny810_02119#TEXT_HEAVNY810_02119_SYSTEM_100_020", "hash": "892C11EB797291E2", "target": "Na tablicy polowań klanu wiszą zlecenia z opisami potworów do zgładzenia. Zgodnie z radą Ardolaina wybierz dowolne zlecenie pierwszego poziomu." },
     { "gameKey": "quest/021/HeaVny810_02119#TEXT_HEAVNY810_02119_SYSTEM_000_020", "hash": "3C113F61E3D82AA4", "target": "Po przyjęciu do klanu Centurio możesz brać z tablicy polowań klanu zlecenia pierwszego poziomu." },
     { "gameKey": "quest/021/HeaVny810_02119#TEXT_HEAVNY810_02119_SYSTEM_000_021", "hash": "AEB2F08C13EDCA72", "target": "Za zgładzenie potworów ze zleceń otrzymasz Centurio Seals do wymiany na wyjątkowe przedmioty." },
-    { "gameKey": "quest/021/HeaVny810_02119#TEXT_HEAVNY810_02119_SYSTEM_000_022", "hash": "A3EF351C9B5DE165", "target": "Jeśli chcesz wymienić Centurio Seals lub dowiedzieć się więcej o polowaniach, porozmawiaj z Ardolainem w gospodzie The Forgotten Knight." }
+    { "gameKey": "quest/021/HeaVny810_02119#TEXT_HEAVNY810_02119_SYSTEM_000_022", "hash": "A3EF351C9B5DE165", "target": "Jeśli chcesz wymienić Centurio Seals lub dowiedzieć się więcej o polowaniach, porozmawiaj z Ardolainem w gospodzie Zapomniany Rycerz." }
   ]
 }

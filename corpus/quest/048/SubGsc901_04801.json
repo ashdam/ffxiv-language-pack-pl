@@ -36,7 +36,7 @@
     { "gameKey": "quest/048/SubGsc901_04801#TEXT_SUBGSC901_04801_FGSCOUNTERMAN04801_000_033", "hash": "8859F4708B648E3D", "target": "Na tor można ruszyć w pojedynkę albo z całym sojuszem znajomych. Zapraszamy!" },
     { "gameKey": "quest/048/SubGsc901_04801#TEXT_SUBGSC901_04801_FGSCOUNTERMAN04801_000_034", "hash": "9C86FA39EBF2C1AD", "target": "Kiedy będzie <if(gnum4,pani gotowa,pan gotowy)>, proszę się zgłosić do rejestratora Blunderville. Gdy zbiorą się wszyscy zawodnicy, zaprowadzimy ich na start!" },
     { "gameKey": "quest/048/SubGsc901_04801#TEXT_SUBGSC901_04801_FGSCOUNTERMAN04801_000_035", "hash": "96F91994347DA965", "target": "To chyba wszystko na początek. Jeśli ma <if(gnum4,pani,pan)> jeszcze pytania o tor, chętnie odpowiem. Powodzenia! Oby udało się wyprzedzić wszystkich!" },
-    { "gameKey": "quest/048/SubGsc901_04801#TEXT_SUBGSC901_04801_SYSTEM_000_036", "hash": "B858C6F2208E409F", "target": "Na Blunderville Square i podczas zawodów Blunderville pojawi się specjalny HUD." },
+    { "gameKey": "quest/048/SubGsc901_04801#TEXT_SUBGSC901_04801_SYSTEM_000_036", "hash": "B858C6F2208E409F", "target": "Na Plac Blunderville i podczas zawodów Blunderville pojawi się specjalny HUD." },
     { "gameKey": "quest/048/SubGsc901_04801#TEXT_SUBGSC901_04801_SYSTEM_000_037", "hash": "CD72CBE98EC2F1A0", "target": "Jeśli chcesz dostosować HUD przed pierwszym startem, otwórz menu <colortype(500)><edgecolortype(501)>System<edgecolortype(0)><colortype(0)> i wybierz <colortype(500)><edgecolortype(501)>Układ HUD<edgecolortype(0)><colortype(0)>." }
   ]
 }

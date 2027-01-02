@@ -16,7 +16,7 @@
     { "gameKey": "quest/025/ClsMin650_02556#TEXT_CLSMIN650_02556_TODO_02", "hash": "A5DC24C274F89EED", "target": "Porozmawiaj ze Stackblox" },
     { "gameKey": "quest/025/ClsMin650_02556#TEXT_CLSMIN650_02556_TODO_03", "hash": "0DF1A6528ABB1A3E", "target": "Porozmawiaj ze Stickqixem" },
     { "gameKey": "quest/025/ClsMin650_02556#TEXT_CLSMIN650_02556_TODO_04", "hash": "066C5BD43F3D6AD4", "target": "Porozmawiaj z goblińskim kupcem" },
-    { "gameKey": "quest/025/ClsMin650_02556#TEXT_CLSMIN650_02556_TODO_05", "hash": "25536DA0BD06D0D2", "target": "<if([lnum1<lnum2],Wydobądź rudę piórkowego żelaza w Hells' Lid,Zanieś Stickqixowi bryły rudy piórkowego żelaza)>" },
+    { "gameKey": "quest/025/ClsMin650_02556#TEXT_CLSMIN650_02556_TODO_05", "hash": "25536DA0BD06D0D2", "target": "<if([lnum1<lnum2],Wydobądź rudę piórkowego żelaza w Wrota Piekieł,Zanieś Stickqixowi bryły rudy piórkowego żelaza)>" },
     { "gameKey": "quest/025/ClsMin650_02556#TEXT_CLSMIN650_02556_TODO_06", "hash": "C45BFE9874B880CB", "target": "Porozmawiaj ze Stickqixem" },
     { "gameKey": "quest/025/ClsMin650_02556#TEXT_CLSMIN650_02556_TODO_07", "hash": "BC54EBC5D50DC332", "target": "Porozmawiaj z Nonowatem" },
     { "gameKey": "quest/025/ClsMin650_02556#TEXT_CLSMIN650_02556_NONOWATO_000_001", "hash": "FFAAD62E14241210", "target": "<split(<string(gstr1)>, ,1)>, pora na kolejne zlecenie górnicze.<br>...Tak bym teraz powiedział, gdyby wszystko szło zgodnie z planem." },

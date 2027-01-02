@@ -2,9 +2,9 @@
   "conversation": "quest/002/SubWil034_00226",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/002/SubWil034_00226#TEXT_SUBWIL034_00226_SEQ_00", "hash": "2342F232F2D21477", "target": "Kikipu z osady The Silver Bazaar ma już po dziurki w nosie kilku robotników." },
-    { "gameKey": "quest/002/SubWil034_00226#TEXT_SUBWIL034_00226_SEQ_01", "hash": "E019ADA27450E86B", "target": "Czterech robotników od kafarów urządziło sobie przerwę w osadzie The Silver Bazaar i ani myśli wracać do pracy. Kikipu kończy się cierpliwość. Użyj gestu Powątpiewanie (/doubt), żeby podać w wątpliwość ich zachowanie, powód, dla którego tu przyszli, a może i sens ich istnienia. Powinni sobie pójść." },
-    { "gameKey": "quest/002/SubWil034_00226#TEXT_SUBWIL034_00226_SEQ_02", "hash": "7ED27DC378D24B6E", "target": "Udało ci się przepędzić robotników z The Silver Bazaar. Zanieś Kikipu dobrą wiadomość." },
+    { "gameKey": "quest/002/SubWil034_00226#TEXT_SUBWIL034_00226_SEQ_00", "hash": "2342F232F2D21477", "target": "Kikipu z osady Srebrny Bazar ma już po dziurki w nosie kilku robotników." },
+    { "gameKey": "quest/002/SubWil034_00226#TEXT_SUBWIL034_00226_SEQ_01", "hash": "E019ADA27450E86B", "target": "Czterech robotników od kafarów urządziło sobie przerwę w osadzie Srebrny Bazar i ani myśli wracać do pracy. Kikipu kończy się cierpliwość. Użyj gestu Powątpiewanie (/doubt), żeby podać w wątpliwość ich zachowanie, powód, dla którego tu przyszli, a może i sens ich istnienia. Powinni sobie pójść." },
+    { "gameKey": "quest/002/SubWil034_00226#TEXT_SUBWIL034_00226_SEQ_02", "hash": "7ED27DC378D24B6E", "target": "Udało ci się przepędzić robotników z Srebrny Bazar. Zanieś Kikipu dobrą wiadomość." },
     { "gameKey": "quest/002/SubWil034_00226#TEXT_SUBWIL034_00226_SEQ_03", "hash": "8D34EB4051F83607", "target": "To byli wynajęci opryszkowie w przebraniu robotników. Przysłano ich, żeby po cichu rozejrzeli się po działkach i uprzykrzyli życie mieszkańcom. Wystarczyło ich trochę przycisnąć, żeby uciekli. Oby na tym się skończyło..." },
     { "gameKey": "quest/002/SubWil034_00226#TEXT_SUBWIL034_00226_TODO_00", "hash": "0EC4FE52275A0739", "target": "Przepędź robotników gestem Powątpiewanie (/doubt)" },
     { "gameKey": "quest/002/SubWil034_00226#TEXT_SUBWIL034_00226_TODO_01", "hash": "9D2C8C44A780228E", "target": "Wróć do Kikipu" },

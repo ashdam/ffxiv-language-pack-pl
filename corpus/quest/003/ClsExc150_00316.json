@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/003/ClsExc150_00316#TEXT_CLSEXC150_00316_SEQ_00", "hash": "7C315B6C18F6DA5F", "target": "Mistrz topora Wyrnzoen ma dla ciebie nowe zadanie." },
-    { "gameKey": "quest/003/ClsExc150_00316#TEXT_CLSEXC150_00316_SEQ_01", "hash": "CF587735FFC14589", "target": "Potężna bestia zagraża mieszkańcom Western La Noscea. W Aleporcie odszukaj Reynfreda, znajomego Wyrnzoena, i wypytaj go o potwora." },
+    { "gameKey": "quest/003/ClsExc150_00316#TEXT_CLSEXC150_00316_SEQ_01", "hash": "CF587735FFC14589", "target": "Potężna bestia zagraża mieszkańcom Zachodnia La Noscea. W Aleporcie odszukaj Reynfreda, znajomego Wyrnzoena, i wypytaj go o potwora." },
     { "gameKey": "quest/003/ClsExc150_00316#TEXT_CLSEXC150_00316_SEQ_02", "hash": "8FCBC2784192066B", "target": "Odszukaj miejsce na północny zachód od Aleportu. Zagwiżdż tam, żeby wywabić Patripatana, a potem go pokonaj." },
     { "gameKey": "quest/003/ClsExc150_00316#TEXT_CLSEXC150_00316_SEQ_03", "hash": "71DAA38A9DC12619", "target": "Patripatan pokonany. Wróć do Gildii Maruderów i zamelduj się u mistrza topora Wyrnzoena." },
     { "gameKey": "quest/003/ClsExc150_00316#TEXT_CLSEXC150_00316_SEQ_04", "hash": "6220B9FC3974BB00", "target": "Wyrnzoen jest zadowolony z wyniku twojej wyprawy. Zleca ci kolejne tradycyjne ćwiczenie grabieżców. Odszukaj Skapfghima nad Rzeką Agelyss w Middle La Noscea i podejmij następną próbę." },
@@ -19,7 +19,7 @@
     { "gameKey": "quest/003/ClsExc150_00316#TEXT_CLSEXC150_00316_TODO_05", "hash": "E5A3D8B15E260D6B", "target": "Porozmawiaj ze Skapfghimem" },
     { "gameKey": "quest/003/ClsExc150_00316#TEXT_CLSEXC150_00316_TODO_06", "hash": "5F4DD98037A952C0", "target": "Zamelduj się u mistrza topora Wyrnzoena w Gildii Maruderów" },
     { "gameKey": "quest/003/ClsExc150_00316#TEXT_CLSEXC150_00316_WYRNZOEN_000_0", "hash": "3250759C638983B9", "target": "Widzę, że pilnie ćwiczysz. Nie musisz nic mówić. Wystarczy popatrzeć, jak stoisz i jak pewnie patrzysz mi w oczy." },
-    { "gameKey": "quest/003/ClsExc150_00316#TEXT_CLSEXC150_00316_WYRNZOEN_000_2", "hash": "30E0B29FEE6391C7", "target": "Pora znów chwycić za topór w imieniu gildii. Podobno w okolicach Aleportu w Western La Noscea grasuje wielki potwór." },
+    { "gameKey": "quest/003/ClsExc150_00316#TEXT_CLSEXC150_00316_WYRNZOEN_000_2", "hash": "30E0B29FEE6391C7", "target": "Pora znów chwycić za topór w imieniu gildii. Podobno w okolicach Aleportu w Zachodniej La Noscei grasuje wielki potwór." },
     { "gameKey": "quest/003/ClsExc150_00316#TEXT_CLSEXC150_00316_WYRNZOEN_000_3", "hash": "4B16005A8C0AF387", "target": "Daleko mu do Kujaty, ale mieszkańcom daje się we znaki. Trzeba go powstrzymać. Przy okazji przekonasz się, co dały ćwiczenia." },
     { "gameKey": "quest/003/ClsExc150_00316#TEXT_CLSEXC150_00316_WYRNZOEN_000_4", "hash": "0CB55BB20C905BC5", "target": "Jak go znaleźć? Tak się składa, że znam wprawnego myśliwego i łucznika, Reynfreda." },
     { "gameKey": "quest/003/ClsExc150_00316#TEXT_CLSEXC150_00316_WYRNZOEN_000_5", "hash": "9E6216C098DBFC64", "target": "Osiadł przed laty w Aleporcie i chętnie ci pomoże. Z jego pomocą szybko wytropisz bestię i wyprawisz ją na tamten świat. Oby topór trafiał w cel." },

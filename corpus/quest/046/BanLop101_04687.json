@@ -24,7 +24,7 @@
     { "gameKey": "quest/046/BanLop101_04687#TEXT_BANLOP101_04687_LOPORRIT4687_000_020", "hash": "190800580CA56670", "target": "Zabrakło materiałów? Ależ proszę bardzo! Mam ich aż nadto." },
     { "gameKey": "quest/046/BanLop101_04687#TEXT_BANLOP101_04687_MANAGINGWAY_000_030", "hash": "07ABDF88F6B5BDE0", "target": "Jak tam nasz kolega? Udało się zrobić części zamienne?" },
     { "gameKey": "quest/046/BanLop101_04687#TEXT_BANLOP101_04687_MANAGINGWAY_000_031", "hash": "E5281D51521387FE", "target": "Wspaniale! Z tymi częściami przez jakiś czas żadne awarie nie powinny przerywać nam zabawy." },
-    { "gameKey": "quest/046/BanLop101_04687#TEXT_BANLOP101_04687_MANAGINGWAY_000_032", "hash": "B31A10B1A6D85B8F", "target": "Nagłośnienie miało początkowo służyć do nadawania komunikatów dla gości w całym Bestways Burrow. Skoro goście z Etheirys już nie przybędą, używamy go w innym celu." },
+    { "gameKey": "quest/046/BanLop101_04687#TEXT_BANLOP101_04687_MANAGINGWAY_000_032", "hash": "B31A10B1A6D85B8F", "target": "Nagłośnienie miało początkowo służyć do nadawania komunikatów dla gości w całym Nora Bestways. Skoro goście z Etheirys już nie przybędą, używamy go w innym celu." },
     { "gameKey": "quest/046/BanLop101_04687#TEXT_BANLOP101_04687_MANAGINGWAY_000_033", "hash": "2DDBE21B243606BA", "target": "Nie wiemy, jak długo ten sprzęt wytrzyma w takich warunkach. Póki co zrobimy wszystko, żeby działał, jak należy." },
     { "gameKey": "quest/046/BanLop101_04687#TEXT_BANLOP101_04687_MANAGINGWAY_000_034", "hash": "0A8907AE11613F1F", "target": "Mam nadzieję, że znów nam <if(gnum4,pani,pan)> pomoże, <split(<string(gstr1)>, ,1)>. Proszę przyjąć ten drobny wyraz naszej wdzięczności." }
   ]

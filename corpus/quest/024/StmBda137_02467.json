@@ -3,14 +3,14 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_SEQ_00", "hash": "F1781ECDB3ECF9BF", "target": "Alisaie zastanawia się, jak zorganizować wyprawę na Daleki Wschód." },
-    { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_TODO_00", "hash": "39780F9753AAD531", "target": "Porozmawiaj z Alphinaudem w Limsa Lominsa" },
+    { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_TODO_00", "hash": "39780F9753AAD531", "target": "Porozmawiaj z Alphinaudem w Limsie Lominsie" },
     { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_TODO_01", "hash": "A47C99E0DED9D499", "target": "Porozmawiaj z Alphinaudem" },
-    { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_STORMOFFICER_100_001", "hash": "D6D5E6979B40B259", "target": "Na Llymlaen, jak znaleźli Rhalgr's Reach? Myślałem, że przez te iluzje niczego nie widać." },
+    { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_STORMOFFICER_100_001", "hash": "D6D5E6979B40B259", "target": "Na Llymlaen, jak znaleźli Ostoja Rhalgra? Myślałem, że przez te iluzje niczego nie widać." },
     { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_SERPENTOFFICER_100_005", "hash": "FA5159BEB7C02936", "target": "Poprosiłem Świątynię Cichej Polany, żeby przysłali do rannych wszystkich zaklinaczy, nawet tych bez doświadczenia. Oby to wystarczyło." },
     { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_ALPHINAUD_000_001", "hash": "8DC26F8D3F0332B1", "target": "Razem możemy dokonać tego, co w pojedynkę jest poza naszym zasięgiem." },
     { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_RAUBAHN_000_005", "hash": "BBAFB9F8670EC5FE", "target": "Podobno Zenos już wcześniej „oszczędzał” wrogów. Mówią, że ma własne zasady i walczy dla przyjemności. Jakiekolwiek miał powody, wykorzystajmy czas, który nam dał." },
     { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_CONRAD_000_010", "hash": "D18E7E6F0836E0A7", "target": "Przed nami długa droga... ale każda zaczyna się od pierwszego kroku." },
-    { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_CONRAD_000_015", "hash": "CD3A0ECE90FCCD27", "target": "Zostaniemy w Rhalgr's Reach i odbudujemy, co się da. Umocnimy obronę. Jeśli wrócą, tym razem będziemy gotowi." },
+    { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_CONRAD_000_015", "hash": "CD3A0ECE90FCCD27", "target": "Zostaniemy w Ostoi Rhalgra i odbudujemy, co się da. Umocnimy obronę. Jeśli wrócą, tym razem będziemy gotowi." },
     { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_PIPIN_000_020", "hash": "84CE1B42A544D170", "target": "Życzę <if(gnum4,pani,panu)> dobrej drogi. Módlmy się, żeby przy następnym spotkaniu los bardziej nam sprzyjał." },
     { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_LYSE_000_025", "hash": "CCD4BE3CBC4F663E", "target": "Mam ochotę tutaj zostać i walczyć... Ale wiem, że bardziej się przydam tobie i reszcie." },
     { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_KRILE_000_030", "hash": "B819F7CBBE3AA4C7", "target": "Już wszystko powiedziałaś? To proszę, wracaj do łóżka. Jak tak dalej pójdzie, nigdy nie wyzdrowiejesz!" },
@@ -50,7 +50,7 @@
     { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_ALISAIE_000_085", "hash": "2B48D7478F7A9A52", "target": "(Czy to miał być szantaż? Oboje bawią się ogniem... Skąd wiemy, że Carvallain nie wyrzuci nas po prostu za burtę?)" },
     { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_TATARU_000_090", "hash": "6AABCDAE9D4032F4", "target": "Biedny chłopiec miał zaledwie czternaście lat, kiedy opuścił Ishgard. Wyobrażacie sobie, jak się musiał czuć─mógł wreszcie ruszyć w świat, wolny od sztywnych obyczajów Świętej Stolicy." },
     { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_TATARU_000_095", "hash": "B9D63C54055AF67E", "target": "Jaka szkoda, że nie wrócił do domu. Hrabia de Durendaire musi szukać następcy gdzie indziej... a nasz zacny lord Jannequinard jest o krok bliżej do tego, żeby zostać dziedzicem..." },
-    { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_ALPHINAUD_000_100", "hash": "9E618FFA6A0E2ABC", "target": "Nagle te wszystkie godziny, kiedy Tataru bawiła się w gospodzie The Forgotten Knight, nie wydają się już stracone, prawda?" },
+    { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_ALPHINAUD_000_100", "hash": "9E618FFA6A0E2ABC", "target": "Nagle te wszystkie godziny, kiedy Tataru bawiła się w gospodzie Zapomniany Rycerz, nie wydają się już stracone, prawda?" },
     { "gameKey": "quest/024/StmBda137_02467#TEXT_STMBDA137_02467_ALPHINAUD_000_101", "hash": "61C20E4E780E1908", "target": "(Chociaż sam miałem zamiar dać mu to do zrozumienia delikatniej... Trochę mnie niepokoi, do jakiego stopnia Tataru bawiło to, że kapitan Carvallain nie wiedział, gdzie się podziać...)" }
   ]
 }

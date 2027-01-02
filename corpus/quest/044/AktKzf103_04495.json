@@ -2,7 +2,7 @@
   "conversation": "quest/044/AktKzf103_04495",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/044/AktKzf103_04495#TEXT_AKTKZF103_04495_SEQ_00", "hash": "7F126D80F114DA5F", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Sula wyraźnie chce opuścić Palaka's Stand, ale dokąd ją ciągnie?" },
+    { "gameKey": "quest/044/AktKzf103_04495#TEXT_AKTKZF103_04495_SEQ_00", "hash": "7F126D80F114DA5F", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Sula wyraźnie chce opuścić Posterunek Palaki, ale dokąd ją ciągnie?" },
     { "gameKey": "quest/044/AktKzf103_04495#TEXT_AKTKZF103_04495_SEQ_01", "hash": "5935244478BC33CB", "target": "Suli trochę poprawił się nastrój, ale wciąż potrzebuje czasu, by zdobyć się na rozmowę. Prosi, żeby pójść z nią na obchód okolicznych świątyń. Może praca pozwoli jej się uspokoić. Yezahn namawia cię, by wyruszyć ze strażniczką do Purusy, i zgadzasz się.<br><br>※Poziom trudności tego zadania dostosowano do twojego aktualnego poziomu." },
     { "gameKey": "quest/044/AktKzf103_04495#TEXT_AKTKZF103_04495_SEQ_02", "hash": "FC9DC6929D60D6A1", "target": "Po długiej wędrówce docierasz do Purusy. Sula krótko opowiada o dziejach świątyni, po czym zabiera się do pracy. Na pierwszy rzut oka wszystko jest w porządku, ale Sula chce obejrzeć każdy zakątek." },
     { "gameKey": "quest/044/AktKzf103_04495#TEXT_AKTKZF103_04495_SEQ_03", "hash": "29E27AE8819794AD", "target": "W tej części świątyni Sula zauważa rysy i inne uszkodzenia. Proponuje, żeby się rozdzielić i sprawdzić, czy gdzieś indziej też są ślady zniszczeń." },
@@ -13,7 +13,7 @@
     { "gameKey": "quest/044/AktKzf103_04495#TEXT_AKTKZF103_04495_TODO_01", "hash": "30B5109C155EDC73", "target": "Ponownie porozmawiaj z Sulą" },
     { "gameKey": "quest/044/AktKzf103_04495#TEXT_AKTKZF103_04495_TODO_02", "hash": "919E52A84C5DB6FA", "target": "Obejrzyj uszkodzone kamienie" },
     { "gameKey": "quest/044/AktKzf103_04495#TEXT_AKTKZF103_04495_TODO_03", "hash": "9DDB6289F048E4B4", "target": "Zdaj relację Suli" },
-    { "gameKey": "quest/044/AktKzf103_04495#TEXT_AKTKZF103_04495_TODO_04", "hash": "C719C4004D65CD4A", "target": "Porozmawiaj z Pasareen w Palaka's Stand" },
+    { "gameKey": "quest/044/AktKzf103_04495#TEXT_AKTKZF103_04495_TODO_04", "hash": "C719C4004D65CD4A", "target": "Porozmawiaj z Pasareen w Posterunek Palaki" },
     { "gameKey": "quest/044/AktKzf103_04495#TEXT_AKTKZF103_04495_YEZAHN_000_000", "hash": "160C850F0665885A", "target": "Kiedy wcześniej rozmawialiśmy, Pasareen powiedziała, że nie zasługuje na to, żeby wychować małą. Teraz wiem, skąd jej to przyszło do głowy. Po czymś takim długo dochodzi się do siebie." },
     { "gameKey": "quest/044/AktKzf103_04495#TEXT_AKTKZF103_04495_SULA_000_001", "hash": "8CEDCD6782CABCE3", "target": "Dziękuję, że mnie <if(gnum4,wysłuchałaś,wysłuchałeś)>, <split(<string(gstr1)>, ,1)>. Chciałabym pójść w pewne miejsce. Jeśli masz czas, dotrzymasz mi towarzystwa?" },
     { "gameKey": "quest/044/AktKzf103_04495#TEXT_AKTKZF103_04495_SULA_000_002", "hash": "D7073DD1023206F5", "target": "Może praca mnie trochę uspokoi. Chcę obejrzeć świątynie i sprawdzić, czy nic im się nie stało. Mam nadzieję, że potem będę miała odwagę spojrzeć Pasareen w oczy." },

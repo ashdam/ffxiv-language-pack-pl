@@ -13,7 +13,7 @@
     { "gameKey": "quest/032/LucKla103_03229#TEXT_LUCKLA103_03229_TODO_01", "hash": "266D4E781E3A42EC", "target": "<if([lnum1<lnum2],Wykonaj urzekający pierścień <sheet(Addon,9,0)>,Przekaż Eismonowi urzekający pierścień <sheet(Addon,9,0)>)>." },
     { "gameKey": "quest/032/LucKla103_03229#TEXT_LUCKLA103_03229_TODO_02", "hash": "1772EE571624E701", "target": "Porozmawiaj z Waldenem." },
     { "gameKey": "quest/032/LucKla103_03229#TEXT_LUCKLA103_03229_TODO_03", "hash": "5B29A28668FA7E2E", "target": "Porozmawiaj z Eismonem w Wędrownych Schodach." },
-    { "gameKey": "quest/032/LucKla103_03229#TEXT_LUCKLA103_03229_TODO_04", "hash": "52D99ECEB44D390E", "target": "Porozmawiaj z Iolą w Crystalline Mean." },
+    { "gameKey": "quest/032/LucKla103_03229#TEXT_LUCKLA103_03229_TODO_04", "hash": "52D99ECEB44D390E", "target": "Porozmawiaj z Iolą w Kryształowej Równowadze." },
     { "gameKey": "quest/032/LucKla103_03229#TEXT_LUCKLA103_03229_IOLA_000_001", "hash": "108051131D91B3D9", "target": "Podliczyłam, ile zarobiliśmy na nowych wyrobach. Twoja robota przyniosła nam małą fortunę! Miech jeszcze długo nie będzie się martwił o pieniądze." },
     { "gameKey": "quest/032/LucKla103_03229#TEXT_LUCKLA103_03229_IOLA_000_002", "hash": "E07E0E4D5AEA9BE6", "target": "Wciąż nie wiem, jak ci się za to odwdzięczyć... A, skoro już tu jesteś, zajrzyj do Eismona. Chciał z tobą pogadać." },
     { "gameKey": "quest/032/LucKla103_03229#TEXT_LUCKLA103_03229_IOLA_000_003", "hash": "2417F79EC305CACE", "target": "Widziałam, że coś kombinuje. Szykuje chyba przyjęcie dla ciebie i naszych klientów. Pewnie potrzebuje pomocy." },
@@ -107,10 +107,10 @@
     { "gameKey": "quest/032/LucKla103_03229#TEXT_LUCKLA103_03229_SUEREND_000_270", "hash": "8D15F9707F30D731", "target": "Colana potrafi obrzygać pół sali. Na szczęście zawsze noszę przy sobie kilka rzeczy na zmianę..." },
     { "gameKey": "quest/032/LucKla103_03229#TEXT_LUCKLA103_03229_EISMON_000_275", "hash": "58C5674173D423C2", "target": "Chyba nigdy wcześniej nie widziałem, żeby Iola płakała..." },
     { "gameKey": "quest/032/LucKla103_03229#TEXT_LUCKLA103_03229_SYSTEM_000_300", "hash": "98BE2DB3F1B40D3D", "target": "Iola jest zachwycona twoją pomocą. Od dziś uważa cię za <colortype(500)><edgecolortype(501)><if(gnum4,Wybawicielkę Żelaznego Miecha,Wybawiciela Żelaznego Miecha)><edgecolortype(0)><colortype(0)>!" },
-    { "gameKey": "quest/032/LucKla103_03229#TEXT_LUCKLA103_03229_SYSTEM_000_301", "hash": "950B2BC8CD9D5306", "target": "Możliwe, że ktoś jeszcze w Crystalline Mean potrzebuje pomocy <if(gnum4,zdolnej rzemieślniczki,zdolnego rzemieślnika)>. Popytaj, komu możesz się przydać." },
+    { "gameKey": "quest/032/LucKla103_03229#TEXT_LUCKLA103_03229_SYSTEM_000_301", "hash": "950B2BC8CD9D5306", "target": "Możliwe, że ktoś jeszcze w Kryształowej Równowadze potrzebuje pomocy <if(gnum4,zdolnej rzemieślniczki,zdolnego rzemieślnika)>. Popytaj, komu możesz się przydać." },
     { "gameKey": "quest/032/LucKla103_03229#TEXT_LUCKLA103_03229_SYSTEM_000_302", "hash": "F4DBCF81C2736030", "target": "Wszystkie dostępne dostawy są już za tobą. Gdy znajdziesz chwilę, porozmawiaj z Katliss. Ma do ciebie sprawę." },
-    { "gameKey": "quest/032/LucKla103_03229#TEXT_LUCKLA103_03229_SYSTEM_000_303", "hash": "325AC75A2F1C57BE", "target": "Wróć do Crystalline Mean po ukończeniu misji głównego wątku „Shadowbringers”." },
+    { "gameKey": "quest/032/LucKla103_03229#TEXT_LUCKLA103_03229_SYSTEM_000_303", "hash": "325AC75A2F1C57BE", "target": "Wróć do Kryształowej Równowagi po ukończeniu misji głównego wątku „Shadowbringers”." },
     { "gameKey": "quest/032/LucKla103_03229#TEXT_LUCKLA103_03229_SYSTEM_000_304", "hash": "AD0FA8C74FC4A9E5", "target": "Wszystkie dostępne dostawy są już za tobą. Gdy znajdziesz chwilę, porozmawiaj z Katliss. Ma do ciebie sprawę." },
-    { "gameKey": "quest/032/LucKla103_03229#TEXT_LUCKLA103_03229_SYSTEM_000_305", "hash": "35010EDB02213362", "target": "Katliss znajdziesz w głównej recepcji Crystalline Mean." }
+    { "gameKey": "quest/032/LucKla103_03229#TEXT_LUCKLA103_03229_SYSTEM_000_305", "hash": "35010EDB02213362", "target": "Katliss znajdziesz w głównej recepcji Kryształowa Równowaga." }
   ]
 }

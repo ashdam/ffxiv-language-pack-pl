@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_SEQ_00", "hash": "1B72CDC13EA99EDD", "target": "Mieszkanka wygląda na bardzo zaniepokojoną." },
-    { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_TODO_00", "hash": "B27B11729428BCB1", "target": "Odszukaj podejrzanych mężczyzn na osiedlu The New Nest." },
+    { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_TODO_00", "hash": "B27B11729428BCB1", "target": "Odszukaj podejrzanych mężczyzn na osiedlu Nowe Gniazdo." },
     { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_TODO_01", "hash": "9350A4D228163775", "target": "Porozmawiaj z groźnie wyglądającym mężczyzną." },
     { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_TODO_02", "hash": "417AC5E5994EA28D", "target": "Zdaj sprawę zaniepokojonej mieszkance." },
     { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_HWDCITIZEN03839_000_000", "hash": "4CACEB68096F6CDB", "target": "Czy to <string(gstr1)>? <if(gnum4,Wybawicielka,Wybawiciel)> Ishgardu? Proszę mi pomóc!" },
@@ -32,7 +32,7 @@
     { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_RASEQUIN_000_046", "hash": "B08996F9E307BC8E", "target": "(-Rasequin-)Wybacz, że trzeba było czekać, ale najpierw musieliśmy zająć się dzieciakami." },
     { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_RASEQUIN_000_047", "hash": "0712548D6ADBE6DD", "target": "(-Rasequin-)No dobra, co cię do nas sprowadza?" },
     { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_RASEQUIN_000_048", "hash": "AB05460452004F49", "target": "(-Rasequin-)A, więc o to chodzi... Nie mam ludziom za złe, że coś podejrzewali. Z naszymi gębami raczej trudno nas wziąć za opiekunów dzieci." },
-    { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_RASEQUIN_000_049", "hash": "134CCC15372F57EB", "target": "(-Rasequin-)Wszyscy trzej służyliśmy jako Rycerze Świątynni. Byliśmy na moście Steps of Faith, kiedy napadła na nas Horda. Cała nasza trójka odniosła takie rany, że przyszło nam odwiesić tarcze na kołek." },
+    { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_RASEQUIN_000_049", "hash": "134CCC15372F57EB", "target": "(-Rasequin-)Wszyscy trzej służyliśmy jako Rycerze Świątynni. Byliśmy na moście Droga Wiary, kiedy napadła na nas Horda. Cała nasza trójka odniosła takie rany, że przyszło nam odwiesić tarcze na kołek." },
     { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_RASEQUIN_000_050", "hash": "651FE94751FE26D0", "target": "(-Rasequin-)Ale nadal żyjemy i to właśnie tobie zawdzięczamy. Dzięki." },
     { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_RASEQUIN_000_051", "hash": "F944ABE29C916A89", "target": "(-Rasequin-)Teraz pomagamy byłym żołnierzom znaleźć pracę i zajmujemy się sierotami. Jak nam powiedzieli, że mamy pilnować dzieci, myśleliśmy, że sobie z nas żartują. Gdzie rycerzom do nianiek? Myśleliśmy, że się do tego nie nadajemy." },
     { "gameKey": "quest/038/LucKhz101_03839#TEXT_LUCKHZ101_03839_HWDCHILDB03839_000_052", "hash": "84D72493AF054061", "target": "(-Osierocony chłopiec-)Dobrze się nami opiekujecie, bawicie się z nami i gotujecie same pyszności! Dziękujemy wam!" },

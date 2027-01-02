@@ -2,7 +2,7 @@
   "conversation": "quest/035/LucKzg015_03500",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_SEQ_00", "hash": "FF4B092ABBB2F2AA", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Bracia z Twine liczą, że jeszcze im pomożesz w Mount Biran Mines." },
+    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_SEQ_00", "hash": "FF4B092ABBB2F2AA", "target": "\u003ccolortype(508)\u003e\u003cedgecolortype(509)\u003e Synchronizacja zadania\u003cedgecolortype(0)\u003e\u003ccolortype(0)\u003e\u003cbr\u003eBracia ze Splotu liczą, że jeszcze im pomożesz w Kopalniach Góry Biran." },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_TODO_00", "hash": "6CB91B9F805FA773", "target": "Zbierz porzucone drewno." },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_TODO_01", "hash": "2A0DF168882CC52A", "target": "Zanieś porzucone drewno barczystemu górnikowi." },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_TODO_02", "hash": "7379DAC66B25A9AB", "target": "Zdaj relację Annine." },
@@ -13,7 +13,7 @@
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERB03500_000_020", "hash": "56F72E6745CDB305", "target": "Każdy kawałek się przyda, dziękujemy!" },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERA03500_000_030", "hash": "6702A31783B5948E", "target": "Co tam masz?" },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERA03500_000_031", "hash": "C4DDFD530E98CD17", "target": "Porządne drewno, nigdzie nie zbutwiało. Na razie wystarczy." },
-    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERA03500_000_032", "hash": "613A90591372C558", "target": "Zaniesiemy to z bratem do Twine. Annine chyba chciała zapłacić ci za ratunek. Powiem jej, żeby dorzuciła coś za drewno." },
+    { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_BROTHERA03500_000_032", "hash": "613A90591372C558", "target": "Zaniesiemy to z bratem do Splotu. Annine chyba chciała zapłacić ci za ratunek. Powiem jej, żeby dorzuciła coś za drewno." },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_ANNINE_000_040", "hash": "30BF8A487DBE2875", "target": "O, już jesteś! Chłopcy mi opowiedzieli, jak im <if(gnum4,pomogłaś,pomogłeś)>." },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_ANNINE_000_041", "hash": "DEB64E798362C2ED", "target": "Możesz pomyśleć, że to głupcy, bo po drewno poszli akurat do Mount Biran Mines. Głupcy z nich, nie przeczę, ale akurat ten pomysł miał sens." },
     { "gameKey": "quest/035/LucKzg015_03500#TEXT_LUCKZG015_03500_ANNINE_000_042", "hash": "E1F6CC37E24BCDC3", "target": "Odkąd zamknęli Daedalus Stoneworks, jesteśmy zdani na towary sprowadzane z daleka. I albo kosztują krocie, albo jeszcze więcej." },

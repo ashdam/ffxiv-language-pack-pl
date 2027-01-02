@@ -4,17 +4,17 @@
   "entries": [
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SEQ_00", "hash": "72C7DB901178176C", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Pogrążony w żałobie Shetona przeczuwa, że możesz zrozumieć jego ból." },
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_TODO_00", "hash": "34CE6C399CC04D10", "target": "Porozmawiaj z Melancholy" },
-    { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_TODO_01", "hash": "6D4A10917F42D20B", "target": "Zanieś worek monet sprzedawczyni w pasażu Nexus Arcade" },
+    { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_TODO_01", "hash": "6D4A10917F42D20B", "target": "Zanieś worek monet sprzedawczyni w pasażu Pasaż Nexus" },
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_TODO_02", "hash": "CCAE2181457649CD", "target": "Wręcz butelkę aleksandryjskiego wina pogrążonemu w żałobie Shetonie" },
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_000", "hash": "DED2725BF867F62D", "target": "Straciłem w tym ataku bliskiego przyjaciela... Głupio mi prosić, ale pomożesz mi go godnie pożegnać?" },
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_001", "hash": "BE3CFEA122DE17D7", "target": "Widzę, że nie nosisz regulatora─pomyślałem, że mnie zrozumiesz. Wygląda na to, że poza mną wszyscy już o nim zapomnieli..." },
-    { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_002", "hash": "1BBED327DE2FFC25", "target": "Chcę włożyć do skrzynki parę jego rzeczy i butelkę ulubionego wina. Potem zakopię ją na cmentarzu w Heritage Found." },
+    { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_002", "hash": "1BBED327DE2FFC25", "target": "Chcę włożyć do skrzynki parę jego rzeczy i butelkę ulubionego wina. Potem zakopię ją na cmentarzu w Odzyskanym Dziedzictwie." },
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_003", "hash": "3657D3DD0F0A8192", "target": "Jeśli możesz mi pomóc, zdobądź dla mnie butelkę aleksandryjskiego wina." },
-    { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_004", "hash": "8CD7241A47E15FD7", "target": "Najlepiej popytaj właścicielkę baru Neon Stein. Jak już będziesz mieć wino, spotkajmy się przy wejściu do miasta." },
+    { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_004", "hash": "8CD7241A47E15FD7", "target": "Najlepiej popytaj właścicielkę baru Neonowy Kufel. Jak już będziesz mieć wino, spotkajmy się przy wejściu do miasta." },
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_MELANCHOLY_000_010", "hash": "E3F86F0610A11AE0", "target": "Aleksandryjskie wino? Tego akurat nie mamy." },
-    { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_MELANCHOLY_000_011", "hash": "C7D7441C7BFFC7A2", "target": "Nasi stali goście wolą co innego. Podobno jest całkiem niezłe. Białe wino─i wyobraź sobie, robią je tu, w wieży Everkeep. Tyle że u nas nie byłoby na nie chętnych." },
-    { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_MELANCHOLY_000_012", "hash": "17EC80C573680A7B", "target": "Spróbuj w Nexus Arcade. Jak wiesz, kogo pytać, dostaniesz tam prawie wszystko." },
-    { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_MELANCHOLY_000_013", "hash": "AD70F6C8237BB062", "target": "Na twoim miejscu poszłabym do Nexus Arcade. Tam masz szansę dostać butelkę." },
+    { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_MELANCHOLY_000_011", "hash": "C7D7441C7BFFC7A2", "target": "Nasi stali goście wolą co innego. Podobno jest całkiem niezłe. Białe wino─i wyobraź sobie, robią je tu, w wieży Wieczna Warownia. Tyle że u nas nie byłoby na nie chętnych." },
+    { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_MELANCHOLY_000_012", "hash": "17EC80C573680A7B", "target": "Spróbuj w Pasażu Nexus. Jak wiesz, kogo pytać, dostaniesz tam prawie wszystko." },
+    { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_MELANCHOLY_000_013", "hash": "AD70F6C8237BB062", "target": "Na twoim miejscu poszłabym do Pasażu Nexus. Tam masz szansę dostać butelkę." },
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_ARCADESHOPLADY05169_000_020", "hash": "D011263E78A2A65F", "target": "Aleksandryjskie wino? Owszem, mamy kilka butelek. Tylko ostrzegam: sporo kosztuje..." },
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_ARCADESHOPLADY05169_000_021", "hash": "F08FF687AB174B43", "target": "Dziękuję za zakup. Oto wino." },
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_ARCADESHOPLADY05169_000_022", "hash": "E675765CEC5F2D59", "target": "Gdyby jeszcze czegoś było trzeba, proszę się nie krępować." },
@@ -24,6 +24,6 @@
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_033", "hash": "CD2804C21F139547", "target": "Tylko co do regulatorów nigdy się nie dogadaliśmy. Uparł się, że też mam nosić to cholerstwo. Ale kiedy <italic(1)>ja<italic(0)> umrę, chcę odejść naturalną koleją rzeczy─wrócić do ziemi i tyle." },
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_034", "hash": "3EE995E3658AB8E9", "target": "Podczas ataku ginął raz za razem, aż skończyły mu się dusze. Nie mam pretensji do tych, którzy chcą dalej nosić regulatory. Ja nie mogę się do nich przekonać." },
     { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_035", "hash": "6C0F249E2A51FED9", "target": "Wygląda na to, że tylko ja go jeszcze pamiętam. Mogę coś pokręcić przy pogrzebie─jego lud ma przecież swoje zwyczaje─ale jakoś mi to chyba wybaczy." },
-    { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_036", "hash": "BE400A3A47FCA901", "target": "No dobrze, czas ruszać do Heritage Found. Jeszcze raz dzięki za pomoc. Mam u ciebie dług." }
+    { "gameKey": "quest/051/KinGzg006_05169#TEXT_KINGZG006_05169_SADSHETONA05169_000_036", "hash": "BE400A3A47FCA901", "target": "No dobrze, czas ruszać do Odzyskanego Dziedzictwa. Jeszcze raz dzięki za pomoc. Mam u ciebie dług." }
   ]
 }

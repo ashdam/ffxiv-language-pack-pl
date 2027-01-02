@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/010/GaiUsc702_01014#TEXT_GAIUSC702_01014_SEQ_00", "hash": "02D1B311B5D808FA", "target": "Nedrick zna miejsce, w którym <if(gnum4,doświadczona poszukiwaczka przygód,doświadczony poszukiwacz przygód)> może doskonalić swoje umiejętności." },
-    { "gameKey": "quest/010/GaiUsc702_01014#TEXT_GAIUSC702_01014_SEQ_01", "hash": "CD44207A035E47CA", "target": "Nedrick sądzi, że nawet dla kogoś tak doświadczonego Złota Dolina będzie wyzwaniem. Dolina leży w południowo-zachodniej części regionu Coerthas Central Highlands. Udaj się tam i odszukaj Willielmusa." },
+    { "gameKey": "quest/010/GaiUsc702_01014#TEXT_GAIUSC702_01014_SEQ_01", "hash": "CD44207A035E47CA", "target": "Nedrick sądzi, że nawet dla kogoś tak doświadczonego Złota Dolina będzie wyzwaniem. Dolina leży w południowo-zachodniej części regionu Centralne Wyżyny Coerthas. Udaj się tam i odszukaj Willielmusa." },
     { "gameKey": "quest/010/GaiUsc702_01014#TEXT_GAIUSC702_01014_SEQ_02", "hash": "6D97BDC0E1A6EE3C", "target": "Willielmus z oporami pozwala ci wejść do Złotej Doliny. Podejmij wyzwanie, ale uważaj na zabójcze opary!<br><br>※Do Złotej Doliny można wejść przez Wyszukiwarkę aktywności." },
     { "gameKey": "quest/010/GaiUsc702_01014#TEXT_GAIUSC702_01014_TODO_00", "hash": "8E22D06DF2B27721", "target": "Porozmawiaj z Willielmusem przy Złotej Dolinie" },
     { "gameKey": "quest/010/GaiUsc702_01014#TEXT_GAIUSC702_01014_NEDRICK_000_000", "hash": "22C5D97E7D4DFF52", "target": "Nie mogę tu zrobić dwóch kroków, żeby nie słyszeć: <split(<string(gstr1)>, ,1)> to, <split(<string(gstr1)>, ,1)> tamto. Jakby <if(gnum4,była z ciebie jakaś cholerna bohaterka,był z ciebie jakiś cholerny bohater)>!" },

@@ -13,7 +13,7 @@
     { "gameKey": "quest/038/XxaUsb503_03867#TEXT_XXAUSB503_03867_SYSTEM_100_000", "hash": "709E3FBD16B207C2", "target": "Aby przyjąć to zadanie, porzuć bieżące zadanie głównego wątku fabularnego. Otwórz jego wpis w Dzienniku lub na Liście celów i wybierz „Porzuć”." },
     { "gameKey": "quest/038/XxaUsb503_03867#TEXT_XXAUSB503_03867_MARQUEZ_000_000", "hash": "53BDA167672D5A83", "target": "Wybacz, <split(<string(gstr1)>, ,1)>... Masz chwilę? Chodzi o ten zepsuty zegarek. Znaleziono go w kieszeni człowieka, którego przywieziono tu na pochówek." },
     { "gameKey": "quest/038/XxaUsb503_03867#TEXT_XXAUSB503_03867_MARQUEZ_000_001", "hash": "0904C6AA85F56E02", "target": "Jest w nim coś... znajomego... Tylko nie wiem co. Może sobie przypomnę, jeśli przy nim trochę pogrzebię." },
-    { "gameKey": "quest/038/XxaUsb503_03867#TEXT_XXAUSB503_03867_MARQUEZ_000_002", "hash": "201D210F01767FB1", "target": "Brakuje mi tylko odpowiednich narzędzi. Pójdziesz za mnie do Obozu Drybone po dłuto szpiczaste i szczypce igłowe?" },
+    { "gameKey": "quest/038/XxaUsb503_03867#TEXT_XXAUSB503_03867_MARQUEZ_000_002", "hash": "201D210F01767FB1", "target": "Brakuje mi tylko odpowiednich narzędzi. Pójdziesz za mnie do Obozu Sucha Kość po dłuto szpiczaste i szczypce igłowe?" },
     { "gameKey": "quest/038/XxaUsb503_03867#TEXT_XXAUSB503_03867_MARQUEZ_000_003", "hash": "46DE808A12595CBD", "target": "Używają ich zwykle złotnicy, więc może u nich najlepiej pytać." },
     { "gameKey": "quest/038/XxaUsb503_03867#TEXT_XXAUSB503_03867_MARQUEZ_000_004", "hash": "63DC6D61546E5C76", "target": "Ma się rozumieć, nie każę ci płacić z własnej kieszeni. Masz, weź tę sakiewkę. Powinno wystarczyć." },
     { "gameKey": "quest/038/XxaUsb503_03867#TEXT_XXAUSB503_03867_GOLGSMITHXXXXX_000_010", "hash": "AC2B3B9CDA289881", "target": "Dłuto szpiczaste, powiadasz? I szczypce igłowe? To nie są tanie rzeczy, wiesz..." },
@@ -29,7 +29,7 @@
     { "gameKey": "quest/038/XxaUsb503_03867#TEXT_XXAUSB503_03867_ELUNED_000_040", "hash": "91331437FA6BE091", "target": "<if([gnum11<12],<if([gnum11<4],Dobry wieczór,Dzień dobry)>,<if([gnum11<17],Dzień dobry,Dobry wieczór)>)>, <if(gnum4,proszę pani,proszę pana)>. Czy chce <if(gnum4,pani,pan)> pożegnać zmarłego?" },
     { "gameKey": "quest/038/XxaUsb503_03867#TEXT_XXAUSB503_03867_ELUNED_000_041", "hash": "0DE0785C208A359D", "target": "Pierwszy raz widzę coś tak osobliwego. Mówi <if(gnum4,pani,pan)>, że tym się mierzy czas?" },
     { "gameKey": "quest/038/XxaUsb503_03867#TEXT_XXAUSB503_03867_ELUNED_000_042", "hash": "D0F1FB4446F52E6D", "target": "Może w Garlemaldzie częściej się takie widuje. Podobno tamtejsze miasta są pełne cudów techniki." },
-    { "gameKey": "quest/038/XxaUsb503_03867#TEXT_XXAUSB503_03867_ELUNED_000_043", "hash": "E13371373B74B8C7", "target": "Marques mówił, że zegar należał do zmarłego? Och... A jeśli to był garleański szpieg? Chyba trzeba dać znać straży w Obozie Drybone." },
+    { "gameKey": "quest/038/XxaUsb503_03867#TEXT_XXAUSB503_03867_ELUNED_000_043", "hash": "E13371373B74B8C7", "target": "Marques mówił, że zegar należał do zmarłego? Och... A jeśli to był garleański szpieg? Chyba trzeba dać znać straży w Obozie Sucha Kość." },
     { "gameKey": "quest/038/XxaUsb503_03867#TEXT_XXAUSB503_03867_ELUNED_000_044", "hash": "95E424BCD11D1258", "target": "Ale jeszcze bardziej zastanawia mnie, jak Marques go naprawił. Wiedziałam, że ma smykałkę do rzemiosła. Tylko że to nie to samo co naprawa płotu czy kładzenie strzechy..." }
   ]
 }

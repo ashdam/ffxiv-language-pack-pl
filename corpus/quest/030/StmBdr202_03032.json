@@ -15,7 +15,7 @@
     { "gameKey": "quest/030/StmBdr202_03032#TEXT_STMBDR202_03032_NERO_000_000", "hash": "64702AA5109CF69D", "target": "Sigmascape, mówisz? No to zabieram się do analizy niewysłowionych okropieństw, które tam na was czekają." },
     { "gameKey": "quest/030/StmBdr202_03032#TEXT_STMBDR202_03032_ALPHA_000_005", "hash": "578D2D54B430C352", "target": "Kweh..." },
     { "gameKey": "quest/030/StmBdr202_03032#TEXT_STMBDR202_03032_GARLONDGATEKEEPER_000_010", "hash": "71852E0CBCABB01B", "target": "<if([gnum11<12],<if([gnum11<4],Dobry wieczór,Dzień dobry)>,<if([gnum11<17],Dzień dobry,Dobry wieczór)>)>, <if(gnum4,szanowna pani,szanowny panie)>. Czy <if(gnum4,chce pani,chce pan)> zejść do Ziewnięcia?" },
-    { "gameKey": "quest/030/StmBdr202_03032#TEXT_STMBDR202_03032_SYSTEM_000_011", "hash": "067E04383050C166", "target": "Wejść do Interdimensional Rift?" },
+    { "gameKey": "quest/030/StmBdr202_03032#TEXT_STMBDR202_03032_SYSTEM_000_011", "hash": "067E04383050C166", "target": "Wejść do Międzywymiarowej Szczeliny?" },
     { "gameKey": "quest/030/StmBdr202_03032#TEXT_STMBDR202_03032_CID_000_020", "hash": "0F52C8CED35A6670", "target": "Zanim wejdziesz, ustalmy, co do tej pory wiemy." },
     { "gameKey": "quest/030/StmBdr202_03032#TEXT_STMBDR202_03032_CID_000_021", "hash": "0401704F44E514EB", "target": "Oto świat testowy, który masz podbić. <italic(1)>To<italic(0)> jest Sigmascape." },
     { "gameKey": "quest/030/StmBdr202_03032#TEXT_STMBDR202_03032_NERO_000_022", "hash": "EB50F3335AE55983", "target": "To maska... czy twarz? Zamek mnie zaskoczył, ale to zaczyna mnie niepokoić!" },

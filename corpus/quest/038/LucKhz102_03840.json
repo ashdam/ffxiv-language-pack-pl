@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_SEQ_00", "hash": "858A06E23682DE85", "target": "Na twój widok Peyraquile'owi rozbłyskują oczy." },
     { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_TODO_00", "hash": "95F821B5831FEAC4", "target": "Porozmawiaj z Julchiezainem przed stanowiskiem zleceń Rycerzy Świątynnych." },
-    { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_TODO_01", "hash": "37175B734F320D5D", "target": "Porozmawiaj z Achardem w dzielnicy The Firmament." },
+    { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_TODO_01", "hash": "37175B734F320D5D", "target": "Porozmawiaj z Achardem w dzielnicy Firmament." },
     { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_TODO_02", "hash": "4EC3048BA746871D", "target": "Dostarcz Julchiezainowi wiązkę odzyskanych ścinków drewna." },
     { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_PEYRAQUILE_000_010", "hash": "E156F6E885F671F8", "target": "Ooo! To z tobą rozmawiali Rasequin i reszta! <if(gnum4,Prawdziwa bohaterka,Prawdziwy bohater)>!" },
     { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_PEYRAQUILE_000_011", "hash": "9942EE60D06ED892", "target": "My troje jesteśmy najstarsi w całym sierocińcu." },
@@ -26,7 +26,7 @@
     { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_JULCHIEZAIN_000_030", "hash": "6EF8ADBF004321BC", "target": "(-Wszyscy-)Hurra!" },
     { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_JULCHIEZAIN_000_031", "hash": "551BC8D6F7157B42", "target": "Pieniądze <italic(1)>i<italic(0)> mięso─Rasequin i reszta się ucieszą! Do roboty! Wiem, skąd wziąć słomę na linę!" },
     { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_JULCHIEZAIN_000_032", "hash": "F63056A8D7AD818A", "target": "Pomożesz nam z drewnem na opał?" },
-    { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_JULCHIEZAIN_000_033", "hash": "C4C5694A9A7AF898", "target": "W dzielnicy The Firmament jest taki Achard. Sprzedaje różne materiały, ale nam nie chce nic dać. Mówi, że to nie zabawki. Możesz go poprosić o trochę ścinków drewna?" },
+    { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_JULCHIEZAIN_000_033", "hash": "C4C5694A9A7AF898", "target": "W dzielnicy Firmament jest taki Achard. Sprzedaje różne materiały, ale nam nie chce nic dać. Mówi, że to nie zabawki. Możesz go poprosić o trochę ścinków drewna?" },
     { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_JULCHIEZAIN_000_034", "hash": "109B70D672AEEA71", "target": "Super! Potem spotkamy się znowu w sierocińcu!" },
     { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_ACHARD_000_040", "hash": "6E9F864E35D432DC", "target": "Chwila, czy to nie <string(gstr1)>?! Ha! Nigdy bym nie pomyślał, że do mojego kramu zajrzy <if(gnum4,taka bohaterka,taki bohater)>!" },
     { "gameKey": "quest/038/LucKhz102_03840#TEXT_LUCKHZ102_03840_ACHARD_000_041", "hash": "09EE8A81C5DF9FF8", "target": "Zbieram, co zostało po odbudowie, i sprzedaję tanio rzemieślnikom. Robią z tego rzeczy, które się ludziom przydają na co dzień. Czego ci potrzeba?" },

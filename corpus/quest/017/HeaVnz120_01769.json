@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/017/HeaVnz120_01769#TEXT_HEAVNZ120_01769_SEQ_00", "hash": "8E6DD0ACC6E4B88D", "target": "Dominiac martwi się o Saintrelmaux." },
-    { "gameKey": "quest/017/HeaVnz120_01769#TEXT_HEAVNZ120_01769_SEQ_01", "hash": "8B130FF98DECF674", "target": "Saintrelmaux przygotowuje kolejną część planu Dominiaca, ale jest jeszcze bardziej posępny niż zwykle. Powinien czekać u podnóża urwiska na północ od obozu Convictory. Odszukaj go i dowiedz się, co go trapi." },
+    { "gameKey": "quest/017/HeaVnz120_01769#TEXT_HEAVNZ120_01769_SEQ_01", "hash": "8B130FF98DECF674", "target": "Saintrelmaux przygotowuje kolejną część planu Dominiaca, ale jest jeszcze bardziej posępny niż zwykle. Powinien czekać u podnóża urwiska na północ od obozu Warownia Wyroku. Odszukaj go i dowiedz się, co go trapi." },
     { "gameKey": "quest/017/HeaVnz120_01769#TEXT_HEAVNZ120_01769_SEQ_02", "hash": "31F3C1E6CCE97D5E", "target": "Saintrelmaux zapewnia cię, że nic mu nie jest, ale pułapka chyba nie działa. Potężniejsze smoki są znacznie przebieglejsze. Może przynęta zdradza podstęp? Obejrzyj ciało aevisa i sprawdź, czy coś nie budzi podejrzeń." },
     { "gameKey": "quest/017/HeaVnz120_01769#TEXT_HEAVNZ120_01769_SEQ_03", "hash": "A4EF53A97E86F47F", "target": "Nie dostrzegasz niczego podejrzanego w ciele aevisa. Powiedz o tym Saintrelmaux." },
     { "gameKey": "quest/017/HeaVnz120_01769#TEXT_HEAVNZ120_01769_SEQ_04", "hash": "80B812462E067317", "target": "Skoro wszystko wygląda jak należy, pozostaje poczekać, aż któryś smok da się zwabić." },
@@ -67,6 +67,6 @@
     { "gameKey": "quest/017/HeaVnz120_01769#TEXT_HEAVNZ120_01769_DOMINIAC_000_202", "hash": "AA5ED85C12E9760E", "target": "Dzięki <if(gnum4,pani,panu)> Saintrelmaux odnalazł cel, a mój plan nabrał rozpędu. Jeśli dalej będzie szło tak dobrze, może upolujemy smoka jeszcze potężniejszego od tej wiwerny." },
     { "gameKey": "quest/017/HeaVnz120_01769#TEXT_HEAVNZ120_01769_DOMINIAC_000_203", "hash": "C578BB69118C4F21", "target": "Taki wyczyn przysłużyłby się sprawie ser Aymerica. A to jeszcze nie wszystko." },
     { "gameKey": "quest/017/HeaVnz120_01769#TEXT_HEAVNZ120_01769_DOMINIAC_000_204", "hash": "5C14A39A8317ADC6", "target": "Saintrelmaux jest młody, a już odznaczył się odwagą w boju i otworzył sobie drogę do wielkich rzeczy. Gdy inni młodzi ludzie usłyszą o jego czynach, może i oni zechcą stanąć po stronie Aymerica i walczyć pod jego sztandarem." },
-    { "gameKey": "quest/017/HeaVnz120_01769#TEXT_HEAVNZ120_01769_DOMINIAC_000_205", "hash": "ED8F1C235BC350D5", "target": "Najchętniej przyjąłbym do oddziału właśnie <italic(1)><if(gnum4,panią,pana)><italic(0)>. Ale chyba niełatwo <if(gnum4,pani,panu)> osiąść w jednym miejscu, zwłaszcza tak odległym jak obóz Convictory. Mam jednak nadzieję, że od czasu do czasu nadal będziemy mogli liczyć na pomoc." }
+    { "gameKey": "quest/017/HeaVnz120_01769#TEXT_HEAVNZ120_01769_DOMINIAC_000_205", "hash": "ED8F1C235BC350D5", "target": "Najchętniej przyjąłbym do oddziału właśnie <italic(1)><if(gnum4,panią,pana)><italic(0)>. Ale chyba niełatwo <if(gnum4,pani,panu)> osiąść w jednym miejscu, zwłaszcza tak odległym jak obóz Warownia Wyroku. Mam jednak nadzieję, że od czasu do czasu nadal będziemy mogli liczyć na pomoc." }
   ]
 }

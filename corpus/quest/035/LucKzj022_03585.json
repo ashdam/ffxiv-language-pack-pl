@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_SEQ_00", "hash": "BB202EE013D53529", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Temu Ondo nie daje spokoju pewne dziwne zdarzenie..." },
     { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_TODO_00", "hash": "206BEC097AD94B8E", "target": "Porozmawiaj z Moshą-Moą w Kholusii" },
-    { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_TODO_01", "hash": "411C63241D0D2C8C", "target": "Zanieś pomarańczę z Kholusii strapionemu Ondo w The Tempest" },
+    { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_TODO_01", "hash": "411C63241D0D2C8C", "target": "Zanieś pomarańczę z Kholusii strapionemu Ondo w Tempeście" },
     { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_WORRYONDO03585_000_000", "hash": "984325BBD5D58F64", "target": "Pomóż, <if(gnum4,Bezpłetwa,Bezpłetwy)>! Pomóż! Zupełnie się pogubiłem w tych waszych dziwnych zwyczajach!" },
     { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_WORRYONDO03585_000_001", "hash": "C126C1D0FBF442E6", "target": "Mój przyjaciel Paushs Ooan chciał pohandlować z Bezpłetwymi. Zboże za małże. Prosssta wymiana, pożytek dla obu stron." },
     { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_WORRYONDO03585_000_002", "hash": "226A7A30FFD2532C", "target": "Tyle że odebrał na brzegu worek, a w środku zamiast zboża był żwir! Poczuł się oszukany. Teraz nie chce już handlować z żadnym Bezpłetwym. Nikomu z was już nie ufa." },
@@ -20,9 +20,9 @@
     { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_MOSHAMOA_000_024", "hash": "5A10E2AD27612EEC", "target": "Na przeklętą biel! To jakieś urwisy! Dotarły tam przede mną i wyłudziły towar od biednych Ondo!" },
     { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_MOSHAMOA_000_025", "hash": "A12D88AD745A6E86", "target": "Głupio mi prosić, ale skoro tak się z nimi dogadujesz, wyjaśnisz im, co zaszło? Jeśli wciąż chcą, chętnie z nimi pohandluję." },
     { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_MOSHAMOA_000_026", "hash": "B43465F65572E23B", "target": "Daj im to na przeprosiny. Wiem, jak lubią nasze pomarańcze, więc może choć trochę osłodzi im to stratę." },
-    { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_MOSHAMOA_000_030", "hash": "5A9BFCC6F4DF2910", "target": "Raczej nie dotrę aż do osady Ondo Cups. Będę ci wdzięczna, jeśli przekażesz im moje słowa i zaniesiesz pomarańczę." },
+    { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_MOSHAMOA_000_030", "hash": "5A9BFCC6F4DF2910", "target": "Raczej nie dotrę aż do osady Sadzawki Ondo. Będę ci wdzięczna, jeśli przekażesz im moje słowa i zaniesiesz pomarańczę." },
     { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_WORRYONDO03585_000_040", "hash": "1E852360984B120C", "target": "O, <if(gnum4,Bezpłetwa,Bezpłetwy)>, już z powrotem! Udało się porozmawiać z tą kobietą z ludu Mystel?" },
     { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_WORRYONDO03585_000_041", "hash": "D5D0F82EDEA64CAC", "target": "Pomarańcza! Takie są cudownie sssłodkie. Aż bym ją sobie zatrzymał... ale chyba nie powinienem." },
-    { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_WORRYONDO03585_000_042", "hash": "F21D5067714B37CB", "target": "To mój przyjaciel powinien jej skosztować. W końcu to on stracił towar przez te dzieciaki. Oby się jeszcze odważył pohandlować z ludźmi z Wright. Bywaj." }
+    { "gameKey": "quest/035/LucKzj022_03585#TEXT_LUCKZJ022_03585_WORRYONDO03585_000_042", "hash": "F21D5067714B37CB", "target": "To mój przyjaciel powinien jej skosztować. W końcu to on stracił towar przez te dzieciaki. Oby się jeszcze odważył pohandlować z ludźmi z Budowniczy. Bywaj." }
   ]
 }
