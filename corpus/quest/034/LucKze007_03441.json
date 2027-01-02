@@ -17,7 +17,7 @@
     { "gameKey": "quest/034/LucKze007_03441#TEXT_LUCKZE007_03441_VETERANSOLDIER03441_000_011", "hash": "93B1E7E6640C6027", "target": "O, całe szczęście! Kiedy usłyszałem kroki, spodziewałem się najgorszego." },
     { "gameKey": "quest/034/LucKze007_03441#TEXT_LUCKZE007_03441_VETERANSOLDIER03441_000_012", "hash": "B1788560866AD962", "target": "Niedaleko stąd wypatrzyłem raptora. Pomyślałem, że to dobra okazja do przeszkolenia nowego łowcy w straży. Ale tak się zapamiętałem w pogoni, że straciłem chłopaka z oczu." },
     { "gameKey": "quest/034/LucKze007_03441#TEXT_LUCKZE007_03441_VETERANSOLDIER03441_000_013", "hash": "63B9CD5E5DDB36C0", "target": "Raptor jest ranny, ale nie mogę go teraz zostawić. Jeszcze dobierze się do naszych zapasów. Albo, co gorsza, ktoś się na niego natknie. Muszę go dopaść." },
-    { "gameKey": "quest/034/LucKze007_03441#TEXT_LUCKZE007_03441_VETERANSOLDIER03441_000_014", "hash": "0D2ADE384237336F", "target": "Poszukasz za mnie mojego towarzysza? Jak go znajdziesz, wróć do Slitherbough i powiedz Marilowi, że ruszyłem w pościg za raptorem." },
+    { "gameKey": "quest/034/LucKze007_03441#TEXT_LUCKZE007_03441_VETERANSOLDIER03441_000_014", "hash": "0D2ADE384237336F", "target": "Poszukasz za mnie mojego towarzysza? Jak go znajdziesz, wróć do Wężowej Gałęzi i powiedz Marilowi, że ruszyłem w pościg za raptorem." },
     { "gameKey": "quest/034/LucKze007_03441#TEXT_LUCKZE007_03441_NEWBIESOLDIER03441_000_020", "hash": "B46059887C41892C", "target": "Litości! Litości!" },
     { "gameKey": "quest/034/LucKze007_03441#TEXT_LUCKZE007_03441_SYSTEM_100_020", "hash": "995658FDB6D44D69", "target": "Wpisz „tuktu” na czacie <colortype(500)><edgecolortype(501)>Say<edgecolortype(0)><colortype(0)> za pomocą klawiatury lub klawiatury ekranowej, żeby uspokoić łowcę." },
     { "gameKey": "quest/034/LucKze007_03441#TEXT_LUCKZE007_03441_SYSTEM_100_021", "hash": "75A077F88BCB949E", "target": "tuktu" },
@@ -27,7 +27,7 @@
     { "gameKey": "quest/034/LucKze007_03441#TEXT_LUCKZE007_03441_MARIL_000_030", "hash": "194988BEC5D031D0", "target": "O, już <if(gnum4,pani wróciła,pan wrócił)>. Moi towarzysze dotarli tu niedawno." },
     { "gameKey": "quest/034/LucKze007_03441#TEXT_LUCKZE007_03441_MARIL_000_031", "hash": "594DBF8E51B29D18", "target": "Szkoda tylko, że nowy strażnik uciekł, gdy zrobiło się niebezpiecznie." },
     { "gameKey": "quest/034/LucKze007_03441#TEXT_LUCKZE007_03441_Q1_000_020", "hash": "FAB9C3DD1DEAF896", "target": "Co powiesz?" },
-    { "gameKey": "quest/034/LucKze007_03441#TEXT_LUCKZE007_03441_A1_000_021", "hash": "0D4EFE431E168882", "target": "Może się nie nadaje do obrony Slitherbough." },
+    { "gameKey": "quest/034/LucKze007_03441#TEXT_LUCKZE007_03441_A1_000_021", "hash": "0D4EFE431E168882", "target": "Może się nie nadaje do obrony Wężowa Gałąź." },
     { "gameKey": "quest/034/LucKze007_03441#TEXT_LUCKZE007_03441_A1_000_022", "hash": "0E4F1B023C107A05", "target": "Może powinien dłużej się szkolić, zanim znów pójdzie do lasu." },
     { "gameKey": "quest/034/LucKze007_03441#TEXT_LUCKZE007_03441_MARIL_000_032", "hash": "010B41CED54EA7A3", "target": "Może ma <if(gnum4,pani,pan)> rację. Muszę to przemyśleć, zanim z nim pomówię. Jeszcze raz dziękuję za pomoc." }
   ]

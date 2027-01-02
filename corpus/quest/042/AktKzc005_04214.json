@@ -11,7 +11,7 @@
     { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_TODO_05", "hash": "0B6B6B939069648F", "target": "Ponownie porozmawiaj ze studentką rasy Lalafell" },
     { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_COLLEGESTUDENT04214_000_000", "hash": "ED3FF50FC371D0CE", "target": "O, wyglądasz na kogoś, kto wciąż jest w drodze i dokonuje różnych bohaterskich czynów. Aż bije od ciebie zapach wiatru i pól!" },
     { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_COLLEGESTUDENT04214_000_001", "hash": "5CAA202676A87934", "target": "Wiesz już o konkursie w mieście? Projektanci z całej okolicy nadsyłają pomysły na strój akademicki. Zwycięski projekt będą nosić sami członkowie Forum!" },
-    { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_COLLEGESTUDENT04214_000_002", "hash": "5A4F97EE2EADB719", "target": "Zwycięzcę wynosi się pod niebiosa. Nawet nazwisko zwykłej studentki mogą sobie potem powtarzać z podziwem w całym The Studium. I właśnie o taką sławę mi chodzi!" },
+    { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_COLLEGESTUDENT04214_000_002", "hash": "5A4F97EE2EADB719", "target": "Zwycięzcę wynosi się pod niebiosa. Nawet nazwisko zwykłej studentki mogą sobie potem powtarzać z podziwem w całym Studium. I właśnie o taką sławę mi chodzi!" },
     { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_COLLEGESTUDENT04214_000_003", "hash": "9BD45ADAB26271AA", "target": "Mam pomysł, który zapewni mi wygraną! Wyobraź sobie uczonego, który tak samo chętnie wdycha rześkie powietrze w dziczy, jak stęchliznę między regałami biblioteki." },
     { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_COLLEGESTUDENT04214_000_004", "hash": "4C7E0983072F6191", "target": "Mam już pierwszy egzemplarz. Jak na ciebie szyty! Przymierzysz go? Chcę zobaczyć, czy widać w nim to, co sobie wyobraziłam." },
     { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_Q1_000_000", "hash": "C14ECD577A51E73A", "target": "Pomóc studentce?" },
@@ -43,6 +43,6 @@
     { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_COLLEGESTUDENT04214_000_085", "hash": "F670221176E610FB", "target": "Praktyczny krój chyba już mam. Teraz muszę tak dopracować projekt, żeby członkowie Forum na sam widok nabrali ochoty nosić tę szatę przez lata." },
     { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_COLLEGESTUDENT04214_000_086", "hash": "AF445C51EE6FF6C7", "target": "Nie zamierzam cię po tym wszystkim zostawić z pustą sakiewką. Wróć tam, gdzie się pierwszy raz <if(gnum4,spotkałyśmy,spotkaliśmy)>. Przyniosę ci nagrodę." },
     { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_COLLEGESTUDENT04214_000_090", "hash": "03E3B7160CA91DAF", "target": "Wybacz, że nie mogę dać więcej. Wiesz, studentkom się nie przelewa." },
-    { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_COLLEGESTUDENT04214_000_091", "hash": "B3C9F13DC365BBCD", "target": "Ale kiedy już całe The Studium będzie mówić o mnie, na pewno podzielę się z tobą nagrodą. Do zobaczenia!" }
+    { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_COLLEGESTUDENT04214_000_091", "hash": "B3C9F13DC365BBCD", "target": "Ale kiedy już całe Studium będzie mówić o mnie, na pewno podzielę się z tobą nagrodą. Do zobaczenia!" }
   ]
 }

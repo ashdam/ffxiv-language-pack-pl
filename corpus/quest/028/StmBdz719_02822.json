@@ -22,10 +22,10 @@
     { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_000_071", "hash": "EA115358B73AE3F7", "target": "No proszę. Nie wiedziałam, że aż tak brakuje im zapasów. A co jeszcze?" },
     { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_100_072", "hash": "77469B26BDA5DA7C", "target": "Trucizna do strzał jest <italic(1)>za<italic(0)> mocna? Rzeczywiście, trudno ją nakładać, jeśli tak podrażnia skórę. A przecież one nie zniosą najmniejszej skazy." },
     { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_000_072", "hash": "146B202B0C914A21", "target": "Już wiem! Uszyję długie rękawice, które ochronią je przed trucizną. Tylko muszę je czymś powlec. Pomoże mi <if(gnum4,pani,pan)> to zdobyć?" },
-    { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_000_073", "hash": "064D526C50B1FBFA", "target": "Proszę napełnić ten słój żywicą z drzew w East End. Ja w tym czasie przygotuję materiał na rękawice." },
-    { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_000_074", "hash": "FB72CA84EF81ECB3", "target": "Żywica z East End jest bardzo odporna. Jeśli pokryję nią rękawice, Ananta już nie będą musiały martwić się o ręce." },
+    { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_000_073", "hash": "064D526C50B1FBFA", "target": "Proszę napełnić ten słój żywicą z drzew w Wschodni Kraniec. Ja w tym czasie przygotuję materiał na rękawice." },
+    { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_000_074", "hash": "FB72CA84EF81ECB3", "target": "Żywica z Wschodni Kraniec jest bardzo odporna. Jeśli pokryję nią rękawice, Ananta już nie będą musiały martwić się o ręce." },
     { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_SYSTEM_000_080", "hash": "B884E9E73FD53121", "target": "Nacinasz drzewo, ale żywica nie wypływa." },
-    { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_000_090", "hash": "98709E374DE74C03", "target": "I jak, udało się zdobyć żywicę w East End?" },
+    { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_000_090", "hash": "98709E374DE74C03", "target": "I jak, udało się zdobyć żywicę w Wschodni Kraniec?" },
     { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_000_091", "hash": "D5E3B5652BF7BD03", "target": "Wspaniale, jest jej aż nadto. Ale się ucieszą!" },
     { "gameKey": "quest/028/StmBdz719_02822#TEXT_STMBDZ719_02822_MSEPTHA_000_092", "hash": "975B9E457581F367", "target": "Może to <if(gnum4,panią,pana)> zaskoczy, ale nieraz się z nimi kłóciliśmy o łowiska. Na szczęście potrafimy się dogadać, a takie wymiany pomagają nam żyć ze sobą w zgodzie. Dzięki <if(gnum4,pani,panu)> dalej tak będzie." }
   ]

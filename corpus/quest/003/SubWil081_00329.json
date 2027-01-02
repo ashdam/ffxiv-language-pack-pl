@@ -3,17 +3,17 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_SEQ_00", "hash": "EB7310DA9EC4FEB7", "target": "Drunken Stag chce się odwdzięczyć. Wie, gdzie można zarobić." },
-    { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_SEQ_01", "hash": "85D847CDB3682B0F", "target": "Roje słonecznych muszek nękają podróżnych na drodze z Horizon do Kopalń Miedzianego Dzwonu. Mosiężne Ostrza płacą każdemu, kto pomoże oczyścić trakt. Wybij cztery roje tego robactwa." },
-    { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_SEQ_02", "hash": "942F10186A70D59A", "target": "Cztery roje mniej! Zgłoś się po nagrodę do Fufulupy w Horizon." },
-    { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_SEQ_03", "hash": "D0789114857E7C19", "target": "Fufulupa dziękuje ci w imieniu mieszkańców Horizon i od razu proponuje kolejną robotę. W tej gwarnej osadzie zajęcia na pewno ci nie zabraknie." },
+    { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_SEQ_01", "hash": "85D847CDB3682B0F", "target": "Roje słonecznych muszek nękają podróżnych na drodze z Horyzontu do Kopalń Miedzianego Dzwonu. Mosiężne Ostrza płacą każdemu, kto pomoże oczyścić trakt. Wybij cztery roje tego robactwa." },
+    { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_SEQ_02", "hash": "942F10186A70D59A", "target": "Cztery roje mniej! Zgłoś się po nagrodę do Fufulupy w Horyzoncie." },
+    { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_SEQ_03", "hash": "D0789114857E7C19", "target": "Fufulupa dziękuje ci w imieniu mieszkańców Horyzont i od razu proponuje kolejną robotę. W tej gwarnej osadzie zajęcia na pewno ci nie zabraknie." },
     { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_TODO_00", "hash": "3B984518AD1B7802", "target": "Wybij cztery roje słonecznych muszek" },
-    { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_TODO_01", "hash": "865587D87113485A", "target": "Zgłoś się do Fufulupy w Horizon" },
+    { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_TODO_01", "hash": "865587D87113485A", "target": "Zgłoś się do Fufulupy w Horyzoncie" },
     { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_DRUNKENSTAG_000", "hash": "4774C35AD6435596", "target": "Chcesz zarobić parę groszy? Mam dla ciebie dobry namiar. Tak przynajmniej odwdzięczę ci się za pomoc." },
-    { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_DRUNKENSTAG_001", "hash": "809B721AAC5030E2", "target": "Na drodze stąd do Horizon roi się od słonecznych muszek. Tak się dają we znaki podróżnym, że Mosiężne Ostrza zaczęły płacić za oczyszczanie traktu." },
+    { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_DRUNKENSTAG_001", "hash": "809B721AAC5030E2", "target": "Na drodze stąd do Horyzontu roi się od słonecznych muszek. Tak się dają we znaki podróżnym, że Mosiężne Ostrza zaczęły płacić za oczyszczanie traktu." },
     { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_DRUNKENSTAG_002", "hash": "EA53F4E63C3C19AD", "target": "Myślisz, że takie muszki nic nie mogą zrobić? To chyba jeszcze nie <if(gnum4,widziałaś,widziałeś)> chocobo, który przez nie wpadł w szał. Już parę razy skończyło się to paskudnym wypadkiem." },
     { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_DRUNKENSTAG_003", "hash": "89C54CF2B78D47A0", "target": "Wybij kilka rojów, a potem zamelduj się u Fufulupy. Dostaniesz zapłatę, a kto wie, może i następną robotę." },
     { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_FUFULUPA_010", "hash": "8747D4DA83534F2A", "target": "Witam <if(gnum4,szanowną poszukiwaczkę,szanownego poszukiwacza)> przygód. Czym mogę służyć─<br>Zaraz, <italic(1)>ile<italic(0)> rojów udało się zlikwidować?!" },
     { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_FUFULUPA_011", "hash": "3A907AB28AFFF846", "target": "Najserdeczniejsze podziękowania, melduję! My w Mosiężnych Ostrzach już ledwo dawaliśmy sobie z nimi radę. Pomoc naprawdę się przydała." },
-    { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_FUFULUPA_012", "hash": "6EC583C77685F251", "target": "Zostanie <if(gnum4,pani,pan)> dłużej w Horizon? Jeśli tak, chętnie skorzystamy z pomocy. Zadań nam nie brakuje, melduję!" }
+    { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_FUFULUPA_012", "hash": "6EC583C77685F251", "target": "Zostanie <if(gnum4,pani,pan)> dłużej w Horyzoncie? Jeśli tak, chętnie skorzystamy z pomocy. Zadań nam nie brakuje, melduję!" }
   ]
 }

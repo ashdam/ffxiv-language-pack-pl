@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/000/ClsCnj002_00091#TEXT_CLSCNJ002_00091_SEQ_00", "hash": "6E37217D2109989B", "target": "Brat E<-->Sumi<-->Yan chce przybliżyć ci żywioł wiatru." },
-    { "gameKey": "quest/000/ClsCnj002_00091#TEXT_CLSCNJ002_00091_SEQ_01", "hash": "3D65FD0FF1427782", "target": "Brat E<-->Sumi<-->Yan wysyła cię do Pasieki Fullflower w East Shroud. O żywiole wiatru opowie ci tam Słuchaczka Wulfiue." },
+    { "gameKey": "quest/000/ClsCnj002_00091#TEXT_CLSCNJ002_00091_SEQ_01", "hash": "3D65FD0FF1427782", "target": "Brat E<-->Sumi<-->Yan wysyła cię do Pasieki Fullflower w Wschodni Całun. O żywiole wiatru opowie ci tam Słuchaczka Wulfiue." },
     { "gameKey": "quest/000/ClsCnj002_00091#TEXT_CLSCNJ002_00091_SEQ_02", "hash": "1E90931AE5BF7D08", "target": "Słuchaczka Wulfiue każe ci rozprawić się z rojem pszczół miodnych. Nie bardzo widać, co to ma wspólnego z lekcją, ale pozostaje wykonać polecenie. Zbadaj źródło na wschód od Pomostu Sweetbloom." },
     { "gameKey": "quest/000/ClsCnj002_00091#TEXT_CLSCNJ002_00091_SEQ_03", "hash": "A3FA71B2F2B885FA", "target": "Pszczoły przy źródle zostały pokonane. Wróć do Słuchaczki Wulfiue." },
     { "gameKey": "quest/000/ClsCnj002_00091#TEXT_CLSCNJ002_00091_SEQ_04", "hash": "11E68E46810D031A", "target": "Wulfiue wyjaśnia, że pszczoły zebrały się tam, bo coś zakłóciło prądy powietrza. Wróć do źródła przy Pomoście Sweetbloom. Znajdź przyczynę zaburzenia i usuń skażenie mocą zaklinania." },
@@ -18,7 +18,7 @@
     { "gameKey": "quest/000/ClsCnj002_00091#TEXT_CLSCNJ002_00091_TODO_05", "hash": "8E4BD54116C4EA29", "target": "Złóż raport bratu E<-->Sumi<-->Yanowi w Świątyni Cichej Polany" },
     { "gameKey": "quest/000/ClsCnj002_00091#TEXT_CLSCNJ002_00091_ESUMIYAN_000_1", "hash": "606C8FE73AF7D5E5", "target": "Witam, <split(<string(gstr1)>, ,1)>. Z każdym spotkaniem dostrzegam nowe postępy w <if(gnum4,pani,pana)> nauce zaklinania." },
     { "gameKey": "quest/000/ClsCnj002_00091#TEXT_CLSCNJ002_00091_ESUMIYAN_000_2", "hash": "B8834732AB2CD9C9", "target": "Poprzednia lekcja dotyczyła żywiołu ziemi. Teraz pragnę przybliżyć <if(gnum4,pani,panu)> wiatr." },
-    { "gameKey": "quest/000/ClsCnj002_00091#TEXT_CLSCNJ002_00091_ESUMIYAN_000_3", "hash": "3C5573CE29808B4D", "target": "Proszę udać się do Pasieki Fullflower w East Shroud i poprosić o nauki Słuchaczkę Wulfiue." },
+    { "gameKey": "quest/000/ClsCnj002_00091#TEXT_CLSCNJ002_00091_ESUMIYAN_000_3", "hash": "3C5573CE29808B4D", "target": "Proszę udać się do Pasieki Fullflower w Wschodni Całun i poprosić o nauki Słuchaczkę Wulfiue." },
     { "gameKey": "quest/000/ClsCnj002_00091#TEXT_CLSCNJ002_00091_ESUMIYAN_000_4", "hash": "A4871C0736154B66", "target": "Wulfiue jeszcze niedawno osiągnęła pełnoletność, a już po mistrzowsku włada zaklinaniem. Mało kto potrafi odczytać wolę żywiołaków powietrza równie dobrze jak ona. Nie znam lepszej nauczycielki." },
     { "gameKey": "quest/000/ClsCnj002_00091#TEXT_CLSCNJ002_00091_WULFIUE_000_11", "hash": "D428F49A4FEF9E95", "target": "To zapewne <split(<string(gstr1)>, ,1)>. Brat E<-->Sumi<-->Yan uprzedził mnie o <if(gnum4,pani,pana)> przybyciu." },
     { "gameKey": "quest/000/ClsCnj002_00091#TEXT_CLSCNJ002_00091_WULFIUE_000_12", "hash": "C6A94104284CDF8E", "target": "Chętnie pokażę <if(gnum4,pani,panu)>, jak odczytywać bieg wiatru, od najlżejszego podmuchu po wichurę." },

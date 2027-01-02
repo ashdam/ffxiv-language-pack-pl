@@ -15,7 +15,7 @@
     { "gameKey": "quest/041/AktKba551_04131#TEXT_AKTKBA551_04131_TODO_02", "hash": "A2F7C79369780DBA", "target": "Porozmawiaj z Artoirelem w sali narad" },
     { "gameKey": "quest/041/AktKba551_04131#TEXT_AKTKBA551_04131_TODO_03", "hash": "7E08FE005EFDBC48", "target": "Porozmawiaj z Clemem" },
     { "gameKey": "quest/041/AktKba551_04131#TEXT_AKTKBA551_04131_TODO_04", "hash": "F4D379EF708491B2", "target": "Porozmawiaj z Aymerikiem" },
-    { "gameKey": "quest/041/AktKba551_04131#TEXT_AKTKBA551_04131_TODO_05", "hash": "58547EB56AC51DB0", "target": "Porozmawiaj z ishgardzkim delegatem w Sundrop" },
+    { "gameKey": "quest/041/AktKba551_04131#TEXT_AKTKBA551_04131_TODO_05", "hash": "58547EB56AC51DB0", "target": "Porozmawiaj z ishgardzkim delegatem w Kropli Słońca" },
     { "gameKey": "quest/041/AktKba551_04131#TEXT_AKTKBA551_04131_ARTOIREL_000_000", "hash": "448ECF37BFA9E0F6", "target": "<if(gnum4,Pani,Panie)> <split(<string(gstr1)>, ,1)>, mam dobre wieści. Od soboru powszechnego nie przemieniła się ani jedna osoba." },
     { "gameKey": "quest/041/AktKba551_04131#TEXT_AKTKBA551_04131_ARTOIREL_000_001", "hash": "D41B47A7497CE7BB", "target": "Skoro nic nie wskazuje na kolejne przemiany, możemy się skupić na wytropieniu bluźnierczej bestii." },
     { "gameKey": "quest/041/AktKba551_04131#TEXT_AKTKBA551_04131_AYMERIC_100_001", "hash": "04CB62700143EAEF", "target": "O, <split(<string(gstr1)>, ,1)>, dobrze, że też tu jesteś." },

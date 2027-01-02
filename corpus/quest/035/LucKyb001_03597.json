@@ -3,11 +3,11 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/035/LucKyb001_03597#TEXT_LUCKYB001_03597_SEQ_00", "hash": "1D72991EE167C631", "target": "Opryskliwy Hume ma dla ciebie zadanie. Sądząc po jego minie, dość podejrzane." },
-    { "gameKey": "quest/035/LucKyb001_03597#TEXT_LUCKYB001_03597_TODO_00", "hash": "079B70A755A8A51C", "target": "Porozmawiaj z Halldorem w Temenos Rookery." },
+    { "gameKey": "quest/035/LucKyb001_03597#TEXT_LUCKYB001_03597_TODO_00", "hash": "079B70A755A8A51C", "target": "Porozmawiaj z Halldorem w Zagrodzie Temenos." },
     { "gameKey": "quest/035/LucKyb001_03597#TEXT_LUCKYB001_03597_TODO_01", "hash": "787824B9F6FA44E1", "target": "Porozmawiaj z Xylle." },
     { "gameKey": "quest/035/LucKyb001_03597#TEXT_LUCKYB001_03597_STRONGHUME03597_100_001", "hash": "292B74738216F12F", "target": "Oho! To ty... no, jak ci tam... To <if(gnum4,ona,on)>, prawda?!" },
     { "gameKey": "quest/035/LucKyb001_03597#TEXT_LUCKYB001_03597_STRONGHUME03597_200_001", "hash": "F92AD90CD77C00FE", "target": "Halldor o ciebie pytał. Wiesz, ten od klanu Nutsy. Jeśli chcesz zgarniać największe nagrody za najgroźniejsze bestie, zajrzyj do niego." },
-    { "gameKey": "quest/035/LucKyb001_03597#TEXT_LUCKYB001_03597_STRONGHUME03597_300_001", "hash": "8B6D2DF0D67F1E77", "target": "Stoi przy tablicy w Temenos Rookery. Ale... na twoim miejscu trzymałbym się od tego z daleka. Można na tym stracić zdrowie..." },
+    { "gameKey": "quest/035/LucKyb001_03597#TEXT_LUCKYB001_03597_STRONGHUME03597_300_001", "hash": "8B6D2DF0D67F1E77", "target": "Stoi przy tablicy w Zagrodzie Temenos. Ale... na twoim miejscu trzymałbym się od tego z daleka. Można na tym stracić zdrowie..." },
     { "gameKey": "quest/035/LucKyb001_03597#TEXT_LUCKYB001_03597_HALLDOR_000_001", "hash": "6C7A6B9D045BB00D", "target": "C-czyżby? <if(gnum4,Sławna wojowniczka,Sławny wojownik)> we własnej osobie!?" },
     { "gameKey": "quest/035/LucKyb001_03597#TEXT_LUCKYB001_03597_HALLDOR_000_002", "hash": "57883F2EE5F6B09E", "target": "Witaj, <if(gnum4,wojowniczko,wojowniku)>, witaj! Słyszałem, że złapać cię to nie lada sztuka, a tu proszę, we własnej osobie. Co za zaszczyt!" },
     { "gameKey": "quest/035/LucKyb001_03597#TEXT_LUCKYB001_03597_HALLDOR_000_003", "hash": "28EE571E206BFA29", "target": "Halldor z klanu Nutsy. Może o nas słyszysz pierwszy raz, ale my o tobie słyszeliśmy aż nadto! Podobno walka to twój żywioł." },

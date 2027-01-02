@@ -3,11 +3,11 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/007/GaiUsa303_00735#TEXT_GAIUSA303_00735_SEQ_00", "hash": "2C1E51B8B9874EBA", "target": "Gegeroon z Faktorii Memeroona ma coś do dostarczenia." },
-    { "gameKey": "quest/007/GaiUsa303_00735#TEXT_GAIUSA303_00735_SEQ_01", "hash": "0B3F1C4BD9506455", "target": "Gegeroon z Faktorii Memeroona nie ma czasu na dostawę. Wyręcz go i zanieś ciepły posiłek na wynos Tandze Tondze w chatce w Thalaos." },
+    { "gameKey": "quest/007/GaiUsa303_00735#TEXT_GAIUSA303_00735_SEQ_01", "hash": "0B3F1C4BD9506455", "target": "Gegeroon z Faktorii Memeroona nie ma czasu na dostawę. Wyręcz go i zanieś ciepły posiłek na wynos Tandze Tondze w chatce w Thalaosie." },
     { "gameKey": "quest/007/GaiUsa303_00735#TEXT_GAIUSA303_00735_SEQ_02", "hash": "B008DF09F90AA434", "target": "Tanga Tonga nie kryje radości na widok grzanek i jajecznych przysmaków. Teraz, kiedy już się najadł, może wrócić do badań." },
     { "gameKey": "quest/007/GaiUsa303_00735#TEXT_GAIUSA303_00735_TODO_00", "hash": "C9FCC4DA1E6D83FF", "target": "Dostarcz ciepły posiłek na wynos Tandze Tondze" },
     { "gameKey": "quest/007/GaiUsa303_00735#TEXT_GAIUSA303_00735_GEGEROON_000_000", "hash": "C5142ECC7E1F5346", "target": "Gegeroon mieć dobry towar. Trzeba towar dostarczyć. A Gegeroon zajęty, bardzo, bardzo zajęty." },
-    { "gameKey": "quest/007/GaiUsa303_00735#TEXT_GAIUSA303_00735_GEGEROON_000_001", "hash": "731FCBBC9A7DA17A", "target": "Ciepły posiłek na wynos. Od Qiqirn. Dla Tangi Tongi. Tanga Tonga mieszkać w Thalaos. Zaniesiesz za Gegeroona?" },
+    { "gameKey": "quest/007/GaiUsa303_00735#TEXT_GAIUSA303_00735_GEGEROON_000_001", "hash": "731FCBBC9A7DA17A", "target": "Ciepły posiłek na wynos. Od Qiqirn. Dla Tangi Tongi. Tanga Tonga mieszkać w Thalaosie. Zaniesiesz za Gegeroona?" },
     { "gameKey": "quest/007/GaiUsa303_00735#TEXT_GAIUSA303_00735_TANGATOTUNGA_000_010", "hash": "3CA53EDE5855C5EE", "target": "Zostaw mnie w spokoju. Jestem za głodny, żeby pracować, a co dopiero przyjmować gości." },
     { "gameKey": "quest/007/GaiUsa303_00735#TEXT_GAIUSA303_00735_TANGATOTUNGA_000_011", "hash": "BFAA20AFE307E426", "target": "Ale to... ciepły posiłek na wynos z Faktorii Memeroona! S-skąd się tu wziął? Dziękuję, <if(gnum4,przyjaciółko,przyjacielu)>! Wreszcie pomyślę w spokoju. Od tego burczenia w brzuchu nie słyszę własnych myśli." },
     { "gameKey": "quest/007/GaiUsa303_00735#TEXT_GAIUSA303_00735_TANGATOTUNGA_000_012", "hash": "76FCD076016CED70", "target": "Tak mi się spieszyło do tych skamieniałości, że nie pomyślałem, co będę jadł. Nie mam czasu gotować ani z czego. Dobrze, że jest ta faktoria. Na ciepły posiłek zawsze się skuszę!" }

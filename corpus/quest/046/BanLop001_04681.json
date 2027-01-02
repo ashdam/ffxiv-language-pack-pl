@@ -33,7 +33,7 @@
     { "gameKey": "quest/046/BanLop001_04681#TEXT_BANLOP001_04681_DREAMINGWAY_000_012", "hash": "B5550DEA77BAA857", "target": "Ale dzięki <if(gnum4,pani,panu)> stanąłem na nogi. Koniec z apatią! Zająłem się muzyką i jeszcze nigdy nie byłem tak szczęśliwy. I pomyślałem sobie..." },
     { "gameKey": "quest/046/BanLop001_04681#TEXT_BANLOP001_04681_DREAMINGWAY_000_014", "hash": "B57EF8E99734ADEA", "target": "Może <if(gnum4,pomogłaby pani,pomógłby pan)> moim towarzyszom tak jak mnie? Ale oczywiście razem ze mną ─ obiecuję, że będę przy <if(gnum4,pani,panu)> przy każdym kroku i przy każdym podskoku!" },
     { "gameKey": "quest/046/BanLop001_04681#TEXT_BANLOP001_04681_DREAMINGWAY_000_015", "hash": "962ED7E446BF1AE6", "target": "Wiedziałem, że się <if(gnum4,pani,pan)> zgodzi!" },
-    { "gameKey": "quest/046/BanLop001_04681#TEXT_BANLOP001_04681_DREAMINGWAY_000_016", "hash": "849E61B1C2D5909F", "target": "Najlepiej przekonać się na własne oczy. Będę czekać w Bestways Burrow. Proszę przyjść, jak tylko znajdzie <if(gnum4,pani,pan)> chwilę." },
+    { "gameKey": "quest/046/BanLop001_04681#TEXT_BANLOP001_04681_DREAMINGWAY_000_016", "hash": "849E61B1C2D5909F", "target": "Najlepiej przekonać się na własne oczy. Będę czekać w Norze Bestways. Proszę przyjść, jak tylko znajdzie <if(gnum4,pani,pan)> chwilę." },
     { "gameKey": "quest/046/BanLop001_04681#TEXT_BANLOP001_04681_DREAMINGWAY_000_017", "hash": "08F6504959AE0680", "target": "Dziękuję! Teraz są w opłakanym stanie, ale na pewno znajdziemy jakiś sposób, żeby im pomóc..." },
     { "gameKey": "quest/046/BanLop001_04681#TEXT_BANLOP001_04681_DREAMINGWAY_000_020", "hash": "3E7ADF1CC0964F26", "target": "Witam serdecznie, <split(<string(gstr1)>, ,1)>!" },
     { "gameKey": "quest/046/BanLop001_04681#TEXT_BANLOP001_04681_DREAMINGWAY_000_021", "hash": "6630CF717ED6F4AB", "target": "Pewnie już <if(gnum4,pani zauważyła,pan zauważył)>, że niektórym z nas trochę... oklapły uszy. Najlepiej z nimi porozmawiać i dowiedzieć się, co ich tak gryzie." },
@@ -162,6 +162,6 @@
     { "gameKey": "quest/046/BanLop001_04681#TEXT_BANLOP001_04681_SYSTEM_000_183", "hash": "5CFAF1C6D1EB1457", "target": "Osiągnięto rangę reputacji <colortype(500)><edgecolortype(501)>Przyjaźń<edgecolortype(0)><colortype(0)> u Dróg Marzeń." },
     { "gameKey": "quest/046/BanLop001_04681#TEXT_BANLOP001_04681_SYSTEM_000_184", "hash": "C490DA8F82C403FB", "target": "Managingway czeka w Przystani Nadziei z zadaniami społeczności Loporrit." },
     { "gameKey": "quest/046/BanLop001_04681#TEXT_BANLOP001_04681_SYSTEM_000_185", "hash": "023884B4D08B9B43", "target": "Ponadto możesz już kupować towary od Coiningwaya." },
-    { "gameKey": "quest/046/BanLop001_04681#TEXT_BANLOP001_04681_SYSTEM_000_186", "hash": "8DF56FDDF8D99C13", "target": "Możesz już korzystać z portali łączących Warsztat Marzeń z okolicą eterytu w Bestways Burrow." }
+    { "gameKey": "quest/046/BanLop001_04681#TEXT_BANLOP001_04681_SYSTEM_000_186", "hash": "8DF56FDDF8D99C13", "target": "Możesz już korzystać z portali łączących Warsztat Marzeń z okolicą eterytu w Norze Bestways." }
   ]
 }

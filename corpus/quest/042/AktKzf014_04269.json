@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/042/AktKzf014_04269#TEXT_AKTKZF014_04269_SEQ_00", "hash": "C4051F5B11A32F02", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Mehryde ze smutkiem spogląda na kolorową plecioną bransoletkę leżącą na ladzie." },
-    { "gameKey": "quest/042/AktKzf014_04269#TEXT_AKTKZF014_04269_TODO_00", "hash": "FC6B80FB28BAEC23", "target": "Poszukaj alchemiczki przy High Crucible of Al-Kimiya." },
+    { "gameKey": "quest/042/AktKzf014_04269#TEXT_AKTKZF014_04269_TODO_00", "hash": "FC6B80FB28BAEC23", "target": "Poszukaj alchemiczki przy Wielki Tygiel Al-Kimiya." },
     { "gameKey": "quest/042/AktKzf014_04269#TEXT_AKTKZF014_04269_TODO_01", "hash": "9C40860B610E965E", "target": "Porozmawiaj z Mehryde." },
     { "gameKey": "quest/042/AktKzf014_04269#TEXT_AKTKZF014_04269_MEHRYDE_000_001", "hash": "DE2192808791CA1A", "target": "Taka cenna pamiątka, a nikt po nią nie wrócił. Mam nadzieję, że to nie znaczy..." },
     { "gameKey": "quest/042/AktKzf014_04269#TEXT_AKTKZF014_04269_MEHRYDE_000_002", "hash": "22E51E6F4EF345D1", "target": "Ach, to <if(gnum4,pani pomagała,pan pomagał)> bronić miasta przed bestiami─i to w samą porę! Czy mogę prosić o drobną przysługę? Chciałabym komuś zwrócić zgubę." },

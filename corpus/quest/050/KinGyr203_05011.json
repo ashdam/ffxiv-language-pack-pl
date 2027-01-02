@@ -3,10 +3,10 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/050/KinGyr203_05011#TEXT_KINGYR203_05011_SEQ_00", "hash": "F971E529C21A5C3B", "target": "Bol Ogaw jest pod wrażeniem twoich postępów." },
-    { "gameKey": "quest/050/KinGyr203_05011#TEXT_KINGYR203_05011_TODO_00", "hash": "47DADA4652B10A5A", "target": "Porozmawiaj z Zomenike w Heritage Found." },
-    { "gameKey": "quest/050/KinGyr203_05011#TEXT_KINGYR203_05011_TODO_01", "hash": "802D62925CBB75AF", "target": "Porozmawiaj z Filomeną w Solution Nine." },
+    { "gameKey": "quest/050/KinGyr203_05011#TEXT_KINGYR203_05011_TODO_00", "hash": "47DADA4652B10A5A", "target": "Porozmawiaj z Zomenike w Odzyskanym Dziedzictwie." },
+    { "gameKey": "quest/050/KinGyr203_05011#TEXT_KINGYR203_05011_TODO_01", "hash": "802D62925CBB75AF", "target": "Porozmawiaj z Filomeną w Rozwiązaniu Dziewięć." },
     { "gameKey": "quest/050/KinGyr203_05011#TEXT_KINGYR203_05011_TODO_02", "hash": "EB2C09E880FE282B", "target": "Porozmawiaj z Napikwe." },
-    { "gameKey": "quest/050/KinGyr203_05011#TEXT_KINGYR203_05011_TODO_03", "hash": "15D1A083E082D2A1", "target": "Zanieś notes Napikwe Bol Ogawowi w Tuliyollal." },
+    { "gameKey": "quest/050/KinGyr203_05011#TEXT_KINGYR203_05011_TODO_03", "hash": "15D1A083E082D2A1", "target": "Zanieś notes Napikwe Bol Ogawowi w Tuliyollalu." },
     { "gameKey": "quest/050/KinGyr203_05011#TEXT_KINGYR203_05011_SYSTEM_000_001", "hash": "9773B43577673C3B", "target": "Żeby podejmować zlecenia Dawn Hunt dla zaawansowanych, trzeba najpierw dojść do odpowiedniego etapu głównego wątku fabularnego Dawntrail." },
     { "gameKey": "quest/050/KinGyr203_05011#TEXT_KINGYR203_05011_BOLOGAW_000_002", "hash": "069AB2F2232001FD", "target": "<split(<string(gstr1)>, ,1)>! Dobrze widzieć <if(gnum4,panią,pana)> w dobrym zdrowiu. Od ataku całe miasto jest jak na szpilkach. Ludzie jak nigdy potrzebują łowców, którzy zajmą się niebezpieczeństwami. Takich jak my." },
     { "gameKey": "quest/050/KinGyr203_05011#TEXT_KINGYR203_05011_BOLOGAW_000_003", "hash": "EA94B20A11184503", "target": "Takich jak my... i Napikwe. To łowczyni viper. Zawsze wspierała nas w łowach. Kilka dni temu wzięła z tablicy zlecenie na bestię w Yyasulani. Odtąd nikt jej nie widział." },
@@ -43,7 +43,7 @@
     { "gameKey": "quest/050/KinGyr203_05011#TEXT_KINGYR203_05011_BOLOGAW_000_043", "hash": "80537BFDD4606E1B", "target": "Chyba minie trochę czasu, zanim wszyscy będą mogli swobodnie przekraczać tę barierę, więc liczę, że <if(gnum4,pani,pan)> wraz z towarzyszami ruszy na łowy w pierwszej kolejności." },
     { "gameKey": "quest/050/KinGyr203_05011#TEXT_KINGYR203_05011_BOLOGAW_000_044", "hash": "75B6A3A1FF8E985D", "target": "Parę wpisów już zdążyłem przeczytać. Mają tam bestie groźniejsze od wszystkiego, co dotąd <if(gnum4,pani,panu)> zlecałem. Dopilnuję, żeby były już dostępne zlecenia dla zaawansowanych. Dziękuję i udanych łowów!" },
     { "gameKey": "quest/050/KinGyr203_05011#TEXT_KINGYR203_05011_SYSTEM_000_045", "hash": "06DAAFAEDD8F8ACA", "target": "Zlecenia Dawn Hunt dla zaawansowanych są już dostępne." },
-    { "gameKey": "quest/050/KinGyr203_05011#TEXT_KINGYR203_05011_SYSTEM_000_046", "hash": "4E68A99ED11A7037", "target": "Na Tablicy Polowań w Tuliyollal są już dla ciebie zlecenia dla zaawansowanych." },
+    { "gameKey": "quest/050/KinGyr203_05011#TEXT_KINGYR203_05011_SYSTEM_000_046", "hash": "4E68A99ED11A7037", "target": "Na Tablicy Polowań w Tuliyollalu są już dla ciebie zlecenia dla zaawansowanych." },
     { "gameKey": "quest/050/KinGyr203_05011#TEXT_KINGYR203_05011_SYSTEM_000_047", "hash": "0C1279BECA8A5533", "target": "Gdy osiągniesz poziom 100 i dostatecznie posuniesz się naprzód w głównym wątku fabularnym, Bol Ogaw będzie mieć dla ciebie nowe zadania i elitarne zlecenia Dawn Hunt." }
   ]
 }

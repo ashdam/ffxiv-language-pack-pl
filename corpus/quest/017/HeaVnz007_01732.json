@@ -2,7 +2,7 @@
   "conversation": "quest/017/HeaVnz007_01732",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/017/HeaVnz007_01732#TEXT_HEAVNZ007_01732_SEQ_00", "hash": "5B5B0E357429CA07", "target": "Noirterel martwi się, że w Falcon's Nest zaczyna brakować zapasów." },
+    { "gameKey": "quest/017/HeaVnz007_01732#TEXT_HEAVNZ007_01732_SEQ_00", "hash": "5B5B0E357429CA07", "target": "Noirterel martwi się, że w Gnieździe Sokoła zaczyna brakować zapasów." },
     { "gameKey": "quest/017/HeaVnz007_01732#TEXT_HEAVNZ007_01732_SEQ_01", "hash": "EDBB24D05319119C", "target": "Noirterel prosi o mięso. Upoluj trzy koziorożce i przynieś ich mięso." },
     { "gameKey": "quest/017/HeaVnz007_01732#TEXT_HEAVNZ007_01732_SEQ_02", "hash": "A2CB32CCCCE6CD72", "target": "Oprawiasz upolowane koziorożce. Wróć do Noirterela z ich mięsem." },
     { "gameKey": "quest/017/HeaVnz007_01732#TEXT_HEAVNZ007_01732_SEQ_03", "hash": "5B3899EFCFAA1E09", "target": "Noirterel wyjaśnia, że Falcon's Nest ma strategiczne znaczenie, więc musi odpierać najzacieklejsze ataki Drawańskiej Hordy, zarówno szturmy, jak i długie oblężenia. Mięso zamrożą i odłożą na wypadek, gdyby odcięto im dostawy." },
@@ -14,7 +14,7 @@
     { "gameKey": "quest/017/HeaVnz007_01732#TEXT_HEAVNZ007_01732_NOIRTEREL_000_010", "hash": "CD88EBBE8015133F", "target": "Czy udało się znaleźć koziorożce? Proszę upolować trzy i przynieść mi ich mięso." },
     { "gameKey": "quest/017/HeaVnz007_01732#TEXT_HEAVNZ007_01732_NOIRTEREL_000_030", "hash": "7DE62F897453F35B", "target": "Udało się zdobyć udźce koziorożca?" },
     { "gameKey": "quest/017/HeaVnz007_01732#TEXT_HEAVNZ007_01732_NOIRTEREL_000_031", "hash": "D58976938F914A6E", "target": "Już jest? Doskonale! Pewnie zastanawia się <if(gnum4,pani,pan)>, co zrobię z takim paskudztwem. To proste. Zostawię je na dworze, aż przemarznie na kość." },
-    { "gameKey": "quest/017/HeaVnz007_01732#TEXT_HEAVNZ007_01732_NOIRTEREL_000_032", "hash": "E45891BDC28C0442", "target": "Falcon's Nest to jeden z pierwszych bastionów, które bronią Ishgardu przed Drawańską Hordą. Musimy umieć odpierać najcięższe ataki smoków i wytrzymywać długie oblężenia." },
+    { "gameKey": "quest/017/HeaVnz007_01732#TEXT_HEAVNZ007_01732_NOIRTEREL_000_032", "hash": "E45891BDC28C0442", "target": "Gniazdo Sokoła to jeden z pierwszych bastionów, które bronią Ishgardu przed Drawańską Hordą. Musimy umieć odpierać najcięższe ataki smoków i wytrzymywać długie oblężenia." },
     { "gameKey": "quest/017/HeaVnz007_01732#TEXT_HEAVNZ007_01732_NOIRTEREL_000_033", "hash": "325E921C5B123ABE", "target": "Zamrożone mięso długo się nie zepsuje. Smak ma paskudny, ale kiedy odetną nam dostawy, nasi żołnierze będą mieli co jeść. Dziękuję za pomoc." }
   ]
 }

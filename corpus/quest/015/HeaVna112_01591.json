@@ -2,7 +2,7 @@
   "conversation": "quest/015/HeaVna112_01591",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/015/HeaVna112_01591#TEXT_HEAVNA112_01591_SEQ_00", "hash": "046E0B005F430CA5", "target": "Lady Laniaitte wie, od czego trzeba zacząć, żeby twój pobyt w Camp Cloudtop na coś się przydał." },
+    { "gameKey": "quest/015/HeaVna112_01591#TEXT_HEAVNA112_01591_SEQ_00", "hash": "046E0B005F430CA5", "target": "Lady Laniaitte wie, od czego trzeba zacząć, żeby twój pobyt w Obozie Cloudtop na coś się przydał." },
     { "gameKey": "quest/015/HeaVna112_01591#TEXT_HEAVNA112_01591_SEQ_01", "hash": "CC778DCDA2CFBDEB", "target": "Lady Laniaitte wie z doświadczenia, że lord Emmanellain szybko narobi kłopotów, jeśli zostawić go samego sobie. Trzeba mu więc znaleźć zajęcie na cały pobyt. Powiedz mu, że ma wypatrywać drawańskich zwiadowców." },
     { "gameKey": "quest/015/HeaVna112_01591#TEXT_HEAVNA112_01591_SEQ_02", "hash": "D3D9B223F3AC21E9", "target": "Emmanellain żałuje, że lady Laniaitte nie zwróciła się do niego osobiście, ale przyjmuje rozkaz bez większych protestów. Teraz weź na bok jego służącego, Honoroita. To on ma dopilnować, żeby młody lord nie zaniedbywał obowiązków." },
     { "gameKey": "quest/015/HeaVna112_01591#TEXT_HEAVNA112_01591_SEQ_03", "hash": "B24CB63357ECA47E", "target": "Honoroit od razu domyśla się, o co naprawdę chodzi. Obiecuje przypilnować, żeby jego panu nic się nie stało. Powiedz lady Laniaitte, że wszystko poszło zgodnie z planem." },
@@ -25,7 +25,7 @@
     { "gameKey": "quest/015/HeaVna112_01591#TEXT_HEAVNA112_01591_EMMANELLAIN_000_030", "hash": "06A34B86505B3226", "target": "Och, to wszystko? Żadnego „poprowadź natarcie na twierdzę zwierzoludzi” ani nic w tym stylu? Trochę to nudne, ale jak mógłbym jej odmówić? Biorę się do rzeczy!" },
     { "gameKey": "quest/015/HeaVna112_01591#TEXT_HEAVNA112_01591_EMMANELLAIN_100_030", "hash": "8266D33B3F2DB4D9", "target": "Ależ to dziecinne." },
     { "gameKey": "quest/015/HeaVna112_01591#TEXT_HEAVNA112_01591_HONOROIT_000_031", "hash": "7D8EBB0D18EC86A0", "target": "Czy tylko mnie się wydaje, że powietrze tutaj jest trochę... eee..." },
-    { "gameKey": "quest/015/HeaVna112_01591#TEXT_HEAVNA112_01591_LANIAITTE_000_032", "hash": "338E64ACC0A2BF1B", "target": "Proszę podkreślić, że od tej misji zależy przetrwanie Camp Cloudtop. Czy coś w tym rodzaju." },
+    { "gameKey": "quest/015/HeaVna112_01591#TEXT_HEAVNA112_01591_LANIAITTE_000_032", "hash": "338E64ACC0A2BF1B", "target": "Proszę podkreślić, że od tej misji zależy przetrwanie Obóz Cloudtop. Czy coś w tym rodzaju." },
     { "gameKey": "quest/015/HeaVna112_01591#TEXT_HEAVNA112_01591_HONOROIT_000_040", "hash": "10489BADC2484BA5", "target": "Ach, <if(gnum4,pani,panie)> <split(<string(gstr1)>, ,2)>. Chyba jeszcze nie miałem okazji się przedstawić. Jestem Honoroit, służący lorda Emmanellaina." },
     { "gameKey": "quest/015/HeaVna112_01591#TEXT_HEAVNA112_01591_HONOROIT_000_041", "hash": "543D0CE8820F71CA", "target": "...Lady Laniaitte chce, żebym to <italic(1)>ja<italic(0)> poszedł z lordem Emmanellainem na misję!?" },
     { "gameKey": "quest/015/HeaVna112_01591#TEXT_HEAVNA112_01591_HONOROIT_000_042", "hash": "175D0746B7668427", "target": "Ach, już rozumiem. Dopilnuję, żeby nic mu się nie stało." },

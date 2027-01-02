@@ -3,14 +3,14 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_SEQ_00", "hash": "47023D82B62C3FB1", "target": "Lewena nie może się pogodzić z wynikiem nowego wyzwania. Chętnie się komuś wyżali." },
-    { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_SEQ_01", "hash": "FAEAA089041D39C1", "target": "Lewena jest w kiepskim humorze przez nowe wyzwanie, Fashion Report. Jeśli masz smykałkę do mody, radzi ci odszukać Masked Rose na Wonder Square." },
-    { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_SEQ_02", "hash": "F9BF8C4F1D654512", "target": "Masked Rose, który rzecz jasna nie ma nic wspólnego z mistrzem pewnej gildii w Ul'dah, z zapałem tłumaczy ci zasady Fashion Report. Dobierasz strój do podanego przez niego tematu, a on go ocenia. Możesz liczyć na wspaniałe nagrody i równie wspaniale kąśliwe uwagi." },
-    { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_TODO_00", "hash": "B66C0686144042C7", "target": "Porozmawiaj z Masked Rose" },
+    { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_SEQ_01", "hash": "FAEAA089041D39C1", "target": "Lewena jest w kiepskim humorze przez nowe wyzwanie, Fashion Report. Jeśli masz smykałkę do mody, radzi ci odszukać Róża w Masce na Plac Cudów." },
+    { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_SEQ_02", "hash": "F9BF8C4F1D654512", "target": "Róża w Masce, który rzecz jasna nie ma nic wspólnego z mistrzem pewnej gildii w Ul'dah, z zapałem tłumaczy ci zasady Fashion Report. Dobierasz strój do podanego przez niego tematu, a on go ocenia. Możesz liczyć na wspaniałe nagrody i równie wspaniale kąśliwe uwagi." },
+    { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_TODO_00", "hash": "B66C0686144042C7", "target": "Porozmawiaj z Róża w Masce" },
     { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_LEWENA_000_000", "hash": "2F9C97AD7DCA563C", "target": "Ubrałam się <italic(1)>dokładnie<italic(0)> tak, jak mi kazano! A on nie dość, że dał mi tak niską notę, to jeszcze mnie wyśmiał... Hm!" },
     { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_LEWENA_000_001", "hash": "916154BD2F10623A", "target": "Hm? Chcesz wiedzieć, o co chodzi? Dobrze się składa, bo muszę się komuś wygadać." },
     { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_LEWENA_000_002", "hash": "6E0A34A81EEA8CFD", "target": "Chodzi o Fashion Report, tę nową zabawę. W każdą grę tutaj potrafię wygrać choćby z zawiązanymi oczami, a tego jakoś nie mogę rozgryźć. Ale bądźmy uczciwi: tu dużo zależy od gustu sędziego." },
-    { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_LEWENA_000_003", "hash": "2EC97906874907F2", "target": "Masz oko do mody? To może spróbujesz. Masked Rose znajdziesz na Wonder Square. Tylko ostrzegam: jego język tnie ostrzej niż nożyce krawieckie." },
-    { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_LEWENA_000_004", "hash": "3A3A8008DB025BD4", "target": "Masz oko do mody? Spróbuj swoich sił w Fashion Report. Masked Rose znajdziesz na Wonder Square. Tylko ostrzegam: jego język tnie ostrzej niż nożyce krawieckie." },
+    { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_LEWENA_000_003", "hash": "2EC97906874907F2", "target": "Masz oko do mody? To może spróbujesz. Róża w Masce znajdziesz na Plac Cudów. Tylko ostrzegam: jego język tnie ostrzej niż nożyce krawieckie." },
+    { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_LEWENA_000_004", "hash": "3A3A8008DB025BD4", "target": "Masz oko do mody? Spróbuj swoich sił w Fashion Report. Róża w Masce znajdziesz na Plac Cudów. Tylko ostrzegam: jego język tnie ostrzej niż nożyce krawieckie." },
     { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_MASKEDROSE_000_010", "hash": "D0CA32294A0F43DE", "target": "Ho, ho! <if(gnum4,Nowa uczestniczka chce,Nowy uczestnik chce)> pokazać, co to dobry gust! Witam w Fashion Report, <if(gnum4,szanowna pani,szanowny panie)>!" },
     { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_MASKEDROSE_000_011", "hash": "1F055EE9BBE893B5", "target": "C-co się stało? Wszystko w porządku?" },
     { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_Q1_000_000", "hash": "90C08D4F8B25178D", "target": "Co powiesz?" },
@@ -28,6 +28,6 @@
     { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_MASKEDROSE_000_021", "hash": "5873D2707F4C6F69", "target": "Udział nic nie kosztuje, a dzięki hojności Manderville & Manderville można wygrać wspaniałe nagrody." },
     { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_MASKEDROSE_000_022", "hash": "62F9A962EA38B569", "target": "Jeśli coś jeszcze jest niejasne, moja urocza asystentka Kasumi chętnie wszystko wyjaśni." },
     { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_MASKEDROSE_000_023", "hash": "1949211A662833DF", "target": "Już się nie mogę doczekać, aż powiem <if(gnum4,pani,panu)> prosto w oczy, co sądzę o tym stroju. Proszę zebrać się na odwagę i dać mi znać, gdy <if(gnum4,będzie pani gotowa,będzie pan gotowy)>." },
-    { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_SYSTEM_000_024", "hash": "47A8D1F2218EFA51", "target": "Odblokowano Fashion Report. Aby wziąć udział w wyzwaniu, porozmawiaj z Masked Rose w Gold Saucer." }
+    { "gameKey": "quest/030/SubCts691_03081#TEXT_SUBCTS691_03081_SYSTEM_000_024", "hash": "47A8D1F2218EFA51", "target": "Odblokowano Fashion Report. Aby wziąć udział w wyzwaniu, porozmawiaj z Róża w Masce w Gold Saucer." }
   ]
 }

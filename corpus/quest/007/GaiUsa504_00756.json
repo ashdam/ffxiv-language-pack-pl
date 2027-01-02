@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/007/GaiUsa504_00756#TEXT_GAIUSA504_00756_SEQ_00", "hash": "4DE08CD8C38E8759", "target": "Hihibaru ma wieści, które <italic(1)>na pewno<italic(0)> naprowadzą cię na Lahabreę." },
-    { "gameKey": "quest/007/GaiUsa504_00756#TEXT_GAIUSA504_00756_SEQ_01", "hash": "1391A2CA72898AC9", "target": "Hihibaru twierdzi, że widział człowieka w masce na potajemnym spotkaniu ze wspólnikami spośród zwierzoludzi. Udaj się na pokryty popiołem skrawek ziemi na północny wschód od Highbridge. Użyj tlącego się węgielka, żeby dać im znak dymem i zwabić ich w to samo miejsce." },
-    { "gameKey": "quest/007/GaiUsa504_00756#TEXT_GAIUSA504_00756_SEQ_02", "hash": "C0CFB313C1026591", "target": "Nad rozżarzonym węgielkiem unosi się słup dymu. Na ten znak zjawia się bandyta. Zabijasz go w obronie własnej. Przy zwłokach znajdujesz osobliwy zwój ze znakiem Rhalgra Niszczyciela. Wróć do Highbridge i pokaż znalezisko Hihibaru." },
+    { "gameKey": "quest/007/GaiUsa504_00756#TEXT_GAIUSA504_00756_SEQ_01", "hash": "1391A2CA72898AC9", "target": "Hihibaru twierdzi, że widział człowieka w masce na potajemnym spotkaniu ze wspólnikami spośród zwierzoludzi. Udaj się na pokryty popiołem skrawek ziemi na północny wschód od Wysoki Most. Użyj tlącego się węgielka, żeby dać im znak dymem i zwabić ich w to samo miejsce." },
+    { "gameKey": "quest/007/GaiUsa504_00756#TEXT_GAIUSA504_00756_SEQ_02", "hash": "C0CFB313C1026591", "target": "Nad rozżarzonym węgielkiem unosi się słup dymu. Na ten znak zjawia się bandyta. Zabijasz go w obronie własnej. Przy zwłokach znajdujesz osobliwy zwój ze znakiem Rhalgra Niszczyciela. Wróć do Wysoki Most i pokaż znalezisko Hihibaru." },
     { "gameKey": "quest/007/GaiUsa504_00756#TEXT_GAIUSA504_00756_SEQ_03", "hash": "D17E153D99A20022", "target": "Wygląda na to, że Lahabrea ma tajne powiązania zarówno z ludem Qiqirn, jak i z Alamhigańczykami. Wreszcie masz trop. Tylko dokąd cię zaprowadzi?" },
     { "gameKey": "quest/007/GaiUsa504_00756#TEXT_GAIUSA504_00756_TODO_00", "hash": "F0F65F5A8533F2E2", "target": "Użyj tlącego się węgielka we wskazanym miejscu" },
     { "gameKey": "quest/007/GaiUsa504_00756#TEXT_GAIUSA504_00756_TODO_01", "hash": "585330CB44BD1194", "target": "Przekaż Hihibaru talizman Niszczyciela" },
@@ -19,7 +19,7 @@
     { "gameKey": "quest/007/GaiUsa504_00756#TEXT_GAIUSA504_00756_HIHIBARU_000_031", "hash": "2C457B0EAF47AD8B", "target": "Gdyby <if(gnum4,pani nie wiedziała,pan nie wiedział)>, Rhalgr jest patronem Ala Mhigo. Dziś miastem rządzą Garleańczycy." },
     { "gameKey": "quest/007/GaiUsa504_00756#TEXT_GAIUSA504_00756_HIHIBARU_000_032", "hash": "4EE43EA177C0D145", "target": "Poza Ala Mhigo czczą go <italic(1)>niezwykle<italic(0)> rzadko. Postawiłbym ostatniego gila, że ten napastnik był Alamhigańczykiem." },
     { "gameKey": "quest/007/GaiUsa504_00756#TEXT_GAIUSA504_00756_HIHIBARU_000_033", "hash": "5A9BB99C7092C2FC", "target": "Ten człowiek w masce ma znajomych, gdzie się tylko nie spojrzy. Aż mu zazdroszczę. Kupcowi takie kontakty nie zaszkodzą." },
-    { "gameKey": "quest/007/GaiUsa504_00756#TEXT_GAIUSA504_00756_HIHIBARU_000_034", "hash": "B56D9E0FAA3A97D8", "target": "Tyle że mój kupiecki nos czuje, że zanosi się na kłopoty... i to paskudne. Może <if(gnum4,jednak wolałaby pani,jednak wolałby pan)> zostać trochę dłużej w Highbridge? Tu przynajmniej nie trzeba się tak spieszyć." },
+    { "gameKey": "quest/007/GaiUsa504_00756#TEXT_GAIUSA504_00756_HIHIBARU_000_034", "hash": "B56D9E0FAA3A97D8", "target": "Tyle że mój kupiecki nos czuje, że zanosi się na kłopoty... i to paskudne. Może <if(gnum4,jednak wolałaby pani,jednak wolałby pan)> zostać trochę dłużej w Wysoki Most? Tu przynajmniej nie trzeba się tak spieszyć." },
     { "gameKey": "quest/007/GaiUsa504_00756#TEXT_GAIUSA504_00756_POP_MESSAGE_000", "hash": "CFEACBA8802200A6", "target": "Wyczuwasz wrogą obecność!" }
   ]
 }

@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/029/StmBdb102_02963#TEXT_STMBDB102_02963_SEQ_00", "hash": "599A42A8B14CC584", "target": "Widać, że Alphinaud nad czymś głęboko się zastanawia." },
-    { "gameKey": "quest/029/StmBdb102_02963#TEXT_STMBDB102_02963_TODO_00", "hash": "B68CDC72A7A344F2", "target": "Porozmawiaj z mieszkańcami Ala Mhigan Quarter" },
+    { "gameKey": "quest/029/StmBdb102_02963#TEXT_STMBDB102_02963_TODO_00", "hash": "B68CDC72A7A344F2", "target": "Porozmawiaj z mieszkańcami Dzielnica Ala Mhigo" },
     { "gameKey": "quest/029/StmBdb102_02963#TEXT_STMBDB102_02963_TODO_01", "hash": "06940C52601FF2E9", "target": "Porozmawiaj z Ernoldem" },
     { "gameKey": "quest/029/StmBdb102_02963#TEXT_STMBDB102_02963_TODO_02", "hash": "128F96404FEA9F46", "target": "Zdaj Arenvaldowi sprawę z poszukiwań" },
     { "gameKey": "quest/029/StmBdb102_02963#TEXT_STMBDB102_02963_ARENVALD_000_001", "hash": "2F5A9BBE00BB746F", "target": "Jeśli komuś się uda znaleźć ten skarb, to nam. A jeśli wrócimy z pustymi rękami, to i tak będzie niezła przygoda." },
@@ -16,7 +16,7 @@
     { "gameKey": "quest/029/StmBdb102_02963#TEXT_STMBDB102_02963_ALPHINAUD_000_015", "hash": "D5128F51AEA73457", "target": "Garleańczycy dokładnie wszystko spisują. Gdyby znaleźli skarb podczas okupacji, na pewno by o tym wspomnieli." },
     { "gameKey": "quest/029/StmBdb102_02963#TEXT_STMBDB102_02963_ALPHINAUD_000_016", "hash": "0AC4446050A2B0FB", "target": "Wy z Arenvaldem poszukajcie ludzi, którzy za Theodorica pracowali w pałacu. Służby, urzędników..." },
     { "gameKey": "quest/029/StmBdb102_02963#TEXT_STMBDB102_02963_ALPHINAUD_000_017", "hash": "10F0DB1795A0FBE3", "target": "Wtedy mieli przynajmniej po dwadzieścia lat, więc teraz mają czterdzieści albo więcej. Wszystko, co powiedzą o królu i jego zbrodniach, może się nam przydać. Słuchajcie uważnie." },
-    { "gameKey": "quest/029/StmBdb102_02963#TEXT_STMBDB102_02963_ALPHINAUD_000_018", "hash": "1D7D9E51CC39DDDE", "target": "Arenvaldzie, spróbuj szczęścia w The Fringes i The Peaks, a <split(<string(gstr1)>, ,1)> popyta w Ala Mhigan Quarter." },
+    { "gameKey": "quest/029/StmBdb102_02963#TEXT_STMBDB102_02963_ALPHINAUD_000_018", "hash": "1D7D9E51CC39DDDE", "target": "Arenvaldzie, spróbuj szczęścia w Pogranicze Gyr Abanii i Szczyty, a <split(<string(gstr1)>, ,1)> popyta w Dzielnicy Ala Mhigo." },
     { "gameKey": "quest/029/StmBdb102_02963#TEXT_STMBDB102_02963_ARENVALD_000_019", "hash": "D4EB5D256DBA565F", "target": "Ha! A ja myślałem, że to <italic(1)>ja<italic(0)> tu dowodzę. Ale mnie to pasuje! Do roboty. Spotkamy się potem przy Bramie Gylbarde'a!" },
     { "gameKey": "quest/029/StmBdb102_02963#TEXT_STMBDB102_02963_MIDDLEAGEMAN_000_030", "hash": "FC2C585AF7C815AA", "target": "...W pałacu? Nie, <if(gnum4,dziewczyno,chłopcze)>." },
     { "gameKey": "quest/029/StmBdb102_02963#TEXT_STMBDB102_02963_MIDDLEAGEMAN_000_031", "hash": "CD8B929CF17F4773", "target": "Chyba wiesz, co opowiadają o szalonym królu? Urządzał publiczne egzekucje na Boskiej Audiencji. Ze szczytu tych schodów strącał każdego, ale to <italic(1)>każdego<italic(0)>, kogo podejrzewał o spisek przeciw koronie." },

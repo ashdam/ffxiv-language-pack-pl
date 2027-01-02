@@ -16,7 +16,7 @@
     { "gameKey": "quest/030/ChrHdb731_03094#TEXT_CHRHDB731_03094_TODO_04", "hash": "9352263FC1611A14", "target": "Porozmawiaj z Shigure" },
     { "gameKey": "quest/030/ChrHdb731_03094#TEXT_CHRHDB731_03094_SHIGURE_000_000", "hash": "2F4CDCCF8EB3EBB8", "target": "Czy <if(gnum4,słyszała pani,słyszał pan)>, <split(<string(gstr1)>, ,1)>? Wilczy Włamywacz, którego szukaliśmy dniami i nocami, znów zaatakował!" },
     { "gameKey": "quest/030/ChrHdb731_03094#TEXT_CHRHDB731_03094_SHIGURE_000_001", "hash": "4566BCBFBA886EC2", "target": "Dopiero co się o tym dowiedziałem! Inspektor i jego asystentka już tam poszli, ale jeśli się pospieszymy, trafimy na nich, zanim zaczną wypytywać świadków." },
-    { "gameKey": "quest/030/ChrHdb731_03094#TEXT_CHRHDB731_03094_SHIGURE_000_002", "hash": "627BDCE762335347", "target": "Pójdzie <if(gnum4,pani,pan)> ze mną? W takim razie nie traćmy czasu i ruszajmy do Rakuza District!" },
+    { "gameKey": "quest/030/ChrHdb731_03094#TEXT_CHRHDB731_03094_SHIGURE_000_002", "hash": "627BDCE762335347", "target": "Pójdzie <if(gnum4,pani,pan)> ze mną? W takim razie nie traćmy czasu i ruszajmy do Dzielnicy Rakuza!" },
     { "gameKey": "quest/030/ChrHdb731_03094#TEXT_CHRHDB731_03094_NASHUMHAKARACCA_000_004", "hash": "54A087263FA4D654", "target": "Wilczy Włamywacz znów zaatakował!" },
     { "gameKey": "quest/030/ChrHdb731_03094#TEXT_CHRHDB731_03094_AKEBONO_000_005", "hash": "57B79C601F7EB676", "target": "Było blisko, powiadam, blisko!" },
     { "gameKey": "quest/030/ChrHdb731_03094#TEXT_CHRHDB731_03094_HILDIBRAND_000_010", "hash": "1FB8C997A55E408D", "target": "Ja, Hildibrand, agent śledczy, inspektor nadzwyczajny, pośpieszę z pomocą każdemu, kto ucierpiał przez nikczemne a zuchwałe występki!" },

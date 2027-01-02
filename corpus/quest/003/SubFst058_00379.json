@@ -6,11 +6,11 @@
     { "gameKey": "quest/003/SubFst058_00379#TEXT_SUBFST058_00379_SEQ_01", "hash": "819AEFC378EC6F01", "target": "Theodore zwykle unika patrzenia w dół, ale tym razem dostrzegł czyjąś sylwetkę w lesie na północ od Lety Matrony. Powiedz Roseline, co widział." },
     { "gameKey": "quest/003/SubFst058_00379#TEXT_SUBFST058_00379_SEQ_02", "hash": "D91F7BC4AA7F2E71", "target": "Roseline też coś widziała. Jej zdaniem to pewnie nic ważnego, ale jeśli natrafisz na coś nietypowego, chce to obejrzeć. Poszukaj śladów w lesie na północy." },
     { "gameKey": "quest/003/SubFst058_00379#TEXT_SUBFST058_00379_SEQ_03", "hash": "8AA70ABAC56CB551", "target": "Przy resztkach wciąż ciepłego ogniska znajdujesz znoszoną skórzaną torbę. Zanieś ją Roseline. Może będzie wiedziała, co o tym sądzić." },
-    { "gameKey": "quest/003/SubFst058_00379#TEXT_SUBFST058_00379_SEQ_04", "hash": "9C2BEE74D66393C5", "target": "Z początku Roseline myśli, że torbę zgubił jakiś podróżny. Ale kto nocowałby w lesie pełnym bestii, skoro tuż obok można bezpiecznie przenocować na Łąkach Bentbranch? Dziękuje za pomoc i postanawia wzmocnić straż." },
+    { "gameKey": "quest/003/SubFst058_00379#TEXT_SUBFST058_00379_SEQ_04", "hash": "9C2BEE74D66393C5", "target": "Z początku Roseline myśli, że torbę zgubił jakiś podróżny. Ale kto nocowałby w lesie pełnym bestii, skoro tuż obok można bezpiecznie przenocować na Łąkach Zgięta Gałąź? Dziękuje za pomoc i postanawia wzmocnić straż." },
     { "gameKey": "quest/003/SubFst058_00379#TEXT_SUBFST058_00379_TODO_00", "hash": "6FEB90F10F88E4CC", "target": "Porozmawiaj z Roseline" },
     { "gameKey": "quest/003/SubFst058_00379#TEXT_SUBFST058_00379_TODO_01", "hash": "B6316BFDB41656EC", "target": "Poszukaj śladów tajemniczej postaci" },
     { "gameKey": "quest/003/SubFst058_00379#TEXT_SUBFST058_00379_TODO_02", "hash": "FB8299B899308D68", "target": "Zanieś znoszoną skórzaną torbę Roseline" },
-    { "gameKey": "quest/003/SubFst058_00379#TEXT_SUBFST058_00379_THEODORE_000_1", "hash": "1B3AD03B22BBC6B9", "target": "Niestety to mnie przypadło pilnować drogi do Łąk Bentbranch." },
+    { "gameKey": "quest/003/SubFst058_00379#TEXT_SUBFST058_00379_THEODORE_000_1", "hash": "1B3AD03B22BBC6B9", "target": "Niestety to mnie przypadło pilnować drogi do Łąk Zgięta Gałąź." },
     { "gameKey": "quest/003/SubFst058_00379#TEXT_SUBFST058_00379_THEODORE_000_2", "hash": "49AAE2F17F8E5F61", "target": "Ranczo jest ważne dla całej Gridanii. Wypatrywanie intruzów to jeden z naszych obowiązków w Leśnych Płaczkach." },
     { "gameKey": "quest/003/SubFst058_00379#TEXT_SUBFST058_00379_THEODORE_000_3", "hash": "BF6D35AF7F676EF0", "target": "Właśnie... Może mi się tylko zdawało, ale przed chwilą ktoś mignął mi w lesie. Powiesz o tym Roseline? Jest na dole. Poszedłbym sam, ale codziennie zbieram się na odwagę, żeby przejść po tym korzeniu na wartę..." },
     { "gameKey": "quest/003/SubFst058_00379#TEXT_SUBFST058_00379_ROSELINE_000_11", "hash": "F3278276CF2E123B", "target": "Theodore widział kogoś w lesie? Hm... Ja chyba też kogoś widziałam." },
@@ -18,7 +18,7 @@
     { "gameKey": "quest/003/SubFst058_00379#TEXT_SUBFST058_00379_ROSELINE_000_13", "hash": "11612599DA5D9D26", "target": "Jeśli nie daje ci to spokoju, idź sprawdzić. Gdybyś <if(gnum4,znalazła,znalazł)> coś ciekawego, przynieś to do mnie." },
     { "gameKey": "quest/003/SubFst058_00379#TEXT_SUBFST058_00379_ROSELINE_000_21", "hash": "983E1FFFE7A06251", "target": "Hmmm? <if(gnum4,Znalazłaś,Znalazłeś)> coś?" },
     { "gameKey": "quest/003/SubFst058_00379#TEXT_SUBFST058_00379_ROSELINE_000_22", "hash": "911EF487C68F7F33", "target": "Resztki ogniska i torba... Pewnie jakiś podróżny ją zostawił. Zobaczmy, co jest w środku. Szczotka do chocobo i olejek z różyczek?" },
-    { "gameKey": "quest/003/SubFst058_00379#TEXT_SUBFST058_00379_ROSELINE_000_23", "hash": "5935A332F8D81FB1", "target": "Ale zaraz. Kto by nocował w lesie, skoro tuż obok można bezpiecznie przenocować na Łąkach Bentbranch?" },
+    { "gameKey": "quest/003/SubFst058_00379#TEXT_SUBFST058_00379_ROSELINE_000_23", "hash": "5935A332F8D81FB1", "target": "Ale zaraz. Kto by nocował w lesie, skoro tuż obok można bezpiecznie przenocować na Łąkach Zgięta Gałąź?" },
     { "gameKey": "quest/003/SubFst058_00379#TEXT_SUBFST058_00379_ROSELINE_000_24", "hash": "406234EFEE51DA7B", "target": "Niech mnie licho, to chyba rzeczy tego typa, który kręci się przy chocobo! Dziękuję, <if(gnum4,poszukiwaczko,poszukiwaczu)> przygód. Za długo przymykaliśmy na to oczy. Teraz już go znajdziemy." }
   ]
 }

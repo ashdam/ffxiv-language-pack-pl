@@ -12,7 +12,7 @@
     { "gameKey": "quest/026/ClsTan700_02615#TEXT_CLSTAN700_02615_TODO_00", "hash": "3357B1C25C9B1CDF", "target": "Porozmawiaj z Enionem w Castrum Oriens" },
     { "gameKey": "quest/026/ClsTan700_02615#TEXT_CLSTAN700_02615_TODO_01", "hash": "6804BE62EF86E077", "target": "Porozmawiaj z Enionem" },
     { "gameKey": "quest/026/ClsTan700_02615#TEXT_CLSTAN700_02615_TODO_02", "hash": "9C38FED5E047E3A9", "target": "Porozmawiaj z Enionem" },
-    { "gameKey": "quest/026/ClsTan700_02615#TEXT_CLSTAN700_02615_TODO_03", "hash": "0981A84C0E6B267E", "target": "Porozmawiaj z Atelloune w dzielnicy Old Gridania" },
+    { "gameKey": "quest/026/ClsTan700_02615#TEXT_CLSTAN700_02615_TODO_03", "hash": "0981A84C0E6B267E", "target": "Porozmawiaj z Atelloune w dzielnicy Stara Gridania" },
     { "gameKey": "quest/026/ClsTan700_02615#TEXT_CLSTAN700_02615_TODO_04", "hash": "99E7DC9B5287C3B3", "target": "<if([lnum1<lnum2],Wytwórz dużą skórę gagany do wypchania <sheet(Addon,9,0)>,Dostarcz Enionowi dużą skórę gagany do wypchania <sheet(Addon,9,0)>)>" },
     { "gameKey": "quest/026/ClsTan700_02615#TEXT_CLSTAN700_02615_ATELLOUNE_000_000", "hash": "D52E997006735BCA", "target": "Poruszyłam niebo i ziemię, a po naszym dhalmelu nie ma ani śladu." },
     { "gameKey": "quest/026/ClsTan700_02615#TEXT_CLSTAN700_02615_ATELLOUNE_100_000", "hash": "C4CFE66E27EC6F25", "target": "Miałam nadzieję, że do tego nie dojdzie, ale musimy przygotować nowy okaz." },

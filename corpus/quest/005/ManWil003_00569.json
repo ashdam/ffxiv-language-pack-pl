@@ -2,14 +2,14 @@
   "conversation": "quest/005/ManWil003_00569",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_SEQ_00", "hash": "791887749B6B51A0", "target": "Momodi, właścicielka Quicksand, ma dla ciebie trzy zadania, które pomogą ci poznać podstawy nowego fachu." },
+    { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_SEQ_00", "hash": "791887749B6B51A0", "target": "Momodi, właścicielka Ruchome Piaski, ma dla ciebie trzy zadania, które pomogą ci poznać podstawy nowego fachu." },
     { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_SEQ_01", "hash": "667936FF86438FF4", "target": "Momodi dała ci trzy zadania. Jeśli po drodze spotkasz w Ul'dah kogoś w potrzebie, może warto mu pomóc?" },
-    { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_SEQ_02", "hash": "5D5B422E5F2D404E", "target": "Wszystkie trzy zadania są już za tobą. Wróć do Momodi w Quicksand i zdaj jej relację." },
+    { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_SEQ_02", "hash": "5D5B422E5F2D404E", "target": "Wszystkie trzy zadania są już za tobą. Wróć do Momodi w Ruchomych Piaskach i zdaj jej relację." },
     { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_SEQ_03", "hash": "F94449A410DAB98C", "target": "Momodi mówi, że jeszcze nieraz wrócisz do tych trzech miejsc. Zapamiętaj jej rady. W miarę jak nabierzesz wprawy, zapuszczaj się coraz dalej." },
     { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_TODO_00", "hash": "E82E20E221E000DE", "target": "Dostrój się do eterytu w mieście" },
     { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_TODO_01", "hash": "E989743A1EA7E00B", "target": "Odwiedź Gildię Pięściarzy" },
     { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_TODO_02", "hash": "C93D0774FB7A4A26", "target": "Porozmawiaj z Seserogą o targowisku" },
-    { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_TODO_03", "hash": "47FA1C208F63B595", "target": "Zdaj relację Momodi w Quicksand" },
+    { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_TODO_03", "hash": "47FA1C208F63B595", "target": "Zdaj relację Momodi w Ruchomych Piaskach" },
     { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_MOMODI_000_1", "hash": "6007DA30E2F7C8ED", "target": "Zanim ruszysz w świat dorabiać się fortuny, mam dla ciebie kilka prostych zadań. Przy okazji poznasz miasto." },
     { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_MOMODI_000_2", "hash": "7EEDC21B04F7FD41", "target": "Zacznij od placu eterytu. Idź na zachód aż do Szmaragdowej Alei, a potem spójrz na północ. Ten wielki kryształ, który wisi nad ziemią, to właśnie eteryt." },
     { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_MOMODI_000_3", "hash": "8BD2EAF75B440C39", "target": "Bez eterytów podróże po Eorzei byłyby o niebo trudniejsze. Żeby skorzystać z któregoś z nich, musisz się najpierw do niego dostroić. Zacznij od tego na placu. <if(gnum4,Robiłaś,Robiłeś)> to już kiedyś, <split(<string(gstr1)>, ,1)>? Jeśli nie, przyłóż dłoń do kryształu i zaraz będzie jasne." },
@@ -38,7 +38,7 @@
     { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_GAGARUNA_000_29", "hash": "4FA9CDE5B248935E", "target": "Tak w skrócie wygląda historia naszej gildii." },
     { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_GAGARUNA_000_30", "hash": "843E3EAC1FCEC67E", "target": "Tysiąc razy już to opowiadałem i, na bogów, za każdym razem aż mnie rwie do walki!" },
     { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_GAGARUNA_000_31", "hash": "D13882AF74AF8E5A", "target": "Jeśli <if(gnum4,chciałaby pani,chciałby pan)> do nas wstąpić, potrzebna będzie zgoda mistrza gildii. Proszę dać znać, jeśli mam umówić spotkanie." },
-    { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_NENEBARU_000_40", "hash": "B939CF28ED39C752", "target": "Witam! Czy przysyła <if(gnum4,panią,pana)> pani Momodi z Quicksand?" },
+    { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_NENEBARU_000_40", "hash": "B939CF28ED39C752", "target": "Witam! Czy przysyła <if(gnum4,panią,pana)> pani Momodi z Ruchomych Piasków?" },
     { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_NENEBARU_000_41", "hash": "54146C190BE618C5", "target": "Znakomicie. W takim razie pozostaje opłata za dostrojenie. Poproszę sto tysięcy gili." },
     { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_NENEBARU_000_42", "hash": "B7208D5E202E4FAE", "target": "...HAHAHAHAHA! Wybaczy <if(gnum4,pani,pan)>, nie mogłem się powstrzymać. Co za mina! Ale skoro żart się udał, to chyba pierwsze spotkanie z eterytem. Już wyjaśniam, jak działa." },
     { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_NENEBARU_000_43", "hash": "F400DAE7DE40F16F", "target": "Kryształy te czerpią energię z eteru. Służą głównie do szybkich podróży." },
@@ -66,6 +66,6 @@
     { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_MOMODI_000_70", "hash": "A12E0A5A006BC961", "target": "Jak tam wycieczka po mieście, <split(<string(gstr1)>, ,1)>? Nie <if(gnum4,zabłądziłaś,zabłądziłeś)> przypadkiem?" },
     { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_MOMODI_000_71", "hash": "1BB8DD85595937F9", "target": "Ul'dah jest duże i nie sposób się tu nudzić. Ale od włóczenia się bez celu sakiewka się nie napełni. Jeśli chcesz się tu utrzymać, zapamiętaj, gdzie co jest." },
     { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_MOMODI_000_72", "hash": "549E89ECE6BAD263", "target": "Jak już ruszasz w miasto, miej jakiś cel, dobrze?" },
-    { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_MOMODI_000_73", "hash": "3211138F16BDED99", "target": "No dobrze! Teraz do roboty. Zarabiaj, ile wlezie, i wpadaj wydawać gile do Quicksand!" }
+    { "gameKey": "quest/005/ManWil003_00569#TEXT_MANWIL003_00569_MOMODI_000_73", "hash": "3211138F16BDED99", "target": "No dobrze! Teraz do roboty. Zarabiaj, ile wlezie, i wpadaj wydawać gile do Ruchomych Piasków!" }
   ]
 }

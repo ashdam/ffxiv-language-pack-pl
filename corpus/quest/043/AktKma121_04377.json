@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_SEQ_00", "hash": "C6415D52BC6340BB", "target": "Krile spogląda na ciebie wyczekująco." },
-    { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_SEQ_01", "hash": "83FDF57CF5CEA8DB", "target": "W Baldesion Annex zbieracie się w gronie Dziedziców, by podzielić się tym, czego się dowiedzieliście w Sharlayanie i Radz<-->at<-->Han. Zdaniem Krile najpierw trzeba ruszyć na Tower of Zot. Ustaliwszy plan, wyruszacie do Thavnairu. Na wyspie macie się spotkać w placówce przy Wylęgarni Hamsa." },
+    { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_SEQ_01", "hash": "83FDF57CF5CEA8DB", "target": "W Aneksie Baldesiona zbieracie się w gronie Dziedziców, by podzielić się tym, czego się dowiedzieliście w Sharlayanie i Radz<-->at<-->Han. Zdaniem Krile najpierw trzeba ruszyć na Wieża Zot. Ustaliwszy plan, wyruszacie do Thavnairu. Na wyspie macie się spotkać w placówce przy Wylęgarni Hamsa." },
     { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_SEQ_02", "hash": "B88492262CB67B71", "target": "W placówce wita cię Nahbdeen. Prosi, żeby zaczekać przy łodzi, którą dostaniecie się do wieży." },
     { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_SEQ_03", "hash": "704F11CEDB7ADC0F", "target": "Po chwili twoi towarzysze dołączają do ciebie przy łodzi. Nie wszyscy równie dobrze znieśli podróż przez eteryt, ale każdy jest gotów wkroczyć do wieży. Varshahn rozdaje wam łuski ochronne. Omawiacie plan po raz ostatni. Twoja grupa przebije się do rdzenia wieży, a druga dopilnuje, by więźniowie przeżyli do chwili uwolnienia. Wystarczy już tylko dać znak, żeby zwodować łódź i ruszyć do akcji.<br><br>※Jeśli chcesz zabrać ze sobą towarzyszy NPC, porozmawiaj z nimi przy wejściu albo wybierz Duty Support w menu głównym. Jeśli wolisz wyruszyć z innymi graczami, skorzystaj z Wyszukiwarki aktywności." },
     { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_SEQ_04", "hash": "B9C6A1C396625AB2", "target": "W ponurym wnętrzu wieży przebijasz się przez oddziały zniewolonych żołnierzy imperialnych, aż stajesz naprzeciw Sióstr Magus, trzech przywołanych bogiń z rodu Manusya znanych z mitów Thavnairu. Nigdy wcześniej nie zdarzyło ci się walczyć z tymi potężnymi bożkami, lecz w końcu udaje ci się je pokonać i pozbawić wieżę obrony." },
@@ -11,8 +11,8 @@
     { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_SEQ_06", "hash": "7FE8BCA5292330F4", "target": "Po powrocie do placówki dowiadujesz się od Thancreda, że więźniów przewożą do miasta, gdzie zostaną poddani leczeniu ze zniewolenia. Nad wodą nie widać już złowrogiej wieży. Przez chwilę cieszysz się tym małym zwycięstwem, nim przyjdzie ci znów stanąć do walki." },
     { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_TODO_00", "hash": "DE44D522E198EDEE", "target": "Porozmawiaj z Nahbdeenem przy Wylęgarni Hamsa" },
     { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_TODO_01", "hash": "53B3576C59FFDB51", "target": "Zaczekaj przy łodzi" },
-    { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_TODO_02", "hash": "503ED8FB63AA16F2", "target": "Wejdź do Tower of Zot" },
-    { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_TODO_03", "hash": "2C964AF4CEEB04EC", "target": "Wejdź do Tower of Zot" },
+    { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_TODO_02", "hash": "503ED8FB63AA16F2", "target": "Wejdź do Wieży Zot" },
+    { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_TODO_03", "hash": "2C964AF4CEEB04EC", "target": "Wejdź do Wieży Zot" },
     { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_TODO_04", "hash": "2786AED42AFE3B4B", "target": "Porozmawiaj z Thancredem" },
     { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_KRILE_000_000", "hash": "893EBD4AFC11EC94", "target": "Wygląda na to, że obie grupy czegoś się dowiedziały. Może opowiemy sobie nawzajem, co odkryliśmy?" },
     { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_NAHBDEEN_000_010", "hash": "4513F8BC9C2B5AFB", "target": "O, <if(gnum4,nasza przyjaciółko,nasz przyjacielu)> z Eorzei! Czekaliśmy na ciebie! Słyszałem, że to wy poprowadzicie wyprawę do wieży." },
@@ -48,7 +48,7 @@
     { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_ALPHINAUD_000_055", "hash": "31512907FD60B6F3", "target": "Musimy zwyciężyć. Dla Thavnairu, ba, dla całego świata!" },
     { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_Q2_000_060", "hash": "6746070550C16673", "target": "Co zrobisz?" },
     { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_A2_000_061", "hash": "350FBA9088D5D6F1", "target": "Porozmawiać." },
-    { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_A2_000_062", "hash": "E0DCB2AC7DEDADF3", "target": "Utworzyć drużynę i wejść do Tower of Zot." },
+    { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_A2_000_062", "hash": "E0DCB2AC7DEDADF3", "target": "Utworzyć drużynę i wejść do Wieży Zot." },
     { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_A2_000_063", "hash": "3B4BD9367F8033C4", "target": "Nic." },
     { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_ALPHINAUD_000_070", "hash": "0F781024A8282412", "target": "Mam nową broń, ale w drużynie wciąż robię to samo. Jestem uzdrowicielem z krwi i kości." },
     { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_ALPHINAUD_000_071", "hash": "7DDFD4A6C1414242", "target": "Wiem jednak, kto przede mną władał tymi noulitami. I zastanawiam się... Czy kiedy będzie po wszystkim, z dumą pomyślę o starciach, do których dziś przystępuję?" },
@@ -73,6 +73,6 @@
     { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_THANCRED_000_140", "hash": "7146AE78A39C5CE5", "target": "Zabrali uwolnionych więźniów do Radz<-->at<-->Han na leczenie." },
     { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_THANCRED_000_141", "hash": "04A46A8971A73B2F", "target": "Alisaie i Y'shtola dopilnują, żeby uwolnić ich od zniewolenia. Pomogą im wszyscy, którzy znają choć kilka zaklęć leczniczych." },
     { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_THANCRED_000_142", "hash": "8FE1C4E882B4D4F8", "target": "Dołączymy do nich w mieście, gdy tylko złapiesz oddech." },
-    { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_SYSTEM_000_143", "hash": "FB4E8F25EEA1D6A7", "target": "Możesz teraz wejść do Tower of Zot z drużyną awatarów NPC. W tym celu otwórz okno <colortype(500)><edgecolortype(501)>Trust<edgecolortype(0)><colortype(0)> w kategorii <colortype(500)><edgecolortype(501)>Aktywności<edgecolortype(0)><colortype(0)> w menu głównym." }
+    { "gameKey": "quest/043/AktKma121_04377#TEXT_AKTKMA121_04377_SYSTEM_000_143", "hash": "FB4E8F25EEA1D6A7", "target": "Możesz teraz wejść do Wieży Zot z drużyną awatarów NPC. W tym celu otwórz okno <colortype(500)><edgecolortype(501)>Trust<edgecolortype(0)><colortype(0)> w kategorii <colortype(500)><edgecolortype(501)>Aktywności<edgecolortype(0)><colortype(0)> w menu głównym." }
   ]
 }

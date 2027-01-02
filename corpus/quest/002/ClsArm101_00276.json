@@ -24,6 +24,6 @@
     { "gameKey": "quest/002/ClsArm101_00276#TEXT_CLSARM101_00276_GRANAE_000_17", "hash": "8CDB04937C8A3ECD", "target": "Chyba brałam się do wszystkiego od końca. Jakbym zaprzęgała chocobo z tyłu wozu! Od dziś obiecuję przykładać się do tego, co akurat mam do zrobienia. Choćby to były zwykłe sztabki brązu." },
     { "gameKey": "quest/002/ClsArm101_00276#TEXT_CLSARM101_00276_GRANAE_000_18", "hash": "545198F8A0D59AA2", "target": "A co u <if(gnum4,pani,pana)>, <split(<string(gstr1)>, ,1)>? Szykuje się na kowadle coś wielkiego?" },
     { "gameKey": "quest/002/ClsArm101_00276#TEXT_CLSARM101_00276_GRANAE_000_19", "hash": "994FA635913028ED", "target": "Słyszałam, jak starsi płatnerze chwalili się, ile zarobili na zleceniach rzemieślniczych. Może ma <if(gnum4,pani,pan)> ochotę spróbować?" },
-    { "gameKey": "quest/002/ClsArm101_00276#TEXT_CLSARM101_00276_GRANAE_000_20", "hash": "203BC979DACB3130", "target": "Podobno wystarczy porozmawiać z T'mokkri w gospodzie The Drowning Wench. Sama się tam wybiorę, jak tylko nabiorę wprawy! A gdzie ja znów położyłam młotek...?" }
+    { "gameKey": "quest/002/ClsArm101_00276#TEXT_CLSARM101_00276_GRANAE_000_20", "hash": "203BC979DACB3130", "target": "Podobno wystarczy porozmawiać z T'mokkri w gospodzie Tonąca Dziewka. Sama się tam wybiorę, jak tylko nabiorę wprawy! A gdzie ja znów położyłam młotek...?" }
   ]
 }

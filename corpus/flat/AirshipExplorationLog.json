@@ -2,7 +2,7 @@
   "sheet": "AirshipExplorationLog",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "AirshipExplorationLog#1", "hash": "F67961C17CDD2231", "target": "Dotarto do pasma Abalathia's Spine. Wyznaczam kurs na <sheet(AirshipExplorationPoint,lnum1,0)>." },
+    { "gameKey": "AirshipExplorationLog#1", "hash": "F67961C17CDD2231", "target": "Dotarto do pasma Kręgosłup Abalathii. Wyznaczam kurs na <sheet(AirshipExplorationPoint,lnum1,0)>." },
     { "gameKey": "AirshipExplorationLog#2", "hash": "D397BE72192BCB52", "target": "Dotarto do miejsca <sheet(AirshipExplorationPoint,lnum1,0)>. Rozpoczynam wstępne badanie." },
     { "gameKey": "AirshipExplorationLog#3", "hash": "C45A13FE4D1A2A7F", "target": "Dotarto do miejsca <sheet(AirshipExplorationPoint,lnum1,0)>. Rozpoczynam badanie." },
     { "gameKey": "AirshipExplorationLog#4", "hash": "7AFD74D450BAFF35", "target": "Nie wykryto wiatru ani turbulencji. <italic(1)><string(lstr1)><italic(0)>: parametr <sheet(AirshipExplorationParamType,lnum2,0)> wystarczający do eksploracji." },

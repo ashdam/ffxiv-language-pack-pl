@@ -2,8 +2,8 @@
   "conversation": "custom/000/CmnDefWarpNpc_00026",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "custom/000/CmnDefWarpNpc_00026#TEXT_CMNDEFWARPNPC_00026_TALK_ACTOR0", "hash": "662FF2FD7F516737", "target": "Właśnie płynę przez jezioro do Pomostu Sweetbloom w regionie East Shroud." },
-    { "gameKey": "custom/000/CmnDefWarpNpc_00026#TEXT_CMNDEFWARPNPC_00026_TALK_ACTOR1", "hash": "8432CBB78057EA4B", "target": "Właśnie zbieram się do powrotu do dzielnicy Old Gridania." },
+    { "gameKey": "custom/000/CmnDefWarpNpc_00026#TEXT_CMNDEFWARPNPC_00026_TALK_ACTOR0", "hash": "662FF2FD7F516737", "target": "Właśnie płynę przez jezioro do Pomostu Sweetbloom w regionie Wschodniego Całunu." },
+    { "gameKey": "custom/000/CmnDefWarpNpc_00026#TEXT_CMNDEFWARPNPC_00026_TALK_ACTOR1", "hash": "8432CBB78057EA4B", "target": "Właśnie zbieram się do powrotu do dzielnicy Starej Gridanii." },
     { "gameKey": "custom/000/CmnDefWarpNpc_00026#TEXT_CMNDEFWARPNPC_00026_YESNO_QUESTION", "hash": "2F186051F4043A4F", "target": "Wsiąść na prom?" },
     { "gameKey": "custom/000/CmnDefWarpNpc_00026#TEXT_CMNDEFWARPNPC_00026_YESNO_YES", "hash": "A3471A7FFDCB3A36", "target": "Tak" },
     { "gameKey": "custom/000/CmnDefWarpNpc_00026#TEXT_CMNDEFWARPNPC_00026_YESNO_NO", "hash": "492F0F925342FB99", "target": "Nie" },

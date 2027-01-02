@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/029/StmBdy110_02941#TEXT_STMBDY110_02941_GALIENA_000_000", "hash": "61225796BE869C32", "target": "Dzień dobry. Nazywam się Galiena. Pracuję u cioci Roweny w Domu Splendorów." },
-    { "gameKey": "quest/029/StmBdy110_02941#TEXT_STMBDY110_02941_GALIENA_000_001", "hash": "43323A8971842238", "target": "Dobrze się nam wiedzie w Idyllshire i trzech miastach<-->państwach, więc ciocia postanowiła otworzyć kolejną placówkę. Tutaj, w Rhalgr's Reach." },
+    { "gameKey": "quest/029/StmBdy110_02941#TEXT_STMBDY110_02941_GALIENA_000_001", "hash": "43323A8971842238", "target": "Dobrze się nam wiedzie w Idyllshire i trzech miastach<-->państwach, więc ciocia postanowiła otworzyć kolejną placówkę. Tutaj, w Ostoi Rhalgra." },
     { "gameKey": "quest/029/StmBdy110_02941#TEXT_STMBDY110_02941_GALIENA_000_002", "hash": "2116BA51AF6E0CF2", "target": "Pomagamy w odbudowie. Dajemy pracę uchodźcom i rozkręcamy miejscową gospodarkę. Bardzo przydałaby się nam <if(gnum4,pani,pana)> pomoc." },
     { "gameKey": "quest/029/StmBdy110_02941#TEXT_STMBDY110_02941_GALIENA_000_003", "hash": "A3D55FEC3CBF64C7", "target": "A jeśli ma <if(gnum4,pani,pan)> przedmioty kolekcjonerskie, chętnie je przyjmę w zamian za bony. Mamy placówki w całej Eorzei, więc z Domem Splendorów jeszcze nigdy nie robiło się interesów tak łatwo!" },
     { "gameKey": "quest/029/StmBdy110_02941#TEXT_STMBDY110_02941_GALIENA_000_010", "hash": "E604053EC2D8D345", "target": "Dzień dobry. Jeśli zna <if(gnum4,pani,pan)> jakichś dobrych rzemieślników albo osoby biegłe w zbieractwie, będę wdzięczna za przedstawienie mnie im." },

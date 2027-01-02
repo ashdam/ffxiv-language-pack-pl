@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/000/SubFst005_00028#TEXT_SUBFST005_00028_SEQ_00", "hash": "4815BEF4746DD263", "target": "Miounne chce skierować kogoś do instruktora w Bannock." },
-    { "gameKey": "quest/000/SubFst005_00028#TEXT_SUBFST005_00028_SEQ_01", "hash": "CEF0CBAB6DDDDA80", "target": "Instruktorowi w Bannock przyda się pomoc. Wyjdź z miasta przez Blue Badger Gate i na miejscu porozmawiaj z Galfridem." },
+    { "gameKey": "quest/000/SubFst005_00028#TEXT_SUBFST005_00028_SEQ_01", "hash": "CEF0CBAB6DDDDA80", "target": "Instruktorowi w Bannock przyda się pomoc. Wyjdź z miasta przez Brama Błękitnego Borsuka i na miejscu porozmawiaj z Galfridem." },
     { "gameKey": "quest/000/SubFst005_00028#TEXT_SUBFST005_00028_SEQ_02", "hash": "9AC3702DD389B7B1", "target": "Galfrid opowiada, jak bardzo Las Dwunastu ucierpiał podczas Katastrofy pięć lat temu. Jej skutki wciąż widać po zwierzętach i roślinach. Pomóż mieszkańcom Gridanii przywrócić w lesie równowagę." },
     { "gameKey": "quest/000/SubFst005_00028#TEXT_SUBFST005_00028_TODO_00", "hash": "DF47FC6DAB30830D", "target": "Porozmawiaj z Galfridem w Bannock" },
     { "gameKey": "quest/000/SubFst005_00028#TEXT_SUBFST005_00028_MIOUNNE_000_1", "hash": "EDA761D095B36FDB", "target": "<split(<string(gstr1)>, ,1)>, znasz już Bannock?" },

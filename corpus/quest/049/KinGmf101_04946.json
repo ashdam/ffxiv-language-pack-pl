@@ -39,7 +39,7 @@
     { "gameKey": "quest/049/KinGmf101_04946#TEXT_KINGMF101_04946_A1_000_001", "hash": "28942DDC590C198D", "target": "To całkiem normalne." },
     { "gameKey": "quest/049/KinGmf101_04946#TEXT_KINGMF101_04946_A1_000_002", "hash": "A8B81449F45AEAAC", "target": "Potrzebujesz tylko trochę czasu." },
     { "gameKey": "quest/049/KinGmf101_04946#TEXT_KINGMF101_04946_WUKLAMAT_000_036", "hash": "C7985721401801E1", "target": "Tak myślisz? To trochę mnie uspokaja..." },
-    { "gameKey": "quest/049/KinGmf101_04946#TEXT_KINGMF101_04946_SHALE_000_037", "hash": "DC5D4EA64E354B5F", "target": "Na razie mamy tu wszystko pod kontrolą. Może wrócicie do Tuliyollal odpocząć, a reszta niech dalej prowadzi badania?" },
+    { "gameKey": "quest/049/KinGmf101_04946#TEXT_KINGMF101_04946_SHALE_000_037", "hash": "DC5D4EA64E354B5F", "target": "Na razie mamy tu wszystko pod kontrolą. Może wrócicie do Tuliyollalu odpocząć, a reszta niech dalej prowadzi badania?" },
     { "gameKey": "quest/049/KinGmf101_04946#TEXT_KINGMF101_04946_WUKLAMAT_000_038", "hash": "212BAB833EDC881F", "target": "Chyba tak zrobię. Przyda mi się zobaczyć, co w domu, i pogadać z Koaną." },
     { "gameKey": "quest/049/KinGmf101_04946#TEXT_KINGMF101_04946_WUKLAMAT_000_039", "hash": "5BC242934A4A5D1C", "target": "A może pójdziecie ze mną?" },
     { "gameKey": "quest/049/KinGmf101_04946#TEXT_KINGMF101_04946_GULOOLJA_000_040", "hash": "01B83123F9EE4E40", "target": "Ale... nie będą mnie tam nienawidzić po tym, co zrobił tata?" },
@@ -107,7 +107,7 @@
     { "gameKey": "quest/049/KinGmf101_04946#TEXT_KINGMF101_04946_WUKLAMAT_000_175", "hash": "36AE1591DF88C81F", "target": "Dobrze wrócić do domu, choćby na chwilę. Dzięki, że tu ze mną jesteś, <split(<string(gstr1)>, ,1)>." },
     { "gameKey": "quest/049/KinGmf101_04946#TEXT_KINGMF101_04946_KOANA_000_180", "hash": "00034965AEFC6319", "target": "\\<wzdycha> Spodziewałem się tego, a mimo wszystko się martwię." },
     { "gameKey": "quest/049/KinGmf101_04946#TEXT_KINGMF101_04946_WUKLAMAT_000_181", "hash": "45EC9955836F868C", "target": "Wybacz, że już znowu muszę wyjechać." },
-    { "gameKey": "quest/049/KinGmf101_04946#TEXT_KINGMF101_04946_WUKLAMAT_000_182", "hash": "34E459FE86437E2A", "target": "Poza tym, nawet nie licząc Sphene, wśród Wiecznych mogą być ludzie z Tuliyollal." },
+    { "gameKey": "quest/049/KinGmf101_04946#TEXT_KINGMF101_04946_WUKLAMAT_000_182", "hash": "34E459FE86437E2A", "target": "Poza tym, nawet nie licząc Sphene, wśród Wiecznych mogą być ludzie z Tuliyollalu." },
     { "gameKey": "quest/049/KinGmf101_04946#TEXT_KINGMF101_04946_WUKLAMAT_000_183", "hash": "CEB0894BBCA9DF87", "target": "Nie mogę siedzieć z założonymi rękami i zostawić tego innym." },
     { "gameKey": "quest/049/KinGmf101_04946#TEXT_KINGMF101_04946_KOANA_000_184", "hash": "5D73CF5AC8656BB9", "target": "Wiem. Tutaj już wszystko jest pod kontrolą, więc rób, co do ciebie należy." },
     { "gameKey": "quest/049/KinGmf101_04946#TEXT_KINGMF101_04946_KOANA_000_185", "hash": "89CB60C0D08354E9", "target": "<split(<string(gstr1)>, ,1)>, za wszystko, co dla nas <if(gnum4,zrobiłaś,zrobiłeś)>─dla naszego kraju i naszej rodziny─trudno mi znaleźć odpowiednie słowa. Dziękuję ci z całego serca." }

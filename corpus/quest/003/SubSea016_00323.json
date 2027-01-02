@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/003/SubSea016_00323#TEXT_SUBSEA016_00323_SEQ_00", "hash": "050F2D60AD81F589", "target": "J'nasshym z Konsorcjum Brugaire ma drobne zlecenie dla kogoś, kto akurat ma wolną chwilę." },
-    { "gameKey": "quest/003/SubSea016_00323#TEXT_SUBSEA016_00323_SEQ_01", "hash": "D709EFFA072D4F62", "target": "Oddane Siostry Szarotki wyświadczyły Konsorcjum Brugaire przysługę. J'nasshym prosi, żeby zanieść im podarunek. Odszukaj Lonwoerda przy wejściu do ich „klasztoru” niedaleko Fisherman's Bottom i wręcz mu paczkę." },
+    { "gameKey": "quest/003/SubSea016_00323#TEXT_SUBSEA016_00323_SEQ_01", "hash": "D709EFFA072D4F62", "target": "Oddane Siostry Szarotki wyświadczyły Konsorcjum Brugaire przysługę. J'nasshym prosi, żeby zanieść im podarunek. Odszukaj Lonwoerda przy wejściu do ich „klasztoru” niedaleko Przystań Rybaków i wręcz mu paczkę." },
     { "gameKey": "quest/003/SubSea016_00323#TEXT_SUBSEA016_00323_SEQ_02", "hash": "71D065936E296D08", "target": "Lonwoerd odebrał paczkę. Wróć na Oktant do J'nasshym." },
     { "gameKey": "quest/003/SubSea016_00323#TEXT_SUBSEA016_00323_SEQ_03", "hash": "952901206362648D", "target": "Przekazujesz J'nasshym podziękowania Lonwoerda. Po skromnej siedzibie Oddanych Sióstr trudno byłoby poznać, ile znaczy ich praca dla Limsy Lominsy." },
     { "gameKey": "quest/003/SubSea016_00323#TEXT_SUBSEA016_00323_TODO_00", "hash": "4E78A44F37419AD0", "target": "Dostarcz paczkę dla Oddanych Sióstr Lonwoerdowi" },
@@ -11,7 +11,7 @@
     { "gameKey": "quest/003/SubSea016_00323#TEXT_SUBSEA016_00323_JNASSHYM_000_000", "hash": "038860AF75D2F4A9", "target": "Przepraszam, czy ma <if(gnum4,pani,pan)> chwilę? Wygląda <if(gnum4,pani,pan)> na kogoś, kto nie pogardzi drobnym zleceniem. Mam paczkę do Oddanych Sióstr Szarotki." },
     { "gameKey": "quest/003/SubSea016_00323#TEXT_SUBSEA016_00323_JNASSHYM_000_001", "hash": "AD1343A4DAB0D40A", "target": "Możliwe, że nic <if(gnum4,pani,panu)> ta nazwa nie mówi. Siostry wolą się w Limsie Lominsie nie afiszować." },
     { "gameKey": "quest/003/SubSea016_00323#TEXT_SUBSEA016_00323_JNASSHYM_000_002", "hash": "4F8A8F828B461FCD", "target": "Oferują jednak dość <italic(1)>wyjątkowe<italic(0)> usługi. Niedawno pomogły Konsorcjum Brugaire. Proszę oddać paczkę ich odźwiernemu, Lonwoerdowi, i podziękować w naszym imieniu." },
-    { "gameKey": "quest/003/SubSea016_00323#TEXT_SUBSEA016_00323_JNASSHYM_000_010", "hash": "3F966ABC1AB77CA9", "target": "Ich, hm, „klasztor” jest na dole, niedaleko Fisherman's Bottom. Proszę nie zapomnieć podziękować Siostrom od całego konsorcjum." },
+    { "gameKey": "quest/003/SubSea016_00323#TEXT_SUBSEA016_00323_JNASSHYM_000_010", "hash": "3F966ABC1AB77CA9", "target": "Ich, hm, „klasztor” jest na dole, niedaleko Przystań Rybaków. Proszę nie zapomnieć podziękować Siostrom od całego konsorcjum." },
     { "gameKey": "quest/003/SubSea016_00323#TEXT_SUBSEA016_00323_LONWOERD_000_020", "hash": "683195E347061A64", "target": "Ano, tu mieszkają Oddane Siostry Szarotki. Dom zadumy i medytacji. Więc jak nie masz do nas sprawy, to możesz łaskawie spieprzać." },
     { "gameKey": "quest/003/SubSea016_00323#TEXT_SUBSEA016_00323_LONWOERD_000_021", "hash": "409BEEF730AFEB42", "target": "Witaj, <split(<string(gstr1)>, ,1)>. Chcesz wejść?" },
     { "gameKey": "quest/003/SubSea016_00323#TEXT_SUBSEA016_00323_LONWOERD_000_022", "hash": "4DF9C79715B2CE20", "target": "...A co to? Paczka od Konsorcjum Brugaire, co? Zajrzyjmy do środka..." },

@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz709_02812#TEXT_STMBDZ709_02812_SEQ_00", "hash": "0C5B46233CC0A294", "target": "Kupiec ijin w Kugane szuka pewnej czarującej osoby." },
-    { "gameKey": "quest/028/StmBdz709_02812#TEXT_STMBDZ709_02812_TODO_00", "hash": "AE59981037631E86", "target": "Odszukaj kogoś z teatru Mujikoza w gospodzie Shiokaze Hostelry" },
+    { "gameKey": "quest/028/StmBdz709_02812#TEXT_STMBDZ709_02812_TODO_00", "hash": "AE59981037631E86", "target": "Odszukaj kogoś z teatru Mujikoza w gospodzie Gospoda Shiokaze" },
     { "gameKey": "quest/028/StmBdz709_02812#TEXT_STMBDZ709_02812_TODO_01", "hash": "AC245F66B1A6F310", "target": "Porozmawiaj z kupcem ijin" },
     { "gameKey": "quest/028/StmBdz709_02812#TEXT_STMBDZ709_02812_TODO_02", "hash": "8C914E347832111F", "target": "Odszukaj aktora teatru Mujikoza" },
     { "gameKey": "quest/028/StmBdz709_02812#TEXT_STMBDZ709_02812_TODO_03", "hash": "E184386F7B7C967B", "target": "Wróć do kupca ijin" },
@@ -32,7 +32,7 @@
     { "gameKey": "quest/028/StmBdz709_02812#TEXT_STMBDZ709_02812_SYSTEM_000_034", "hash": "93D32B5C37B7954A", "target": "Od aktora bije słodki zapach, najsilniejszy przy szyi." },
     { "gameKey": "quest/028/StmBdz709_02812#TEXT_STMBDZ709_02812_WABISABIACTOR02812_000_034", "hash": "549AB6445211F827", "target": "Tak, na pewno. Nie ma w Mujikoza takiej aktorki. Twój znajomy musiał ją sobie wymarzyć." },
     { "gameKey": "quest/028/StmBdz709_02812#TEXT_STMBDZ709_02812_TRADER02812_000_040", "hash": "CD1A41C4502D42D5", "target": "Znalazłem tych aktorów, ale o mojej wybrance niczego się nie dowiedziałem. A jak poszło <if(gnum4,pani,panu)>?" },
-    { "gameKey": "quest/028/StmBdz709_02812#TEXT_STMBDZ709_02812_TRADER02812_000_041", "hash": "9D18C1E04E56CC02", "target": "Jeden z aktorów w Ijin District pachniał słodkimi perfumami?! Może występuje razem z moją pięknością. Chodźmy go wypytać!" },
+    { "gameKey": "quest/028/StmBdz709_02812#TEXT_STMBDZ709_02812_TRADER02812_000_041", "hash": "9D18C1E04E56CC02", "target": "Jeden z aktorów w Dzielnicy Ijin pachniał słodkimi perfumami?! Może występuje razem z moją pięknością. Chodźmy go wypytać!" },
     { "gameKey": "quest/028/StmBdz709_02812#TEXT_STMBDZ709_02812_WABISABIACTOR02812_000_050", "hash": "5DCD044CB39FEA7A", "target": "Ech, nie sądziłem, że i <italic(1)>ty<italic(0)> tu z nim przyjdziesz. \\<wzdycha> No dobrze, niech wam już będzie. Powiem, jak jest." },
     { "gameKey": "quest/028/StmBdz709_02812#TEXT_STMBDZ709_02812_TRADER02812_000_051", "hash": "DF65048626C69CB7", "target": "Błagam, muszę ją spotkać. Po prostu muszę! Pachnie pan jej perfumami, przecież czuję! Proszę mi powiedzieć, co pan o niej wie. Cokolwiek. Wszystko!" },
     { "gameKey": "quest/028/StmBdz709_02812#TEXT_STMBDZ709_02812_WABISABIACTOR02812_000_052", "hash": "54D06D7A82EFBF75", "target": "Widzę, że nie dasz mi spokoju, dopóki ci nie odpowiem. Niech będzie, choć prawda może się okazać mniej piękna niż twoje marzenia. To mnie szukasz." },

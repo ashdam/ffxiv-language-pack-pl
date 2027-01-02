@@ -9,8 +9,8 @@
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_SEQ_04", "hash": "47BD25F3A2390A9C", "target": "Po zwycięstwie dołącza do was Jullus. Oddycha z ulgą, że najgorsze za wami. Urianger zamierza zamknąć szczelinę, przez którą przedostał się Malphas, ale pomiot błaga, by pozwolić mu wrócić do Otchłani. Zaintrygowany Jullus prosi cię o zgodę na rozmowę. Dowiaduje się, że Malphas tęskni za Trzynastym Odbiciem takim, jakie było, zanim pochłonęła je Ciemność. Jullus radzi mu odszukać Zero i pomóc jej odnowić Otchłań. Patrzycie, jak niedawny wróg, a być może przyszły sprzymierzeniec, znika w szczelinie. Potem umawiacie się na spotkanie w Tertium." },
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_SEQ_05", "hash": "7A7E421ED68F0281", "target": "W Tertium Jullus przekazuje wam meldunek. Kontyngent ilsabardzki opanował zagrożenie w Lapis Manalis. W fabryce Clyteum również nie ma już pomiotów Otchłani, więc Garlemald na razie jest bezpieczny." },
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_TODO_00", "hash": "A4CD2B6E3A54B676", "target": "Porozmawiaj z Alphinaudem w Tertium" },
-    { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_TODO_01", "hash": "3EA4545B8DEF6953", "target": "Wejdź do The Clyteum" },
-    { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_TODO_02", "hash": "B3C06CB220C6685C", "target": "Wejdź do The Clyteum" },
+    { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_TODO_01", "hash": "3EA4545B8DEF6953", "target": "Wejdź do Clyteum" },
+    { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_TODO_02", "hash": "B3C06CB220C6685C", "target": "Wejdź do Clyteum" },
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_TODO_03", "hash": "4343914EAE1B6275", "target": "Porozmawiaj z Jullusem" },
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_TATARU_000_001", "hash": "6AA48B04A50649F3", "target": "Wybaczcie, że już was znowu wysyłam w drogę, ale Garlemald pilnie potrzebuje waszej pomocy!" },
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_KRILE_000_005", "hash": "B64193E60003B376", "target": "Dobrze, że wróciliśmy do Sharlayanu. Szkoda tylko, że w takich okolicznościach..." },
@@ -22,14 +22,14 @@
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_ALPHINAUD_000_100", "hash": "300A7FD75081723C", "target": "O, <split(<string(gstr1)>, ,1)>! W samą porę!" },
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_Q1_000_000", "hash": "B76779240EFEDFF9", "target": "Co zrobisz?" },
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_A1_000_001", "hash": "B8DDDC4DE13A34E4", "target": "Porozmawiać" },
-    { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_A1_000_002", "hash": "5BBE88CDAAA69B2E", "target": "Utworzyć drużynę i wejść do The Clyteum" },
+    { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_A1_000_002", "hash": "5BBE88CDAAA69B2E", "target": "Utworzyć drużynę i wejść do Clyteum" },
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_A1_000_003", "hash": "7E0320BC835FEF27", "target": "Nic" },
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_ALPHINAUD_000_110", "hash": "10B17E3F2622E67E", "target": "W Clyteum produkowano dla armii cesarskiej amunicję i wszelkiego rodzaju machiny wojenne. Słyszałem, że po upadku imperium fabryka podupadła, jak wiele innych zakładów..." },
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_ALISAIE_000_115", "hash": "C95CE2140AA1B1E7", "target": "Nawet z maszynami magitek Garleańczycy ledwie odpierają pomioty Otchłani. Trzeba im pomóc, i to szybko!" },
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_THANCRED_000_120", "hash": "C0A5E2E46099AA6E", "target": "Nie mam twojej wprawy w rozprawianiu się z pomiotami Otchłani, ale w Turalu miałem okazję poćwiczyć. Możesz na mnie liczyć." },
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_URIANGER_000_125", "hash": "B70BAEDFC61129DF", "target": "Jam już gotów. Ruszajmy, nim mroźny wiatr odbierze nam resztę sił..." },
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_GRAHATIA_000_130", "hash": "0AF40A7E1A5487CB", "target": "W takim mrozie pogoda potrafi dać się we znaki równie mocno jak pomioty Otchłani. Nie ma co zwlekać!" },
-    { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_KRILE_000_135", "hash": "EDF8317743F5D712", "target": "Nieraz myślałam, że gdybym lepiej się zajęła rannymi w Solution Nine, może nie stracilibyśmy tylu ludzi... Tym razem zrobię wszystko, żeby później nie mieć sobie nic do zarzucenia." },
+    { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_KRILE_000_135", "hash": "EDF8317743F5D712", "target": "Nieraz myślałam, że gdybym lepiej się zajęła rannymi w Rozwiązaniu Dziewięć, może nie stracilibyśmy tylu ludzi... Tym razem zrobię wszystko, żeby później nie mieć sobie nic do zarzucenia." },
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_ALPHINAUD_000_300", "hash": "C062AE663EA14AD6", "target": "Dziękuję ci z całego serca. Gdyby nie twoja pomoc, byłoby znacznie więcej ofiar." },
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_ALISAIE_000_305", "hash": "D9EC7D8FFBDBCA01", "target": "Jullus od razu wziął sobie do serca nasze słowa─a raczej słowa Sługi Świtu─i przystąpił do działania!" },
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_THANCRED_000_310", "hash": "A8F10172179BEC8C", "target": "Widać, ile ten chłopak się nauczył. Zero pomogła mu znaleźć właściwą drogę." },
@@ -38,6 +38,6 @@
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_JULLUS_000_400", "hash": "76434966140F4934", "target": "Zaczynają spływać meldunki. Wygląda na to, że kontyngent ilsabardzki wyparł pomioty Otchłani także na swoim odcinku." },
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_JULLUS_000_401", "hash": "5B6F85248136C44E", "target": "Dopiero zaczęliśmy stawać na nogi, a tu taka horda pomiotów Otchłani... Wolę nie myśleć, co by się stało, gdybyście nie przybyli w porę." },
     { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_JULLUS_000_402", "hash": "ADF5139AF361AA32", "target": "Dziękuję w imieniu moich towarzyszy. Naprawdę, dziękuję wam wszystkim!" },
-    { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_SYSTEM_000_403", "hash": "12617646338095CE", "target": "Możesz teraz wejść do The Clyteum z drużyną awatarów postaci niezależnych. Wybierz <colortype(500)><edgecolortype(501)>Trust<edgecolortype(0)><colortype(0)> w sekcji <colortype(500)><edgecolortype(501)>Aktywność<edgecolortype(0)><colortype(0)> w menu głównym." }
+    { "gameKey": "quest/054/KinGmk102_05471#TEXT_KINGMK102_05471_SYSTEM_000_403", "hash": "12617646338095CE", "target": "Możesz teraz wejść do Clyteum z drużyną awatarów postaci niezależnych. Wybierz <colortype(500)><edgecolortype(501)>Trust<edgecolortype(0)><colortype(0)> w sekcji <colortype(500)><edgecolortype(501)>Aktywność<edgecolortype(0)><colortype(0)> w menu głównym." }
   ]
 }

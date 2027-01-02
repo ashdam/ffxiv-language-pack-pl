@@ -11,7 +11,7 @@
     { "gameKey": "quest/032/LucKba341_03277#TEXT_LUCKBA341_03277_TODO_00", "hash": "85C1772E65350581", "target": "Poszukaj Lue-Reeqa na Wędrownych Schodach" },
     { "gameKey": "quest/032/LucKba341_03277#TEXT_LUCKBA341_03277_TODO_01", "hash": "DB5B58A87BEDD2A9", "target": "Wypytaj gości na Wędrownych Schodach" },
     { "gameKey": "quest/032/LucKba341_03277#TEXT_LUCKBA341_03277_TODO_02", "hash": "130D38463E28F000", "target": "Poszukaj Lue-Reeqa na Bagnach Citia" },
-    { "gameKey": "quest/032/LucKba341_03277#TEXT_LUCKBA341_03277_TODO_03", "hash": "11809E22D9C56BC2", "target": "Porozmawiaj z Olvarą w Gatetown" },
+    { "gameKey": "quest/032/LucKba341_03277#TEXT_LUCKBA341_03277_TODO_03", "hash": "11809E22D9C56BC2", "target": "Porozmawiaj z Olvarą w Mieście Bram" },
     { "gameKey": "quest/032/LucKba341_03277#TEXT_LUCKBA341_03277_OLVARA_000_000", "hash": "F5DF521122D647C7", "target": "<if(gnum4,Ma pani,Ma pan)> przecież dość spraw na głowie. Dziękuję, że <if(gnum4,zechciała mnie pani,zechciał mnie pan)> wysłuchać." },
     { "gameKey": "quest/032/LucKba341_03277#TEXT_LUCKBA341_03277_OLVARA_000_001", "hash": "A69DA5CA953582AC", "target": "Odkąd się rozstaliście, Reeq odwiedził mnie kilka razy. Na szczęście jest zdrowy, ale coś go wyraźnie gryzie. Chyba od dawna <if(gnum4,była pani jego jedyną przyjaciółką,był pan jego jedynym przyjacielem)>..." },
     { "gameKey": "quest/032/LucKba341_03277#TEXT_LUCKBA341_03277_OLVARA_000_002", "hash": "978087D87BB764FD", "target": "Chciałam sama odwiedzić go w Crystarium, ale w moim wieku trudno mi podróżować. Gdyby <if(gnum4,zechciała pani,zechciał pan)> pojechać zamiast mnie, byłabym o niego spokojniejsza..." },

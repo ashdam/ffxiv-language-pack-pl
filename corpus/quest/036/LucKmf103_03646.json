@@ -8,7 +8,7 @@
     { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_SEQ_03", "hash": "6D9B6EA26C244CA8", "target": "Pytasz Lynę o najkrótszą drogę do The Tempest. Pani kapitan, nieco zaskoczona, kieruje cię do treserów przy Amaro Launch." },
     { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_SEQ_04", "hash": "5BE0DCEE0B4B5911", "target": "Prosisz o amaro na dalszą drogę, lecz w tej samej chwili zjawiają się zaniepokojeni towarzysze. Wyjaśniasz, że mimo swego stanu chcesz ruszyć dalej. Ryne protestuje, ale Alisaie żywo staje w twojej obronie. W końcu przyjaciele postanawiają, że polecą z tobą do The Tempest─a mieszkańcy Crystarium niespodziewanie okazują wam wsparcie. Od dawna podejrzewali, że jesteś <if(gnum4,Wojowniczką,Wojownikiem)> Ciemności. W nadchodzących dniach nie zabraknie wam sprzymierzeńców." },
     { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_SEQ_05", "hash": "814C27F6903033F3", "target": "Uriangerowi twoja determinacja imponuje, ale zdaje się, że znalazł mniej męczący sposób, by dotrzeć na dno morza. Nim zdradzi jaki, radzi ci pozałatwiać pilne sprawy w Crystarium." },
-    { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_TODO_00", "hash": "4B3ED36CAE9C4E18", "target": "Udaj się do The Ocular" },
+    { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_TODO_00", "hash": "4B3ED36CAE9C4E18", "target": "Udaj się do Ocularu" },
     { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_TODO_01", "hash": "077E6599B7AF06A2", "target": "Porozmawiaj z Lyną" },
     { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_TODO_02", "hash": "811E0D3A902A6CB2", "target": "Porozmawiaj z aspirującym treserem amaro" },
     { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_TODO_03", "hash": "099F163AA64536B4", "target": "Porozmawiaj z Uriangerem" },
@@ -18,10 +18,10 @@
     { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_LYNA_000_010", "hash": "6B300911B15E29E4", "target": "Czy udało się <if(gnum4,pani,panu)> znaleźć odpowiedzi? Jeśli niczego więcej nie potrzeba, pójdę zamknąć drzwi na klucz..." },
     { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_Q1_000_000", "hash": "FCE5F2D374C8CC0A", "target": "Co powiesz?" },
     { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_A1_000_001", "hash": "FD67DDC6F52866CD", "target": "Proszę, wskaż mi drogę..." },
-    { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_A1_000_002", "hash": "EC371FB5FFB02FF6", "target": "Chcę zapytać o The Tempest..." },
-    { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_LYNA_000_011", "hash": "E20BB8673DBC2F93", "target": "Jak dotrzeć do The Tempest? Chodzi <if(gnum4,pani,panu)> o otwarte morze? Nie o samą Kholusię?" },
+    { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_A1_000_002", "hash": "EC371FB5FFB02FF6", "target": "Chcę zapytać o Tempeście..." },
+    { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_LYNA_000_011", "hash": "E20BB8673DBC2F93", "target": "Jak dotrzeć do Tempestu? Chodzi <if(gnum4,pani,panu)> o otwarte morze? Nie o samą Kholusię?" },
     { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_LYNA_000_012", "hash": "8BB350DE43E2FF49", "target": "Treserzy wypożyczą <if(gnum4,pani,panu)> amaro, jeśli <if(gnum4,pani,pan)> ich poprosi, ale..." },
-    { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_LYNA_000_013", "hash": "712003F68D1F7276", "target": "The Tempest? Tak nazywa się morze wokół Kholusii." },
+    { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_LYNA_000_013", "hash": "712003F68D1F7276", "target": "Tempest? Tak nazywa się morze wokół Kholusii." },
     { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_LYNA_000_014", "hash": "CE5CEED762B8FFB0", "target": "Jeśli zwróci się <if(gnum4,pani,pan)> do treserów, wypożyczą <if(gnum4,pani,panu)> amaro na przelot nad morzem, ale..." },
     { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_LYNA_000_015", "hash": "53DA66F63C89BF62", "target": "Zamierza <if(gnum4,pani,pan)> wyruszyć w tej chwili? W pojedynkę?" },
     { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_LYNA_000_016", "hash": "02986A20794764B9", "target": "Nie wiem, czy─ Nie, nie będę <if(gnum4,pani,pana)> zatrzymywać. Niech cień ma <if(gnum4,panią,pana)> w opiece. Będę czekać na szczęśliwy powrót." },
@@ -42,7 +42,7 @@
     { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_GLYNARD_000_086", "hash": "2E26FD735D37D269", "target": "Wie <if(gnum4,pani,pan)> co? Odłożę jedną z najlepszych butelek. Po powrocie wzniesiemy porządny toast za zwycięstwo!" },
     { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_BRAGI_000_090", "hash": "CD98961C1C86C1C1", "target": "Masz już wszystko na drogę? Mój ojciec zawsze mawiał, że lepiej mieć coś w zapasie, niż żałować, że się tego nie wzięło. Uważaj na siebie i sprowadź nam Egzarchę..." },
     { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_URIANGER_000_100", "hash": "46CC47E2F9CC796A", "target": "To <if(gnum4,zamierzałaś,zamierzałeś)> polecieć na amaro nad otwarte morze? Obawiam się, że zejście potem w głębiny do siedziby Emet-Selcha wystawiłoby na próbę nawet twe legendarne siły..." },
-    { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_URIANGER_000_101", "hash": "4EDBEEE90DEBE3F0", "target": "Kiedy <if(gnum4,dochodziłaś,dochodziłeś)> do siebie, szukaliśmy najlepszej drogi w głębiny The Tempest. Zdaje mi się, że znaleźliśmy nader zgrabne rozwiązanie." },
+    { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_URIANGER_000_101", "hash": "4EDBEEE90DEBE3F0", "target": "Kiedy <if(gnum4,dochodziłaś,dochodziłeś)> do siebie, szukaliśmy najlepszej drogi w głębiny Tempest. Zdaje mi się, że znaleźliśmy nader zgrabne rozwiązanie." },
     { "gameKey": "quest/036/LucKmf103_03646#TEXT_LUCKMF103_03646_URIANGER_000_102", "hash": "BF7FF15BB3C3B68D", "target": "Nim wszak o nim pomówimy, radzę ci załatwić, co jeszcze pilnego masz w Crystarium. Kiedy morze zamknie się nad naszymi głowami, pewnie nie wypłyniemy, aż dokonamy tego, po co ruszamy." }
   ]
 }

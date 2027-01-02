@@ -2,7 +2,7 @@
   "conversation": "quest/043/AktKzi009_04324",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/043/AktKzi009_04324#TEXT_AKTKZI009_04324_SEQ_00", "hash": "8C9261A459BC92AD", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Badaczka w Sharlayan Hamlet wygląda na bardzo zmartwioną." },
+    { "gameKey": "quest/043/AktKzi009_04324#TEXT_AKTKZI009_04324_SEQ_00", "hash": "8C9261A459BC92AD", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Badaczka w Osadzie Sharlayan wygląda na bardzo zmartwioną." },
     { "gameKey": "quest/043/AktKzi009_04324#TEXT_AKTKZI009_04324_TODO_00", "hash": "78729B12C5B3BD8A", "target": "Porozmawiaj z badaczem w okularach" },
     { "gameKey": "quest/043/AktKzi009_04324#TEXT_AKTKZI009_04324_TODO_01", "hash": "232A1A33071D108A", "target": "Użyj mikstury koloru lnu na badaczu w okularach" },
     { "gameKey": "quest/043/AktKzi009_04324#TEXT_AKTKZI009_04324_TODO_02", "hash": "A0D0748B4A8D27EC", "target": "Porozmawiaj z martwiącą się badaczką" },
@@ -17,7 +17,7 @@
     { "gameKey": "quest/043/AktKzi009_04324#TEXT_AKTKZI009_04324_RESEARCHERB04324_000_020", "hash": "F07F93A67F24DFB8", "target": "O, od razu lepiej! Dziękuję za pomoc. Nagle zrobiło mi się słabo. Pewnie mam anemię albo coś w tym rodzaju." },
     { "gameKey": "quest/043/AktKzi009_04324#TEXT_AKTKZI009_04324_RESEARCHERB04324_000_021", "hash": "34BC2212EAAC1094", "target": "To lekarstwo mojej żony, prawda? Wszędzie bym poznał, co uwarzyła. Czyli to ona <if(gnum4,panią przysłała,pana przysłała)>?" },
     { "gameKey": "quest/043/AktKzi009_04324#TEXT_AKTKZI009_04324_RESEARCHERB04324_000_022", "hash": "258AFD71DCAB0BBF", "target": "Tak myślałem. Próbowałem ukryć, że źle się czuję, ale przed nią nic się nie ukryje." },
-    { "gameKey": "quest/043/AktKzi009_04324#TEXT_AKTKZI009_04324_RESEARCHERB04324_000_023", "hash": "D0CE978E519FC178", "target": "Jestem badaczem w Thaumazein. Och, ciekawi to <if(gnum4,panią,pana)>? To proszę posłuchać. Pracujemy nad stopem, w który na poziomie cząsteczkowym wprowadzamy substancje reagujące na myśli, takie jak ciemna materia." },
+    { "gameKey": "quest/043/AktKzi009_04324#TEXT_AKTKZI009_04324_RESEARCHERB04324_000_023", "hash": "D0CE978E519FC178", "target": "Jestem badaczem w Thaumazeinie. Och, ciekawi to <if(gnum4,panią,pana)>? To proszę posłuchać. Pracujemy nad stopem, w który na poziomie cząsteczkowym wprowadzamy substancje reagujące na myśli, takie jak ciemna materia." },
     { "gameKey": "quest/043/AktKzi009_04324#TEXT_AKTKZI009_04324_RESEARCHERB04324_000_024", "hash": "FB8F8A45A689D303", "target": "Ileż można by zrobić z takiego metalu! Gdyby użyć go w kabinie pilota, sterowanie byłoby znacznie precyzyjniejsze. Ale wybiegam w przyszłość. W każdym razie jesteśmy w decydującej fazie prac. Nie mogę opuścić ani jednego dnia." },
     { "gameKey": "quest/043/AktKzi009_04324#TEXT_AKTKZI009_04324_RESEARCHERB04324_000_025", "hash": "859B324BFF04451E", "target": "Czy może <if(gnum4,pani,pan)> powiedzieć mojej żonie, że nie ma się czym martwić? Wystarczy, że się dowie, że mikstura zdziałała cuda." },
     { "gameKey": "quest/043/AktKzi009_04324#TEXT_AKTKZI009_04324_RESEARCHERA04324_000_030", "hash": "BB8F624589D59266", "target": "<if(gnum4,Rozmawiała pani,Rozmawiał pan)> z moim mężem? Jak się czuł? Naprawdę było tak źle?" },

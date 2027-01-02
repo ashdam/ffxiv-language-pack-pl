@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_SEQ_00", "hash": "E4FC3CBBE993BFC6", "target": "Varshahn ma dobre wieści." },
-    { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_SEQ_01", "hash": "DB4C673722F98F68", "target": "Varshahn aż się pali, by przekazać ci wieści. Wzmocnione łuski ochronne i sztuczny Atomos są gotowe. Jeśli zadziałają zgodnie z planem, możecie ruszyć na Trzynasty w poszukiwaniu jego siostry Azdai. Wyruszasz więc do The Great Work, żeby spotkać się z towarzyszami." },
+    { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_SEQ_01", "hash": "DB4C673722F98F68", "target": "Varshahn aż się pali, by przekazać ci wieści. Wzmocnione łuski ochronne i sztuczny Atomos są gotowe. Jeśli zadziałają zgodnie z planem, możecie ruszyć na Trzynasty w poszukiwaniu jego siostry Azdai. Wyruszasz więc do Wielkiego Dzieła, żeby spotkać się z towarzyszami." },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_SEQ_02", "hash": "1C742D093B282C25", "target": "Gdy sprawdzacie wyposażenie, Varshahn dostaje niespodziankę: nowe ciało, które lepiej mu posłuży w obliczu czekających was niebezpieczeństw. I tobie przypada pewien dar, kryształ nawigacyjny Hydaelyn. Zawarta w nim moc Światła może się wam przydać. Wreszcie ruszacie do Akyaali, gdzie czeka łódź." },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_SEQ_03", "hash": "BD1B8A7254F851FE", "target": "Łódź zawozi was do Alzadaal's Legacy, skąd schodzicie do komnaty z bramą Otchłani. Wszyscy z zapartym tchem patrzą, jak Varshahn podchodzi zdjąć pieczęć.<br><br>※Jeśli wyjdziesz ze Schronienia Tkacza, porozmawiaj z żołnierzem weteranem Promienistego Zastępu w Akyaali, żeby tam wrócić." },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_SEQ_04", "hash": "BA20F25E18F031C9", "target": "W imię Alzadaala III Varshahn odsłania bramę Otchłani, a Atomos poszerza ją tak, byście mogli się przecisnąć. Droga stoi otworem. Za bramą jest zamek pełen pomiotów Otchłani. Najpierw musicie odeprzeć te, które was zaatakują.<br><br>※Aby wyruszyć z towarzyszami sterowanymi przez grę, porozmawiaj z nimi przy wejściu lub otwórz Wsparcie aktywności w menu głównym. Jeśli wolisz przejść tę instancję z innymi graczami, skorzystaj z Wyszukiwarki aktywności." },
@@ -13,14 +13,14 @@
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_TODO_00", "hash": "9B1F5B96F783FAA1", "target": "Porozmawiaj z Y'shtolą w The Great Work" },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_TODO_01", "hash": "3C923644F7CD02BC", "target": "Porozmawiaj z żołnierzem weteranem Promienistego Zastępu" },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_TODO_02", "hash": "93036D11228E4568", "target": "Porozmawiaj z Varshahnem" },
-    { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_TODO_03", "hash": "6233C73F4EAB03D0", "target": "Wejdź do The Fell Court of Troia" },
-    { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_TODO_04", "hash": "DE2CBA0A1735C56C", "target": "Wejdź do The Fell Court of Troia" },
+    { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_TODO_03", "hash": "6233C73F4EAB03D0", "target": "Wejdź do Mrocznego Dworu Troi" },
+    { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_TODO_04", "hash": "DE2CBA0A1735C56C", "target": "Wejdź do Mrocznego Dworu Troi" },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_TODO_05", "hash": "B6820E049D881FA4", "target": "Porozmawiaj z Y'shtolą" },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_VARSHAHN_000_001", "hash": "33AFBD083F87796E", "target": "Ach, w samą porę, <split(<string(gstr1)>, ,1)>. Przed chwilą otrzymałem wieści z Kuźni." },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_VARSHAHN_100_001", "hash": "256A9800652E9B00", "target": "Ukończyli pracę i są już w drodze ze wzmocnionymi łuskami ochronnymi." },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_VARSHAHN_000_002", "hash": "F07A30552332C15F", "target": "Naszym alchemikom udało się zbudować sztucznego Atomosa." },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_VARSHAHN_000_003", "hash": "06D2A9F2E0AB1B40", "target": "Możemy wreszcie wyruszyć do Otchłani." },
-    { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_VARSHAHN_000_004", "hash": "92AD12F7AD5C6558", "target": "Poprosiłem towarzyszy, by stawili się w The Great Work. Chodźmy tam od razu." },
+    { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_VARSHAHN_000_004", "hash": "92AD12F7AD5C6558", "target": "Poprosiłem towarzyszy, by stawili się w Wielkim Dziele. Chodźmy tam od razu." },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_VARSHAHN_000_100", "hash": "F1CF6AB96F0CEED9", "target": "Nasi towarzysze już tu są, ale ludzie z Kuźni jeszcze nie przybyli." },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_ESTINIEN_000_105", "hash": "72002427AE6DA720", "target": "Żeby tak stworzyć pomiot Otchłani... Alchemikom z Radz-at-Han nie brakuje ani pomysłów, ani odwagi." },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_YSHTOLA_000_110", "hash": "4858EDF89388760D", "target": "O, jesteś, <split(<string(gstr1)>, ,1)>." },
@@ -33,7 +33,7 @@
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_CID_000_117", "hash": "2E311EF5B4BD79D9", "target": "Ktoś wspomniał o łuskach ochronnych? Bo tak się składa, że je mamy." },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_YSHTOLA_000_118", "hash": "E8300B6C4DC9A909", "target": "W samą porę. Miło was wszystkich znów widzieć." },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_YSHTOLA_100_118", "hash": "854F461911D324CB", "target": "Sam prezes dostarcza zamówienie... Chcesz zobaczyć nasz mały eksperyment na własne oczy, prawda?" },
-    { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_CID_000_119", "hash": "C0FBB59B47FE23D7", "target": "A jakże. Byłem z wami w Crystal Tower, pamiętasz? Za nic bym tego nie przegapił." },
+    { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_CID_000_119", "hash": "C0FBB59B47FE23D7", "target": "A jakże. Byłem z wami w Kryształowej Wieży, pamiętasz? Za nic bym tego nie przegapił." },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_CID_000_120", "hash": "8074BEB21F2FB6E6", "target": "Chyba nie macie nic przeciwko, żebyśmy przyszli was pożegnać? To dzięki tej trójce tak szybko się uwinęliśmy." },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_NERO_000_121", "hash": "2F537527AFE894FD", "target": "Skoro już o tym mowa, bez danych, które zebrałem z takim trudem, wzmocnienie łusek nie byłoby możliwe." },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_NERO_000_122", "hash": "60CAC7E68F86A854", "target": "Łuski wytrzymają w Otchłani dobre dziesięć lat bez śladu zużycia." },
@@ -67,7 +67,7 @@
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_WEDGE_000_330", "hash": "C55671113AE5E8C0", "target": "Na bogów, ile tu skarbów! Gdybym był złodziejem, nawet bym nie zauważył, gdyby brama Otchłani ugryzła mnie w tyłek!" },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_Q1_000_000", "hash": "050BDAEF79D7851C", "target": "Co zrobisz?" },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_A1_000_001", "hash": "086C7AAF59194FE7", "target": "Porozmawiać." },
-    { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_A1_000_002", "hash": "F11D06379F899ACE", "target": "Utworzyć drużynę i wejść do The Fell Court of Troia." },
+    { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_A1_000_002", "hash": "F11D06379F899ACE", "target": "Utworzyć drużynę i wejść do Mrocznego Dworu Troi." },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_A1_000_003", "hash": "D23810708872841A", "target": "Nic." },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_YSHTOLA_000_405", "hash": "1A762F84D0081771", "target": "Nie przesadzali. Wzmocnili łuski naprawdę solidnie. Nawet jeśli pomioty Otchłani nas zranią, nie musimy się bać skażenia." },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_ESTINIEN_000_410", "hash": "7D82DDA7E039930E", "target": "Jeszcze nigdy nie byłem w żadnym z odbić, ale jakoś się nie denerwuję. Po wyprawie na kraniec wszechświata trudno byłoby mnie wystraszyć." },
@@ -83,6 +83,6 @@
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_YSHTOLA_000_710", "hash": "3B495A781CD6E215", "target": "Na razie możemy urządzić sobie bazę w tym zamku." },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_YSHTOLA_000_712", "hash": "84B42E5A4A07CD79", "target": "Zanim ruszymy dalej, sprawdźmy, czego możemy się tu dowiedzieć." },
     { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_SYSTEM_000_713", "hash": "C8EA7C654B437571", "target": "Przez jakiś czas nie napotkasz żadnego eterytu. Jeśli opuścisz zamek Troia, możesz tu wrócić przez Schronienie Tkacza." },
-    { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_SYSTEM_000_714", "hash": "AC67023940D0ED51", "target": "Możesz teraz wejść do The Fell Court of Troia z drużyną awatarów NPC. W tym celu wybierz <colortype(500)><edgecolortype(501)>Trust<edgecolortype(0)><colortype(0)> w sekcji <colortype(500)><edgecolortype(501)>Aktywności<edgecolortype(0)><colortype(0)> menu głównego." }
+    { "gameKey": "quest/045/AktKmi101_04592#TEXT_AKTKMI101_04592_SYSTEM_000_714", "hash": "AC67023940D0ED51", "target": "Możesz teraz wejść do Mrocznego Dworu Troi z drużyną awatarów NPC. W tym celu wybierz <colortype(500)><edgecolortype(501)>Trust<edgecolortype(0)><colortype(0)> w sekcji <colortype(500)><edgecolortype(501)>Aktywności<edgecolortype(0)><colortype(0)> menu głównego." }
   ]
 }

@@ -564,7 +564,7 @@
     { "gameKey": "GoldSaucerTalk#485.17", "hash": "D72A7838559D7FF3", "target": "W wyścigach wyzwań twój ptak mierzy się ze szczególnymi przeciwnikami o niezwykłych zdolnościach." },
     { "gameKey": "GoldSaucerTalk#486.17", "hash": "33C571D408AF09C2", "target": "Zwycięstwo w tych wyścigach przyniesie ci bogate nagrody... a za pierwszą wygraną otrzymasz specjalną premię." },
     { "gameKey": "GoldSaucerTalk#487.17", "hash": "83AF81C480E649CC", "target": "Ten wyścig jest niedostępny. Ocena twojego chocobo jest zbyt niska." },
-    { "gameKey": "GoldSaucerTalk#488.17", "hash": "8FCBD9232E8EACB2", "target": "Zgłoszenie do wyścigu <sheet(GoldSaucerTextData,lnum1,0)> <sheet(ChocoboRaceChallenge,lnum3,0)> zostało przyjęte. Proszę czekać w Chocobo Square na wezwanie." },
+    { "gameKey": "GoldSaucerTalk#488.17", "hash": "8FCBD9232E8EACB2", "target": "Zgłoszenie do wyścigu <sheet(GoldSaucerTextData,lnum1,0)> <sheet(ChocoboRaceChallenge,lnum3,0)> zostało przyjęte. Proszę czekać w Plac Chocobo na wezwanie." },
     { "gameKey": "GoldSaucerTalk#489.17", "hash": "511DF37C35997CBD", "target": "Witamy na losowaniu Jumbo Cactpot numer <num(lnum1)>! Można jeszcze kupić maksymalnie <num(lnum2)> <if([lnum2==1],los,losy)>." },
     { "gameKey": "GoldSaucerTalk#490.17", "hash": "194D3057C49CF4CF", "target": "Kupić kolejny los?<br>Koszt: <num(lnum3)> MGP." },
     { "gameKey": "GoldSaucerTalk#490.18", "hash": "169F79C8AA53AFF7", "target": "Tak" },

@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "custom/004/CtsFckAttendant_00454#TEXT_CTSFCKATTENDANT_00454_TALK_ACTOR", "hash": "AA5F23526795E5D4", "target": "Witam <if(gnum4,panią,pana)>. Czy chce się <if(gnum4,pani,pan)> czegoś dowiedzieć o Fashion Report?" },
-    { "gameKey": "custom/004/CtsFckAttendant_00454#TEXT_CTSFCKATTENDANT_00454_TALK_QUEST_INCOMPLETE", "hash": "7568DB0521AE3693", "target": "Witam <if(gnum4,panią,pana)>. Jeśli chce się <if(gnum4,pani,pan)> sprawdzić w Fashion Report, zapraszam do rozmowy z Masked Rose. Jestem tylko jego skromną asystentką." },
+    { "gameKey": "custom/004/CtsFckAttendant_00454#TEXT_CTSFCKATTENDANT_00454_TALK_QUEST_INCOMPLETE", "hash": "7568DB0521AE3693", "target": "Witam <if(gnum4,panią,pana)>. Jeśli chce się <if(gnum4,pani,pan)> sprawdzić w Fashion Report, zapraszam do rozmowy z Róża w Masce. Jestem tylko jego skromną asystentką." },
     { "gameKey": "custom/004/CtsFckAttendant_00454#TEXT_CTSFCKATTENDANT_00454_GUIDEMENU_000_000", "hash": "834D48C75155D576", "target": "O co chcesz zapytać?" },
     { "gameKey": "custom/004/CtsFckAttendant_00454#TEXT_CTSFCKATTENDANT_00454_GUIDEMENU_001_000", "hash": "155357501514A0FB", "target": "Czym jest Fashion Report?" },
     { "gameKey": "custom/004/CtsFckAttendant_00454#TEXT_CTSFCKATTENDANT_00454_GUIDEMENU_002_000", "hash": "A0D144F9ABB8DDC8", "target": "Jak wygląda ocena?" },

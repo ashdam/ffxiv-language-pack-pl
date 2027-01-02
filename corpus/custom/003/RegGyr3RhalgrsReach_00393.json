@@ -2,7 +2,7 @@
   "conversation": "custom/003/RegGyr3RhalgrsReach_00393",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "custom/003/RegGyr3RhalgrsReach_00393#TEXT_REGGYR3RHALGRSREACH_00393_HOUDIN_000_000", "hash": "DA5A3CBCEE94B722", "target": "Witamy w Rhalgr's Reach. Postaram się jak najlepiej odpowiedzieć na wszystkie <if(gnum4,pani,pana)> pytania." },
+    { "gameKey": "custom/003/RegGyr3RhalgrsReach_00393#TEXT_REGGYR3RHALGRSREACH_00393_HOUDIN_000_000", "hash": "DA5A3CBCEE94B722", "target": "Witamy w Ostoi Rhalgra. Postaram się jak najlepiej odpowiedzieć na wszystkie <if(gnum4,pani,pana)> pytania." },
     { "gameKey": "custom/003/RegGyr3RhalgrsReach_00393#TEXT_REGGYR3RHALGRSREACH_00393_HOUDIN_000_001", "hash": "9208253035523876", "target": "Czyż to nie <split(<string(gstr1)>, ,1)>, <if(gnum4,bohaterka,bohater)> rewolucji! Postaram się jak najlepiej odpowiedzieć na wszystkie <if(gnum4,pani,pana)> pytania." },
     { "gameKey": "custom/003/RegGyr3RhalgrsReach_00393#TEXT_REGGYR3RHALGRSREACH_00393_Q1_000_000", "hash": "69227A6CECE6FA55", "target": "O co zapytasz?" },
     { "gameKey": "custom/003/RegGyr3RhalgrsReach_00393#TEXT_REGGYR3RHALGRSREACH_00393_A1_000_001", "hash": "B02316E6CB3C2C33", "target": "Co tu robisz?" },

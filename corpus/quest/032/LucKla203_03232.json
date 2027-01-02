@@ -13,7 +13,7 @@
     { "gameKey": "quest/032/LucKla203_03232#TEXT_LUCKLA203_03232_TODO_01", "hash": "A7FB41D3A092EE9D", "target": "<if([lnum1<lnum2],Wytwórz część do modyfikacji lutni <sheet(Addon,9,0)>,Dostarcz Thiunie część do modyfikacji lutni <sheet(Addon,9,0)>)>" },
     { "gameKey": "quest/032/LucKla203_03232#TEXT_LUCKLA203_03232_TODO_02", "hash": "BD1684D6BDEA8F8D", "target": "Porozmawiaj z Thiuną w Wędrownych Schodach." },
     { "gameKey": "quest/032/LucKla203_03232#TEXT_LUCKLA203_03232_TODO_03", "hash": "921D7A99031E9D33", "target": "Porozmawiaj ponownie z Thiuną." },
-    { "gameKey": "quest/032/LucKla203_03232#TEXT_LUCKLA203_03232_TODO_04", "hash": "4F06A30928EE9535", "target": "Porozmawiaj z Thiuną w Crystalline Mean." },
+    { "gameKey": "quest/032/LucKla203_03232#TEXT_LUCKLA203_03232_TODO_04", "hash": "4F06A30928EE9535", "target": "Porozmawiaj z Thiuną w Kryształowej Równowadze." },
     { "gameKey": "quest/032/LucKla203_03232#TEXT_LUCKLA203_03232_THIUNA_000_000", "hash": "D31E6C0DE693CCB4", "target": "Och, to <if(gnum4,pani,pan)>, <split(<string(gstr1)>, ,1)>... Jeśli chodzi o lutnię, wieści niestety nie są dobre." },
     { "gameKey": "quest/032/LucKla203_03232#TEXT_LUCKLA203_03232_THIUNA_000_001", "hash": "A7E54A1CC92B85F7", "target": "Skończyłam ją odnawiać. Wygląda dokładnie tak, jak dawniej." },
     { "gameKey": "quest/032/LucKla203_03232#TEXT_LUCKLA203_03232_THIUNA_000_002", "hash": "C82012AB6B262446", "target": "Przy lutni wystarczy, żeby płyta choć trochę się wypaczyła, a dźwięk od razu się zmienia. Tyle się namęczyłam, żeby nadać jej właściwy kształt, a lutnia i tak brzmi zupełnie inaczej." },
@@ -100,10 +100,10 @@
     { "gameKey": "quest/032/LucKla203_03232#TEXT_LUCKLA203_03232_THIUNA_000_096", "hash": "3DD708E52CDD9D68", "target": "I kiedy tylko będę mogła, zagram na lutni w karczmie. Może ta muzyka znów komuś doda otuchy, tak jak wtedy, kiedy grał mistrz Harig." },
     { "gameKey": "quest/032/LucKla203_03232#TEXT_LUCKLA203_03232_THIUNA_000_097", "hash": "4E35A675B702F429", "target": "<split(<string(gstr1)>, ,1)>, wiem, że sporo ma <if(gnum4,pani,pan)> na głowie, więc już nie zatrzymuję. Tylko proszę mnie czasem odwiedzić, dobrze? Znajdzie mnie <if(gnum4,pani,pan)> tutaj, przy pracy, którą kocham." },
     { "gameKey": "quest/032/LucKla203_03232#TEXT_LUCKLA203_03232_SYSTEM_000_100", "hash": "9F644A828617AC38", "target": "Thiuna jest zachwycona twoją pracą. Uważa cię teraz za <colortype(500)><edgecolortype(501)><if(gnum4,Odnowicielkę więzi,Odnowiciela więzi)><edgecolortype(0)><colortype(0)>!" },
-    { "gameKey": "quest/032/LucKla203_03232#TEXT_LUCKLA203_03232_SYSTEM_000_110", "hash": "B393A26D433E0543", "target": "Może komuś jeszcze w Crystalline Mean przyda się pomoc <if(gnum4,tak zdolnej rzemieślniczki,tak zdolnego rzemieślnika)>. Popytaj wśród pozostałych sekcji." },
+    { "gameKey": "quest/032/LucKla203_03232#TEXT_LUCKLA203_03232_SYSTEM_000_110", "hash": "B393A26D433E0543", "target": "Może komuś jeszcze w Kryształowej Równowadze przyda się pomoc <if(gnum4,tak zdolnej rzemieślniczki,tak zdolnego rzemieślnika)>. Popytaj wśród pozostałych sekcji." },
     { "gameKey": "quest/032/LucKla203_03232#TEXT_LUCKLA203_03232_SYSTEM_000_120", "hash": "1F00ABEB93415681", "target": "Wszystkie dostępne dostawy masz już za sobą. Katliss chciałaby z tobą porozmawiać, kiedy znajdziesz chwilę." },
-    { "gameKey": "quest/032/LucKla203_03232#TEXT_LUCKLA203_03232_SYSTEM_000_121", "hash": "B7C99EAFCFA20701", "target": "Wróć do Crystalline Mean po ukończeniu misji głównej „Shadowbringers”." },
+    { "gameKey": "quest/032/LucKla203_03232#TEXT_LUCKLA203_03232_SYSTEM_000_121", "hash": "B7C99EAFCFA20701", "target": "Wróć do Kryształowej Równowagi po ukończeniu misji głównej „Shadowbringers”." },
     { "gameKey": "quest/032/LucKla203_03232#TEXT_LUCKLA203_03232_SYSTEM_000_130", "hash": "4FC0E9EF53F69F22", "target": "Wszystkie dostępne dostawy masz już za sobą. Katliss chciałaby z tobą porozmawiać, kiedy znajdziesz chwilę." },
-    { "gameKey": "quest/032/LucKla203_03232#TEXT_LUCKLA203_03232_SYSTEM_000_131", "hash": "703341F5F4090072", "target": "Znajdziesz ją przy głównej recepcji w Crystalline Mean." }
+    { "gameKey": "quest/032/LucKla203_03232#TEXT_LUCKLA203_03232_SYSTEM_000_131", "hash": "703341F5F4090072", "target": "Znajdziesz ją przy głównej recepcji w Kryształowej Równowadze." }
   ]
 }

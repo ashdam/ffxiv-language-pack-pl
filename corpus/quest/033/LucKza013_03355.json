@@ -3,10 +3,10 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/033/LucKza013_03355#TEXT_LUCKZA013_03355_SEQ_00", "hash": "F2999806D31813AC", "target": "<colortype(508)><edgecolortype(509)> Synchronizacja zadania<edgecolortype(0)><colortype(0)><br>Aspirująca śpiewaczka szuka miejsca, gdzie mogłaby w spokoju poćwiczyć." },
-    { "gameKey": "quest/033/LucKza013_03355#TEXT_LUCKZA013_03355_TODO_00", "hash": "1DB4BF1CBB0748B7", "target": "Porozmawiaj z aspirującą śpiewaczką przy latarni The Clave" },
-    { "gameKey": "quest/033/LucKza013_03355#TEXT_LUCKZA013_03355_TODO_01", "hash": "CB1FD287B753C49A", "target": "Stań na straży przy latarni The Clave i pokonaj napastników" },
+    { "gameKey": "quest/033/LucKza013_03355#TEXT_LUCKZA013_03355_TODO_00", "hash": "1DB4BF1CBB0748B7", "target": "Porozmawiaj z aspirującą śpiewaczką przy latarni Clave" },
+    { "gameKey": "quest/033/LucKza013_03355#TEXT_LUCKZA013_03355_TODO_01", "hash": "CB1FD287B753C49A", "target": "Stań na straży przy latarni Clave i pokonaj napastników" },
     { "gameKey": "quest/033/LucKza013_03355#TEXT_LUCKZA013_03355_TODO_02", "hash": "1C7B342D76C1151D", "target": "Porozmawiaj z aspirującą śpiewaczką" },
-    { "gameKey": "quest/033/LucKza013_03355#TEXT_LUCKZA013_03355_TODO_03", "hash": "97C4F14C43C55841", "target": "Porozmawiaj z aspirującą śpiewaczką w Gatetown" },
+    { "gameKey": "quest/033/LucKza013_03355#TEXT_LUCKZA013_03355_TODO_03", "hash": "97C4F14C43C55841", "target": "Porozmawiaj z aspirującą śpiewaczką w Mieście Bram" },
     { "gameKey": "quest/033/LucKza013_03355#TEXT_LUCKZA013_03355_DIVA03355_000_000", "hash": "83DE2AB72F4A0C98", "target": "A któż to? Ktoś pragnie zachwycić się czystym brzmieniem mojego głosu?" },
     { "gameKey": "quest/033/LucKza013_03355#TEXT_LUCKZA013_03355_DIVA03355_000_001", "hash": "3E795E3E6E54A879", "target": "Nie...? Ja... no cóż...\\<wzdycha>" },
     { "gameKey": "quest/033/LucKza013_03355#TEXT_LUCKZA013_03355_DIVA03355_000_002", "hash": "2D9ACBC8ED299721", "target": "Wrrr! Spotkanie ze mną byłoby dla ciebie <italic(1)>zaszczytem<italic(0)>, gdyby mi tylko pozwolono sprawdzić, na co naprawdę stać mój głos!" },
@@ -19,7 +19,7 @@
     { "gameKey": "quest/033/LucKza013_03355#TEXT_LUCKZA013_03355_DIVA03355_000_012", "hash": "96964388127D7237", "target": "Będę bardzo wdzięczna, jeśli odpędzisz natrętów, zanim mi przerwą!" },
     { "gameKey": "quest/033/LucKza013_03355#TEXT_LUCKZA013_03355_SYSTEM_000_013", "hash": "59298F6D722A0AAF", "target": "Huk fal rozbijających się w dole niemal zupełnie zagłusza śpiew..." },
     { "gameKey": "quest/033/LucKza013_03355#TEXT_LUCKZA013_03355_DIVA03355_000_020", "hash": "F53069C0091B7370", "target": "Ach, cudownie! Nawet nie wiesz, jak dawno nie mogłam śpiewać do woli!" },
-    { "gameKey": "quest/033/LucKza013_03355#TEXT_LUCKZA013_03355_DIVA03355_000_021", "hash": "DE828541816B074F", "target": "I to wszystko dzięki tobie!♪<br>Chodźmy z powrotem do Gatetown, tam ci porządnie podziękuję!" },
+    { "gameKey": "quest/033/LucKza013_03355#TEXT_LUCKZA013_03355_DIVA03355_000_021", "hash": "DE828541816B074F", "target": "I to wszystko dzięki tobie!♪<br>Chodźmy z powrotem do Miasta Bram, tam ci porządnie podziękuję!" },
     { "gameKey": "quest/033/LucKza013_03355#TEXT_LUCKZA013_03355_DIVA03355_000_030", "hash": "A296027677DE9584", "target": "Wielkie dzięki za pomoc! Chętnie bym cię zatrzymała do pomocy na dłużej..." },
     { "gameKey": "quest/033/LucKza013_03355#TEXT_LUCKZA013_03355_DIVA03355_000_031", "hash": "838EE69A741B251D", "target": "Teraz może i nie wygląda to najlepiej, ale jak tylko zrobię karierę w kabarecie w Eulmore, bogacze będą się bić o to, kto zostanie moim mecenasem!" },
     { "gameKey": "quest/033/LucKza013_03355#TEXT_LUCKZA013_03355_DIVA03355_000_032", "hash": "C0060AA8FB02FA7F", "target": "A kiedy będę sławna i bogata, dostaniesz prawdziwą nagrodę. Na razie na więcej mnie nie stać... To taka zaliczka!" }

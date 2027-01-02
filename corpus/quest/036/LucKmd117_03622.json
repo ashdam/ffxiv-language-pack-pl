@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/036/LucKmd117_03622#TEXT_LUCKMD117_03622_SEQ_00", "hash": "16EAC8A4564E10D9", "target": "Ryne patrzy na ciebie z niepokojem." },
     { "gameKey": "quest/036/LucKmd117_03622#TEXT_LUCKMD117_03622_TODO_00", "hash": "E924D9AC5E57FDBB", "target": "Porozmawiaj z Y'shtolą w Crystarium" },
-    { "gameKey": "quest/036/LucKmd117_03622#TEXT_LUCKMD117_03622_TODO_01", "hash": "E44C4D9591C6206E", "target": "Porozmawiaj z zarządcą apartamentów w The Pendants" },
+    { "gameKey": "quest/036/LucKmd117_03622#TEXT_LUCKMD117_03622_TODO_01", "hash": "E44C4D9591C6206E", "target": "Porozmawiaj z zarządcą apartamentów w Wisiorach" },
     { "gameKey": "quest/036/LucKmd117_03622#TEXT_LUCKMD117_03622_ALPHINAUD_000_000", "hash": "5BF78CF4F6264C61", "target": "Już niedługo Światło straci władzę nad tym światem." },
     { "gameKey": "quest/036/LucKmd117_03622#TEXT_LUCKMD117_03622_ALISAIE_000_005", "hash": "B4827C9EF4988783", "target": "Jak już będzie po wszystkim, odwiedzisz ze mną grób Tesleen? Bardzo bym tego chciała. Tyle mam jej do opowiedzenia..." },
     { "gameKey": "quest/036/LucKmd117_03622#TEXT_LUCKMD117_03622_THANCRED_000_010", "hash": "DDFF8149D40E42E4", "target": "Chyba jednak nie opatrzyli mnie tak dobrze, jak myślałem. Albo znowu trochę przesadziłem." },
@@ -39,7 +39,7 @@
     { "gameKey": "quest/036/LucKmd117_03622#TEXT_LUCKMD117_03622_YSHTOLA_000_065", "hash": "504E0C8D503B00EC", "target": "Daruj sobie tę brawurę. Jeśli będzie z tobą gorzej, wszyscy możemy za to zapłacić." },
     { "gameKey": "quest/036/LucKmd117_03622#TEXT_LUCKMD117_03622_YSHTOLA_000_066", "hash": "05F682585D397840", "target": "Proszę cię, wróć już do pokoju i odpocznij." },
     { "gameKey": "quest/036/LucKmd117_03622#TEXT_LUCKMD117_03622_YSHTOLA_000_067", "hash": "8D15F268DCCFE464", "target": "Ha. Jeszcze jedno takie słowo, a przełożę cię przez kolano." },
-    { "gameKey": "quest/036/LucKmd117_03622#TEXT_LUCKMD117_03622_YSHTOLA_000_068", "hash": "829088F004F6735B", "target": "A teraz marsz do The Pendants. Zawołamy cię, kiedy przyjdzie pora." },
+    { "gameKey": "quest/036/LucKmd117_03622#TEXT_LUCKMD117_03622_YSHTOLA_000_068", "hash": "829088F004F6735B", "target": "A teraz marsz do Wisiorów. Zawołamy cię, kiedy przyjdzie pora." },
     { "gameKey": "quest/036/LucKmd117_03622#TEXT_LUCKMD117_03622_GUIDEOFTHEPENDANTS_000_070", "hash": "5032CBB733B0C7B2", "target": "Czy wszystko w porządku, <if(gnum4,proszę pani,proszę pana)>? Coś <if(gnum4,pani,pan)> dziś nieswojo wygląda." },
     { "gameKey": "quest/036/LucKmd117_03622#TEXT_LUCKMD117_03622_GUIDEOFTHEPENDANTS_000_071", "hash": "0C39F86075953C9F", "target": "Może dobrze <if(gnum4,pani,panu)> zrobi ciepły posiłek i świeżo pościelone łóżko. Pokój jest już gotowy, jeśli zechce <if(gnum4,pani,pan)> odpocząć." },
     { "gameKey": "quest/036/LucKmd117_03622#TEXT_LUCKMD117_03622_Q2_000_000", "hash": "51602F201A35917B", "target": "Udać się do swojego pokoju?" },

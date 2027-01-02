@@ -137,16 +137,16 @@
     { "gameKey": "quest/031/ChrHdb741_03150#TEXT_CHRHDB741_03150_A2_000_002", "hash": "326CD0E4C2E2988A", "target": "Olbrzymi kami próbował zabić nim mnie i moich przyjaciół, ale <if(gnum4,odparłam cios,odparłem cios)>." },
     { "gameKey": "quest/031/ChrHdb741_03150#TEXT_CHRHDB741_03150_SHIGURE_000_141", "hash": "7B7E30C31D233C4A", "target": "<if(gnum4,Widziała pani,Widział pan)>? Naprawdę? Gdzie?" },
     { "gameKey": "quest/031/ChrHdb741_03150#TEXT_CHRHDB741_03150_SHIGURE_000_142", "hash": "B2DEC2CBEDE2F9B2", "target": "Co takiego <if(gnum4,pani zrobiła,pan zrobił)>!? Mam tyle pytań... Na początek, gdzie to się wydarzyło?" },
-    { "gameKey": "quest/031/ChrHdb741_03150#TEXT_CHRHDB741_03150_KOJU_000_143", "hash": "E32ED70DE2BC1DB6", "target": "W skarbcu Czerwonych Kojin, mówisz? To chyba poszukajcie dalej na Ruby Sea, co?" },
+    { "gameKey": "quest/031/ChrHdb741_03150#TEXT_CHRHDB741_03150_KOJU_000_143", "hash": "E32ED70DE2BC1DB6", "target": "W skarbcu Czerwonych Kojin, mówisz? To chyba poszukajcie dalej na Morze Rubinowe, co?" },
     { "gameKey": "quest/031/ChrHdb741_03150#TEXT_CHRHDB741_03150_KUGANEWOLFBURGLAR_000_144", "hash": "0A78A68F4EB64605", "target": "Chyba warto tam zajrzeć. No to ruszajmy─" },
-    { "gameKey": "quest/031/ChrHdb741_03150#TEXT_CHRHDB741_03150_HILDIBRAND_000_145", "hash": "C04333505701D4A7", "target": "Nie traćmy ani chwili! Natychmiast ruszamy na Ruby Sea!" },
-    { "gameKey": "quest/031/ChrHdb741_03150#TEXT_CHRHDB741_03150_HILDIBRAND_000_146", "hash": "3964EB221D8B2FBF", "target": "Chodźmy, przyjaciele! Ruby Sea czeka!" },
+    { "gameKey": "quest/031/ChrHdb741_03150#TEXT_CHRHDB741_03150_HILDIBRAND_000_145", "hash": "C04333505701D4A7", "target": "Nie traćmy ani chwili! Natychmiast ruszamy na Morze Rubinowe!" },
+    { "gameKey": "quest/031/ChrHdb741_03150#TEXT_CHRHDB741_03150_HILDIBRAND_000_146", "hash": "3964EB221D8B2FBF", "target": "Chodźmy, przyjaciele! Morze Rubinowe czeka!" },
     { "gameKey": "quest/031/ChrHdb741_03150#TEXT_CHRHDB741_03150_NASHUMHAKARACCA_000_147", "hash": "1E6ECEE92E0B8CA1", "target": "Nie mogę się doczekać powrotu, żeby nacieszyć się słońcem i falami!" },
     { "gameKey": "quest/031/ChrHdb741_03150#TEXT_CHRHDB741_03150_KUGANEWOLFBURGLAR_000_148", "hash": "64A08798042ED887", "target": "Mówiłem ci, każdy z nich ma dobre serce. Los czasem rozdaje kiepskie karty. Wtedy trzeba grać tym, co się dostało." },
     { "gameKey": "quest/031/ChrHdb741_03150#TEXT_CHRHDB741_03150_KOJU_000_149", "hash": "66AE719D9FD58A2B", "target": "Jeśli ten twój szuka legendarnych mieczy, trudno mu będzie znaleźć coś lepszego niż Ame-no-Murakumo." },
     { "gameKey": "quest/031/ChrHdb741_03150#TEXT_CHRHDB741_03150_SHIGURE_000_150", "hash": "F805349786D2512D", "target": "Pomyśleć, że Ame-no-Murakumo istnieje i że kami o niepojętej sile dobył go przeciw <if(gnum4,pani,panu)> i towarzyszom..." },
-    { "gameKey": "quest/031/ChrHdb741_03150#TEXT_CHRHDB741_03150_SHIGURE_000_151", "hash": "BD0501E21D53F0E2", "target": "Ehem! Tak czy owak, już wiemy, gdzie szukać. Na Ruby Sea. Zanim wyruszę, mam jeszcze do załatwienia sprawę wielkiej wagi." },
+    { "gameKey": "quest/031/ChrHdb741_03150#TEXT_CHRHDB741_03150_SHIGURE_000_151", "hash": "BD0501E21D53F0E2", "target": "Ehem! Tak czy owak, już wiemy, gdzie szukać. Na Morze Rubinowe. Zanim wyruszę, mam jeszcze do załatwienia sprawę wielkiej wagi." },
     { "gameKey": "quest/031/ChrHdb741_03150#TEXT_CHRHDB741_03150_SHIGURE_000_152", "hash": "2BA3A75229F81DF1", "target": "Cóż, może „wielkiej wagi” to lekka przesada. Chodzi o wcześniejszą radę inspektora dotyczącą mojego stroju." },
-    { "gameKey": "quest/031/ChrHdb741_03150#TEXT_CHRHDB741_03150_SHIGURE_000_153", "hash": "4AF44AB43532078F", "target": "Kiedy się przebiorę, spotkam się z państwem przy strażnicy Ruby Price. Proszę ruszać przodem. Nalegam!" }
+    { "gameKey": "quest/031/ChrHdb741_03150#TEXT_CHRHDB741_03150_SHIGURE_000_153", "hash": "4AF44AB43532078F", "target": "Kiedy się przebiorę, spotkam się z państwem przy strażnicy Rubinowy Haracz. Proszę ruszać przodem. Nalegam!" }
   ]
 }

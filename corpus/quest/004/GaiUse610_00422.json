@@ -19,7 +19,7 @@
     { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_TATARU_000_002", "hash": "30BC0D4BBEA4E786", "target": "Zaraz... Wiem, co zrobię! Tylko czy <if(gnum4,zechce mi pani,zechce mi pan)> jeszcze chwilę potowarzyszyć?" },
     { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_TATARU_000_003", "hash": "4CAEF1F1C1640B8F", "target": "Wspaniale! W takim razie ruszamy do Costa del Sol. Trochę ryzykujemy, ale na pewno się opłaci!" },
     { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_THUBYRGEIM_000_004", "hash": "975323704E58EE68", "target": "Tataru jest bystra i ma charakter. Gdyby tylko umiała trochę ostudzić zapał..." },
-    { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_TATARU_000_010", "hash": "0432E61ED9770A48", "target": "Tak, to tu! To o tym miejscu opowiadał mi ten człowiek w gospodzie Drowning Wench!" },
+    { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_TATARU_000_010", "hash": "0432E61ED9770A48", "target": "Tak, to tu! To o tym miejscu opowiadał mi ten człowiek w gospodzie Tonąca Dziewka!" },
     { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_TATARU_000_011", "hash": "AAD889F508BF0BF5", "target": "O tej porze roku na Krwawym Wybrzeżu można znaleźć szczególne małże. Podobno kryją przepiękne perły!" },
     { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_TATARU_000_012", "hash": "1E2ABF107E2B39AD", "target": "Tylko że na te małże łakomią się też dzikie bestie. A ostatnio w walce nie poszło mi zbyt dobrze... Ekhm. No to w drogę!" },
     { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_TATARU_000_020", "hash": "7FC2BCDD9CC46630", "target": "Ale szczęście! Już znalazłam jednego. Czy <if(gnum4,mogłaby pani,mógłby pan)> stanąć na straży, kiedy go otworzę? To tylko chwilka..." },
@@ -38,7 +38,7 @@
     { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_MINFILIA_000_060", "hash": "9C0D6FDB53A92284", "target": "No proszę, ależ miała przygodę! Nie tak to sobie wyobrażała, ale myślę, że sporo się przy tym nauczyła. Myślę, że i bez nas dałaby sobie radę. Ale dziękuję, że <if(gnum4,poszłaś,poszedłeś)> do niej na moją prośbę." },
     { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_MINFILIA_000_061", "hash": "866C87D960B51331", "target": "Wybacz, <split(<string(gstr1)>, ,1)>. Na pewno masz też własne sprawy, a ciągle cię o coś prosimy. Znajdź trochę czasu dla siebie. Odpoczynek naprawdę ci się należy." },
     { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_MINFILIA_000_062", "hash": "664A25F3730F9533", "target": "Gdy uczta się zbliży, będziemy mieć pełne ręce roboty. Jeśli masz ochotę na inną przygodę, skorzystaj, póki jest czas." },
-    { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_SYSTEM_000_063", "hash": "FD8DB541909DB4F2", "target": "Aby przejść dalej w głównej fabule, trzeba najpierw ukończyć określone zadania z serii Crystal Tower." },
-    { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_SYSTEM_000_070", "hash": "2EE1AD7B050A0267", "target": "Serię zadań Crystal Tower rozpoczniesz u postaci o nazwie „dziwaczny mężczyzna” w Mycie Upiora." }
+    { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_SYSTEM_000_063", "hash": "FD8DB541909DB4F2", "target": "Aby przejść dalej w głównej fabule, trzeba najpierw ukończyć określone zadania z serii Kryształowa Wieża." },
+    { "gameKey": "quest/004/GaiUse610_00422#TEXT_GAIUSE610_00422_SYSTEM_000_070", "hash": "2EE1AD7B050A0267", "target": "Serię zadań Kryształowa Wieża rozpoczniesz u postaci o nazwie „dziwaczny mężczyzna” w Mycie Upiora." }
   ]
 }

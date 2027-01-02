@@ -21,7 +21,7 @@
     { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_SYSTEM_100_010", "hash": "E2B19AF20E30394D", "target": "Każde z tych starć krytycznych wymaga co najmniej 40. poziomu wiedzy." },
     { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_ARCHIVE_000_011", "hash": "19A39267F6EB880F", "target": "<split(<string(gstr1)>, ,1)>! To już po Indexie, prawda? Nie czuję jego obecności..." },
     { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_KETENRAMM_000_012", "hash": "3FF82F7B1992174F", "target": "Pewnie trzeba było ostro walczyć, żeby dopaść Indexa i go pokonać. Jak dobrze, że nic ci nie jest!" },
-    { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_ARCHIVE_000_013", "hash": "274836A6FF9648B5", "target": "Nie chcę wam psuć nastroju, ale po jego klęsce North Horn jeszcze długo nie będzie wyglądać jak dawniej..." },
+    { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_ARCHIVE_000_013", "hash": "274836A6FF9648B5", "target": "Nie chcę wam psuć nastroju, ale po jego klęsce Północny Róg jeszcze długo nie będzie wyglądać jak dawniej..." },
     { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_ARCHIVE_000_014", "hash": "333D1F9DA6DBED01", "target": "To jednak koniec jego lekkomyślnych eksperymentów. Świat może spać spokojnie." },
     { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_IRIS_000_015", "hash": "6903B56D91DA4943", "target": "Dzięki tobie znów mam nadzieję na przyszłość tej wyspy. Nie mogę się doczekać, aż z biegiem lat odżyje!" },
     { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_ARCHIVE_000_016", "hash": "E36EFD594E117605", "target": "Skoro Index nie żyje, bariera wokół wyspy powinna stopniowo zanikać." },
@@ -43,7 +43,7 @@
     { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_IRIS_000_115", "hash": "4DD4D923A1455E46", "target": "Jak już odpłyniecie, na wyspie zrobi się cicho..." },
     { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_KETENRAMM_000_200", "hash": "DB9C0E831C55B6A7", "target": "Odkąd dopłynęliśmy do tej wyspy, wszyscy harowaliśmy, obywaliśmy się bez wygód i walczyliśmy ze strasznymi bestiami... Wreszcie trud się opłacił. Rozwikłaliśmy tajemnicę Shades' Triangle." },
     { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_KETENRAMM_000_201", "hash": "4E67C20930C83393", "target": "I mam jeszcze jedną dobrą wiadomość. Dzięki tobie, <split(<string(gstr1)>, ,1)>, bariera wokół wyspy zniknęła!" },
-    { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_KETENRAMM_000_202", "hash": "0676F2DAC4893277", "target": "Nim się obejrzymy, znów będziemy pić do woli w Xbalyav Ty'e!" },
+    { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_KETENRAMM_000_202", "hash": "0676F2DAC4893277", "target": "Nim się obejrzymy, znów będziemy pić do woli w Xbalyavie Ty'e!" },
     { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_KETENRAMM_000_203", "hash": "95C13D17F140805B", "target": "Ale zanim zaczniecie świętować, mam prośbę..." },
     { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_KETENRAMM_100_203", "hash": "5482816C72CA9153", "target": "Poza wyspą ani słowa o tej wyprawie. Co widzieliśmy i czego się dowiedzieliśmy, zostaje między nami." },
     { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_KETENRAMM_000_204", "hash": "19582858D8DCC322", "target": "To oznacza, że wrócimy z pustymi rękami... Ale bez obaw. To ja tak zdecydowałem i biorę to na siebie." },
@@ -103,7 +103,7 @@
     { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_SAILOR05309_000_402", "hash": "9ECAEE0812D6A315", "target": "Ketenramm niedawno odpłynął. Mówił, że chce dopilnować, żeby wszyscy opuścili wyspę." },
     { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_SAILOR05309_000_403", "hash": "26526EE69208446C", "target": "Jeśli masz tam coś jeszcze do zrobienia, śmiało wracaj." },
     { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_SAILOR05309_000_404", "hash": "B8E8309793463047", "target": "A na razie przyjmij gratulacje. Kawał dobrej roboty!" },
-    { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_SYSTEM_000_405", "hash": "880891BD09BA6640", "target": "W osadzie Phantom Village Lydirceil ma nowe zadanie związane z ulepszaniem broni." },
+    { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_SYSTEM_000_405", "hash": "880891BD09BA6640", "target": "W osadzie Widmowa Wioska Lydirceil ma nowe zadanie związane z ulepszaniem broni." },
     { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_INDEX_000_500", "hash": "BAFF6A2E7FEE9637", "target": "Patrz, do czego naprawdę zdolna jest mądrość!" },
     { "gameKey": "quest/055/KinGkd108_05518#TEXT_KINGKD108_05518_INDEX_000_600", "hash": "F4BE7086C99EB94B", "target": "Tyle możliwości... I wszystko na marne." }
   ]
