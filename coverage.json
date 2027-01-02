@@ -1,9 +1,9 @@
 {
   "gameVersion": "2026.11.25.0000.0000",
-  "translated": 866678,
-  "total": 866761,
-  "percent": 100,
-  "chars": 63123909,
+  "translated": 866796,
+  "total": 867656,
+  "percent": 99.9,
+  "chars": 63144538,
   "unresolved": 5785,
   "groups": [
     {
@@ -33,8 +33,8 @@
     {
       "expansion": null,
       "content": "Duties and field operations",
-      "translated": 23094,
-      "total": 23094
+      "translated": 23212,
+      "total": 23989
     },
     {
       "expansion": null,
@@ -132,13 +132,7 @@
       "expansion": null,
       "content": "No English to translate",
       "translated": 898,
-      "total": 12872
-    },
-    {
-      "expansion": null,
-      "content": "Duty names",
-      "translated": 118,
-      "total": 895
+      "total": 12824
     }
   ],
   "inventoryExclusions": [],
@@ -29965,14 +29959,14 @@
       "value": null,
       "sheets": [],
       "counts": {
-        "total": 23094,
-        "translated": 23094,
-        "pending": 0,
+        "total": 23989,
+        "translated": 23212,
+        "pending": 777,
         "stale": 0,
-        "excluded": 1244,
-        "excludedTranslated": 394,
-        "chars": 2429929,
-        "percent": 100
+        "excluded": 349,
+        "excludedTranslated": 276,
+        "chars": 2450558,
+        "percent": 96.8
       },
       "children": [
         {
@@ -30744,14 +30738,14 @@
             "dpschallenge"
           ],
           "counts": {
-            "total": 9217,
-            "translated": 9217,
-            "pending": 0,
+            "total": 10112,
+            "translated": 9335,
+            "pending": 777,
             "stale": 0,
-            "excluded": 956,
-            "excludedTranslated": 152,
-            "chars": 1488954,
-            "percent": 100
+            "excluded": 61,
+            "excludedTranslated": 34,
+            "chars": 1509583,
+            "percent": 92.3
           },
           "children": [
             {
@@ -30761,14 +30755,14 @@
               "value": "ContentFinderCondition",
               "sheets": [],
               "counts": {
-                "total": 0,
-                "translated": 0,
-                "pending": 0,
+                "total": 895,
+                "translated": 118,
+                "pending": 777,
                 "stale": 0,
-                "excluded": 920,
-                "excludedTranslated": 118,
-                "chars": 0,
-                "percent": 0
+                "excluded": 25,
+                "excludedTranslated": 0,
+                "chars": 20629,
+                "percent": 13.2
               },
               "children": []
             },
@@ -53716,7 +53710,7 @@
     "translated": 2362,
     "pending": 83,
     "stale": 0,
-    "excluded": 48,
+    "excluded": 0,
     "excludedTranslated": 0,
     "chars": 61716,
     "percent": 96.6
